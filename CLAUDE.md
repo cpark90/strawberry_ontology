@@ -1,0 +1,90 @@
+# CLAUDE.md — ontology_straw
+
+이 파일은 `online/ontology_straw` 하위 프로젝트에서 작업하는 Claude Code를 위한 컨텍스트와
+규칙을 정의한다. 매 세션 시작 시 읽는다. 결정이 바뀌면 이 파일을 함께 갱신한다.
+상위 `saai/CLAUDE.md`(리포지토리 전역 규칙·언어 규칙·multi-agent 체계)를 상속하며,
+충돌 시 이 파일의 하위 프로젝트 규칙이 우선한다.
+
+# 프로젝트 개요
+
+**목표**: `reference/`의 딸기 재배 지식 PDF를 활용해, online2의 **score90 example report와
+동등한 진단·컨설팅 보고서**를 생성하기 위한 **ontology를 구축**한다.
+
+핵심 통찰(`online2/ANALYSIS.md`, 1차 분석 완료):
+- 보고서는 **rule이 진단을 확정**(decision tree 35/35 재현)하고, 서술·인과·관리 지식·이미지
+  해석·자연스러움을 **LLM + ontology**가 담당하는 **하이브리드** 구조다.
+- 수치(온도·RH·CO2·근권·actuator on-ratio·생육 Δ)는 raw CSV에서 **결정론적 계산식**으로
+  나온다 (역설계 완전 일치). ontology는 이 수치를 만들지 않는다 — **수치→의미·인과·처방**을
+  잇는 knowledge layer다.
+- **ontology의 책임**: 진단명 10종, feature→진단 규칙, zone 인용/PZ 규칙, 라벨 임계값,
+  score 등급별 서술 템플릿, 그리고 이 모두를 `reference/` PDF의 재배 지식으로 **grounding**.
+
+따라서 산출물은 "보고서 생성기"가 아니라 그 뒤의 **ontology(지식 스키마 + 규칙 + 근거 링크)**다.
+보고서 생성 파이프라인은 ontology를 소비하는 downstream이며, 이 프로젝트의 1차 산출물이 아니다.
+
+# 저장소 구조 (하위 프로젝트)
+
+| 위치 | 내용 |
+|---|---|
+| `reference/` | 딸기 재배 지식 원본 PDF 3종 (영양장해 진단·해결 등) — **읽기 전용 근거** |
+| `online2/ANALYSIS.md` | 1차 분석 (보고서 구조·계산식·진단 10종·decision tree·zone 규칙) |
+| `online2/answers/reference_answers/score{50,70,90}/` | 등급별 정답 보고서 (example_set 35 farm) |
+| `online2/example_set/`, `online2/problem_set/` | farm·기간 목록 (`case_list.csv`) |
+| `online2/data/{E,R,A,G,I}_*/` | raw 관측 (환경·근권·actuator·생육·이미지) |
+| `ontology/` | **이 프로젝트의 산출물** — ontology 스키마·규칙·근거 링크 (§ontology) |
+| `feedback/` | agent 간 소통 · user feedback 파일 채널 (§feedback) |
+| `.claude/agents/` | orchestrator / vnv / inspection subagent 정의 |
+| `scratchpad/` | 파싱·프로파일·검증 스크립트 (gitignore 대상 아님, 재현용) |
+
+# ontology 설계 (산출물 스키마)
+
+`ontology/`는 사람이 읽고 기계가 소비 가능한 형태로 다음 계층을 담는다. 상세 스키마는
+`ontology/README.md`가 단일 진실 공급원이며, 최초엔 스켈레톤만 두고 orchestrator가 채운다.
+
+1. **entity**: 진단명 10종, feature(온도·RH·CO2·근권·actuator·생육 Δ·이미지), zone, 라벨.
+2. **rule**: feature→진단 decision tree (ANALYSIS §4 기반), zone 인용/PZ 판정, 라벨 임계값.
+3. **grounding**: 각 진단·인과·관리 제안을 `reference/` PDF의 근거 위치(page/절)와 링크.
+   근거 없는 서술은 만들지 않는다 — **주장은 반드시 reference로 소급**된다.
+4. **template**: score 등급별 문장 verbosity 규칙 (`[상태 진단]`/`[원인 분석]`/`[관리 제안]`).
+
+# 작업 체계 (multi-agent 역할)
+
+상위 `saai/CLAUDE.md`의 3-역할을 이 프로젝트에 특화한다. 세 역할은 `.claude/agents/`에
+subagent로 정의돼 있으며, 각 세션·subagent는 시작 시 자기 역할과 권한을 확인한다.
+
+| 역할 | 이 프로젝트에서의 책임 | 권한 |
+|---|---|---|
+| **orchestrator** | ontology 설계·분해, `ontology/` 스키마·규칙·근거 링크 실제 작성, vnv·inspect 산출 반영 | `ontology/`·`scratchpad/` write |
+| **vnv** (검증 및 평가) | ontology 규칙을 정답셋에 실행해 검증(진단 재현율·수치 계산식 일치·zone/라벨 규칙 정확도), reference grounding이 실제 PDF에 있는지 대조, score90 모사 충실도 평가. user feedback vet | 실행·관측만, **수정 금지** — 발견은 feedback 채널로 보고 |
+| **inspection** | 유저에게 진행·구조 설명, feedback 문서 작성, git 관리(commit/push/branch) | 문서 write + git |
+
+# agent 간 소통 · user feedback 채널
+
+- **작업 결과 공유·user feedback 수렴은 파일 채널로만 한다.** 프롬프트(휘발성)엔 요약·포인터만
+  싣는다 (예: "C-0003 처리 — 상세는 `feedback/to_orchestrator.md`"). 원본은 항상 문서다.
+- 채널 원본·프로토콜: `feedback/README.md`.
+- **흐름**: user → **inspection**이 `feedback/inbox.md`에 `F-####` 기록 → **vnv**가
+  vet(`verify_note`, promote/drop) → `feedback/to_orchestrator.md`에 `C-####`(`SENT`)로 승격
+  → **orchestrator**가 소비·적용(`ACKED`→`APPLIED`) → **inspection**이 git 반영.
+- custody(수신 확인 전 원본 미삭제) · 무음 손실 금지(`DROPPED`는 사유 기록) · id(F/C) 재사용
+  금지를 지킨다.
+
+# 구현 규칙 (이 프로젝트 특화)
+
+- **근거 우선(grounding-first)**: ontology의 모든 진단·인과·처방 서술은 `reference/` PDF의
+  구체 위치로 소급 가능해야 한다. 근거 없는 일반화·추정은 넣지 않는다 (YAGNI + 무음 손실 금지).
+- **결정론 경계 존중**: 수치 계산식·decision tree는 이미 정답셋에서 재현 검증됐다. ontology는
+  이 결정론 층을 재발명하지 않고 **소비·문서화**한다. 규칙 변경 시 정답셋 재현율로 회귀 검증.
+- **검증 없이 확정 금지 (verify-then-proceed)**: 새 규칙·임계값·grounding은 vnv가 정답셋에
+  실행해 확인하기 전엔 "확정"으로 표시하지 않는다. 상태(재현율·일치 여부)로 확인한다.
+- **무음 손실 금지**: 진단 오분류·수치 불일치·근거 누락을 조용히 넘기지 않고 vnv 리포트로 드러낸다.
+- **한 곳에서 분기**: 진단별 처리는 ontology의 진단 레지스트리가 흡수한다. 파이프라인·템플릿에
+  `if 진단 == ...` 분기를 흩지 않는다.
+- 문서·주석은 **한글, 용어는 영어**(ontology, feature, grounding, decision tree, zone 등).
+  코드·식별자·커밋 메시지는 **영어**. 자체 약어 금지.
+
+# 작업 절차
+
+- 수정 작업 전에는 어떻게 바꿀지 계획부터 보고하고 확인받은 뒤 수정한다.
+- 새 미결 판단(설계 갈림길)이 드러나면 임의로 정하지 말고 user에게 보고한다.
+- 에러·불일치 대응은 근본 원인을 찾아 해결한다. 가드로 현상만 가리지 않는다.
