@@ -7,7 +7,7 @@
 
 # 프로젝트 개요
 
-**목표**: `reference/`의 딸기 재배 지식 PDF를 활용해, online2의 **score90 example report와
+**목표**: `reference/`의 딸기 재배 지식 PDF를 활용해, `reference/online2`의 **score90 example report와
 동등한 진단·컨설팅 보고서**를 생성하기 위한 **ontology를 구축**한다.
 
 핵심 통찰(`reference/online2/ANALYSIS.md`, 1차 분석 완료):
