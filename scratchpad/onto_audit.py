@@ -35,6 +35,7 @@ SLOT_RE = re.compile(r'\{[^}]*\}')
 id_files = defaultdict(set)          # id -> 등장 파일 전체
 id_bare = defaultdict(int)           # id -> {} 밖 등장 횟수(진짜 참조)
 id_def_files = defaultdict(set)      # id -> 정의로 보이는 파일
+id_fm_home = defaultdict(set)        # id -> frontmatter `id:`로 선언한 파일(권위 정의처)
 for f, t in texts.items():
     for line in t.splitlines():
         ids = ID_RE.findall(line)
@@ -44,6 +45,11 @@ for f, t in texts.items():
             id_files[i].add(f)
             if i in bare_ids:
                 id_bare[i] += 1
+        # frontmatter의 `id: X`가 권위 있는 정의처(docgraph SSOT)
+        fm_id = re.match(r'^id:\s*([A-Za-z0-9_]+)\s*$', line)
+        if fm_id:
+            id_def_files[fm_id.group(1)].add(f)
+            id_fm_home[fm_id.group(1)].add(f)
         if ids and (line.lstrip().startswith("|") and ("`"+ids[0]+"`") in line
                     or "[" + ids[0] + "]" in line
                     or re.search(r'\[.*'+re.escape(ids[0])+r'.*\]', line)
@@ -70,19 +76,8 @@ orphans = [f for f in files
 # ---- (4) SSOT 중복 정의: 같은 id가 home 계층에서 2+ 파일에 정의 ----
 # core id(DX/FT/LB/ZONE/SEC)의 home은 entities/, knowledge id는 knowledge/ leaf(비README).
 # 그 외(README·rules·grounding·templates)의 등장은 참조로 보고 정의로 세지 않는다.
-# core id는 prefix별 정확한 home 파일 하나만 정의처다(SSOT). 나머지는 참조.
-CORE_HOME = {
-    "DX": "entities/diagnoses.md", "FT": "entities/features.md",
-    "LB": "entities/labels.md", "ZONE": "entities/zones.md",
-    "SEC": "entities/report-sections.md",
-}
-def is_home(i, f):
-    prefix = i.split("_")[0]
-    if prefix in CORE_HOME:
-        return f.replace(ROOT + "/", "") == CORE_HOME[prefix]
-    return "/knowledge/" in f and not f.endswith("README.md")
-id_def_home = {i: {f for f in fs if is_home(i, f)} for i, fs in id_def_files.items()}
-multi_def = {i: sorted(fs) for i, fs in id_def_home.items() if len(fs) > 1}
+# SSOT 위반 = 같은 id를 frontmatter로 2+ 파일이 선언(docgraph도 unique key로 강제).
+multi_def = {i: sorted(fs) for i, fs in id_fm_home.items() if len(fs) > 1}
 
 print("="*60)
 print(f"온톨로지 감사 — {len(files)} 문서, {len(all_ids)} 고유 id")
