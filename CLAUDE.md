@@ -32,6 +32,7 @@
 | `online2/example_set/`, `online2/problem_set/` | farm·기간 목록 (`case_list.csv`) |
 | `online2/data/{E,R,A,G,I}_*/` | raw 관측 (환경·근권·actuator·생육·이미지) |
 | `ontology/` | **이 프로젝트의 산출물** — ontology 스키마·규칙·근거 링크 (§ontology) |
+| `assets/pdf_images/` | reference PDF 진단 증상 이미지(병해충·생리장해·영양장해) **원본 저장소** — 참조 전용, naming·인덱스는 `README.md`가 SSOT |
 | `feedback/` | agent 간 소통 · user feedback 파일 채널 (§feedback) |
 | `.claude/agents/` | orchestrator / vnv / inspection subagent 정의 |
 | `scratchpad/` | 파싱·프로파일·검증 스크립트 (gitignore 대상 아님, 재현용) |
