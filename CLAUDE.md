@@ -63,11 +63,18 @@ subagent로 정의돼 있으며, 각 세션·subagent는 시작 시 자기 역�
 - **작업 결과 공유·user feedback 수렴은 파일 채널로만 한다.** 프롬프트(휘발성)엔 요약·포인터만
   싣는다 (예: "C-0003 처리 — 상세는 `feedback/to_orchestrator.md`"). 원본은 항상 문서다.
 - 채널 원본·프로토콜: `feedback/README.md`.
-- **흐름**: user → **inspection**이 `feedback/inbox.md`에 `F-####` 기록 → **vnv**가
-  vet(`verify_note`, promote/drop) → `feedback/to_orchestrator.md`에 `C-####`(`SENT`)로 승격
-  → **orchestrator**가 소비·적용(`ACKED`→`APPLIED`) → **inspection**이 git 반영.
-- custody(수신 확인 전 원본 미삭제) · 무음 손실 금지(`DROPPED`는 사유 기록) · id(F/C) 재사용
-  금지를 지킨다.
+- **inbound 흐름** (user feedback): user → **inspection**이 `feedback/inbox.md`에 `F-####`
+  기록 → **vnv**가 vet(`verify_note`, promote/drop) → `feedback/to_orchestrator.md`에
+  `C-####`(`SENT`)로 승격 → **orchestrator**가 소비·적용(`ACKED`→`APPLIED`) → **inspection**이
+  git 반영.
+- **outbound 흐름** (orchestrator가 발견한 충돌·설계 갈림길): **orchestrator**가
+  `feedback/to_user.md`에 `X-####`(`RAISED`; 충돌+근거+선택지+권고) 기록 → **inspection**이
+  user와 함께 검토(`IN_REVIEW`)하고 user 결정을 `decision`에 기록(`APPROVED:<선택>`/`REJECTED`/
+  `DEFERRED`) → **orchestrator**가 승인된 결정만 ontology에 반영(`APPLIED`, `apply_note`) →
+  **inspection**이 git 반영. **orchestrator는 rule↔grounding 충돌·임의 결정 금지 사안을 혼자
+  정하지 않고 반드시 이 채널로 올린다.** vnv 역산으로 풀리는 항목은 ontology OPEN 표에 남긴다.
+- custody(수신 확인 전 원본 미삭제) · 무음 손실 금지(`DROPPED`/`REJECTED`/`DEFERRED`는 사유
+  기록) · id(F/C/X) 재사용 금지를 지킨다.
 
 # 구현 규칙 (이 프로젝트 특화)
 
@@ -82,6 +89,14 @@ subagent로 정의돼 있으며, 각 세션·subagent는 시작 시 자기 역�
   `if 진단 == ...` 분기를 흩지 않는다.
 - 문서·주석은 **한글, 용어는 영어**(ontology, feature, grounding, decision tree, zone 등).
   코드·식별자·커밋 메시지는 **영어**. 자체 약어 금지.
+- **정규화된 표현(normalized expression) 사용 [중요]**: feature·수치·개념을 참조할 때 임의로
+  만든 약어(예: `rec`, `rec_max`, `daytemp`, `dH`)를 쓰지 않는다. 대신 **정규화된 표준형** —
+  ontology entity id(예: `FT_REC`) + 서술명 + 원 데이터 컬럼(예: `substrate_ec_ds_m`)으로
+  **소급 가능한 형태** — 를 쓴다. 정의는 `ontology/entities/`에 한 번(SSOT), 나머지는 그 id를 참조.
+  기존 분석 문서(ANALYSIS 등)의 ad-hoc 기호는 ontology로 옮길 때 정규화한다.
+- **한글 용어(영어 용어) 병기 [중요]**: 전문 용어는 **한글(영어)** 형태로 병기한다
+  (예: 배지 EC(substrate EC), 뿌리 발육 부진(root development failure), 근권(root zone)).
+  최초 등장 시 병기를 원칙으로 하고, 이미 정규 id가 있으면 `한글명(영어명, `FT_ID`)`로 잇는다.
 
 # 작업 절차
 
