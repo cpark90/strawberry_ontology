@@ -23,5 +23,5 @@ status: draft
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg), [PDF2-p006-02](../../../../assets/pdf_images/PDF2/PDF2-p006-02.png), [PDF2-p006-03](../../../../assets/pdf_images/PDF2/PDF2-p006-03.png)
+- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)
 - PDF2 p93: [PDF2-p093-01](../../../../assets/pdf_images/PDF2/PDF2-p093-01.jpg), [PDF2-p093-02](../../../../assets/pdf_images/PDF2/PDF2-p093-02.jpg), [PDF2-p093-03](../../../../assets/pdf_images/PDF2/PDF2-p093-03.jpg), [PDF2-p093-04](../../../../assets/pdf_images/PDF2/PDF2-p093-04.jpg), [PDF2-p093-05](../../../../assets/pdf_images/PDF2/PDF2-p093-05.jpg), [PDF2-p093-06](../../../../assets/pdf_images/PDF2/PDF2-p093-06.jpg), [PDF2-p093-07](../../../../assets/pdf_images/PDF2/PDF2-p093-07.jpg), [PDF2-p093-08](../../../../assets/pdf_images/PDF2/PDF2-p093-08.jpg)

@@ -6,12 +6,12 @@ title: "knowledge 계층 색인 (knowledge index)"
 # knowledge/ — reference 지식 온톨로지 (draft)
 
 > 상태: **draft** (vnv 검증 전). `reference/` PDF 3종의 재배 지식 **전체**를 grounded 온톨로지로
-> 담는 계층. core 온톨로지(`../entities/README.md`·`../rules/README.md`·`../grounding/README.md`·`../templates/README.md`)가
-> score90 보고서용 **10종 진단**에 집중한다면, 이 계층은 그 뒤의 **재배 지식 전반**을 담는다.
+> 담는 계층. `reference/`의 원소별 영양장해·생리장해·병해충·재배환경·상토관리 지식을 원문 근거로
+> 구조화한 **재배 지식 전반**의 기반이다.
 
 ## 목적
 
-- core 온톨로지는 "feature→진단(10종)→서술" 파이프라인을 위한 최소 지식이다.
+- core 온톨로지는 "feature→진단→서술" 파이프라인을 위한 최소 지식이다.
 - knowledge 계층은 `reference/`의 원소별 영양장해·생리장해·병해충·재배환경·상토관리 지식을
   **원문 근거(page-anchored)** 로 구조화해, core의 grounding을 **확장·심화**하고 향후 진단·처방
   확장의 지식 기반이 된다.

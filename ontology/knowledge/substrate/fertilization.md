@@ -38,4 +38,4 @@ status: draft
 - **feature/label 연관**:
   - `FT_REC`(EC)·`LB_ROOT_EC*` — 시비량 과부족의 직접 지표. EC 관리(§SUB_EC)와 시비량 반응곡선(PDF2 p10)이 결합해 진단·처방 근거.
   - 저온 흡수저해(PDF2 p18/p19) — 환경 feature(`FT_RT`(배지온, substrate temperature)·`ENV_*`)와 EC/양분 흡수의 교차 인과(knowledge/../environment/README.md와 연계).
-  - 교정시비 일반원칙(PDF2 p20/p36)은 `templates/`의 `[관리 제안]` 서술 grounding으로 직접 사용 가능.
+  - 교정시비 일반원칙(PDF2 p20/p36)은 EC·양분 과부족 교정 방향의 지식 근거다.

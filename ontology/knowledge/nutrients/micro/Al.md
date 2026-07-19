@@ -25,5 +25,4 @@ relations:
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg), [PDF2-p006-02](../../../../assets/pdf_images/PDF2/PDF2-p006-02.png), [PDF2-p006-03](../../../../assets/pdf_images/PDF2/PDF2-p006-03.png)
-- PDF3 p46: [PDF3-p046-01](../../../../assets/pdf_images/PDF3/PDF3-p046-01.jpg), [PDF3-p046-02](../../../../assets/pdf_images/PDF3/PDF3-p046-02.png)
+- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)

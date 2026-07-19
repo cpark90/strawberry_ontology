@@ -15,8 +15,9 @@ relations:
 
 ## 1. 진단 decision tree (feature → diagnosis)
 
-**순서 민감**: 위에서 아래로 **첫 매칭에서 확정**(early-exit). ANALYSIS §4의 평가 순서를 그대로
-보존한다 — 순서를 바꾸면 재현율이 깨진다(예: `FT_REC > 0.9 dS/m`가 R3와 R4에 모두 등장, R3가 선평가).
+**순서 민감**: 위에서 아래로 **첫 매칭에서 확정**(early-exit). 현재 트리는 ANALYSIS §4 역설계에서
+출발했고 재배 지식으로 개선·확장될 수 있다 — 이 구현에서 순서를 바꾸면 분류 결과가 달라진다
+(예: `FT_REC > 0.9 dS/m`가 R3와 R4에 모두 등장, R3가 선평가).
 
 feature는 farm 단위(zone 평균), 배지 EC(substrate EC)는 zone 평균(`FT_REC`)과 zone 최대(`FT_REC_MAX`)
 둘 다 사용.
@@ -44,6 +45,13 @@ feature는 farm 단위(zone 평균), 배지 EC(substrate EC)는 zone 평균(`FT_
   temperature, `FT_DAYTEMP`) 대역이 분리돼 있으나(>23.5 / >19 / <18 ℃), `18 ≤ FT_DAYTEMP ≤ 19 ℃`
   & 고습 구간은 어느 병해에도 안 걸려 R6로 떨어질 수 있음 → **OPEN-1**(정답셋에 해당 케이스 존재
   여부 vnv 확인).
+
+## 2. 지식 조건 기반 평가와의 관계 (integration)
+
+R1~R6은 이 **feature 기반 결정론 분류기가 다루는 진단**을 매핑하는 경로다. 이 트리는 ANALYSIS 역설계
++ 재배 지식에서 파생된 규칙 계층이며 — reference answer는 참고자료일 뿐 필수 보존 대상이 아니고 지식
+근거로 개선될 수 있다. 병해·해충·생리장해 등 지식 조건으로 평가되는 진단은 이 분류기와 상하 관계 없이,
+분류 후 `extended-diagnosis-branches.md`가 지식 조건 기반으로 non-exclusive 평가한다(균일한 진단).
 
 ### OPEN 항목 (rule)
 - **OPEN-1**: R5의 `FT_DAYTEMP` 경계 사각지대(18~19 ℃ 고습) 케이스가 정답셋에 있는지, 있다면 어디로

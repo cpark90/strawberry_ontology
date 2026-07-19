@@ -13,7 +13,7 @@ status: draft
 ## 4. 라벨 (label, threshold flag)
 
 축별 boilerplate flag. 대부분 farm에 `CO2 부족`·`고습` 공통 → 변별력 약함(진단명이 핵심 변별자).
-임계값은 **미확정**(ANALYSIS §6 남은 분석) → `../rules/README.md`에서 미결로 관리.
+임계값은 **현재 미확정** — 지식 근거 또는 vnv 참고 대조로 정할 수 있다(`../rules/README.md`에서 미결로 관리).
 
 | id | 축 | name (보고서 표기) | 관련 feature |
 |---|---|---|---|

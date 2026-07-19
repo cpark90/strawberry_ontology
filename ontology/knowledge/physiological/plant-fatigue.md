@@ -18,4 +18,4 @@ status: draft
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF1 p41: [PDF1-p041-01](../../../assets/pdf_images/PDF1/PDF1-p041-01.jpg), [PDF1-p041-02](../../../assets/pdf_images/PDF1/PDF1-p041-02.jpg), [PDF1-p041-03](../../../assets/pdf_images/PDF1/PDF1-p041-03.jpg), [PDF1-p041-04](../../../assets/pdf_images/PDF1/PDF1-p041-04.jpg)
+- PDF1 p41: [PDF1-p041-04](../../../assets/pdf_images/PDF1/PDF1-p041-04.jpg)

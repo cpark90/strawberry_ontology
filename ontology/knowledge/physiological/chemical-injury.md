@@ -8,7 +8,7 @@ status: draft
 # 약해 (chemical injury / phytotoxicity)
 
 농약(살균제·살충제)·전착제 등 화학물질에 의한 비영양성 장해. 영양장해·병해와 혼동되기 쉬워
-감별진단(`../diagnosis-method/differential-checklist.md`)에서 배제 대상이다. 출처:
+감별진단(`../diagnosis-method/differential-checklist/README.md`)에서 배제 대상이다. 출처:
 `reference/about_strawberry1.pdf` p78.
 
 ## 살균제 약해 (fungicide injury)
@@ -41,7 +41,7 @@ PDF1 p78: 침투력이 강한 약제에 고기능성 전착제를 넣어 살포�
 
 ## 온톨로지 연관
 
-- 감별진단(비영양 원인 배제): `../diagnosis-method/differential-checklist.md`(농약 살포이력 항목).
+- 감별진단(비영양 원인 배제): `../diagnosis-method/differential-checklist/README.md`(농약 살포이력 항목).
 
 ## 원본 이미지 (source images)
 

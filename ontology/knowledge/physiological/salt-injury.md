@@ -24,9 +24,4 @@ status: draft
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
 - PDF1 p27: [PDF1-p027-01](../../../assets/pdf_images/PDF1/PDF1-p027-01.jpg)
-- PDF1 p28: [PDF1-p028-01](../../../assets/pdf_images/PDF1/PDF1-p028-01.jpg), [PDF1-p028-02](../../../assets/pdf_images/PDF1/PDF1-p028-02.jpg), [PDF1-p028-03](../../../assets/pdf_images/PDF1/PDF1-p028-03.jpg), [PDF1-p028-04](../../../assets/pdf_images/PDF1/PDF1-p028-04.jpg)
 - PDF1 p49: [PDF1-p049-01](../../../assets/pdf_images/PDF1/PDF1-p049-01.jpg), [PDF1-p049-02](../../../assets/pdf_images/PDF1/PDF1-p049-02.jpg), [PDF1-p049-03](../../../assets/pdf_images/PDF1/PDF1-p049-03.jpg)
-- PDF3 p3: [PDF3-p003-01](../../../assets/pdf_images/PDF3/PDF3-p003-01.jpg), [PDF3-p003-02](../../../assets/pdf_images/PDF3/PDF3-p003-02.png)
-- PDF3 p4: [PDF3-p004-01](../../../assets/pdf_images/PDF3/PDF3-p004-01.jpg), [PDF3-p004-02](../../../assets/pdf_images/PDF3/PDF3-p004-02.png)
-- PDF3 p16: [PDF3-p016-01](../../../assets/pdf_images/PDF3/PDF3-p016-01.jpg), [PDF3-p016-02](../../../assets/pdf_images/PDF3/PDF3-p016-02.png)
-- PDF3 p18: [PDF3-p018-01](../../../assets/pdf_images/PDF3/PDF3-p018-01.jpg), [PDF3-p018-02](../../../assets/pdf_images/PDF3/PDF3-p018-02.png)

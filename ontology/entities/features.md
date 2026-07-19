@@ -13,8 +13,12 @@ status: draft
 
 ## 2. feature — 진단 규칙 입력 (farm 단위)
 
-raw CSV → feature 결정론적 계산은 `../../online2/ANALYSIS.md` §2가 SOP다(역설계 완전 일치).
-ontology는 이 값을 **재계산하지 않고 소비**한다. 아래는 규칙에서 참조하는 feature의 정의·기호.
+아래 `FT_*`는 **현재 farm-CSV 관측 항목(observation items)** 이며, 그 결정론적 계산은
+`../../online2/ANALYSIS.md` §2를 현재의 계산 출처(one derivation source)로 삼는다 — ontology는
+수치를 재발명하지 않고 이 계산을 소비한다.
+관측 항목은 **열린 집합(open set)** 이다: ANALYSIS farm-CSV 집합을 넘어 지식에 근거한 관측 항목
+(증상 관찰·이미지 유래 feature 등)을 추가할 수 있다. ANALYSIS §2는 현재 값의 참고 출처일 뿐 관측
+항목 집합을 고정하는 제약이 아니다. 아래는 규칙에서 참조하는 feature의 정의·기호.
 
 ### 2.1 환경 (environment)
 
@@ -72,5 +76,3 @@ on/off 원값은 0 또는 201 → `on-ratio% = mean / 201 * 100`.
 | id | 정의 | 계산 |
 |---|---|---|
 | `FT_IMG_COUNT` | 이미지 장수 | `I_images/F{id}/*.jpg` 개수 |
-
-> ANALYSIS §6·73行: 정답은 이미지 **내용을 해석하지 않고** 개수·boilerplate만 사용(검증 필요).

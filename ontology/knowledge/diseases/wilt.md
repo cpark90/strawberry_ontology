@@ -21,4 +21,4 @@ status: draft
 - PDF1 p29: [PDF1-p029-01](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg), [PDF1-p029-02](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg), [PDF1-p029-03](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg)
 - PDF1 p30: [PDF1-p030-01](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg), [PDF1-p030-02](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg), [PDF1-p030-03](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg), [PDF1-p030-04](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg)
 - PDF1 p51: [PDF1-p051-01](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg), [PDF1-p051-02](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg), [PDF1-p051-03](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg), [PDF1-p051-04](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg)
-- PDF1 p84: [PDF1-p084-01](../../../assets/pdf_images/PDF1/PDF1-p084-01.jpg), [PDF1-p084-02](../../../assets/pdf_images/PDF1/PDF1-p084-02.jpg), [PDF1-p084-03](../../../assets/pdf_images/PDF1/PDF1-p084-03.jpg)
+- PDF1 p84: [PDF1-p084-01](../../../assets/pdf_images/PDF1/PDF1-p084-01.jpg), [PDF1-p084-02](../../../assets/pdf_images/PDF1/PDF1-p084-02.jpg)

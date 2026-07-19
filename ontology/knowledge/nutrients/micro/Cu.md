@@ -29,7 +29,3 @@ relations:
 - PDF1 p65: [PDF1-p065-01](../../../../assets/pdf_images/PDF1/PDF1-p065-01.jpg)
 - PDF2 p85: [PDF2-p085-01](../../../../assets/pdf_images/PDF2/PDF2-p085-01.jpg), [PDF2-p085-02](../../../../assets/pdf_images/PDF2/PDF2-p085-02.jpg), [PDF2-p085-03](../../../../assets/pdf_images/PDF2/PDF2-p085-03.jpg), [PDF2-p085-04](../../../../assets/pdf_images/PDF2/PDF2-p085-04.jpg)
 - PDF2 p87: [PDF2-p087-01](../../../../assets/pdf_images/PDF2/PDF2-p087-01.jpg), [PDF2-p087-02](../../../../assets/pdf_images/PDF2/PDF2-p087-02.jpg), [PDF2-p087-03](../../../../assets/pdf_images/PDF2/PDF2-p087-03.jpg), [PDF2-p087-04](../../../../assets/pdf_images/PDF2/PDF2-p087-04.jpg), [PDF2-p087-05](../../../../assets/pdf_images/PDF2/PDF2-p087-05.jpg), [PDF2-p087-06](../../../../assets/pdf_images/PDF2/PDF2-p087-06.jpg), [PDF2-p087-07](../../../../assets/pdf_images/PDF2/PDF2-p087-07.jpg), [PDF2-p087-08](../../../../assets/pdf_images/PDF2/PDF2-p087-08.jpg)
-- PDF3 p5: [PDF3-p005-01](../../../../assets/pdf_images/PDF3/PDF3-p005-01.jpg), [PDF3-p005-02](../../../../assets/pdf_images/PDF3/PDF3-p005-02.png)
-- PDF3 p43: [PDF3-p043-01](../../../../assets/pdf_images/PDF3/PDF3-p043-01.jpg), [PDF3-p043-02](../../../../assets/pdf_images/PDF3/PDF3-p043-02.png)
-- PDF3 p44: [PDF3-p044-01](../../../../assets/pdf_images/PDF3/PDF3-p044-01.jpg), [PDF3-p044-02](../../../../assets/pdf_images/PDF3/PDF3-p044-02.png)
-- PDF3 p45: [PDF3-p045-01](../../../../assets/pdf_images/PDF3/PDF3-p045-01.jpg), [PDF3-p045-02](../../../../assets/pdf_images/PDF3/PDF3-p045-02.png)

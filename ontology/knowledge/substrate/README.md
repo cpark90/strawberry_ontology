@@ -23,7 +23,7 @@ title: "상토·근권 화학 (substrate)"
 | [ph.md](ph.md) | `SUB_PH` | pH 정의·적정범위(경량상토 5.6~6.3)·양분 유효성·관개수 알칼리도·교정 | `FT_REC`/`LB_ROOT_EC*`·`NUT_FE`·`NUT_MN`·`NUT_B` |
 | [nutrient-availability.md](nutrient-availability.md) | `SUB_NUTRIENT_AVAIL` | CEC/AEC·용탈/불용화·길항·상조·석회 요구량·완충능 | `FT_REC`/`LB_ROOT_EC*`·`NUT_P`·`NUT_FE`·`NUT_ZN`·`NUT_CU` |
 | [measurement.md](measurement.md) | `SUB_MEASURE` | 현장 pH·EC 3법(PourThru·1:2·압착)·식물체 분석·분석주기 | `FT_REC`/`FT_REC_MAX` 측정 프로토콜 근거·`LB_ROOT_EC*` bias |
-| [fertilization.md](fertilization.md) | `SUB_FERT` | 시비량↔생장 반응곡선·저온 흡수저해·관비·교정시비 일반원칙 | `FT_REC`·`LB_ROOT_EC*`·환경 feature 교차 인과·`templates/` `[관리 제안]` |
+| [fertilization.md](fertilization.md) | `SUB_FERT` | 시비량↔생장 반응곡선·저온 흡수저해·관비·교정시비 일반원칙 | `FT_REC`·`LB_ROOT_EC*`·환경 feature 교차 인과 |
 
 ## OCR 손상·근거 없음 명시
 

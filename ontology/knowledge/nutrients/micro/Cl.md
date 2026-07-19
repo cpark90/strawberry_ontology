@@ -20,9 +20,3 @@ relations:
 - **교정/관리**: 근거 없음(염소 자체 교정 직접 서술 없음).
 - **정량기준**: 근거 없음.
 - **길항/상조**: PDF3 p4: 염소 과잉 → "다른 원소의 흡수량이 저하", 특히 "철의 흡수량 저하"; PDF2 p5: 광분해에서 "망간과 협동."
-
-## 원본 이미지 (source images)
-
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
-
-- PDF3 p4: [PDF3-p004-01](../../../../assets/pdf_images/PDF3/PDF3-p004-01.jpg), [PDF3-p004-02](../../../../assets/pdf_images/PDF3/PDF3-p004-02.png)

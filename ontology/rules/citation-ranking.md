@@ -21,5 +21,5 @@ relations:
 | ctrl | `Zk(라벨들; FCU%, 순환팬%, CO2공급%, 차광%)` | OPEN-3 |
 
 - **OPEN-3**: 각 축 worst top-2 랭킹의 정확한 정렬 지표(단일 지표 vs 복합 점수)와 정렬 방향이
-  미확정. ANALYSIS §5·§6. vnv가 정답셋 인용 순서로 역산 확인 필요.
-- 인용 zone 수: score 등급별로 노출량이 다름(env/root top-2, ctrl top-2) — 상세는 `templates/`.
+  **현재 미확정** — 지식 근거 또는 vnv 참고 대조로 정할 수 있다(ANALYSIS §5·§6·정답셋 인용 순서는 한 참고자료).
+- 인용 zone 수: score 등급별로 노출량이 다름(env/root top-2, ctrl top-2) — 상세는 `../reporting/templates/`.

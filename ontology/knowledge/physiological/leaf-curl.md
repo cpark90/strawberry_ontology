@@ -20,4 +20,4 @@ status: draft
 
 - PDF1 p27: [PDF1-p027-01](../../../assets/pdf_images/PDF1/PDF1-p027-01.jpg)
 - PDF1 p47: [PDF1-p047-01](../../../assets/pdf_images/PDF1/PDF1-p047-01.jpg), [PDF1-p047-02](../../../assets/pdf_images/PDF1/PDF1-p047-02.jpg), [PDF1-p047-03](../../../assets/pdf_images/PDF1/PDF1-p047-03.jpg), [PDF1-p047-04](../../../assets/pdf_images/PDF1/PDF1-p047-04.jpg)
-- PDF1 p68: [PDF1-p068-01](../../../assets/pdf_images/PDF1/PDF1-p068-01.jpg), [PDF1-p068-02](../../../assets/pdf_images/PDF1/PDF1-p068-02.jpg), [PDF1-p068-03](../../../assets/pdf_images/PDF1/PDF1-p068-03.jpg)
+- PDF1 p68: [PDF1-p068-01](../../../assets/pdf_images/PDF1/PDF1-p068-01.jpg), [PDF1-p068-02](../../../assets/pdf_images/PDF1/PDF1-p068-02.jpg)

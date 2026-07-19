@@ -6,7 +6,9 @@ title: "entities 계층 색인 (entity registry index)"
 # entities/README (draft)
 
 > 상태: **draft** — vnv 정답셋 검증 전. 확정 아님.
-> 출처: `../../online2/ANALYSIS.md` §2(계산식)·§3(진단 10종)·§5(zone/라벨).
+> 참고 출처(reference origin): `../../online2/ANALYSIS.md` §2(계산식)·§3(진단)·§5(zone/라벨) —
+> 역설계 참고이며 등록부를 고정하는 authority가 아니다. entity(관측 항목·진단 등)는 지식으로
+> 확장 가능한 **열린 집합**이다.
 > 이 계층은 ontology의 **명사(entity)** 를 정의하는 등록부(registry)다. 규칙(동사)은
 > `../rules/README.md`, 근거는 `../grounding/README.md`. 각 entity에는 안정 id를 부여한다
 > (재사용·의미 변경 금지, 추가만).
@@ -20,6 +22,5 @@ title: "entities 계층 색인 (entity registry index)"
 | [diagnoses.md](diagnoses.md) | 진단 등록부 (diagnosis registry) | 설계 초기 |
 | [features.md](features.md) | feature 등록부 (feature registry) | 설계 초기 |
 | [labels.md](labels.md) | 라벨 등록부 (label registry) | 설계 초기 |
-| [report-sections.md](report-sections.md) | 보고서 섹션 등록부 (report section registry) | 설계 초기 |
 | [zones.md](zones.md) | 구역 등록부 (zone registry) | 설계 초기 |
 <!-- /generated -->

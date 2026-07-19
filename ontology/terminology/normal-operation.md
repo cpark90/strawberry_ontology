@@ -12,4 +12,4 @@ order: 10
 예외적으로 `종합 판단은 정상 운영입니다`(따옴표 없음, '진단'→'판단')로 표기한다.
 
 - 정규 id: `DX_NORMAL` · scope: 전신성 · 표기 규칙은 `entities/diagnoses.md` §표기 규칙.
-- 사용처: `entities/diagnoses.md`, `templates/normal-variant.md`, `grounding/DX_NORMAL.md`.
+- 사용처: `entities/diagnoses.md`, `../reporting/templates/normal-variant.md`, `grounding/DX_NORMAL.md`.

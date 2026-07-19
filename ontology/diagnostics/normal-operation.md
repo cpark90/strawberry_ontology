@@ -23,5 +23,5 @@ relations:
 
 ## 확장 노트
 
-- 정상은 병명 단정을 피하고 "구역별 편차 점검" 프레이밍으로 서술한다(`../templates/normal-variant.md`).
+- 정상은 병명 단정을 피하고 "구역별 편차 점검" 프레이밍으로 서술한다(`../reporting/templates/normal-variant.md`).
 - 적정 EC·CO2·지온 등 추가 정상 범위는 grounded_in에 knowledge 노드를 더해 확장.

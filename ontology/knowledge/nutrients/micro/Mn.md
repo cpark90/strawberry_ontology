@@ -26,8 +26,3 @@ relations:
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
 - PDF2 p84: [PDF2-p084-01](../../../../assets/pdf_images/PDF2/PDF2-p084-01.jpg), [PDF2-p084-02](../../../../assets/pdf_images/PDF2/PDF2-p084-02.jpg), [PDF2-p084-03](../../../../assets/pdf_images/PDF2/PDF2-p084-03.jpg), [PDF2-p084-04](../../../../assets/pdf_images/PDF2/PDF2-p084-04.jpg), [PDF2-p084-05](../../../../assets/pdf_images/PDF2/PDF2-p084-05.jpg), [PDF2-p084-06](../../../../assets/pdf_images/PDF2/PDF2-p084-06.jpg), [PDF2-p084-07](../../../../assets/pdf_images/PDF2/PDF2-p084-07.jpg), [PDF2-p084-08](../../../../assets/pdf_images/PDF2/PDF2-p084-08.jpg), [PDF2-p084-09](../../../../assets/pdf_images/PDF2/PDF2-p084-09.jpg), [PDF2-p084-10](../../../../assets/pdf_images/PDF2/PDF2-p084-10.jpg)
-- PDF3 p5: [PDF3-p005-01](../../../../assets/pdf_images/PDF3/PDF3-p005-01.jpg), [PDF3-p005-02](../../../../assets/pdf_images/PDF3/PDF3-p005-02.png)
-- PDF3 p34: [PDF3-p034-01](../../../../assets/pdf_images/PDF3/PDF3-p034-01.jpg), [PDF3-p034-02](../../../../assets/pdf_images/PDF3/PDF3-p034-02.png)
-- PDF3 p40: [PDF3-p040-01](../../../../assets/pdf_images/PDF3/PDF3-p040-01.jpg), [PDF3-p040-02](../../../../assets/pdf_images/PDF3/PDF3-p040-02.png)
-- PDF3 p41: [PDF3-p041-01](../../../../assets/pdf_images/PDF3/PDF3-p041-01.jpg), [PDF3-p041-02](../../../../assets/pdf_images/PDF3/PDF3-p041-02.png)
-- PDF3 p42: [PDF3-p042-01](../../../../assets/pdf_images/PDF3/PDF3-p042-01.jpg), [PDF3-p042-02](../../../../assets/pdf_images/PDF3/PDF3-p042-02.png)

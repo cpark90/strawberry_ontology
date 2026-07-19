@@ -58,4 +58,3 @@ status: draft
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
 - PDF1 p112: [PDF1-p112-01](../../../assets/pdf_images/PDF1/PDF1-p112-01.jpg)
-- PDF1 p116: [PDF1-p116-01](../../../assets/pdf_images/PDF1/PDF1-p116-01.jpg)

@@ -32,10 +32,13 @@ user 판단(X-0001): 흰가루병은 실제로 **낮 동안 고온건조 + 밤 �
 
 ### 결정론 분류기와의 관계 (중요)
 
-- **결정론 decision tree(`decision-tree.md` R5b, `rh>79`)는 변경하지 않는다** — 정답셋 35/35 재현을
-  유지한다. diurnal 조건은 그 위에 얹는 **설명·근거 정합 계층**이다(수치 분류가 아니라 서술·grounding
+- **결정론 decision tree(`decision-tree.md` R5b, `rh>79`)는 이 노트에서 변경하지 않는다** —
+  diurnal 조건은 그 위에 얹는 **설명·근거 정합 계층**이다(수치 분류가 아니라 서술·grounding
   정합용). 즉 "무엇으로 분류하나"(rule)는 그대로, "왜/어떤 조건인가"(설명·근거)를 주야로 정밀화한다.
-- 향후 `FT_DAY_RH`/`FT_NIGHT_RH`로 규칙을 정밀화할 여지는 열어두되, 채택은 vnv 재현율 회귀검증 후.
+  트리 자체는 ANALYSIS 역설계 + 재배 지식 파생 규칙이며 지식 근거로 개선될 수 있다(reference answer는
+  참고자료).
+- 향후 `FT_DAY_RH`/`FT_NIGHT_RH`로 규칙을 정밀화할 여지는 열어두되, 채택은 vnv가 reference answer를
+  참고 벤치마크로 모사 충실도(fidelity)를 대조한 후.
 
 ## 병해 3종의 phase 조건 (grounding 정합)
 

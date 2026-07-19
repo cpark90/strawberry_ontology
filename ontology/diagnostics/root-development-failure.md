@@ -25,4 +25,4 @@ relations:
 ## 확장 노트
 
 - 삼투퍼텐셜·과습(함수율)·NH4 독성 등 추가 조건은 `grounded_in`에 해당 knowledge 노드를 더해 확장.
-- 정량 임계의 정밀 경계(정답셋 재현용)는 `../rules/label-thresholds.md`(역설계 계층)와 별개다.
+- 정량 임계의 정밀 경계는 `../rules/label-thresholds.md`(역설계 계층)와 별개다.

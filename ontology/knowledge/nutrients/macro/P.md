@@ -39,8 +39,3 @@ relations:
 
 - PDF1 p57: [PDF1-p057-01](../../../../assets/pdf_images/PDF1/PDF1-p057-01.jpg), [PDF1-p057-02](../../../../assets/pdf_images/PDF1/PDF1-p057-02.jpg)
 - PDF2 p64: [PDF2-p064-01](../../../../assets/pdf_images/PDF2/PDF2-p064-01.jpg), [PDF2-p064-02](../../../../assets/pdf_images/PDF2/PDF2-p064-02.jpg), [PDF2-p064-03](../../../../assets/pdf_images/PDF2/PDF2-p064-03.jpg), [PDF2-p064-04](../../../../assets/pdf_images/PDF2/PDF2-p064-04.jpg)
-- PDF3 p5: [PDF3-p005-01](../../../../assets/pdf_images/PDF3/PDF3-p005-01.jpg), [PDF3-p005-02](../../../../assets/pdf_images/PDF3/PDF3-p005-02.png)
-- PDF3 p17: [PDF3-p017-01](../../../../assets/pdf_images/PDF3/PDF3-p017-01.jpg), [PDF3-p017-02](../../../../assets/pdf_images/PDF3/PDF3-p017-02.png)
-- PDF3 p21: [PDF3-p021-01](../../../../assets/pdf_images/PDF3/PDF3-p021-01.jpg), [PDF3-p021-02](../../../../assets/pdf_images/PDF3/PDF3-p021-02.png)
-- PDF3 p22: [PDF3-p022-01](../../../../assets/pdf_images/PDF3/PDF3-p022-01.jpg), [PDF3-p022-02](../../../../assets/pdf_images/PDF3/PDF3-p022-02.png)
-- PDF3 p23: [PDF3-p023-01](../../../../assets/pdf_images/PDF3/PDF3-p023-01.jpg), [PDF3-p023-02](../../../../assets/pdf_images/PDF3/PDF3-p023-02.png)

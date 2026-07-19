@@ -13,7 +13,7 @@ title: "온톨로지 어휘 정의 (ontology vocabulary)"
 `reference/ref_repo_docs/ONTOLOGY.md`(cpark90/agrtls lpranging에서 이식).
 
 > 상태: **파일럿(pilot)** — 현재 `grounding/` 계층에만 frontmatter 적용. 어휘·도구 검증 후
-> entities/rules/templates/knowledge로 확장(`../feedback/to_user/` 결정: 파일럿 후 확장).
+> entities/rules/reporting/knowledge로 확장(`../feedback/to_user/` 결정: 파일럿 후 확장).
 
 ## Frontmatter 문법 (제한된 YAML subset)
 
@@ -40,13 +40,13 @@ frontmatter 공통 필드: `type`(필수), `title`(필수), `id`(정규 id 있�
 
 | type | id | status 어휘 | 설명 |
 |---|---|---|---|
-| `diagnosis` | `DX_*` | draft, verified | 진단별 근거 문서(grounding/DX_*.md) — 진단 노드. **확장 가능한 open set**(고정 10종 아님) |
+| `diagnosis` | `DX_*` | draft, verified | 진단별 근거 문서(grounding/DX_*.md) — 진단 노드. **열린 집합(open set)**(고정 개수 아님) |
 | `diagnostic` | `DGN_*` | draft, verified | 진단 조건(임계) 정의(diagnostics/*.md) — knowledge에 `grounded_in`으로 소급, 새 진단·조건 추가 지점 |
 | `grounding-topic` | — | draft, verified | 라벨·pdf2 보강·출처 등 주제 grounding 문서 |
 | `issue` | `OPEN-*`·`X-*` | open, resolved | 미결·충돌(open-conflicts 등) |
 | `registry` | — | draft, verified | 항목을 묶어 정의하는 SSOT 등록부(entities/*) |
 | `rule` | — | draft, verified | 규칙 문서(rules/*) — 정답셋 역설계 결정론 분류기(소비 계층) |
-| `template` | — | draft, verified | 서술 템플릿(templates/*) |
+| `template` | — | draft, verified | 서술 템플릿(reporting/templates/*) |
 | `knowledge` | `NUT_*`·`PHY_*`·… | draft, verified | grounded 도메인 지식(knowledge/*) — 진단과 독립적 |
 | `index` | — | — | 폴더 README(색인) |
 | `meta` | — | — | 체계 자체 문서(이 문서·ONTOLOGYSTYLE 등) |

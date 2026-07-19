@@ -17,5 +17,5 @@ status: draft
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF1 p44: [PDF1-p044-01](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg), [PDF1-p044-02](../../../assets/pdf_images/PDF1/PDF1-p044-02.jpg), [PDF1-p044-03](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg), [PDF1-p044-04](../../../assets/pdf_images/PDF1/PDF1-p044-04.jpg)
+- PDF1 p44: [PDF1-p044-01](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg), [PDF1-p044-03](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg)
 - PDF1 p50: [PDF1-p050-01](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg), [PDF1-p050-02](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg), [PDF1-p050-03](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg), [PDF1-p050-04](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)

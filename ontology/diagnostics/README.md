@@ -1,6 +1,6 @@
 ---
 type: index
-title: "진단 조건 (diagnostic conditions) — 지식 기반 확장 계층"
+title: "진단 조건 (diagnostic conditions) — 지식 기반 진단 평가"
 ---
 
 # diagnostics/ — 진단 조건 (knowledge-grounded, 확장 가능)
@@ -11,10 +11,23 @@ title: "진단 조건 (diagnostic conditions) — 지식 기반 확장 계층"
 
 ## 세 계층의 역할 구분
 
-- `../rules/` — **정답셋 역설계 결정론 분류기**(고정, 재현율 35/35). 소비 계층(재발명 안 함).
+- `../rules/` — **ANALYSIS 역설계 + 재배 지식 파생 결정론 분류기**(reference answer는 참고자료일 뿐 필수 보존 대상이 아니며 지식 근거로 개선될 수 있다). 소비 계층(재발명 안 함).
 - `../knowledge/` — **grounded 도메인 지식**(PDF 근거). 진단과 독립.
 - `diagnostics/`(여기) — **지식 기반 진단 조건**. 진단을 지식에서 파생·확장. rules/의 역설계 임계와
   달리 **PDF 근거로 소급**되며 open set이다.
+
+## 진단 평가 (diagnosis evaluation)
+
+진단은 tier 없는 하나의 열린 집합이고, 두 **평가 메커니즘**이 진단을 **균일하게** 다룬다:
+
+- **feature 기반 결정론 분류기(feature-based deterministic classifier)** — `../rules/decision-tree.md`가
+  farm feature에서 자신이 다루는 진단을 매핑한다. 그 진단의 diagnostic 문서(anthracnose·cold-injury 등)는
+  해당 진단을 지식으로 뒷받침한다.
+- **지식 조건 기반 진단 평가(knowledge-grounded condition evaluation)** — 병해·해충·생리장해 등
+  진단의 diagnostic 문서가 지식 조건을 정의하며, 분류기와 상하 관계 없이 non-exclusive로 평가된다.
+  평가 규칙은 `../rules/extended-diagnosis-branches.md`: 조건이 성립하는 진단을 평가한다. feature로
+  판정 불가하고 관측(증상·해충 계수)이 필요한 조건은 본문에 "관측 필요(requires observation)"로 명시한다.
+- 이 평가는 분류기와 독립적으로 이뤄지므로, 진단을 아무리 추가해도 분류기 매핑에 간섭하지 않는다.
 
 ## diagnostic 문서 형식 (템플릿)
 
@@ -51,13 +64,44 @@ relations:
 | 문서 | 진단 조건(한글(영어)) | 대상 진단(refines) | 근거 지식(grounded_in) | 상태 |
 |---|---|---|---|---|
 | [anthracnose.md](anthracnose.md) | 탄저병 위험 조건 (anthracnose risk conditions) | DX_ANTHRAX | DIS_ANTHRAX | 설계 초기 |
+| [aphid.md](aphid.md) | 진딧물류 발생 조건 (aphid risk conditions) | DX_APHID | PEST_APHID | 설계 초기 |
 | [calcium-deficiency.md](calcium-deficiency.md) | 칼슘부족 / 잎끝마름 조건 (calcium deficiency conditions) | DX_CA_DEF | NUT_CA | 설계 초기 |
+| [chemical-injury.md](chemical-injury.md) | 약해 조건 (chemical injury conditions) | DX_CHEMICAL_INJURY | PHY_CHEMICAL_INJURY | 설계 초기 |
+| [chlorosis.md](chlorosis.md) | 퇴록 조건 (chlorosis conditions) | DX_CHLOROSIS | PHY_CHLOROSIS_CHEM | 설계 초기 |
 | [cold-injury.md](cold-injury.md) | 동해 조건 (cold injury conditions) | DX_COLD | ENV_TEMP_NIGHT, ENV_TEMP_LIMIT | 설계 초기 |
+| [crown-rot.md](crown-rot.md) | 아고병 위험 조건 (crown rot risk conditions) | DX_CROWN_ROT | DIS_CROWN_ROT | 설계 초기 |
 | [deformed-fruit.md](deformed-fruit.md) | 기형과 생리장해 조건 (deformed fruit disorder conditions) | DX_DEFORM | PHY_DEFORM_FRUIT, NUT_B | 설계 초기 |
+| [double-spot.md](double-spot.md) | 겹무늬병 위험 조건 (double spot risk conditions) | DX_DOUBLE_SPOT | DIS_DOUBLE_SPOT | 설계 초기 |
 | [excessive-vegetative-growth.md](excessive-vegetative-growth.md) | 영양생장 과다 조건 (excessive vegetative growth conditions) | DX_VEG_OVER | PHY_OVERGROWTH, NUT_N | 설계 초기 |
+| [flower-weevil.md](flower-weevil.md) | 딸기꽃바구미 발생 조건 (flower weevil risk conditions) | DX_FLOWER_WEEVIL | PEST_FLOWER_WEEVIL | 설계 초기 |
+| [fungus-gnat.md](fungus-gnat.md) | 작은뿌리파리 발생 조건 (fungus gnat risk conditions) | DX_FUNGUS_GNAT | PEST_FUNGUS_GNAT | 설계 초기 |
 | [gray-mold.md](gray-mold.md) | 잿빛곰팡이병 위험 조건 (gray mold risk conditions) | DX_GRAY_MOLD | DIS_GRAY_MOLD | 설계 초기 |
+| [growth-arrest.md](growth-arrest.md) | 순멎이 장해 조건 (growth arrest conditions) | DX_GROWTH_ARREST | PHY_GROWTH_ARREST | 설계 초기 |
+| [hard-fruit.md](hard-fruit.md) | 딱딱한과 조건 (hard fruit conditions) | DX_HARD_FRUIT | PHY_HARD_FRUIT | 설계 초기 |
 | [insufficient-vegetative-growth.md](insufficient-vegetative-growth.md) | 영양생장 부족 조건 (insufficient vegetative growth conditions) | DX_VEG_UNDER | PHY_PLANT_FATIGUE, ENV_TEMP_LIMIT | 설계 초기 |
+| [leaf-beetle.md](leaf-beetle.md) | 딸기잎벌레 발생 조건 (leaf beetle risk conditions) | DX_LEAF_BEETLE | PEST_LEAF_BEETLE | 설계 초기 |
+| [leaf-curl.md](leaf-curl.md) | 축엽 조건 (leaf curl conditions) | DX_LEAF_CURL | PHY_LEAF_CURL | 설계 초기 |
+| [leaf-nematode.md](leaf-nematode.md) | 잎선충 발생 조건 (leaf nematode risk conditions) | DX_LEAF_NEMATODE | PEST_LEAF_NEMATODE | 설계 초기 |
+| [low-sugar.md](low-sugar.md) | 당도저하 조건 (low sugar conditions) | DX_LOW_SUGAR | PHY_LOW_SUGAR | 설계 초기 |
+| [mite.md](mite.md) | 응애류 발생 조건 (mite risk conditions) | DX_MITE | PEST_MITE | 설계 초기 |
+| [moth.md](moth.md) | 나방류 발생 조건 (moth risk conditions) | DX_MOTH | PEST_MOTH | 설계 초기 |
 | [normal-operation.md](normal-operation.md) | 정상 운영 조건 (normal operation conditions) | DX_NORMAL | ENV_TEMP_DAY, ENV_RH | 설계 초기 |
+| [nutrient-imbalance.md](nutrient-imbalance.md) | 영양 과부족 장해 조건 (nutrient imbalance conditions) | DX_NUTRIENT_IMBALANCE | PHY_NUTRIENT_IMBALANCE | 설계 초기 |
+| [phytophthora.md](phytophthora.md) | 역병 위험 조건 (phytophthora risk conditions) | DX_PHYTOPHTHORA | DIS_PHYTOPHTHORA | 설계 초기 |
+| [poor-color.md](poor-color.md) | 착색불량 조건 (poor color conditions) | DX_POOR_COLOR | PHY_POOR_COLOR | 설계 초기 |
 | [powdery-mildew.md](powdery-mildew.md) | 흰가루병 위험 조건 (powdery mildew risk conditions) | DX_POWDERY | DIS_POWDERY | 설계 초기 |
 | [root-development-failure.md](root-development-failure.md) | 뿌리 발육 부진 조건 (root development failure conditions) | DX_ROOT_POOR | SUB_EC, ENV_TEMP_SOIL | 설계 초기 |
+| [root-lesion-nematode.md](root-lesion-nematode.md) | 뿌리썩이선충 발생 조건 (root-lesion nematode risk conditions) | DX_ROOT_LESION_NEMATODE | PEST_ROOT_LESION_NEMATODE | 설계 초기 |
+| [root-mite.md](root-mite.md) | 뿌리응애 발생 조건 (root mite risk conditions) | DX_ROOT_MITE | PEST_ROOT_MITE | 설계 초기 |
+| [salt-injury.md](salt-injury.md) | 염류장해 조건 (salt injury conditions) | DX_SALT_INJURY | PHY_SALT_INJURY | 설계 초기 |
+| [sclerotinia.md](sclerotinia.md) | 균핵병 위험 조건 (sclerotinia risk conditions) | DX_SCLEROTINIA | DIS_SCLEROTINIA | 설계 초기 |
+| [slime-mold.md](slime-mold.md) | 점균병 위험 조건 (slime mold risk conditions) | DX_SLIME_MOLD | DIS_SLIME_MOLD | 설계 초기 |
+| [slug.md](slug.md) | 민달팽이류 발생 조건 (slug risk conditions) | DX_SLUG | PEST_SLUG | 설계 초기 |
+| [snake-eye.md](snake-eye.md) | 뱀눈무늬병 위험 조건 (snake eye risk conditions) | DX_SNAKE_EYE | DIS_SNAKE_EYE | 설계 초기 |
+| [soft-fruit.md](soft-fruit.md) | 무름과 조건 (soft fruit conditions) | DX_SOFT_FRUIT | PHY_SOFT_FRUIT | 설계 초기 |
+| [thrips.md](thrips.md) | 총채벌레류 발생 조건 (thrips risk conditions) | DX_THRIPS | PEST_THRIPS | 설계 초기 |
+| [unpollinated-fruit.md](unpollinated-fruit.md) | 불수정과 조건 (unpollinated fruit conditions) | DX_UNPOLLINATED_FRUIT | PHY_UNPOLLINATED_FRUIT | 설계 초기 |
+| [virus.md](virus.md) | 바이러스병 위험 조건 (virus risk conditions) | DX_VIRUS | DIS_VIRUS | 설계 초기 |
+| [whitefly.md](whitefly.md) | 담배가루이 발생 조건 (whitefly risk conditions) | DX_WHITEFLY | PEST_WHITEFLY | 설계 초기 |
+| [wilt.md](wilt.md) | 시들음병 위험 조건 (wilt risk conditions) | DX_WILT | DIS_WILT | 설계 초기 |
 <!-- /generated -->

@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'ontology')       # ontology_straw/ontology/
 # 파일럿 범위: 어휘(terminology) 대항목만 스캔한다(어휘·도구 검증 후 확장).
 # 확장 시 이 집합에 grounding/entities/rules/templates/knowledge 를 추가한다.
-SCAN_DIRS = {'terminology', 'grounding', 'entities', 'rules', 'templates',
+SCAN_DIRS = {'terminology', 'grounding', 'entities', 'rules', 'reporting',
              'knowledge', 'diagnostics'}
 SCAN_ROOT_FILES = {'ONTOLOGY.md'}            # DOCS 루트에서 스캔할 개별 파일
 EXCLUDED_DIRS = set()
@@ -64,7 +64,7 @@ INDEX_BLOCKS = {
     'grounding/README.md': ['diagnoses', 'grounding_topics'],
     'entities/README.md': ['registries'],
     'rules/README.md': ['rules'],
-    'templates/README.md': ['templates'],
+    'reporting/templates/README.md': ['templates'],
     'diagnostics/README.md': ['diagnostics'],
 }
 BEGIN = '<!-- generated:%s -->'
@@ -318,8 +318,11 @@ def gen_grounding_topics(docs, by_key, by_stem):
 
 
 def gen_registries(docs, by_key, by_stem):
+    # entities/ 하위 registry만 색인(다른 대항목의 registry는 각 대항목 README가 담당)
     lines = ['| 문서 | 등록부(한글(영어)) | 상태 |', '|---|---|---|']
-    for d in sorted(of_type(docs, 'registry'), key=lambda d: d['stem']):
+    ents = [d for d in of_type(docs, 'registry')
+            if os.path.basename(os.path.dirname(d['path'])) == 'entities']
+    for d in sorted(ents, key=lambda d: d['stem']):
         fn = os.path.basename(d['path'])
         lines.append('| [%s](%s) | %s | %s |'
                      % (fn, fn, d['meta']['title'],
