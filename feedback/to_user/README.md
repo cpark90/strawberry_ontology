@@ -14,6 +14,6 @@ user가 inspection과 함께 검토·승인하면(문서의 `decision` 필드) o
 |---|---|---|
 | [X-0001](X-0001.md) | 흰가루병 규칙(고습)↔reference(고온건조) 충돌 → diurnal 조건 표현으로 해소 | APPROVED(반영됨) |
 | [X-0002](X-0002.md) | 라벨 임계값 정량근거 부재 → 확률적 임계 채택·outlier 알림 | APPROVED(반영됨) |
-| [X-0003](X-0003.md) | 설향 시들음병 저항성 등급 — PDF1 현장표("저항성 약") vs 학술논문("감수성") 충돌 | APPROVED(c: 두 출처 병기·서술 강도 낮춤) |
+| [X-0003](X-0003.md) | 설향 시들음병 저항성 등급 — PDF1 현장표("저항성 약") vs 학술논문("감수성") 충돌 | APPLIED(c: 두 출처 병기·서술 강도 낮춤) |
 | [X-0004](X-0004.md) | decision tree 진단 분기 임계 "값"이 underdetermined(넓은 gap 중앙 임의값) — X-0002 정책을 tree로 확장? | APPROVED(a: 확률적 [L,U] 표기로 확장) |
 | [X-0005](X-0005.md) | 10종·tree가 example_set 도출 → problem_set closed-set 강제 오분류 + 합성데이터 일반화 전제 무검증 | APPROVED(closed-set 탈피·진단 전면 재정립) |
