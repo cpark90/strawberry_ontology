@@ -27,3 +27,7 @@ relations:
 - 온도·습도 정량 임계는 정량 근거 없음(no quantitative basis) — 원본은 "과습"·"관수량 많음"·
   "가온포장" 정성 조건만 제공.
 - 잿빛곰팡이병(DIS_GRAY_MOLD) 매개는 인과 관계로, grounded_in에 병해 knowledge 노드를 더해 확장.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 비대상**: 해충은 관측(성충/피해흔 계수) 필요 → 퍼지 등급 대신 "관측 필요"로 유지.

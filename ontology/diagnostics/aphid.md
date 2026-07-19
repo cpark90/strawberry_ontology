@@ -26,3 +26,7 @@ relations:
 - 온도 정량 임계(발생 최저·최적 온도)는 정량 근거 없음(no quantitative basis) — 원본은 "고온기"
   정성 서술만 제공. vnv가 원본 PDF로 정량치 확인 필요.
 - 바이러스병 매개(DIS_VIRUS)는 별도 인과 관계로, grounded_in에 매개 knowledge 노드를 더해 확장.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 비대상**: 해충은 관측(성충/피해흔 계수) 필요 → 퍼지 등급 대신 "관측 필요"로 유지.

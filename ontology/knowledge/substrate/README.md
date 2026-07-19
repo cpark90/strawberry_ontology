@@ -24,6 +24,7 @@ title: "상토·근권 화학 (substrate)"
 | [nutrient-availability.md](nutrient-availability.md) | `SUB_NUTRIENT_AVAIL` | CEC/AEC·용탈/불용화·길항·상조·석회 요구량·완충능 | `FT_REC`/`LB_ROOT_EC*`·`NUT_P`·`NUT_FE`·`NUT_ZN`·`NUT_CU` |
 | [measurement.md](measurement.md) | `SUB_MEASURE` | 현장 pH·EC 3법(PourThru·1:2·압착)·식물체 분석·분석주기 | `FT_REC`/`FT_REC_MAX` 측정 프로토콜 근거·`LB_ROOT_EC*` bias |
 | [fertilization.md](fertilization.md) | `SUB_FERT` | 시비량↔생장 반응곡선·저온 흡수저해·관비·교정시비 일반원칙 | `FT_REC`·`LB_ROOT_EC*`·환경 feature 교차 인과 |
+| [salt-injury.md](salt-injury.md) | `SUB_SALT_INJURY` | 염류장해: 과다시비·염류 집적·EC 상한 위조·삼투 피해 (생리 아니라 EC 기반이라 상토 소속) | `FT_REC`·`LB_ROOT_ECHIGH`·`DX_SALT_INJURY` |
 
 ## OCR 손상·근거 없음 명시
 

@@ -65,10 +65,14 @@ relations:
 |---|---|---|---|---|
 | [anthracnose.md](anthracnose.md) | 탄저병 위험 조건 (anthracnose risk conditions) | DX_ANTHRAX | DIS_ANTHRAX | 설계 초기 |
 | [aphid.md](aphid.md) | 진딧물류 발생 조건 (aphid risk conditions) | DX_APHID | PEST_APHID | 설계 초기 |
-| [calcium-deficiency.md](calcium-deficiency.md) | 칼슘부족 / 잎끝마름 조건 (calcium deficiency conditions) | DX_CA_DEF | NUT_CA | 설계 초기 |
+| [boron-deficiency.md](boron-deficiency.md) | 붕소 결핍 조건 (boron deficiency conditions) | DX_B_DEF | NUT_B | 설계 초기 |
+| [boron-toxicity.md](boron-toxicity.md) | 붕소 과잉 조건 (boron toxicity conditions) | DX_B_TOX | NUT_B | 설계 초기 |
+| [calcium-deficiency.md](calcium-deficiency.md) | 칼슘부족 / 잎끝마름 조건 (calcium deficiency conditions) | DX_CA_DEF | NUT_CA, PHY_TIP_BURN | 설계 초기 |
 | [chemical-injury.md](chemical-injury.md) | 약해 조건 (chemical injury conditions) | DX_CHEMICAL_INJURY | PHY_CHEMICAL_INJURY | 설계 초기 |
 | [chlorosis.md](chlorosis.md) | 퇴록 조건 (chlorosis conditions) | DX_CHLOROSIS | PHY_CHLOROSIS_CHEM | 설계 초기 |
 | [cold-injury.md](cold-injury.md) | 동해 조건 (cold injury conditions) | DX_COLD | ENV_TEMP_NIGHT, ENV_TEMP_LIMIT | 설계 초기 |
+| [copper-deficiency.md](copper-deficiency.md) | 구리 결핍 조건 (copper deficiency conditions) | DX_CU_DEF | NUT_CU | 설계 초기 |
+| [copper-toxicity.md](copper-toxicity.md) | 구리 과잉 조건 (copper toxicity conditions) | DX_CU_TOX | NUT_CU | 설계 초기 |
 | [crown-rot.md](crown-rot.md) | 아고병 위험 조건 (crown rot risk conditions) | DX_CROWN_ROT | DIS_CROWN_ROT | 설계 초기 |
 | [deformed-fruit.md](deformed-fruit.md) | 기형과 생리장해 조건 (deformed fruit disorder conditions) | DX_DEFORM | PHY_DEFORM_FRUIT, NUT_B | 설계 초기 |
 | [double-spot.md](double-spot.md) | 겹무늬병 위험 조건 (double spot risk conditions) | DX_DOUBLE_SPOT | DIS_DOUBLE_SPOT | 설계 초기 |
@@ -79,29 +83,43 @@ relations:
 | [growth-arrest.md](growth-arrest.md) | 순멎이 장해 조건 (growth arrest conditions) | DX_GROWTH_ARREST | PHY_GROWTH_ARREST | 설계 초기 |
 | [hard-fruit.md](hard-fruit.md) | 딱딱한과 조건 (hard fruit conditions) | DX_HARD_FRUIT | PHY_HARD_FRUIT | 설계 초기 |
 | [insufficient-vegetative-growth.md](insufficient-vegetative-growth.md) | 영양생장 부족 조건 (insufficient vegetative growth conditions) | DX_VEG_UNDER | PHY_PLANT_FATIGUE, ENV_TEMP_LIMIT | 설계 초기 |
+| [iron-deficiency.md](iron-deficiency.md) | 철 결핍 조건 (iron deficiency conditions) | DX_FE_DEF | NUT_FE | 설계 초기 |
+| [iron-toxicity.md](iron-toxicity.md) | 철 과잉 조건 (iron toxicity conditions) | DX_FE_TOX | NUT_FE | 설계 초기 |
 | [leaf-beetle.md](leaf-beetle.md) | 딸기잎벌레 발생 조건 (leaf beetle risk conditions) | DX_LEAF_BEETLE | PEST_LEAF_BEETLE | 설계 초기 |
 | [leaf-curl.md](leaf-curl.md) | 축엽 조건 (leaf curl conditions) | DX_LEAF_CURL | PHY_LEAF_CURL | 설계 초기 |
 | [leaf-nematode.md](leaf-nematode.md) | 잎선충 발생 조건 (leaf nematode risk conditions) | DX_LEAF_NEMATODE | PEST_LEAF_NEMATODE | 설계 초기 |
 | [low-sugar.md](low-sugar.md) | 당도저하 조건 (low sugar conditions) | DX_LOW_SUGAR | PHY_LOW_SUGAR | 설계 초기 |
+| [magnesium-deficiency.md](magnesium-deficiency.md) | 마그네슘 결핍 조건 (magnesium deficiency conditions) | DX_MG_DEF | NUT_MG | 설계 초기 |
+| [manganese-deficiency.md](manganese-deficiency.md) | 망간 결핍 조건 (manganese deficiency conditions) | DX_MN_DEF | NUT_MN | 설계 초기 |
+| [manganese-toxicity.md](manganese-toxicity.md) | 망간 과잉 조건 (manganese toxicity conditions) | DX_MN_TOX | NUT_MN | 설계 초기 |
 | [mite.md](mite.md) | 응애류 발생 조건 (mite risk conditions) | DX_MITE | PEST_MITE | 설계 초기 |
+| [molybdenum-deficiency.md](molybdenum-deficiency.md) | 몰리브덴 결핍 조건 (molybdenum deficiency conditions) | DX_MO_DEF | NUT_MO | 설계 초기 |
 | [moth.md](moth.md) | 나방류 발생 조건 (moth risk conditions) | DX_MOTH | PEST_MOTH | 설계 초기 |
+| [nitrogen-deficiency.md](nitrogen-deficiency.md) | 질소 결핍 조건 (nitrogen deficiency conditions) | DX_N_DEF | NUT_N | 설계 초기 |
+| [nitrogen-excess.md](nitrogen-excess.md) | 질소 과잉 조건 (nitrogen excess conditions) | DX_N_EXCESS | NUT_N | 설계 초기 |
 | [normal-operation.md](normal-operation.md) | 정상 운영 조건 (normal operation conditions) | DX_NORMAL | ENV_TEMP_DAY, ENV_RH | 설계 초기 |
-| [nutrient-imbalance.md](nutrient-imbalance.md) | 영양 과부족 장해 조건 (nutrient imbalance conditions) | DX_NUTRIENT_IMBALANCE | PHY_NUTRIENT_IMBALANCE | 설계 초기 |
+| [nutrient-imbalance.md](nutrient-imbalance.md) | 영양 과부족 장해 조건 (nutrient imbalance conditions) | DX_NUTRIENT_IMBALANCE | NUT_IMBALANCE | 설계 초기 |
+| [phosphorus-deficiency.md](phosphorus-deficiency.md) | 인산 결핍 조건 (phosphorus deficiency conditions) | DX_P_DEF | NUT_P | 설계 초기 |
 | [phytophthora.md](phytophthora.md) | 역병 위험 조건 (phytophthora risk conditions) | DX_PHYTOPHTHORA | DIS_PHYTOPHTHORA | 설계 초기 |
 | [poor-color.md](poor-color.md) | 착색불량 조건 (poor color conditions) | DX_POOR_COLOR | PHY_POOR_COLOR | 설계 초기 |
+| [potassium-deficiency.md](potassium-deficiency.md) | 칼륨 결핍 조건 (potassium deficiency conditions) | DX_K_DEF | NUT_K | 설계 초기 |
 | [powdery-mildew.md](powdery-mildew.md) | 흰가루병 위험 조건 (powdery mildew risk conditions) | DX_POWDERY | DIS_POWDERY | 설계 초기 |
-| [root-development-failure.md](root-development-failure.md) | 뿌리 발육 부진 조건 (root development failure conditions) | DX_ROOT_POOR | SUB_EC, ENV_TEMP_SOIL | 설계 초기 |
+| [root-development-failure.md](root-development-failure.md) | 뿌리 발육 부진 조건 (root development failure conditions) | DX_ROOT_POOR | SUB_EC, ENV_TEMP_SOIL, PHY_ROOT_DISORDER | 설계 초기 |
 | [root-lesion-nematode.md](root-lesion-nematode.md) | 뿌리썩이선충 발생 조건 (root-lesion nematode risk conditions) | DX_ROOT_LESION_NEMATODE | PEST_ROOT_LESION_NEMATODE | 설계 초기 |
 | [root-mite.md](root-mite.md) | 뿌리응애 발생 조건 (root mite risk conditions) | DX_ROOT_MITE | PEST_ROOT_MITE | 설계 초기 |
-| [salt-injury.md](salt-injury.md) | 염류장해 조건 (salt injury conditions) | DX_SALT_INJURY | PHY_SALT_INJURY | 설계 초기 |
+| [salt-injury.md](salt-injury.md) | 염류장해 조건 (salt injury conditions) | DX_SALT_INJURY | SUB_SALT_INJURY | 설계 초기 |
 | [sclerotinia.md](sclerotinia.md) | 균핵병 위험 조건 (sclerotinia risk conditions) | DX_SCLEROTINIA | DIS_SCLEROTINIA | 설계 초기 |
 | [slime-mold.md](slime-mold.md) | 점균병 위험 조건 (slime mold risk conditions) | DX_SLIME_MOLD | DIS_SLIME_MOLD | 설계 초기 |
 | [slug.md](slug.md) | 민달팽이류 발생 조건 (slug risk conditions) | DX_SLUG | PEST_SLUG | 설계 초기 |
 | [snake-eye.md](snake-eye.md) | 뱀눈무늬병 위험 조건 (snake eye risk conditions) | DX_SNAKE_EYE | DIS_SNAKE_EYE | 설계 초기 |
+| [sodium-chloride-toxicity.md](sodium-chloride-toxicity.md) | 나트륨·염소 과잉/염해 조건 (sodium·chloride toxicity conditions) | DX_NA_CL_TOX | NUT_NA, NUT_CL | 설계 초기 |
 | [soft-fruit.md](soft-fruit.md) | 무름과 조건 (soft fruit conditions) | DX_SOFT_FRUIT | PHY_SOFT_FRUIT | 설계 초기 |
+| [sulfur-deficiency.md](sulfur-deficiency.md) | 황 결핍 조건 (sulfur deficiency conditions) | DX_S_DEF | NUT_S | 설계 초기 |
 | [thrips.md](thrips.md) | 총채벌레류 발생 조건 (thrips risk conditions) | DX_THRIPS | PEST_THRIPS | 설계 초기 |
 | [unpollinated-fruit.md](unpollinated-fruit.md) | 불수정과 조건 (unpollinated fruit conditions) | DX_UNPOLLINATED_FRUIT | PHY_UNPOLLINATED_FRUIT | 설계 초기 |
 | [virus.md](virus.md) | 바이러스병 위험 조건 (virus risk conditions) | DX_VIRUS | DIS_VIRUS | 설계 초기 |
 | [whitefly.md](whitefly.md) | 담배가루이 발생 조건 (whitefly risk conditions) | DX_WHITEFLY | PEST_WHITEFLY | 설계 초기 |
 | [wilt.md](wilt.md) | 시들음병 위험 조건 (wilt risk conditions) | DX_WILT | DIS_WILT | 설계 초기 |
+| [zinc-deficiency.md](zinc-deficiency.md) | 아연 결핍 조건 (zinc deficiency conditions) | DX_ZN_DEF | NUT_ZN | 설계 초기 |
+| [zinc-toxicity.md](zinc-toxicity.md) | 아연 과잉 조건 (zinc toxicity conditions) | DX_ZN_TOX | NUT_ZN | 설계 초기 |
 <!-- /generated -->

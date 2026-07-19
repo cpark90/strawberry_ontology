@@ -4,7 +4,7 @@ title: "보고서 섹션 등록부 (report section registry)"
 status: draft
 ---
 
-# entities/report-sections (draft)
+# reporting/report-sections (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 

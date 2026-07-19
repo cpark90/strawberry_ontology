@@ -1,16 +1,16 @@
 ---
-id: DIS_SPRAY_PRACTICE
+id: IPM_SPRAY_PRACTICE
 type: knowledge
 title: "방제 실무 절차 (spray practice)"
 status: draft
 ---
 
-# diseases/spray-practice (draft)
+# ipm/spray-practice (draft)
 
 > 출처: PDF1 p108~109 "약제혼용 주의사항"·"[희석액조제]"·"[살포작업]"·"[약제보관함]".
 > 규칙: grounding-first — 모든 서술 뒤에 `PDF1 pN: "직접 인용"`. 약제 조제 순서·절차는 원문 유지.
 
-## 혼용 기본·잔류기간 확인  [DIS_SPRAY_PRACTICE]
+## 혼용 기본·잔류기간 확인  [IPM_SPRAY_PRACTICE]
 
 - PDF1 p108: `"병해충 종합방제 개념을 도입하여 피해예방함"`
 - PDF1 p108: `"예찰은 필수이며 적용약제 선택에 주의"`
@@ -46,5 +46,5 @@ status: draft
 
 ## core 온톨로지 연관
 
-- 시기별 중점방제·혼용 처방 흐름은 `ipm-seasonal.md`(IPM_SEASONAL) 참조.
+- 시기별 중점방제·혼용 처방 흐름은 `../ipm/ipm-seasonal.md`(IPM_SEASONAL) 참조.
 - 병해별 방제 약제는 각 병해 문서(`anthracnose.md`·`gray-mold.md`·`powdery-mildew.md` 등) 참조.

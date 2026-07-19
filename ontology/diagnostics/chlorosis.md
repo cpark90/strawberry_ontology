@@ -29,3 +29,7 @@ relations:
 - 퇴록은 약해(chemical injury)의 신엽 이상 유형으로, 상위 원인 계열은 `DX_CHEMICAL_INJURY`(약해)와
   겹친다. 증상 축(신엽 기형·엽병 가늘어짐·포기 왜소)이 뚜렷해 별도 진단으로 분리한다.
 - 정량 임계 없음(no quantitative basis) — PDF1 p67에 퇴록 전용 온도·수치 기준 없음(`고온시기`·`고농도`만 서술).
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 비대상**: 이 진단은 farm feature로 소속도 산출 불가(증상 사진·정성 관측 필요) → 퍼지 등급 대신 "관측 필요(requires observation)"로 유지. 관측 후 `differential-exclusion.md`로 감별.

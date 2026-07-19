@@ -7,7 +7,7 @@ relations:
   antagonizes: [NUT_P, NUT_B]
 ---
 
-# nutrients/micro/Al (draft)
+# nutrients/harmful/Al (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -21,8 +21,8 @@ relations:
 - **정량기준**: 일반 식물 함량 200mg/kg, 축적식물 수천~수만mg/kg (PDF2 p6).
 - **길항/상조**: PDF2 p6: Al 과다 → 체내 인산 불용화(인산과 결합); PDF3 p46: hydroxy-Al 표면이 붕소 흡착 → 붕소 결핍.
 
-## 원본 이미지 (source images)
+## 원본 이미지 · 연결 근거 (source images · linkage rationale)
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)
+- `PDF2-p006-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg) — **관찰**: 딸기 삼출엽(trifoliate leaflet) 한 장의 근접 사진. 엽맥은 진한 녹색을 유지하고 엽맥 사이는 옅은 황록색을 띠는 경미한 엽맥간황화(interveinal chlorosis) 경향만 보이며, 괴사(necrosis)·반점·왜소·가장자리 마름은 없다. **근거**: 이 이미지는 알루미늄(Al)·니켈(Ni) 등 유해·비필수 원소를 함께 다루는 PDF2 p6 개요 페이지의 일반 삽화로, Al 자체의 특이 증상 사진이 아니다. 문서 서술상 Al 과다는 체내 인산(P)을 불용화시켜 인산 결핍에 의한 생육 저해로 나타난다(PDF2 p6). **진단 활용**: Al 과잉의 시각 특이 지표로 삼기 어렵다(비특이적 개요 이미지). 보이는 엽맥간황화는 인산·미량원소 결핍 계열의 일반 신호로만 참고하고, Al 판정 근거로 쓰지 않는다.

@@ -12,8 +12,8 @@ title: "온톨로지 어휘 정의 (ontology vocabulary)"
 도구: `tools/docgraph.py` (validate / index / impact / graph). 참고 방법론:
 `reference/ref_repo_docs/ONTOLOGY.md`(cpark90/agrtls lpranging에서 이식).
 
-> 상태: **파일럿(pilot)** — 현재 `grounding/` 계층에만 frontmatter 적용. 어휘·도구 검증 후
-> entities/rules/reporting/knowledge로 확장(`../feedback/to_user/` 결정: 파일럿 후 확장).
+> 상태: **전 계층 적용 완료** — terminology·grounding·entities·rules·reporting·knowledge·diagnostics
+> 전체에 frontmatter 적용(350+ 문서). validate/index가 전 계층을 처리한다.
 
 ## Frontmatter 문법 (제한된 YAML subset)
 
@@ -45,9 +45,10 @@ frontmatter 공통 필드: `type`(필수), `title`(필수), `id`(정규 id 있�
 | `grounding-topic` | — | draft, verified | 라벨·pdf2 보강·출처 등 주제 grounding 문서 |
 | `issue` | `OPEN-*`·`X-*` | open, resolved | 미결·충돌(open-conflicts 등) |
 | `registry` | — | draft, verified | 항목을 묶어 정의하는 SSOT 등록부(entities/*) |
-| `rule` | — | draft, verified | 규칙 문서(rules/*) — 정답셋 역설계 결정론 분류기(소비 계층) |
+| `rule` | — | draft, verified | 규칙 문서(rules/*) — ANALYSIS 역설계+지식 파생 분류기·평가 계층 |
 | `template` | — | draft, verified | 서술 템플릿(reporting/templates/*) |
 | `knowledge` | `NUT_*`·`PHY_*`·… | draft, verified | grounded 도메인 지식(knowledge/*) — 진단과 독립적 |
+| `term` | — | — | 용어 정의(terminology/*) — 개념당 한 문서 |
 | `index` | — | — | 폴더 README(색인) |
 | `meta` | — | — | 체계 자체 문서(이 문서·ONTOLOGYSTYLE 등) |
 
@@ -80,7 +81,7 @@ frontmatter 공통 필드: `type`(필수), `title`(필수), `id`(정규 id 있�
 
 ## 제약 (validate가 강제)
 
-1. `ontology/` 아래 frontmatter 대상 문서는 유효 frontmatter 보유(파일럿: `grounding/` + 이 문서).
+1. `ontology/` 아래 frontmatter 대상 문서는 유효 frontmatter 보유(전 SCAN_DIRS 계층 + `ONTOLOGY.md`).
 2. id 유일. 3. status는 type별 어휘 내. resolved issue는 `resolved_by` 필수.
 4. 모든 관계가 domain/range 제약 만족 + target 존재. 5. 본문 상대 링크가 실제 파일로 해석.
 6. 색인 README의 generated 블록이 frontmatter와 일치.

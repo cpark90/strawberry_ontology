@@ -12,5 +12,5 @@ order: 8
 하며 지상부 생육이 빈약해지는 장해다.
 
 - 관련: EC(`SUB_EC`)·라벨 `LB_ROOT_ECHIGH`, 진단 `DX_ROOT_POOR`·`DX_CA_DEF`.
-- 사용처: `knowledge/physiological/salt-injury.md`, `knowledge/substrate/ec.md`.
+- 사용처: `knowledge/substrate/salt-injury.md`, `knowledge/substrate/ec.md`.
 - 근거: 고EC 시 신근 발생·생장 억제·선단부 갈변 부패(PDF2 p34, PDF3 p18).

@@ -16,7 +16,19 @@
 - **대상**: 딸기 병해충·생리장해·영양장해 **증상 사진만**. 진단 지식 4개 카테고리(diseases·pests·physiological·nutrients)가 인용한 PDF 페이지에서 추출.
 - **시각 큐레이션**: 딸기 증상이 아닌 이미지는 제외 — 농약·비료 제품, 기자재(환기팬·CO2발생기·연소기·포충트랩), 하우스/포장 전경, 해부 도해, mask·백지, 강의 화이트보드.
 - **PDF3 전량 제외**: 도해·도형 위주로 딸기 증상 진단 사진이 없음.
+  - 주의: **PDF3 전량 제외 = 이미지(사진) 한정**이다. grounding 텍스트의 PDF3 인용(칼슘 이동·시비 등)은 유지된다 — 본 저장소는 증상 사진만 다루므로 PDF3 본문 텍스트 근거와는 무관하다.
 - 원본은 **참조 전용(read-only)** — 온톨로지 문서가 상대경로로 링크만 한다.
+
+## 연결 근거 (linkage rationale) — 이미지 진단용
+
+각 knowledge 문서의 `## 원본 이미지 · 연결 근거` 섹션은 이미지마다 **관찰(visual)·근거(문서·PDF 증상
+서술 대응)·진단 활용**을 담는다(이미지 육안 관찰 + 출처 서술 기반, 추후 이미지 기반 진단 소비용).
+- 이 섹션은 이제 **authored(사람/VLM 작성)** 다 — 초기의 페이지 기반 자동 링크 스크립트를
+  **재실행하지 않는다**(rationale를 덮어씀). 이미지 추가 시 해당 문서 섹션에 근거와 함께 수기 추가.
+- 페이지 기반 링크의 노이즈(같은 인용 페이지에 다른 주제·비특이 이미지)는 rationale가 **감별·비진단
+  표기**로 교정한다(무음 손실 방지). 명백한 비딸기/제품 이미지(예: `PDF1-p082-02` 농자재,
+  `PDF1-p098-03` 오이잎, `PDF1-p104-03` 상추잎, `PDF1-p112-01` 포장 전경)는 **인덱스 재큐레이션 후보**로
+  rationale에 명시돼 있다.
 
 ## 인덱스 (page → 이미지 → 인용 지식 문서)
 
@@ -26,7 +38,7 @@
 
 | page | 이미지 (image) | 인용 지식 문서 (citing docs) |
 |---|---|---|
-| 27 | [PDF1-p027-01.jpg](PDF1/PDF1-p027-01.jpg) | [leaf-curl](../../ontology/knowledge/physiological/leaf-curl.md), [root-disorder](../../ontology/knowledge/physiological/root-disorder.md), [salt-injury](../../ontology/knowledge/physiological/salt-injury.md) |
+| 27 | [PDF1-p027-01.jpg](PDF1/PDF1-p027-01.jpg) | [leaf-curl](../../ontology/knowledge/physiological/leaf-curl.md), [root-disorder](../../ontology/knowledge/physiological/root-disorder.md), [salt-injury](../../ontology/knowledge/substrate/salt-injury.md) |
 | 29 | [PDF1-p029-01.jpg](PDF1/PDF1-p029-01.jpg), [PDF1-p029-02.jpg](PDF1/PDF1-p029-02.jpg), [PDF1-p029-03.jpg](PDF1/PDF1-p029-03.jpg) | [phytophthora](../../ontology/knowledge/diseases/phytophthora.md), [wilt](../../ontology/knowledge/diseases/wilt.md), [fungus-gnat](../../ontology/knowledge/pests/fungus-gnat.md), [growth-arrest](../../ontology/knowledge/physiological/growth-arrest.md), [tip-burn](../../ontology/knowledge/physiological/tip-burn.md) |
 | 30 | [PDF1-p030-01.jpg](PDF1/PDF1-p030-01.jpg), [PDF1-p030-02.jpg](PDF1/PDF1-p030-02.jpg), [PDF1-p030-03.jpg](PDF1/PDF1-p030-03.jpg), [PDF1-p030-04.jpg](PDF1/PDF1-p030-04.jpg) | [anthracnose](../../ontology/knowledge/diseases/anthracnose.md), [phytophthora](../../ontology/knowledge/diseases/phytophthora.md), [powdery-mildew](../../ontology/knowledge/diseases/powdery-mildew.md), [wilt](../../ontology/knowledge/diseases/wilt.md) |
 | 31 | [PDF1-p031-01.jpg](PDF1/PDF1-p031-01.jpg), [PDF1-p031-02.jpg](PDF1/PDF1-p031-02.jpg), [PDF1-p031-03.jpg](PDF1/PDF1-p031-03.jpg), [PDF1-p031-04.jpg](PDF1/PDF1-p031-04.jpg) | [Ca](../../ontology/knowledge/nutrients/macro/Ca.md), [aphid](../../ontology/knowledge/pests/aphid.md), [fungus-gnat](../../ontology/knowledge/pests/fungus-gnat.md), [mite](../../ontology/knowledge/pests/mite.md) |
@@ -36,7 +48,7 @@
 | 44 | [PDF1-p044-01.jpg](PDF1/PDF1-p044-01.jpg), [PDF1-p044-03.jpg](PDF1/PDF1-p044-03.jpg) | [low-sugar](../../ontology/knowledge/physiological/low-sugar.md), [poor-color](../../ontology/knowledge/physiological/poor-color.md), [soft-fruit](../../ontology/knowledge/physiological/soft-fruit.md) |
 | 47 | [PDF1-p047-01.jpg](PDF1/PDF1-p047-01.jpg), [PDF1-p047-02.jpg](PDF1/PDF1-p047-02.jpg), [PDF1-p047-03.jpg](PDF1/PDF1-p047-03.jpg), [PDF1-p047-04.jpg](PDF1/PDF1-p047-04.jpg) | [cold-injury](../../ontology/knowledge/physiological/cold-injury.md), [leaf-curl](../../ontology/knowledge/physiological/leaf-curl.md) |
 | 48 | [PDF1-p048-01.jpg](PDF1/PDF1-p048-01.jpg), [PDF1-p048-02.jpg](PDF1/PDF1-p048-02.jpg) | [overgrowth](../../ontology/knowledge/physiological/overgrowth.md) |
-| 49 | [PDF1-p049-01.jpg](PDF1/PDF1-p049-01.jpg), [PDF1-p049-02.jpg](PDF1/PDF1-p049-02.jpg), [PDF1-p049-03.jpg](PDF1/PDF1-p049-03.jpg) | [salt-injury](../../ontology/knowledge/physiological/salt-injury.md) |
+| 49 | [PDF1-p049-01.jpg](PDF1/PDF1-p049-01.jpg), [PDF1-p049-02.jpg](PDF1/PDF1-p049-02.jpg), [PDF1-p049-03.jpg](PDF1/PDF1-p049-03.jpg) | [salt-injury](../../ontology/knowledge/substrate/salt-injury.md) |
 | 50 | [PDF1-p050-01.jpg](PDF1/PDF1-p050-01.jpg), [PDF1-p050-02.jpg](PDF1/PDF1-p050-02.jpg), [PDF1-p050-03.jpg](PDF1/PDF1-p050-03.jpg), [PDF1-p050-04.jpg](PDF1/PDF1-p050-04.jpg) | [Fe](../../ontology/knowledge/nutrients/micro/Fe.md), [low-sugar](../../ontology/knowledge/physiological/low-sugar.md), [poor-color](../../ontology/knowledge/physiological/poor-color.md), [soft-fruit](../../ontology/knowledge/physiological/soft-fruit.md), [unpollinated-fruit](../../ontology/knowledge/physiological/unpollinated-fruit.md) |
 | 51 | [PDF1-p051-01.jpg](PDF1/PDF1-p051-01.jpg), [PDF1-p051-02.jpg](PDF1/PDF1-p051-02.jpg), [PDF1-p051-03.jpg](PDF1/PDF1-p051-03.jpg), [PDF1-p051-04.jpg](PDF1/PDF1-p051-04.jpg) | [gray-mold](../../ontology/knowledge/diseases/gray-mold.md), [phytophthora](../../ontology/knowledge/diseases/phytophthora.md), [powdery-mildew](../../ontology/knowledge/diseases/powdery-mildew.md), [wilt](../../ontology/knowledge/diseases/wilt.md), [fungus-gnat](../../ontology/knowledge/pests/fungus-gnat.md) |
 | 52 | [PDF1-p052-01.jpg](PDF1/PDF1-p052-01.jpg), [PDF1-p052-02.jpg](PDF1/PDF1-p052-02.jpg), [PDF1-p052-03.jpg](PDF1/PDF1-p052-03.jpg), [PDF1-p052-04.jpg](PDF1/PDF1-p052-04.jpg) | [fungus-gnat](../../ontology/knowledge/pests/fungus-gnat.md), [mite](../../ontology/knowledge/pests/mite.md), [moth](../../ontology/knowledge/pests/moth.md), [thrips](../../ontology/knowledge/pests/thrips.md) |
@@ -86,13 +98,13 @@
 | 104 | [PDF1-p104-01.jpg](PDF1/PDF1-p104-01.jpg), [PDF1-p104-02.jpg](PDF1/PDF1-p104-02.jpg), [PDF1-p104-03.jpg](PDF1/PDF1-p104-03.jpg) | [slug](../../ontology/knowledge/pests/slug.md) |
 | 105 | [PDF1-p105-01.jpg](PDF1/PDF1-p105-01.jpg), [PDF1-p105-02.jpg](PDF1/PDF1-p105-02.jpg), [PDF1-p105-03.jpg](PDF1/PDF1-p105-03.jpg) | [leaf-nematode](../../ontology/knowledge/pests/leaf-nematode.md) |
 | 106 | [PDF1-p106-01.jpg](PDF1/PDF1-p106-01.jpg), [PDF1-p106-02.jpg](PDF1/PDF1-p106-02.jpg) | [root-lesion-nematode](../../ontology/knowledge/pests/root-lesion-nematode.md) |
-| 112 | [PDF1-p112-01.jpg](PDF1/PDF1-p112-01.jpg) | [ipm-seasonal](../../ontology/knowledge/diseases/ipm-seasonal.md) |
+| 112 | [PDF1-p112-01.jpg](PDF1/PDF1-p112-01.jpg) | [ipm-seasonal](../../ontology/knowledge/ipm/ipm-seasonal.md) |
 
 ### PDF2 (about_strawberry2.pdf)
 
 | page | 이미지 (image) | 인용 지식 문서 (citing docs) |
 |---|---|---|
-| 6 | [PDF2-p006-01.jpg](PDF2/PDF2-p006-01.jpg) | [Al](../../ontology/knowledge/nutrients/micro/Al.md), [Co](../../ontology/knowledge/nutrients/micro/Co.md), [Na](../../ontology/knowledge/nutrients/micro/Na.md) |
+| 6 | [PDF2-p006-01.jpg](PDF2/PDF2-p006-01.jpg) | [Al](../../ontology/knowledge/nutrients/harmful/Al.md), [Co](../../ontology/knowledge/nutrients/micro/Co.md), [Na](../../ontology/knowledge/nutrients/micro/Na.md) |
 | 61 | [PDF2-p061-02.jpg](PDF2/PDF2-p061-02.jpg), [PDF2-p061-03.jpg](PDF2/PDF2-p061-03.jpg), [PDF2-p061-04.jpg](PDF2/PDF2-p061-04.jpg), [PDF2-p061-05.jpg](PDF2/PDF2-p061-05.jpg), [PDF2-p061-06.jpg](PDF2/PDF2-p061-06.jpg), [PDF2-p061-07.jpg](PDF2/PDF2-p061-07.jpg), [PDF2-p061-08.jpg](PDF2/PDF2-p061-08.jpg), [PDF2-p061-09.jpg](PDF2/PDF2-p061-09.jpg), [PDF2-p061-10.jpg](PDF2/PDF2-p061-10.jpg), [PDF2-p061-11.jpg](PDF2/PDF2-p061-11.jpg), [PDF2-p061-12.jpg](PDF2/PDF2-p061-12.jpg), [PDF2-p061-13.jpg](PDF2/PDF2-p061-13.jpg) | [N](../../ontology/knowledge/nutrients/macro/N.md) |
 | 64 | [PDF2-p064-01.jpg](PDF2/PDF2-p064-01.jpg), [PDF2-p064-02.jpg](PDF2/PDF2-p064-02.jpg), [PDF2-p064-03.jpg](PDF2/PDF2-p064-03.jpg), [PDF2-p064-04.jpg](PDF2/PDF2-p064-04.jpg) | [N](../../ontology/knowledge/nutrients/macro/N.md), [P](../../ontology/knowledge/nutrients/macro/P.md) |
 | 65 | [PDF2-p065-01.jpg](PDF2/PDF2-p065-01.jpg), [PDF2-p065-02.jpg](PDF2/PDF2-p065-02.jpg), [PDF2-p065-03.jpg](PDF2/PDF2-p065-03.jpg), [PDF2-p065-04.jpg](PDF2/PDF2-p065-04.jpg), [PDF2-p065-05.jpg](PDF2/PDF2-p065-05.jpg), [PDF2-p065-06.jpg](PDF2/PDF2-p065-06.jpg), [PDF2-p065-07.jpg](PDF2/PDF2-p065-07.jpg), [PDF2-p065-08.jpg](PDF2/PDF2-p065-08.jpg), [PDF2-p065-09.jpg](PDF2/PDF2-p065-09.jpg), [PDF2-p065-10.jpg](PDF2/PDF2-p065-10.jpg) | [poor-color](../../ontology/knowledge/physiological/poor-color.md) |

@@ -26,3 +26,9 @@ relations:
 - 온도·습도 정량 임계는 정량 근거 없음(no quantitative basis) — 원본은 "고온건조" 정성 조건과
   발생 시기(6~9월)·세대수만 제공.
 - 약제저항성이 크므로 계통 다른 약제 사용(PDF1 p31)은 방제 노트로, DX_MITE 방제절에 grounded.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 변수·집합**: `FT_DAYTEMP` 고온(breakpoint 28→32↑) ∧ `FT_RH` 건조(≤50→60) — 정의 `../rules/fuzzy-decision.md` §1.
+- **규칙**: 대응 **F17**(발생 risk 대리지표, 확정은 관측). IF `DAYTEMP` 고온 ∧ `RH` 건조(AND=min) THEN `DX_MITE` 발생 risk 등급. 근거는 기존 조건과 동일 — `mite.md` (PDF1 p96 "고온건조한 시설내 다발", p31).
+- **등급 산출**: 위험도 = min(고온 소속도, 건조 소속도) → 발생 risk 등급(온·습도 정량 임계는 정성 "고온건조"뿐이라 소속은 §1 앵커 사용). 확정(성충/피해흔 계수)은 관측 필요(퍼지 대상 아님).

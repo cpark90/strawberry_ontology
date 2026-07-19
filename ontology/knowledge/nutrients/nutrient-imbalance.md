@@ -1,14 +1,14 @@
 ---
-id: PHY_NUTRIENT_IMBALANCE
+id: NUT_IMBALANCE
 type: knowledge
 title: "영양 과부족 장해 (nutrient imbalance)"
 status: draft
 ---
-# physiological/nutrient-imbalance (draft)
+# nutrients/nutrient-imbalance (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
-## 영양 과부족 장해 (요약 레퍼런스)  [PHY_NUTRIENT_IMBALANCE]
+## 영양 과부족 장해 (요약 레퍼런스)  [NUT_IMBALANCE]
 성분별 결핍·과잉 증상은 아래 원문 위치로 소급한다. 상세 개별 항목은 grounding 세분화 대상.
 
 - **종합표 (PDF1 p55 영양 과부족 증상)**: 질소·인산·칼륨·칼슘·마그네슘·황·철·붕소·아연 결핍/과잉 증상·대책 일람. 예) `칼슘 부족 — 윗잎 황화, 오그라듬, 갈변고사, 고온시 활착부진` · `붕소 결핍 — 생장점 생육정지 및 위축, 갈변고사, 뿌리장해, 축엽` · `철 결핍 — 신엽의 엽맥을 제외한 황백화, 기형과(잘록)` · `마그네슘 결핍 — 엽맥사이 황화 현상, 잎 끝 말림`.

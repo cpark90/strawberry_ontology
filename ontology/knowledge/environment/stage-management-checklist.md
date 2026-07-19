@@ -9,7 +9,7 @@ status: draft
 
 딸기 재배의 육묘~수확 단계별로 **제대로 관리했는지 자가 점검**하는 체크리스트. 생육 부진·장해의
 원인을 관리 이력에서 역추적하는 근거. 출처: `reference/about_strawberry1.pdf` p117~119.
-생육단계 일반은 `growth-stages.md`, 단계별 병충해 방제는 `../diseases/ipm-seasonal.md` 참조.
+생육단계 일반은 `growth-stages.md`, 단계별 병충해 방제는 `../ipm/ipm-seasonal.md` 참조.
 
 ## 육묘·화아분화기 (PDF1 p117)
 
@@ -43,4 +43,4 @@ status: draft
 ## 온톨로지 연관
 
 - 생육단계 정의: `growth-stages.md` · 온도 변온관리: `temperature/` · 병충해 방제 캘린더:
-  `../diseases/ipm-seasonal.md` · 진단 관찰 프로토콜: `../diagnosis-method/`.
+  `../ipm/ipm-seasonal.md` · 진단 관찰 프로토콜: `../diagnosis-method/`.

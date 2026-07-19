@@ -34,3 +34,13 @@ relations:
   `DX_DEFORM`(기형과)과 겹친다. 과번무 원인축은 `DX_VEG_OVER`와 접점이 있다. 수정(pollination)
   실패라는 원인 축이 뚜렷해 별도 진단으로 관측한다.
 - 정량 기준: 야간 5℃ 이하 수정능력 상실(PDF1 p36), 0℃ 동해(PDF1 p16), 발생기 12-2월 저온·저일조(PDF1 p50).
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 변수·집합**: `FT_NIGHTTEMP`(야간 온도) 저온(야간 5℃ 이하), `FT_RH`(상대습도) 다습(저온다습),
+  `FT_DAYTEMP`(주간 온도) 저온 — 정의는 `../rules/fuzzy-decision.md` §1.
+- **규칙**: 대응 명시 퍼지 규칙 없음(저온 소속은 **F6**과 공유). IF `FT_NIGHTTEMP` 저온 THEN
+  `DX_UNPOLLINATED_FRUIT` 高. `FT_RH` 다습 동반 시 저온다습 수정율 저하 가중. 근거는 이 진단의 야간
+  5℃ 이하 수정능력 상실(PDF1 p36)·저온다습 일조부족(PDF1 p50)과 동일.
+- **등급 산출**: 위험도 = max( `FT_NIGHTTEMP` 저온, min(`FT_DAYTEMP` 저온, `FT_RH` 다습) ) → 高/中.
+  크리스프 야간 5℃ 임계의 soft 보완.

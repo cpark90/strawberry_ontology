@@ -59,7 +59,7 @@ PDF의 구체 위치로 소급 가능해야 한다.
 
 | id | 계층 | 내용 | 대기 |
 |---|---|---|---|
-| OPEN-1 | rules | R5 daytemp 18~19℃ 고습 사각지대 케이스 처리 | vnv |
+| OPEN-1 | rules | R5 `FT_DAYTEMP` 18~19℃ 고습 사각지대 케이스 처리 | vnv |
 | OPEN-2 | rules/template | 국소성 PZ/인접/비교 구역 배정 지표 | vnv |
 | OPEN-3 | rules | env/root/ctrl 인용 worst top-2 랭킹 지표·방향 | vnv |
 | OPEN-4 | rules | 라벨 임계 — 확률모델 채택(X-0002); 전 zone 재역산으로 [L,U] 정밀화 | vnv |

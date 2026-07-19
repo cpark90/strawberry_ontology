@@ -37,7 +37,7 @@ title: "해충 (Pest)"
 
 ## 참고 문서
 
-- [../diseases/ipm-seasonal.md](../diseases/ipm-seasonal.md) — 종합 방제(IPM)·시기별 처방 (병해·해충 cross-cutting 참고)
+- [../ipm/ipm-seasonal.md](../ipm/ipm-seasonal.md) — 종합 방제(IPM)·시기별 처방 (병해·해충 cross-cutting 참고)
 
 ## vnv 미해결/재확인 (원본 말미에서 승계)
 

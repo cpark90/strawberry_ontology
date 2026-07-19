@@ -30,8 +30,9 @@ title: "생리장해 (physiological disorders)"
 | [plant-fatigue.md](plant-fatigue.md) | 주 피로현상 (plant fatigue) `[PHY_PLANT_FATIGUE]` |
 | [overgrowth.md](overgrowth.md) | 웃자람/도장 (overgrowth) `[PHY_OVERGROWTH]` |
 | [tip-burn.md](tip-burn.md) | 잎끝마름 (tip burn) `[PHY_TIP_BURN]` |
-| [salt-injury.md](salt-injury.md) | 염류장해 (salt injury) `[PHY_SALT_INJURY]` |
-| [nutrient-imbalance.md](nutrient-imbalance.md) | 영양 과부족 장해 (nutrient imbalance) `[PHY_NUTRIENT_IMBALANCE]` |
+
+> 이전됨: **염류장해**(salt injury)는 EC 기반이라 `../substrate/salt-injury.md`(SUB_SALT_INJURY)로,
+> **영양 과부족 장해**(nutrient imbalance)는 원소 균형이라 `../nutrients/nutrient-imbalance.md`(NUT_IMBALANCE)로 이동.
 | [root-disorder.md](root-disorder.md) | 결실기 근권 장해 (fruiting-stage root disorder) `[PHY_ROOT_DISORDER]` |
 | [chemical-injury.md](chemical-injury.md) | 약해 (chemical injury) `[PHY_CHEMICAL_INJURY]` |
 | [chlorosis-chem.md](chlorosis-chem.md) | 퇴록 (chlorosis) `[PHY_CHLOROSIS_CHEM]` |

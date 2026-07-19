@@ -5,7 +5,7 @@ title: "entities 계층 색인 (entity registry index)"
 
 # entities/README (draft)
 
-> 상태: **draft** — vnv 정답셋 검증 전. 확정 아님.
+> 상태: **draft** — vnv 참고 벤치마크(reference benchmark) 대조 전. 확정 아님.
 > 참고 출처(reference origin): `../../online2/ANALYSIS.md` §2(계산식)·§3(진단)·§5(zone/라벨) —
 > 역설계 참고이며 등록부를 고정하는 authority가 아니다. entity(관측 항목·진단 등)는 지식으로
 > 확장 가능한 **열린 집합**이다.

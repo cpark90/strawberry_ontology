@@ -3,7 +3,7 @@ type: rule
 title: "지식 조건 기반 진단 평가 (knowledge-grounded diagnosis evaluation)"
 status: draft
 relations:
-  triggers: [DX_CROWN_ROT, DX_DOUBLE_SPOT, DX_PHYTOPHTHORA, DX_SCLEROTINIA, DX_SLIME_MOLD, DX_SNAKE_EYE, DX_VIRUS, DX_WILT, DX_APHID, DX_FLOWER_WEEVIL, DX_FUNGUS_GNAT, DX_LEAF_NEMATODE, DX_MITE, DX_MOTH, DX_ROOT_LESION_NEMATODE, DX_ROOT_MITE, DX_SLUG, DX_LEAF_BEETLE, DX_THRIPS, DX_WHITEFLY, DX_CHEMICAL_INJURY, DX_CHLOROSIS, DX_GROWTH_ARREST, DX_HARD_FRUIT, DX_LEAF_CURL, DX_LOW_SUGAR, DX_NUTRIENT_IMBALANCE, DX_POOR_COLOR, DX_SALT_INJURY, DX_SOFT_FRUIT, DX_UNPOLLINATED_FRUIT]
+  triggers: [DX_CROWN_ROT, DX_DOUBLE_SPOT, DX_PHYTOPHTHORA, DX_SCLEROTINIA, DX_SLIME_MOLD, DX_SNAKE_EYE, DX_VIRUS, DX_WILT, DX_APHID, DX_FLOWER_WEEVIL, DX_FUNGUS_GNAT, DX_LEAF_NEMATODE, DX_MITE, DX_MOTH, DX_ROOT_LESION_NEMATODE, DX_ROOT_MITE, DX_SLUG, DX_LEAF_BEETLE, DX_THRIPS, DX_WHITEFLY, DX_CHEMICAL_INJURY, DX_CHLOROSIS, DX_GROWTH_ARREST, DX_HARD_FRUIT, DX_LEAF_CURL, DX_LOW_SUGAR, DX_NUTRIENT_IMBALANCE, DX_POOR_COLOR, DX_SALT_INJURY, DX_SOFT_FRUIT, DX_UNPOLLINATED_FRUIT, DX_N_DEF, DX_P_DEF, DX_K_DEF, DX_MG_DEF, DX_S_DEF, DX_FE_DEF, DX_MN_DEF, DX_B_DEF, DX_ZN_DEF, DX_CU_DEF, DX_MO_DEF, DX_N_EXCESS, DX_MN_TOX, DX_FE_TOX, DX_B_TOX, DX_ZN_TOX, DX_CU_TOX, DX_NA_CL_TOX]
   consumes: [features]
 ---
 
@@ -18,6 +18,9 @@ relations:
 진단을 담당한다. 두 메커니즘은 tier 없이 진단을 **균일하게** 평가한다 — 여기서 평가되는 진단은 분류기가
 매핑하는 진단에 종속(secondary)되지 않는다. 이 평가는 분류기의 순서·임계·early-exit를 바꾸지 않고
 **독립적으로** 이뤄지므로, 진단을 얼마든지 추가해도 분류기 매핑에 간섭하지 않는다.
+
+
+> **소비 feature(consumed)**: `FT_DAYTEMP`·`FT_RH`·`FT_REC`·`FT_RT`·`FT_PH` 등 + 관측 `OBS_*`(관측 필요 진단). (frontmatter `consumes: [features]`는 registry 참조 — 개별 feature는 노드 아님이라 여기 명시.)
 
 ## 1. 평가 방식
 
@@ -46,6 +49,11 @@ SSOT. 이 규칙의 `triggers`가 발화 대상 진단을 나열한다.
 - **생리장해(physiological) 11**: 약해(chemical injury)·퇴록(chlorosis)·순멎이 장해(growth arrest)·
   딱딱한과(hard fruit)·축엽(leaf curl)·당도저하(low sugar)·영양 과부족(nutrient imbalance)·
   착색불량(poor color)·염류장해(salt injury)·무름과(soft fruit)·불수정과(unpollinated fruit).
+- **원소 영양(nutrient) 18**: 결핍 11 — 질소(N)·인산(P)·칼륨(K)·마그네슘(Mg)·황(S)·철(Fe)·망간(Mn)·
+  붕소(B)·아연(Zn)·구리(Cu)·몰리브덴(Mo); 과잉/독성 7 — 질소 과잉(N)·망간(Mn)·철(Fe)·붕소(B)·
+  아연(Zn)·구리(Cu)·나트륨·염소(Na·Cl) 과잉. 평가는 이동성·pH 국소화(`nutrient-localization.md`)·
+  증상→원인(`symptom-cause-mapping.md`)·감별(`differential-exclusion.md`) 계층을 소비하며, 조직 함량 임계는
+  "관측 필요(requires observation)"로 표기한다.
 
 ## 3. 진단 간 관계 · 추가 절차
 

@@ -25,3 +25,12 @@ relations:
 ## 확장 노트
 
 - 질소 과용 금지·적엽·밀식 회피 등 관리 조건은 grounded_in에 knowledge 노드를 더해 확장.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 변수·집합**: `FT_DAYTEMP`(주간 온도) 적온(18~22℃ 육묘초기), `FT_RH`(상대습도) 다습 —
+  정의는 `../rules/fuzzy-decision.md` §1.
+- **규칙**: **F15** (`FT_DAYTEMP` 적온 ∧ `FT_RH` 다습 → `DX_SNAKE_EYE` 中). 근거는 이 진단의
+  18~22℃ 육묘초기·과습(PDF1 p91)과 동일.
+- **등급 산출**: 위험도 = min(`FT_DAYTEMP` 적온, `FT_RH` 다습) × 中 → 中. 중점토양·차광육묘는 정성
+  관측으로 감별.

@@ -13,6 +13,9 @@ relations:
 > 표기: 정규화 표현 + 한글(영어) 병기 (CLAUDE.md)
 > feature 참조는 entity id로 — 정의는 `../entities/features.md`(SSOT).
 
+
+> **소비 feature(consumed)**: `FT_RT`·`FT_DAYTEMP`·`FT_NIGHTTEMP`·`FT_DH`·`FT_LASTH`·`FT_REC`·`FT_REC_MAX`·`FT_RH`·`FT_RWC`·`FT_PH`(§1B). (frontmatter `consumes: [features]`는 registry 참조 — 개별 feature는 노드 아님이라 여기 명시.)
+
 ## 1. 진단 decision tree (feature → diagnosis)
 
 **순서 민감**: 위에서 아래로 **첫 매칭에서 확정**(early-exit). 현재 트리는 ANALYSIS §4 역설계에서
@@ -45,6 +48,41 @@ feature는 farm 단위(zone 평균), 배지 EC(substrate EC)는 zone 평균(`FT_
   temperature, `FT_DAYTEMP`) 대역이 분리돼 있으나(>23.5 / >19 / <18 ℃), `18 ≤ FT_DAYTEMP ≤ 19 ℃`
   & 고습 구간은 어느 병해에도 안 걸려 R6로 떨어질 수 있음 → **OPEN-1**(정답셋에 해당 케이스 존재
   여부 vnv 확인).
+
+## 1B. 지식 기반 확장 분기 (knowledge feature branches)
+
+R1~R6(정답셋 역설계)이 크리스프하게 확정하는 10종 외에, **knowledge에 정량 임계가 있는 진단**을
+farm feature로 추가 매핑한다. 이 분기는 **early-exit 아님**(R1~R6의 순서·확정을 바꾸지 않는다) —
+분류 후 병렬로 feature-derivable 진단의 위험을 함께 낸다. 정량 임계는 모두 knowledge PDF 인용으로 소급하며,
+관측이 필요한 정성 조건은 `extended-diagnosis-branches.md`로 넘긴다. **soft 경계는 `fuzzy-decision.md`가
+등급 위험도로 보완**한다(크리스프 임계의 사각지대 OPEN-1 등).
+
+### 1B-1. 병해 온도·습도·지온 분기 (PDF1 p110 병해온도표 · p21 온·습도→병해)
+
+| 조건(feature) | 진단 | 근거 |
+|---|---|---|
+| `FT_DAYTEMP` 28~32 ℃ **&** `FT_RH` 다습(>85) | 탄저병(`DX_ANTHRAX`) | PDF1 p89/p110 |
+| `FT_DAYTEMP` ≈20 ℃(20~28) **&** `FT_RH` 다습 **&** 과습(`FT_RWC` 高) | 역병(`DX_PHYTOPHTHORA`) | PDF1 p90/p110 |
+| `FT_DAYTEMP` ≈20 ℃ **&** `FT_RH` 다습(저온다습) | 균핵병(`DX_SCLEROTINIA`)·잿빛곰팡이(`DX_GRAY_MOLD`) | PDF1 p88/p86/p110 |
+| `FT_DAYTEMP` >28 ℃ **&** `FT_RH` 다습 **&** `FT_RT` >16 ℃ | 시들음병(`DX_WILT`) | PDF1 p84/p51 |
+| `FT_DAYTEMP` <25 ℃ **&** `FT_RH` 다습(새순 결로) | 아고병(`DX_CROWN_ROT`) | PDF1 p85 |
+| `FT_DAYTEMP` 28~30 ℃(포자 발육적온) | 겹무늬병(`DX_DOUBLE_SPOT`) | PDF1 p92 |
+| `FT_DAYTEMP` 15~25 ℃ **&** `FT_RH` 저(<60)·주야편차 大 | 흰가루병(`DX_POWDERY`, diurnal) | PDF1 p87 · `diurnal-conditions.md` |
+
+### 1B-2. 영양 pH·EC 분기 (배지 pH 대리지표 `FT_PH` · 배지 EC `FT_REC`; design §3F/§3E)
+
+| 조건(feature) | 진단 | 근거 |
+|---|---|---|
+| `FT_PH` > 6.6 | 철 결핍(`DX_FE_DEF`) | PDF1 p62 · PDF2 p4 |
+| `FT_PH` ≥ 7.0 | 망간·아연·구리·붕소 결핍(`DX_MN_DEF`·`DX_ZN_DEF`·`DX_CU_DEF`·`DX_B_DEF`) | PDF3 p37/p40/p43/p48 |
+| `FT_PH` < 5.5 | 칼슘·마그네슘 결핍(`DX_CA_DEF`·`DX_MG_DEF`)·축엽(`DX_LEAF_CURL`) | PDF2 p32 · PDF1 p68 |
+| `FT_PH` ≤ 5.4 | 몰리브덴 결핍(`DX_MO_DEF`, 산성서 결핍—반대 거동) | PDF2 p54 |
+| `FT_REC` ≤ 0.30 dS/m | 결핍역(`DX_NUTRIENT_IMBALANCE` 결핍측) | PDF3 p3 |
+| `FT_REC` >1.5(일반토)·>1.0(사질토) 또는 `FT_REC_MAX` 高 | 염류장해(`DX_SALT_INJURY`) | PDF1 p27/p39 |
+
+> `FT_PH`는 급액(공급) pH 대리지표다(배지 실측 pH 아님, `entities/features.md` §2.6). 조직 함량 임계는
+> raw로 판정 불가라 `OBS_TISSUE` "관측 필요". 정량 근거 없는 원소(N·P·K·S 결핍의 pH 특이임계 등)는 이 분기에
+> 넣지 않고 증상 부위·이동성(`nutrient-localization.md`)으로 평가한다.
 
 ## 2. 지식 조건 기반 평가와의 관계 (integration)
 

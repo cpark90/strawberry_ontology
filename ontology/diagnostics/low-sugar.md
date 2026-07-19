@@ -31,3 +31,12 @@ relations:
   착색불량(`DX_POOR_COLOR`)과도 원인이 겹친다.
 - 정량 기준: 설향 당도 10-11브릭스(PDF1 p6), 80% 착색 수확 권장(PDF1 p44). 당도저하 발현
   자체의 정량 임계는 없음(no quantitative basis).
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 변수·집합**: `FT_DAYTEMP`(주간 온도) 고온만 부분 연계(3~5월 기온상승 → 조기성숙 경향) —
+  나머지 조건(조기수확·뿌리노화·관수과다)은 관측·관리 이력. 정의는 `../rules/fuzzy-decision.md` §1.
+- **규칙**: 대응 명시 퍼지 규칙 없음, 발현 정량 임계도 없음(no quantitative basis). IF `FT_DAYTEMP` 고온
+  THEN `DX_LOW_SUGAR` 위험(약, 조기성숙 경향). 근거는 이 진단의 3~5월 고온기 조기수확(PDF1 p50)과 동일.
+- **등급 산출**: feature 소속만으로는 등급 산출이 제한적(정성 위주)이라 `FT_DAYTEMP` 고온 소속도를
+  경향(약 위험)으로만 쓰고, 확정은 당도 측정·관수 이력 관측에 의존.

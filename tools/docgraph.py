@@ -20,8 +20,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'ontology')       # ontology_straw/ontology/
-# 파일럿 범위: 어휘(terminology) 대항목만 스캔한다(어휘·도구 검증 후 확장).
-# 확장 시 이 집합에 grounding/entities/rules/templates/knowledge 를 추가한다.
+# 전 계층 스캔: terminology/grounding/entities/rules/reporting/knowledge/diagnostics.
 SCAN_DIRS = {'terminology', 'grounding', 'entities', 'rules', 'reporting',
              'knowledge', 'diagnostics'}
 SCAN_ROOT_FILES = {'ONTOLOGY.md'}            # DOCS 루트에서 스캔할 개별 파일

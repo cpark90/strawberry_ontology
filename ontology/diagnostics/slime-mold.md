@@ -26,3 +26,7 @@ relations:
 
 - 포장 청결·완숙토비·균형시비 등 관리 조건은 grounded_in에 knowledge 노드를 더해 확장.
 - 수치 임계는 grounded 근거에 없음 — DX 노드 수치기준 참고.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 비대상**: 이 진단은 farm feature로 소속도 산출 불가(증상 사진·정성 관측 필요) → 퍼지 등급 대신 "관측 필요(requires observation)"로 유지. 관측 후 `differential-exclusion.md`로 감별. (저온다습은 자실체 형성 배경일 뿐, 오염물질·자실체 관측이 결정적.)

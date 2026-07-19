@@ -26,3 +26,12 @@ relations:
 ## 확장 노트
 
 - 균형시비·규산영양제 등 관리 조건은 grounded_in에 knowledge 노드를 더해 확장.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 변수·집합**: `FT_DAYTEMP`(주간 온도) 고온(28~30℃ 포자 발육적온) —
+  정의는 `../rules/fuzzy-decision.md` §1.
+- **규칙**: **F14** (`FT_DAYTEMP` 고온 → `DX_DOUBLE_SPOT` 中). 근거는 이 진단의 포자 발육적온
+  28~30℃(PDF1 p92)와 동일. 비료부족·과번무·통풍불량은 정성 조건이라 퍼지 변수로 넣지 않음.
+- **등급 산출**: 위험도 = `FT_DAYTEMP` 고온 소속도 × 中 → 中. 단일 antecedent이라 소속도가 곧 위험
+  강도. 고온 영역에서 F1(탄저)·F12(역병)와 동시 발화.

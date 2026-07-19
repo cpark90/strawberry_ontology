@@ -22,10 +22,11 @@ title: "knowledge 계층 색인 (knowledge index)"
 
 | 디렉토리 | 도메인 | 구조 | 주 소스 |
 |---|---|---|---|
-| [`nutrients/`](nutrients/README.md) | 원소 영양(다량+미량) | `macro/`(C·H·O·N·P·K·Ca·Mg·S) + `micro/`(Fe·Mn·Zn·B·Cu·Mo·Cl·Na·Al·Ni·Co) 원소별 문서 | pdf2, pdf3 |
-| [`physiological/`](physiological/README.md) | 생리장해 | 장해별 14문서(동해·기형과·순멎이·주 피로·축엽·웃자람·tip-burn·염류장해 등) | pdf1 |
-| [`diseases/`](diseases/README.md) | 병해 | 병해별 문서 11종 + 요약표 + IPM | pdf1 |
+| [`nutrients/`](nutrients/README.md) | 원소 영양 + 유해원소 | `macro/`(C·H·O·N·P·K·Ca·Mg·S) + `micro/`(Fe·Mn·Zn·B·Cu·Mo·Cl·Na·Si·Co) + `harmful/`(Al·Ni 유해) + `nutrient-imbalance.md`(과부족 우산) | pdf2, pdf3 |
+| [`physiological/`](physiological/README.md) | 생리장해 | 장해별 문서(동해·기형과·순멎이·주 피로·축엽·웃자람·tip-burn 등). 염류장해→`substrate/`, 영양 과부족→`nutrients/` 이전 | pdf1 |
+| [`diseases/`](diseases/README.md) | 병해 | 병해별 문서 11종 + 요약표 + 방제 실무 | pdf1 |
 | [`pests/`](pests/README.md) | 해충 | 해충별 문서 12종 | pdf1 |
+| [`ipm/`](ipm/README.md) | 종합 방제(IPM) | 병해·해충 cross-cutting — 시기별 처방·혼용(IPM_SEASONAL) + 방제 실무 절차(IPM_SPRAY_PRACTICE). 병해 하위 아님, 별도 대항목 | pdf1 |
 | [`environment/`](environment/README.md) | 재배환경·생육관리 | `temperature/`·`facilities/` 서브디렉토리 + 습도·CO2·광·관수·생육단계 | pdf1, pdf2 |
 | [`substrate/`](substrate/README.md) | 상토·EC·pH·시비 | ec·ph·양분유효성·측정법·시비관리 | pdf2, pdf3 |
 | [`diagnosis-method/`](diagnosis-method/README.md) | 진단 방법론 | 계통 점검·감별진단 문진(진단 전 관찰·기록 프로토콜) | pdf3 |

@@ -14,8 +14,8 @@ title: "컨설팅 보고서 작성 (consulting report authoring) — 대항목"
 
 - `templates/` — 서술 템플릿: 섹션 템플릿(`section-templates.md`)·verbosity 사다리(`verbosity-ladder.md`,
   score50/70/90)·기전 문장(`mechanism-sentences.md`)·zone 역할(`zone-roles.md`)·정상 변형(`normal-variant.md`).
-- `report-sections.md` — 보고서 3단 섹션 구조(`[상태 진단]`/`[원인 분석]`/`[관리 제안]`).
-- `report-notation.md` — 진단명 보고서 표기 규칙(분류기 확정 표기·정상 문구·조건 평가/관측 필요 표기).
+- [report-sections.md](report-sections.md) — 보고서 3단 섹션 구조(`[상태 진단]`/`[원인 분석]`/`[관리 제안]`).
+- [report-notation.md](report-notation.md) — 진단명 보고서 표기 규칙(분류기 확정 표기·정상 문구·조건 평가/관측 필요 표기).
 
 ## 소비(consumes) — 중립 계층에서 가져다 쓴다(여기서 재정의하지 않음)
 

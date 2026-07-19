@@ -43,8 +43,10 @@ PDF1 p78: 침투력이 강한 약제에 고기능성 전착제를 넣어 살포�
 
 - 감별진단(비영양 원인 배제): `../diagnosis-method/differential-checklist/README.md`(농약 살포이력 항목).
 
-## 원본 이미지 (source images)
+## 원본 이미지 · 연결 근거 (source images · linkage rationale)
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF1 p78: [PDF1-p078-01](../../../assets/pdf_images/PDF1/PDF1-p078-01.jpg), [PDF1-p078-02](../../../assets/pdf_images/PDF1/PDF1-p078-02.jpg), [PDF1-p078-03](../../../assets/pdf_images/PDF1/PDF1-p078-03.jpg)
+- `PDF1-p078-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p078-01.jpg) — **관찰**: 꽃잎이 대부분 탈락한 딸기 꽃(어린 과실), 녹색 화탁(receptacle) 위 수술·꽃받침에 흑갈색 반점이 흩어져 있고 꽃받침 끝 일부가 갈변. **근거**: 살충제 약해 — `조직이 약한 꽃잎이 많이 손상됨`, 화기(꽃) 부위 약해 (PDF1 p78). **진단 활용**: 화기에 나타난 화학물질 약해(chemical injury) — 병반이 아닌 산발적 화기 손상 신호.
+- `PDF1-p078-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p078-02.jpg) — **관찰**: 흰 꽃잎 여러 장의 가장자리가 황갈색으로 그을린 듯 변색·괴사, 중앙 노란 수술은 남아 있음. **근거**: 살충제 약해로 `조직이 약한 꽃잎이 많이 손상됨` (PDF1 p78). **진단 활용**: 꽃잎 변연 괴사 = 약액 접촉 약해(고온·혼용 살포 정황).
+- `PDF1-p078-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p078-03.jpg) — **관찰**: 콘크리트 바닥에 눕혀 놓은 왜소한 딸기 묘 4포기, 뿌리가 적고 잎이 작음. **근거**: `뿌리가 손상된 상태에서 살포 시 발생` — 약해로 뿌리·포기가 약화된 상태 (PDF1 p78). **진단 활용**: 약해에 의한 생육 위축·포기 약화(교체 대상) — 근권 손상 연관 신호.

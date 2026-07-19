@@ -25,3 +25,12 @@ relations:
 ## 확장 노트
 
 - 야간보온·관수후 환기 등 관리 조건은 grounded_in에 knowledge 노드를 더해 확장.
+
+## 퍼지 조건 (fuzzy formulation)
+
+- **퍼지 변수·집합**: `FT_DAYTEMP`(주간 온도) 저온~적온(≤25℃), `FT_RH`(상대습도) 다습 —
+  정의는 `../rules/fuzzy-decision.md` §1.
+- **규칙**: **F13** (`FT_DAYTEMP` 저온~적온 ∧ `FT_RH` 다습 → `DX_CROWN_ROT` 中). 근거는 이 진단의
+  25℃ 이하 다습·새순 결로(PDF1 p85)와 동일.
+- **등급 산출**: 위험도 = min(`FT_DAYTEMP` 저온~적온, `FT_RH` 다습) × 中 → 中. 저온다습 영역에서
+  F2(잿빛·균핵)와 동시 발화 — 등급으로 병렬. 관수 포화·물방울 낙하는 정성 관측으로 감별.

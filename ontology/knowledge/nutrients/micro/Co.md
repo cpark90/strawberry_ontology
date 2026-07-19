@@ -16,8 +16,8 @@ status: draft
 - **결핍·과잉·교정·길항**: 근거 없음.
 - (주: 요청 대상 목록에는 없으나 reference에 미량원소로 grounded 서술이 있어 참고용으로 포함. 딸기 재배 필수 미량원소는 아님.)
 
-## 원본 이미지 (source images)
+## 원본 이미지 · 연결 근거 (source images · linkage rationale)
 
 이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
 
-- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)
+- `PDF2-p006-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg) — **관찰**: 딸기 삼출엽(trifoliate leaflet) 한 장의 근접 사진. 엽맥은 녹색을 유지하고 엽맥 사이가 옅은 황록색을 띠는 경미한 엽맥간황화(interveinal chlorosis) 경향만 있고, 괴사·반점·기형은 없다. **근거**: 이 이미지는 코발트(Co)를 비롯한 비필수·미량 유익원소를 다루는 PDF2 p6 개요 페이지의 일반 삽화다. 이 문서에서 Co는 결핍·과잉 증상 근거가 없는 비필수 원소로 정리돼 있어, 이 이미지가 예시하는 Co 특이 증상은 존재하지 않는다(PDF2 p6). **진단 활용**: Co 진단용 시각 지표가 아니다(개요 삽화). 이미지 기반 Co 결핍/과잉 판정에는 사용하지 않는다.

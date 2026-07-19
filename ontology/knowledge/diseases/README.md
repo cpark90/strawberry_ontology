@@ -37,8 +37,9 @@ title: "병해 (Disease)"
 ## 요약표·참고 문서
 
 - [summary-table.md](summary-table.md) — PDF1 p109~110 "병해종류와 전염방법" 요약표 (원문 수치 보존) [TBL_DISEASE_SUMMARY]
-- [ipm-seasonal.md](ipm-seasonal.md) — 종합 방제(IPM)·시기별 중점방제·혼용 처방·기타 약제 (PDF1 p110·p112·p115·p116; 병해·해충 cross-cutting 참고; `../pests/README.md`에서도 링크) [IPM_SEASONAL]
-- [spray-practice.md](spray-practice.md) — 방제 실무 절차: 잔류기간 확인·희석액 조제 순서·살포 시간대·약제보관 (PDF1 p108~109) [DIS_SPRAY_PRACTICE]
+
+> **종합 방제(IPM)·방제 실무** 는 병해 하위가 아니라 별도 대항목으로 관리한다 → `../ipm/`
+> (IPM_SEASONAL 시기별 처방 · IPM_SPRAY_PRACTICE 방제 실무 절차). 병해·해충 cross-cutting 방제는 그쪽 참조.
 
 ## vnv 미해결/재확인 (원본 말미에서 승계)
 

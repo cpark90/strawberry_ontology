@@ -18,4 +18,6 @@ title: "원소 영양 (nutrients)"
 ## 하위 목록
 
 - [`macro/`](./macro/README.md) — 다량원소 (C·H·O, N, P, K, Ca, Mg, S)
-- [`micro/`](./micro/README.md) — 미량·유해원소 (Fe, Mn, B, Cu, Mo, Zn, Cl, Na, Al, Ni, Co)
+- [`micro/`](./micro/README.md) — 미량원소 (Fe, Mn, B, Cu, Mo, Zn, Cl, Na, Co)
+- [`harmful/`](./harmful/README.md) — 유해원소 (Al, Ni) — 영양소 아님, 독성/장해 원소
+- [`nutrient-imbalance.md`](./nutrient-imbalance.md) — 영양 과부족 장해 (nutrient imbalance) `[NUT_IMBALANCE]`: 원소 균형·비율(4K:2Ca:1Mg)·EC 결핍역 이상(원소 전반 우산)
