@@ -10,7 +10,7 @@
 **목표**: `reference/`의 딸기 재배 지식 PDF를 활용해, online2의 **score90 example report와
 동등한 진단·컨설팅 보고서**를 생성하기 위한 **ontology를 구축**한다.
 
-핵심 통찰(`online2/ANALYSIS.md`, 1차 분석 완료):
+핵심 통찰(`reference/online2/ANALYSIS.md`, 1차 분석 완료):
 - 보고서는 **rule이 진단을 확정**(decision tree 35/35 재현)하고, 서술·인과·관리 지식·이미지
   해석·자연스러움을 **LLM + ontology**가 담당하는 **하이브리드** 구조다.
 - 수치(온도·RH·CO2·근권·actuator on-ratio·생육 Δ)는 raw CSV에서 **결정론적 계산식**으로
@@ -27,10 +27,10 @@
 | 위치 | 내용 |
 |---|---|
 | `reference/` | 딸기 재배 지식 원본 PDF 3종 (영양장해 진단·해결 등) — **읽기 전용 근거** |
-| `online2/ANALYSIS.md` | 1차 분석 (보고서 구조·계산식·진단 10종·decision tree·zone 규칙) |
-| `online2/answers/reference_answers/score{50,70,90}/` | 등급별 정답 보고서 (example_set 35 farm) |
-| `online2/example_set/`, `online2/problem_set/` | farm·기간 목록 (`case_list.csv`) |
-| `online2/data/{E,R,A,G,I}_*/` | raw 관측 (환경·근권·actuator·생육·이미지) |
+| `reference/online2/ANALYSIS.md` | 1차 분석 (보고서 구조·계산식·진단 10종·decision tree·zone 규칙) |
+| `reference/online2/answers/reference_answers/score{50,70,90}/` | 등급별 정답 보고서 (example_set 35 farm) |
+| `reference/online2/example_set/`, `reference/online2/problem_set/` | farm·기간 목록 (`case_list.csv`) |
+| `reference/online2/data/{E,R,A,G,I}_*/` | raw 관측 (환경·근권·actuator·생육·이미지) |
 | `ontology/` | **이 프로젝트의 산출물** — ontology 스키마·규칙·근거 링크 (§ontology) |
 | `assets/pdf_images/` | reference PDF 진단 증상 이미지(병해충·생리장해·영양장해) **원본 저장소** — 참조 전용, naming·인덱스는 `README.md`가 SSOT |
 | `feedback/` | agent 간 소통 · user feedback 파일 채널 (§feedback) |
