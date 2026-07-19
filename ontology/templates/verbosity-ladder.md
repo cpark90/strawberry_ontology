@@ -1,3 +1,9 @@
+---
+type: template
+title: "등급별 verbosity 사다리 (score verbosity ladder)"
+status: draft
+---
+
 # templates/verbosity-ladder (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

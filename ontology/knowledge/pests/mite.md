@@ -1,3 +1,10 @@
+---
+id: PEST_MITE
+type: knowledge
+title: "응애류 (mite)"
+status: draft
+---
+
 # pests/mite (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,11 @@
 - **증상/피해**: PDF1 p96: "밀도가 높아지면 성충과 약충이 무리지어 가해하므로 잎이 퇴색", "잎의 표면에 백색의 작은 반점이 무수히 나타난다", "잎이 작아지고 기형이 된다", "곡과, 곤봉과 발생이 많아진다". PDF1 p52: "시크라멘응애 피해시 신엽이 위축되고 기형된다".
 - **전염/전파**: PDF1 p31: "한번 발생하면 근절되기 어려우므로 초기방제", "약제저항성이 크므로 계통다른약제를 사용함".
 - **방제/관리**: PDF1 p96: "초기에 증식을 막는 것이 좋음", "잎 뒷면에 약이 충분히 묻도록 함", "다발생시는 5일 간격으로 2~3회 연속 살포해야한다", "선캡, 쇼크, 밀베노크, 올스타 살포". 약제(PDF1 p114): "등록약제: 밀베노크,쇼크,파워샷,지존,올스타,가네마이트,주움,렘페이지,스트라이크,살비왕,카스케이트,램제트,볼리암타고 / 미등록약제: 태클,선캡 / 친환경약제: 세레모니,코드원,피리처,완봉,참응,칠레이리응애,응삼이,타이타닉,브레이크".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p31: [PDF1-p031-01](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg), [PDF1-p031-02](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg), [PDF1-p031-03](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg), [PDF1-p031-04](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg)
+- PDF1 p52: [PDF1-p052-01](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg), [PDF1-p052-02](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg), [PDF1-p052-03](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg), [PDF1-p052-04](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg)
+- PDF1 p96: [PDF1-p096-01](../../../assets/pdf_images/PDF1/PDF1-p096-01.jpg), [PDF1-p096-02](../../../assets/pdf_images/PDF1/PDF1-p096-02.jpg), [PDF1-p096-03](../../../assets/pdf_images/PDF1/PDF1-p096-03.jpg)

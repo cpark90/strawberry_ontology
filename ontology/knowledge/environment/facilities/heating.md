@@ -1,3 +1,10 @@
+---
+id: ENV_FAC_HEATING
+type: knowledge
+title: "난방 (heating)"
+status: draft
+---
+
 # environment/facilities/heating (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

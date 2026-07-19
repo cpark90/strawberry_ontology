@@ -1,3 +1,10 @@
+---
+id: NUT_CO
+type: knowledge
+title: "코발트 (Co)"
+status: draft
+---
+
 # nutrients/micro/Co (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -8,3 +15,9 @@
 - **정량기준**: PDF2 p6: "피자식물(속씨식물)의 평균 코발트 함량은 0.48mg/kg 정도이다."
 - **결핍·과잉·교정·길항**: 근거 없음.
 - (주: 요청 대상 목록에는 없으나 reference에 미량원소로 grounded 서술이 있어 참고용으로 포함. 딸기 재배 필수 미량원소는 아님.)
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg), [PDF2-p006-02](../../../../assets/pdf_images/PDF2/PDF2-p006-02.png), [PDF2-p006-03](../../../../assets/pdf_images/PDF2/PDF2-p006-03.png)

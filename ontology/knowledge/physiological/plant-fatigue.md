@@ -1,3 +1,9 @@
+---
+id: PHY_PLANT_FATIGUE
+type: knowledge
+title: "주 피로현상 (plant fatigue)"
+status: draft
+---
 # physiological/plant-fatigue (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -7,4 +13,9 @@
 - **발생원인 (PDF1 p40)**: `극단적인 저온과 햇빛 부족시기인 12월 하순-1월중에 발생한다` · `1-2화방 과다 착과에 따른 뿌리 흡수력 저하가 원인임` · `폭설과 저온으로 수광량이 적을 때 심해진다` · `뿌리로 양분이동이 제대로 안될 때 발생함`.
 - **관리/대책 (PDF1 p40)**: `2화방 꽃솎음,적과작업을 확실히 해준다` · `수확이 끝난 1화방은 빨리 제거한다` · `광합성 촉진제,마그네슘제를 살포한다` · `먼저 뿌리발근제 관주후에 추비를 시작한다` · `야간온도와 지온이 너무 낮지 않도록 한다` · `이른아침에 약간의 가온을하여 생육을 촉진함`. (PDF1 p39) `월동기 포기피로시는 0.9이하로 낮춘다`(EC).
 - **관련 수치 (PDF1 p39)**: `월동기 포기피로시는 0.9이하로 낮춘다` · (PDF1 p41) `EC와 pH를 체크하고 EC는 0.9로 낮춘다`. 발생시기 `12월 하순-1월중`(PDF1 p40).
-- **core 진단 연관**: `DX_VEG_UNDER` (영양생장 부족). (참고: `ontology/templates/`가 `DX_VEG_UNDER` 기전 근거로 PDF1 p40·p41을 이미 인용.)
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p41: [PDF1-p041-01](../../../assets/pdf_images/PDF1/PDF1-p041-01.jpg), [PDF1-p041-02](../../../assets/pdf_images/PDF1/PDF1-p041-02.jpg), [PDF1-p041-03](../../../assets/pdf_images/PDF1/PDF1-p041-03.jpg), [PDF1-p041-04](../../../assets/pdf_images/PDF1/PDF1-p041-04.jpg)

@@ -1,3 +1,9 @@
+---
+type: template
+title: "템플릿 OPEN 항목 (template open items)"
+status: draft
+---
+
 # templates/open-items (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

@@ -1,3 +1,12 @@
+---
+type: rule
+title: "진단 decision tree (diagnosis decision tree)"
+status: draft
+relations:
+  triggers: [DX_COLD, DX_VEG_OVER, DX_VEG_UNDER, DX_ROOT_POOR, DX_CA_DEF, DX_DEFORM, DX_ANTHRAX, DX_POWDERY, DX_GRAY_MOLD, DX_NORMAL]
+  consumes: [features]
+---
+
 # rules/decision-tree (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

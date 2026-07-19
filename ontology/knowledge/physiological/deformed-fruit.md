@@ -1,3 +1,9 @@
+---
+id: PHY_DEFORM_FRUIT
+type: knowledge
+title: "기형과 (deformed fruit)"
+status: draft
+---
 # physiological/deformed-fruit (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -17,4 +23,12 @@
 - **발생원인 (수정불량, PDF1 p36)**: `개화기이후 야간고온시 암술,수술 퇴화` · `주간저온시 화분성숙 부진으로 불수정과` · `과습에서 자가수정 능력 저조로 기형됨` · `저온에서 비대부진으로 기형과 다발생` · `종자돌출과 선단무름과,소과등이 발생함`. (PDF1 p6) `꽃가루가 풍부하여 수정이 잘되나 꿀벌 수정으로 기형과 방지함`.
 - **관리/대책**: (PDF1 p37) `정상적인 화아발육에 관련된 기술을 습득하고 실천한다` · `웃자람을 최대한 억제하여 5월말까지 결실관리와 수확한다` · (적과관리) `기형과는 빨리 제거하여 양분손실을 막는다`. (PDF1 p75) `생식과 결실에 관여하는 마그네슘, 붕소, 칼슘을 엽면살포로 보충한다` · `과실이 제대로 크지 못하고 비대가 멈추므로 일찍 따낸다`. (PDF1 p76 꽃받침 들린과) `붕소함유 영양제를 평당 1그람 비율로 관주 처리함` · `붕산, 비토산 붕소제품 엽면살포`.
 - **관련 수치**: (PDF1 p37) `개화부터 성숙까지 600-1000도의 적산온도가 필요하며 개화후 40일경에 수확함`. (PDF1 p76 꽃받침 들린과) `붕소함유 영양제를 평당 1그람 비율로 관주`. (PDF1 p15) `고온건조시는 기형과 많아지고 품질저하함`.
-- **core 진단 연관**: `DX_DEFORM` (기형과 생리장해). 붕소흡수 부족 계열(잘록과·꽃받침 들뜬과)은 PDF1 p71 붕소 결핍장해와 연결.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p37: [PDF1-p037-01](../../../assets/pdf_images/PDF1/PDF1-p037-01.jpg), [PDF1-p037-02](../../../assets/pdf_images/PDF1/PDF1-p037-02.jpg)
+- PDF1 p72: [PDF1-p072-01](../../../assets/pdf_images/PDF1/PDF1-p072-01.jpg), [PDF1-p072-02](../../../assets/pdf_images/PDF1/PDF1-p072-02.jpg), [PDF1-p072-03](../../../assets/pdf_images/PDF1/PDF1-p072-03.jpg), [PDF1-p072-04](../../../assets/pdf_images/PDF1/PDF1-p072-04.jpg)
+- PDF1 p75: [PDF1-p075-01](../../../assets/pdf_images/PDF1/PDF1-p075-01.jpg), [PDF1-p075-02](../../../assets/pdf_images/PDF1/PDF1-p075-02.jpg), [PDF1-p075-03](../../../assets/pdf_images/PDF1/PDF1-p075-03.jpg)
+- PDF1 p76: [PDF1-p076-01](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg), [PDF1-p076-02](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg), [PDF1-p076-03](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg)

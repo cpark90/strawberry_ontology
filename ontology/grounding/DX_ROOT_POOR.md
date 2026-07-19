@@ -33,12 +33,7 @@ growth)이 함께 둔화되는 장해.
 - PDF3 p18(대책): "시비 농도를 낮춘다 · 시비 횟수를 줄인다 · 관개수의 양을 증가시켜 배수공을 통해 용탈시킨다"
 - PDF1 p16: "35% 차광막 피복하고 발근제와 칼슘제를 엽면살포"
 
-**수치기준(quantitative criteria)** — 규칙 `FT_REC > 0.9 dS/m` 또는 `FT_REC_MAX > 1.8 dS/m` 고EC
-판정(high-EC decision, `../rules/decision-tree.md` R3a·R4)의 도메인 방향 근거:
+**수치기준(quantitative criteria)** — 근권 EC·배지온 관련 도메인 지식:
 - PDF1 p27: "극단적 사질토에선 EC1.0부터 장해 발생 · 일반토양에서 EC1.5부터 급격히 고사" · PDF1 p39: "EC 1.2이상 뿌리 갈변"
-- PDF1 p17: "지하부 생육적온 18-20℃ · 저온한계 지온 12~13℃ · 고온한계 지온 30℃" (배지온 `FT_RT` 방향)
+- PDF1 p17: "지하부 생육적온 18-20℃ · 저온한계 지온 12~13℃ · 고온한계 지온 30℃"
 - PDF3 p16: 혼합상토 EC 해석표(포화추출 dS/m) — 5.00–6.00 "위조현상, 잎 가장자리 황화", >6.00 "위조 및 수확 불가"
-
-> ⚠️ reference의 EC 수치(1.0~1.5 dS/m 장해 등)는 방향성 근거이며, 규칙의 정량 임계(`FT_REC>0.9`
-> 등)는 정답셋 역산값이라 별개다(EC 정량 임계는 reference 직접 근거 없음 — `open-conflicts.md`
-> OPEN-G5). 임계 표현은 확률적 모델 `../rules/label-thresholds.md` 참조.

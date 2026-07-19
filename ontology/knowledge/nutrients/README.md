@@ -1,3 +1,8 @@
+---
+type: index
+title: "원소 영양 (nutrients)"
+---
+
 # nutrients — 원소 영양 (draft)
 
 > 상태: draft (vnv 검증 전)

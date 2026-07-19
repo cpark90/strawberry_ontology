@@ -1,3 +1,10 @@
+---
+id: PEST_WHITEFLY
+type: knowledge
+title: "담배가루이 (whitefly)"
+status: draft
+---
+
 # pests/whitefly (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,9 @@
 - **증상/피해**: PDF1 p98: "주로 어린잎에서 흡즙한다", "잎 뒷면에 무리지어 흡즙하여 퇴색되고 심하면 말라 죽는다", "감로를 배설하여 그을음발생".
 - **전염/전파(매개)**: PDF1 p98: "흡즙시 바이러스를 매개한다". (→ DIS_VIRUS)
 - **방제/관리**: PDF1 p98: "약제를 바꿔가며 초기 완전 방제한다", "시설내외 잡초는 빨리제거", "정식후 10일경 살충제를 평당 1g 비율로 관주처리함", "다발생기 4일 간격으로 3회 살포". 약제(온실가루이, PDF1 p114): "등록약제: 에스지블루밍 / 미등록약제: 토리치,팬텀 / 친환경약제: 참청,온실가루이좀벌,황온좀벌".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p98: [PDF1-p098-01](../../../assets/pdf_images/PDF1/PDF1-p098-01.jpg), [PDF1-p098-02](../../../assets/pdf_images/PDF1/PDF1-p098-02.jpg), [PDF1-p098-03](../../../assets/pdf_images/PDF1/PDF1-p098-03.jpg)

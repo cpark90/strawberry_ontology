@@ -1,3 +1,10 @@
+---
+id: ENV_TEMP_LIMIT
+type: knowledge
+title: "생육정지·한계온도 (temperature limit)"
+status: draft
+---
+
 # environment/temperature/limit (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -16,4 +23,4 @@
 - **관리방법**:
   - PDF1 p14: `"최저온도를 5도 이하시 보조 난방기 가동"`
   - PDF1 p10(보조난방): `"큰 양초를 배열하여 최저온도를 유지한다"` / `"소형 알콜램프도 활용하여 동해 방지함"`
-- **feature 연관**: `FT_DAYTEMP`(고온한계 30℃)·`FT_NIGHTTEMP`(저온한계 5℃·0℃ 동해)·`FT_RT`. 냉해 진단 `DX_COLD`·라벨 `LB_ENV_NIGHT_COLD`의 임계 근거.
+- **feature 연관**: `FT_DAYTEMP`(고온한계 30℃)·`FT_NIGHTTEMP`(저온한계 5℃·0℃ 동해)·`FT_RT`. 라벨 `LB_ENV_NIGHT_COLD` 관련 관측 지표.

@@ -1,3 +1,10 @@
+---
+id: ENV_FAC_VENTILATION
+type: knowledge
+title: "환기 (ventilation)"
+status: draft
+---
+
 # environment/facilities/ventilation (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

@@ -1,3 +1,10 @@
+---
+id: DIS_SCLEROTINIA
+type: knowledge
+title: "균핵병 (sclerotinia)"
+status: draft
+---
+
 # diseases/sclerotinia (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,9 @@
 - **증상/피해**: PDF1 p88: "열매와 줄기에 주로 발생함", "꽃대가 마르고 갈변하며 백색의 균사를 형성한다", "검은쥐똥모양의 균핵을 형성", "보온초기 1-2화방에 많이 생김", "과실표면이 균핵으로 뒤덮인다".
 - **전염/전파**: PDF1 p110: "1차 토양 / 2차 바람". PDF1 p88: "미숙퇴비, 유박과다 시용할 때".
 - **방제/관리**: PDF1 p88: "비수기 밧사미드 살균소독", "지중가온, 지표난방, 온풍가온", "pH 5.2 산성토양은 석회를 시용", "과실 적기 수확, 이병과제거", "친환경 단짝수화제 살포함", "여름철 담수+태양열 소독실시".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p88: [PDF1-p088-01](../../../assets/pdf_images/PDF1/PDF1-p088-01.jpg), [PDF1-p088-02](../../../assets/pdf_images/PDF1/PDF1-p088-02.jpg)

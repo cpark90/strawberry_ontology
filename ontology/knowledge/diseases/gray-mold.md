@@ -1,3 +1,10 @@
+---
+id: DIS_GRAY_MOLD
+type: knowledge
+title: "잿빛곰팡이병 (gray mold)"
+status: draft
+---
+
 # diseases/gray-mold (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,10 @@
 - **증상/피해**: PDF1 p86: "잎, 꽃, 과실의 장해부위에 발생", "과실 꽃자리부터 물러 썩으며 회색곰팡이가 생긴다", "수정후 어린과실에 꽃잎이 붙어있으면 탁엽이 갈변, 흑변하며 썩음". PDF1 p51: "영양이 떨어지고 퇴색된 꽃받침부터 발생한다", "밀폐조건에서 다습하면 열매로 급속 이병된다".
 - **전염/전파**: PDF1 p86: "다습시 다량의 포자를 방출한다", "분생포자와 균핵을 형성함"; PDF1 p110: "1차 이병잔재 / 2차 바람".
 - **방제/관리**: PDF1 p86: "채광과 보온력 좋은 비닐피복", "유박이나 질소비료 과다시용 금물", "이병과 제거후 칼슘제 혼용살포함", "예방약제로 텔도 수화제 살포함", "트리후민, 로브랄, 사파이어 살포함". PDF1 p51: "질소질이 과다하고 칼슘 흡수가 덜되면 다발생함". PDF1 p22: "잿빛곰팡이병 약제를 예방위주로 살포한다". 약제(PDF1 p113): "등록약제: 로브랄,텔도,스포르곤,사파이어,금모리,미토스,가벤다,팡파르,칸투스,코리스,부티나,깨끄탄,균모리 / 친환경약제: 마실,과산화수소,마리넷스,초롱찬,팡이제로".
-- **core 진단 연관**: **DX_GRAY_MOLD**.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p51: [PDF1-p051-01](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg), [PDF1-p051-02](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg), [PDF1-p051-03](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg), [PDF1-p051-04](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg)
+- PDF1 p86: [PDF1-p086-01](../../../assets/pdf_images/PDF1/PDF1-p086-01.jpg), [PDF1-p086-02](../../../assets/pdf_images/PDF1/PDF1-p086-02.jpg), [PDF1-p086-03](../../../assets/pdf_images/PDF1/PDF1-p086-03.jpg)

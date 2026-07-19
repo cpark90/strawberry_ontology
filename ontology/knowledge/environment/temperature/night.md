@@ -1,3 +1,10 @@
+---
+id: ENV_TEMP_NIGHT
+type: knowledge
+title: "야간 적온 (nighttime temperature)"
+status: draft
+---
+
 # environment/temperature/night (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

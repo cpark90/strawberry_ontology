@@ -1,3 +1,10 @@
+---
+id: PEST_THRIPS
+type: knowledge
+title: "총채벌레류 (thrips)"
+status: draft
+---
+
 # pests/thrips (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,10 @@
 - **증상/피해**: PDF1 p95: "잎의 엽맥을 따라 긁힌듯한 작은 반점이 생기며 오그라든다", "어린잎 생장이 멈추고 엽록소가 파괴되어 갈변하며 말라죽음", "어린과실에 기생하며 기형과가 되거나 점차 말라 죽는다", "성과기에는 과실이 갈변한다".
 - **전염/전파**: PDF1 p95: "유충은 흡즙 생장하여 2령이 되면 토양에서 번데기가 나온다", "우화하여 잎으로 이동해 산란함".
 - **방제/관리**: PDF1 p95: "가급적 방충막 시설을 한다", "끈끈이 트랩을 설치한다", "전용약제는 3~4일 간격으로 2~3회 연속 뿌리기해야한다", "킬러탄, 디스핀, 부메랑, 에이팜 사용함". 약제(꽃노랑총채벌레, PDF1 p114): "등록약제: 팬텀,오신,아리엑설트,제왕,볼리암타고,스트라이크 / 미등록약제: 디스핀,킬러탄,심포니,부메랑 / 친환경약제: 참청,으뜸애꽃노린재,오이이리응애,충잡,타루수스".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p52: [PDF1-p052-01](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg), [PDF1-p052-02](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg), [PDF1-p052-03](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg), [PDF1-p052-04](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg)
+- PDF1 p95: [PDF1-p095-01](../../../assets/pdf_images/PDF1/PDF1-p095-01.jpg), [PDF1-p095-02](../../../assets/pdf_images/PDF1/PDF1-p095-02.jpg), [PDF1-p095-03](../../../assets/pdf_images/PDF1/PDF1-p095-03.jpg)

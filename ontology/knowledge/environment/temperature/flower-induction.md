@@ -1,3 +1,10 @@
+---
+id: ENV_FLOWER_INDUCTION
+type: knowledge
+title: "화아분화 조건 (flower induction)"
+status: draft
+---
+
 # environment/temperature/flower-induction (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

@@ -1,3 +1,10 @@
+---
+id: ENV_WATER
+type: knowledge
+title: "관수·수분 (water)"
+status: draft
+---
+
 # environment/water (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

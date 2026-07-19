@@ -1,3 +1,11 @@
+---
+type: template
+title: "정상 운영 변형 (normal operation variant)"
+status: draft
+relations:
+  related_to: [DX_NORMAL]
+---
+
 # templates/normal-variant (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

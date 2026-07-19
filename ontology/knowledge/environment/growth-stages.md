@@ -1,3 +1,10 @@
+---
+id: ENV_STAGE
+type: knowledge
+title: "생육단계별 관리 (growth stages)"
+status: draft
+---
+
 # environment/growth-stages (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

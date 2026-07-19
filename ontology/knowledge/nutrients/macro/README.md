@@ -1,3 +1,8 @@
+---
+type: index
+title: "다량원소 (macronutrients)"
+---
+
 # nutrients/macro — 다량원소 지식 (draft)
 
 > 상태: draft (vnv 검증 전)

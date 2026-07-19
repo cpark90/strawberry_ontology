@@ -1,3 +1,10 @@
+---
+id: ENV_FAC_INSULATION
+type: knowledge
+title: "보온 (insulation)"
+status: draft
+---
+
 # environment/facilities/insulation (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

@@ -1,3 +1,10 @@
+---
+id: ENV_CO2
+type: knowledge
+title: "탄산가스 (CO2)"
+status: draft
+---
+
 # environment/co2 (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

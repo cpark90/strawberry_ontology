@@ -1,3 +1,8 @@
+---
+type: index
+title: "knowledge 계층 색인 (knowledge index)"
+---
+
 # knowledge/ — reference 지식 온톨로지 (draft)
 
 > 상태: **draft** (vnv 검증 전). `reference/` PDF 3종의 재배 지식 **전체**를 grounded 온톨로지로
@@ -23,22 +28,20 @@
 | [`pests/`](pests/README.md) | 해충 | 해충별 문서 12종 | pdf1 |
 | [`environment/`](environment/README.md) | 재배환경·생육관리 | `temperature/`·`facilities/` 서브디렉토리 + 습도·CO2·광·관수·생육단계 | pdf1, pdf2 |
 | [`substrate/`](substrate/README.md) | 상토·EC·pH·시비 | ec·ph·양분유효성·측정법·시비관리 | pdf2, pdf3 |
+| [`diagnosis-method/`](diagnosis-method/README.md) | 진단 방법론 | 계통 점검·감별진단 문진(진단 전 관찰·기록 프로토콜) | pdf3 |
+| [`cultivars/`](cultivars/README.md) | 품종 | 설향(Seolhyang) 등 품종별 특성(초형·화방·과실·양분반응·병해 취약성) | pdf1 |
 
 > 조직 규칙(재귀): 항목=문서, 대항목=디렉토리+README. 하위가 많으면 서브디렉토리로 승격(예:
 > `nutrients/{macro,micro}/`, `environment/{temperature,facilities}/`). 상세는 `../README.md`.
 
-## core 온톨로지와의 연결
+## 진단·관측 지표와의 관계
 
-knowledge 계층의 entity는 core의 진단(`DX_*`)·feature(`FT_*`)·라벨(`LB_*`)과 교차 링크된다:
-
-| knowledge entity | core 연결 |
-|---|---|
-| `NUT_CA`(칼슘) | `DX_CA_DEF`, `LB_ROOT_ECHIGH` |
-| `PHY_COLD_INJURY`(동해) | `DX_COLD`, `LB_ENV_NIGHT_COLD`·`LB_ROOT_COLD` |
-| 기형과 유형(`PHY_*`) | `DX_DEFORM` |
-| 웃자람/도장(`PHY_*`) | `DX_VEG_OVER` |
-| `DIS_ANTHRAX`·`DIS_POWDERY`·`DIS_GRAY_MOLD` | `DX_ANTHRAX`·`DX_POWDERY`·`DX_GRAY_MOLD` |
-| `SUB_EC`·`ENV_*` | `FT_REC`·`FT_RWC`·`FT_DAYTEMP` 등 + 라벨 근거 |
+- **진단(diagnosis)과는 독립적**이다 — 지식은 grounded 도메인 사실이고, 진단·임계 조건은
+  `../diagnostics/`의 diagnostic 문서가 이 지식을 `grounded_in`으로 근거 삼아 정의한다
+  (지식→진단 매핑이 아니라 **진단←지식 소급**). 새 지식이 정리되면 그것을 근거로 새 진단·조건을
+  추가할 수 있다.
+- **관측 지표(feature/label)** 와의 연관은 각 지식 문서 본문에서 `FT_*`·`LB_*` id로 표기한다
+  (예: 온도 지식 ↔ `FT_DAYTEMP`, EC 지식 ↔ `FT_REC`, 근권 저온 ↔ `LB_ROOT_COLD`).
 
 ## 미결
 

@@ -1,3 +1,10 @@
+---
+id: PEST_ROOT_MITE
+type: knowledge
+title: "뿌리응애 (root mite)"
+status: draft
+---
+
 # pests/root-mite (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,9 @@
 - **증상/피해**: PDF1 p103: "뿌리가 썩어 제기능을 다하지 못하므로 생육이 나빠진다", "뿌리에 상처를 내고 흡즙하며 선충 침입을 조장하여 생육이 나빠진다", "새뿌리 발생이 안되고 기존뿌리는 물러 썩게 된다".
 - **전염/전파**: PDF1 p103: "구근류 혼식한 하우스에 다발생함", "딸기 정식후 꾸준히 밀도가 증가함".
 - **방제/관리**: PDF1 p103: "하우스내 마늘,양파,대파 혼식을 피함", "완숙퇴비 조제하여 사용한다", "응애방제용 스퍽,대풍 입제를 살포함", "디메토유제 2000배액을 300평당 2000리터 관주처리한다".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p103: [PDF1-p103-01](../../../assets/pdf_images/PDF1/PDF1-p103-01.jpg), [PDF1-p103-02](../../../assets/pdf_images/PDF1/PDF1-p103-02.jpg), [PDF1-p103-03](../../../assets/pdf_images/PDF1/PDF1-p103-03.jpg)

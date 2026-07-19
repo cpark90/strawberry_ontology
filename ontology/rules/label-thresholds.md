@@ -1,3 +1,11 @@
+---
+type: rule
+title: "라벨 임계값 (label thresholds)"
+status: draft
+relations:
+  consumes: [entities/labels, features]
+---
+
 # rules/label-thresholds (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md) · **X-0002 결정 반영**(`../../feedback/to_user/X-0002.md`, 2026-07-19).

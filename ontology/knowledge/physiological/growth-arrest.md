@@ -1,3 +1,9 @@
+---
+id: PHY_GROWTH_ARREST
+type: knowledge
+title: "순멎이 장해 (growth arrest)"
+status: draft
+---
 # physiological/growth-arrest (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -10,4 +16,10 @@
 - **발생원인**: (PDF1 p66 상단) `토양시비량이 부적절할시 다발생하는 장해임`. (PDF1 p14) `냉해 받으면 순멎이 증상이 발생한다`. (PDF1 p66 심지현상) `고온건조한 상태로 양분흡수부족` · `고온기 정식으로 뿌리발생 부족`.
 - **관리/대책**: 근거 없음 (PDF1 p66에 순멎이 전용 대책 서술 없음; 상단 요지) `장해발생은 예방조치가 중요하며 발생시는 지체하지 말고 조치한다` (PDF1 p29).
 - **관련 수치**: 근거 없음 (PDF1 p66에 순멎이 전용 온도·수치 기준 없음).
-- **core 진단 연관**: 직접 대응 DX 없음. 신엽 출현 정지·생육 정체 양상은 `DX_VEG_UNDER`(영양생장 부족), 냉해 매개 발생은 `DX_COLD`와 인접(원문 직접 대응 문구는 없음, 인접 해석).
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p29: [PDF1-p029-01](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg), [PDF1-p029-02](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg), [PDF1-p029-03](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg)
+- PDF1 p66: [PDF1-p066-01](../../../assets/pdf_images/PDF1/PDF1-p066-01.jpg), [PDF1-p066-02](../../../assets/pdf_images/PDF1/PDF1-p066-02.jpg), [PDF1-p066-03](../../../assets/pdf_images/PDF1/PDF1-p066-03.jpg)

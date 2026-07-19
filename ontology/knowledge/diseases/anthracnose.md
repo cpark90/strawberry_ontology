@@ -1,3 +1,10 @@
+---
+id: DIS_ANTHRAX
+type: knowledge
+title: "탄저병 (anthracnose)"
+status: draft
+---
+
 # diseases/anthracnose (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,10 @@
 - **증상/피해**: PDF1 p89: "잎에 담황색의 원형반점이 생김", "점차 갈색으로 변해가며 동심윤문 상태로 확대됨", "열매 표면에 움푹한 반점 생김", "점차 흑갈색으로 변하며 그 위에 담홍색 점질물이 분비된다". PDF1 p30: "관수개시후 런너에 흑갈색 점이 박히며 전염함", "엽병이 붉어지며 관부로 전염되어 갈변함", "관부탄저가 심해지면 포기가 점차 고사한다".
 - **전염/전파**: PDF1 p110: "1차 비, 바람"; PDF1 p89: "하우스 측면에서 빗물 유입될 때", "포장내 잔재물, 이병과 많을 때".
 - **방제/관리**: PDF1 p89: "육묘시 고온과습 조건을 없앤다", "질소질 편중 과다시비 피한다", "스트로비, 카브리오에이 안전 살포함". PDF1 p30: "초기 단단,스트로비,오티바,스포로곤 약제 사용", "치료용약제로 카브리오에이+영일칼슘 고루살포". 약제(PDF1 p113): "등록약제: 단단,카브리오,스포르곤,보가드,바이블,역발산,귀품,다코닐에이스,금모아,머니업,사천왕 / 미등록약제: 스트로비,오티바,델란,벨리스플러스 / 친환경약제: 참빛,트리로그,탄저자비,황뚝".
-- **core 진단 연관**: **DX_ANTHRAX**.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p30: [PDF1-p030-01](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg), [PDF1-p030-02](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg), [PDF1-p030-03](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg), [PDF1-p030-04](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg)
+- PDF1 p89: [PDF1-p089-01](../../../assets/pdf_images/PDF1/PDF1-p089-01.jpg), [PDF1-p089-02](../../../assets/pdf_images/PDF1/PDF1-p089-02.jpg), [PDF1-p089-03](../../../assets/pdf_images/PDF1/PDF1-p089-03.jpg)

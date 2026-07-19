@@ -1,3 +1,11 @@
+---
+type: rule
+title: "주야 조건 표현 (diurnal condition representation)"
+status: draft
+relations:
+  related_to: [DX_POWDERY, DX_ANTHRAX, DX_GRAY_MOLD]
+---
+
 # rules/diurnal-conditions (draft)
 
 > 출처: X-0001 결정 반영 (`../../feedback/to_user/X-0001.md`), 2026-07-19.

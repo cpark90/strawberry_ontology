@@ -1,3 +1,11 @@
+---
+type: rule
+title: "인용 구역 랭킹 (citation zone ranking)"
+status: draft
+relations:
+  consumes: [zones, features]
+---
+
 # rules/citation-ranking (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

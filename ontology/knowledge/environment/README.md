@@ -1,3 +1,8 @@
+---
+type: index
+title: "환경·생육관리 (environment)"
+---
+
 # environment — 재배환경·생육관리 지식 (draft)
 
 > 상태: **draft** (vnv 검증 전 — PDF 원본 대조 필요)
@@ -18,17 +23,21 @@ page-anchored 근거로 담는다. core 온톨로지의 feature(`FT_*`)·라벨(
 | [light.md](light.md) | 항목 [ENV_LIGHT] | 광합성·일조·전조·차광, 조도 raw 미직결 | (대리) `FT_SHADE` (→`FT_DLEAF`·`FT_DCROWN`) |
 | [water.md](water.md) | 항목 [ENV_WATER] | 관수·토양수분·배수·과습/건조 장해 | `FT_RWC` (·`FT_REC`·`FT_REC_MAX`) |
 | [growth-stages.md](growth-stages.md) | 항목 [ENV_STAGE] | 정식·활착·초기·중기·후기·수확·보온개시 | `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` (기준선 이동) |
+| [nursery-schedule.md](nursery-schedule.md) | 항목 [ENV_NURSERY] | 모주 육묘 타임라인(3/1~9월)·정식시기(고설 9/10·토경 9/20)·육묘상 관수개시 | (기간·정식일 배경) |
+| [flower-cluster-calendar.md](flower-cluster-calendar.md) | 항목 [ENV_FLOWER_CALENDAR] | 화방 출현 시기(1~7화방)·2/3화방 지연·연속화방 EC 1.0~1.2 | `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` |
+| [stage-management-checklist.md](stage-management-checklist.md) | 항목 [ENV_STAGE_CHECKLIST] | 육묘~수확 단계별 관리 자가진단 체크리스트 | (관리 이력 역추적) |
 | [facilities/](facilities/) | 대항목(디렉토리) | 시설·제어: 보온·난방·환기·차광 | `FT_CURTAIN`·`FT_FCU_FAN`·`FT_FCU_PUMP`·`FT_CIRC_FAN`·`FT_SHADE` |
 
 ## core 온톨로지 교차 링크(요약)
 
 | environment entity | core 연결 |
 |---|---|
-| ENV_TEMP_NIGHT·ENV_TEMP_LIMIT | `FT_NIGHTTEMP`, `LB_ENV_NIGHT_COLD`, 진단 `DX_COLD` |
+| ENV_TEMP_NIGHT·ENV_TEMP_LIMIT | `FT_NIGHTTEMP`, `LB_ENV_NIGHT_COLD` |
 | ENV_RH | `FT_RH`, `LB_ENV_HUMID` |
 | ENV_CO2 | `FT_CO2`·`FT_CO2_SUPPLY`, `LB_ENV_CO2_LOW`·`LB_CTRL_CO2_LOW` |
 | ENV_TEMP_SOIL·ENV_WATER | `FT_RT`·`FT_RWC`·`FT_REC`, 지온-양분흡수(PDF2 p9) |
-| ENV_FLOWER_INDUCTION·ENV_STAGE | 생육 Δ `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` |
+| ENV_FLOWER_INDUCTION·ENV_STAGE·ENV_FLOWER_CALENDAR | 생육 Δ `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` |
+| ENV_NURSERY | 육묘·정식 일정(기간 배경), 품종 `CV_SEOLHYANG`(`../cultivars/`) 교차 |
 | ENV_FAC_* (보온·난방·환기·차광) | actuator `FT_CURTAIN`·`FT_FCU_FAN`·`FT_FCU_PUMP`·`FT_CIRC_FAN`·`FT_SHADE` |
 
 ## 미결·검증 필요(vnv)

@@ -1,3 +1,8 @@
+---
+type: index
+title: "온도 (temperature)"
+---
+
 # environment/temperature — 온도 (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -13,5 +18,5 @@
 | [day.md](day.md) | ENV_TEMP_DAY | 주간 적온·고온 한계·환기 관리 | `FT_DAYTEMP` (·`FT_CIRC_FAN`·`FT_SHADE`) |
 | [night.md](night.md) | ENV_TEMP_NIGHT | 야간 적온·양분소비·저온/과고온 장해 | `FT_NIGHTTEMP` (·`LB_ENV_NIGHT_COLD`·`FT_CURTAIN`·`FT_FCU_FAN`) |
 | [soil.md](soil.md) | ENV_TEMP_SOIL | 지온(근권) 적온·양분흡수 연동·고온장해 | `FT_RT` (·`FT_REC`·`FT_NUTRIENT`·`FT_FCU_PUMP`) |
-| [limit.md](limit.md) | ENV_TEMP_LIMIT | 생육정지·냉해/동해 한계온도(30℃·5℃·0℃) | `FT_DAYTEMP`·`FT_NIGHTTEMP`·`FT_RT` (·`DX_COLD`·`LB_ENV_NIGHT_COLD`) |
+| [limit.md](limit.md) | ENV_TEMP_LIMIT | 생육정지·냉해/동해 한계온도(30℃·5℃·0℃) | `FT_DAYTEMP`·`FT_NIGHTTEMP`·`FT_RT` (·`LB_ENV_NIGHT_COLD`) |
 | [flower-induction.md](flower-induction.md) | ENV_FLOWER_INDUCTION | 저온단일 화아분화 유도·분화 지연 조건 | `FT_DAYTEMP`·`FT_NIGHTTEMP`·`FT_RT`+일장 (·`FT_REC`·`FT_DCROWN`·`FT_DLEAF`) |

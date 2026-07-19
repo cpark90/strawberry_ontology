@@ -1,3 +1,10 @@
+---
+id: PEST_LEAF_NEMATODE
+type: knowledge
+title: "잎선충 (leaf nematode)"
+status: draft
+---
+
 # pests/leaf-nematode (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,9 @@
 - **증상/피해**: PDF1 p105: "뿌리에 기생하며 혹을 형성", "흡즙으로 잎이 황화된다", "곡과 등 기형과 많아짐", "한낮에 잎이 쳐지기 시작함".
 - **전염/전파**: PDF1 p105: "미숙 가축분 퇴비로 전염됨", "트랙터 경운 작업시 이동함", "뿌리 장해시 발생이 조장됨".
 - **방제/관리**: PDF1 p105: "충분히 발효된 퇴비를 사용", "휴작기 토양 담수처리함", "석회질소로 토양 소독함", "모주정식전 48도 물에 10분간 침적", "선충 기피용 녹비작물(네마황) 재배". 약제(선충, PDF1 p114): "등록약제: 선충탄 / 미등록약제: 샤리프,네마킥".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p105: [PDF1-p105-01](../../../assets/pdf_images/PDF1/PDF1-p105-01.jpg), [PDF1-p105-02](../../../assets/pdf_images/PDF1/PDF1-p105-02.jpg), [PDF1-p105-03](../../../assets/pdf_images/PDF1/PDF1-p105-03.jpg)

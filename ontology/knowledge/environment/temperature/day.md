@@ -1,3 +1,10 @@
+---
+id: ENV_TEMP_DAY
+type: knowledge
+title: "주간 적온 (daytime temperature)"
+status: draft
+---
+
 # environment/temperature/day (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

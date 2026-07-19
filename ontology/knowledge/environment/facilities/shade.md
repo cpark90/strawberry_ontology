@@ -1,3 +1,10 @@
+---
+id: ENV_FAC_SHADE
+type: knowledge
+title: "차광 (shade)"
+status: draft
+---
+
 # environment/facilities/shade (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

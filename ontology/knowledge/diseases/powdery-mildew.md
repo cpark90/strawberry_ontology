@@ -1,3 +1,10 @@
+---
+id: DIS_POWDERY
+type: knowledge
+title: "흰가루병 (powdery mildew)"
+status: draft
+---
+
 # diseases/powdery-mildew (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,11 @@
 - **증상/피해**: PDF1 p87: "딸기잎에 백색분상이 계속생김", "하엽에 적갈색반점이 형성된다", "발병후기에 암회색으로 변한다", "심하면 잎과 과실이 말라죽는다". PDF1 p51: "과실이 미성숙상태가 되고 흰가루로 덮인다".
 - **전염/전파**: PDF1 p87: "분생포자로 낮에 공기전염함"; PDF1 p110: "1차 이병잔재 / 2차 공기(바람)".
 - **방제/관리**: PDF1 p87: "설향은 비교적 발생이 적은편이다", "천정환기창을 설치로 고온 방지", "노엽, 병든엽은 깨끗이 제거함", "추비 관주로 초세회복시킨다", "원투원, 트리후민, 스트로비 사용함", "난황유, 마실, 바이봉, 큐펙트, 황뚝 사용". PDF1 p30: "설향품종은 흰가루병에 저항성이라 피해 적다", "트리후민,원투원,영일바이오,힌트,매카니 살포함". PDF1 p51: "한번 발생하면 근절이 어려우므로 초기 방제한다". 약제(PDF1 p114): "등록약제: 원투원,트리후민,캐스팅,산요루,보가드,비반도,힌트,칸투스,벨리스플러스,피리오,실버스타,디펜더,해비치,에머넌트,사프롤,크린캡,더마니,스포르곤,카자테,미토스 / 미등록약제: 스트로비,영일바이오 / 친환경약제: 트리로그,마실,테라스,세레나데,닥터플란트,황뚝".
-- **core 진단 연관**: **DX_POWDERY**.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p30: [PDF1-p030-01](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg), [PDF1-p030-02](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg), [PDF1-p030-03](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg), [PDF1-p030-04](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg)
+- PDF1 p51: [PDF1-p051-01](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg), [PDF1-p051-02](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg), [PDF1-p051-03](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg), [PDF1-p051-04](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg)
+- PDF1 p87: [PDF1-p087-01](../../../assets/pdf_images/PDF1/PDF1-p087-01.jpg), [PDF1-p087-02](../../../assets/pdf_images/PDF1/PDF1-p087-02.jpg), [PDF1-p087-03](../../../assets/pdf_images/PDF1/PDF1-p087-03.jpg), [PDF1-p087-04](../../../assets/pdf_images/PDF1/PDF1-p087-04.jpg)

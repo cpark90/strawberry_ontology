@@ -1,3 +1,9 @@
+---
+id: PHY_SOFT_FRUIT
+type: knowledge
+title: "무름과 (soft fruit)"
+status: draft
+---
 # physiological/soft-fruit (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -7,4 +13,12 @@
 - **발생원인 (PDF1 p76 무름과)**: `비대기 질소질과다` · `과도한 적엽이나 엽면적이 적어 광합성 작용이 미흡할때 발생` · `토양 과습으로 뿌리신장불량` · `생육조절용 칼슘성분 부족시`. (PDF1 p56 질소질 과잉) `선단무름과, 저장성 떨어짐`. (PDF1 p43) `칼슘결핍 장해가 다발생하여 착색불량, 무름과가 많아진다`.
 - **관리/대책 (PDF1 p76 무름과)**: `칼슘함유된 비료관주, 엽면살포`. (PDF1 p50 정부연질과) `재배환경을 개선하고 칼슘과 붕산을 엽면살포함`. (PDF1 p46) `물러짐이 심해지므로 속효성 영일칼슘 살포한다`. (PDF1 p44) `무름증상예방+착색촉진용 칼슘제 살포함`.
 - **관련 수치**: 근거 없음 (무름과 전용 온도·수치 기준 없음; 관련 정성 조건 `고온`·`질소질과다`·`과습`만 서술 — PDF1 p76·p44·p56).
-- **core 진단 연관**: 직접 대응 DX 없음. 칼슘성분 부족 매개는 `DX_CA_DEF`(칼슘부족)와 연결(PDF1 p70 `세포벽이 약해지며 무름과 발생`), 질소질 과다 매개는 `DX_VEG_OVER`와 인접(원문 직접 대응 문구 없음).
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p44: [PDF1-p044-01](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg), [PDF1-p044-02](../../../assets/pdf_images/PDF1/PDF1-p044-02.jpg), [PDF1-p044-03](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg), [PDF1-p044-04](../../../assets/pdf_images/PDF1/PDF1-p044-04.jpg)
+- PDF1 p50: [PDF1-p050-01](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg), [PDF1-p050-02](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg), [PDF1-p050-03](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg), [PDF1-p050-04](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)
+- PDF1 p56: [PDF1-p056-01](../../../assets/pdf_images/PDF1/PDF1-p056-01.jpg), [PDF1-p056-02](../../../assets/pdf_images/PDF1/PDF1-p056-02.jpg)
+- PDF1 p76: [PDF1-p076-01](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg), [PDF1-p076-02](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg), [PDF1-p076-03](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg)

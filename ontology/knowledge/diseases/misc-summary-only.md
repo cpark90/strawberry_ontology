@@ -1,3 +1,10 @@
+---
+id: DIS_MISC_SUMMARY
+type: knowledge
+title: "요약표 수록 기타 병해 (misc summary-only diseases)"
+status: draft
+---
+
 # diseases/misc-summary-only (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 

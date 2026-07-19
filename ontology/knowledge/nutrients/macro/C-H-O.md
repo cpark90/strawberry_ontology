@@ -1,3 +1,10 @@
+---
+id: NUT_CHO
+type: knowledge
+title: "탄소·수소·산소 (C, H, O)"
+status: draft
+---
+
 # nutrients/macro/C-H-O (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

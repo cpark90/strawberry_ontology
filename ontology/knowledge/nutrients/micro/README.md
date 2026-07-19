@@ -1,8 +1,13 @@
+---
+type: index
+title: "미량·유해원소 (micronutrients)"
+---
+
 # nutrients/micro — 미량·유해원소 지식 (draft)
 
 > 상태: draft
 >
-> 소스(read-only, page 마커 `===== PDF{n} PAGE N =====` 기준):
+> 소스(read-only):
 > - PDF2 = `scratchpad/ref_text/pdf2_clean.txt` (주 소스)
 > - PDF3 = `scratchpad/ref_text/pdf3.txt`
 > - PDF1 = `scratchpad/ref_text/pdf1_clean.txt` (보조)
@@ -29,6 +34,7 @@
 - [`Zn.md`](./Zn.md) — 아연 (Zn) [NUT_ZN]: IAA 형성, 결핍 시 신엽 왜소·로젯트형.
 - [`Cl.md`](./Cl.md) — 염소 (Cl) [NUT_CL]: 광분해 관여, 과잉 시 하위엽 갈변·철 흡수 저하.
 - [`Na.md`](./Na.md) — 나트륨 (Na) [NUT_NA]: 비필수, 칼륨 기능 부분 대체.
+- [`Si.md`](./Si.md) — 규소 (Si) [NUT_SI]: 비필수, 병충해·도복 저항성 증대(규질화), 질소 과잉흡수 억제, 망간 해독.
 - [`Al.md`](./Al.md) — 알루미늄 (Al) [HARM_AL]: 유해원소, 과잉 시 인산 불용화.
 - [`Ni.md`](./Ni.md) — 니켈 (Ni) [HARM_NI]: 유해원소, 목록 언급 외 상세 근거 없음.
 - [`Co.md`](./Co.md) — 코발트 (Co) [NUT_CO]: 비필수·미량 유익원소(참고), 딸기 필수 미량원소 아님.

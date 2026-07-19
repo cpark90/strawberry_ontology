@@ -40,12 +40,14 @@ frontmatter 공통 필드: `type`(필수), `title`(필수), `id`(정규 id 있�
 
 | type | id | status 어휘 | 설명 |
 |---|---|---|---|
-| `diagnosis` | `DX_*` | draft, verified | 진단별 근거 문서(grounding/DX_*.md) — 진단 노드 |
+| `diagnosis` | `DX_*` | draft, verified | 진단별 근거 문서(grounding/DX_*.md) — 진단 노드. **확장 가능한 open set**(고정 10종 아님) |
+| `diagnostic` | `DGN_*` | draft, verified | 진단 조건(임계) 정의(diagnostics/*.md) — knowledge에 `grounded_in`으로 소급, 새 진단·조건 추가 지점 |
 | `grounding-topic` | — | draft, verified | 라벨·pdf2 보강·출처 등 주제 grounding 문서 |
 | `issue` | `OPEN-*`·`X-*` | open, resolved | 미결·충돌(open-conflicts 등) |
-| `registry` | — | draft, verified | 항목을 묶어 정의하는 SSOT 등록부(entities/* 등, 확장 단계) |
-| `rule` | — | draft, verified | 규칙 문서(확장 단계) |
-| `knowledge` | `NUT_*`·`PHY_*`·… | draft, verified | 지식 entity(확장 단계) |
+| `registry` | — | draft, verified | 항목을 묶어 정의하는 SSOT 등록부(entities/*) |
+| `rule` | — | draft, verified | 규칙 문서(rules/*) — 정답셋 역설계 결정론 분류기(소비 계층) |
+| `template` | — | draft, verified | 서술 템플릿(templates/*) |
+| `knowledge` | `NUT_*`·`PHY_*`·… | draft, verified | grounded 도메인 지식(knowledge/*) — 진단과 독립적 |
 | `index` | — | — | 폴더 README(색인) |
 | `meta` | — | — | 체계 자체 문서(이 문서·ONTOLOGYSTYLE 등) |
 
@@ -57,14 +59,19 @@ frontmatter 공통 필드: `type`(필수), `title`(필수), `id`(정규 id 있�
 | relation | domain → range | 의미 | 의존 간선* |
 |---|---|---|---|
 | `grounds` | diagnosis·grounding-topic → diagnosis·registry | 근거를 제공(grounding→진단/라벨) | ✓ |
-| `triggers` | rule → diagnosis | 규칙이 진단을 발화(확장) | ✓ |
-| `consumes` | rule → registry | 규칙이 feature/label 소비(확장) | ✓ |
-| `maps_to` | knowledge → diagnosis | 지식↔core 진단 매핑(확장) | ✓ |
-| `antagonizes` | knowledge → knowledge | 원소 길항(확장) | — |
+| `triggers` | rule → diagnosis | 규칙이 진단을 발화 | ✓ |
+| `consumes` | rule → registry | 규칙이 feature/label 소비 | ✓ |
+| `refines` | diagnostic → diagnosis | 진단 조건이 그 진단을 정의·정밀화(진단은 지식에서 파생) | ✓ |
+| `grounded_in` | diagnostic → knowledge | 진단 조건(임계)이 이 지식 사실에 근거 | ✓ |
+| `antagonizes` | knowledge → knowledge | 원소 길항 | — |
 | `resolved_by` | issue → diagnosis·rule·registry | 이슈를 해결한 결정/문서 (resolved면 필수) | ✓ |
 | `related_to` | any → any | 약한 연관(위 어디에도 안 맞을 때만) | — |
 
 \* 의존 간선 = `impact` 분석에 포함되는 관계. `related_to`·`antagonizes`는 제외.
+
+**지식-진단 방향**: 지식(knowledge)은 진단과 **독립적인 grounded 사실**이다. 진단·임계 조건은
+`diagnostics/`의 `diagnostic` 문서가 `grounded_in`으로 지식을 근거 삼아 정의한다(지식→진단 매핑이
+아니라 **진단←지식 소급**). 따라서 새 지식이 정리되면 그 지식을 근거로 새 진단·조건을 추가할 수 있다.
 
 **규칙**
 - 관계 어휘는 위 표가 전부다. 새 관계가 필요하면 **이 문서를 먼저 갱신**하고 `tools/docgraph.py`의
@@ -89,3 +96,14 @@ python3 tools/docgraph.py graph
 
 색인 README의 `<!-- generated:{block} -->` … `<!-- /generated -->` 사이는 도구가 생성한다 —
 **손으로 편집하지 않는다**(frontmatter를 고치고 `index`를 돌린다).
+
+## 원본 이미지 자산 (source-image assets)
+
+reference PDF의 **진단 증상 이미지**(병해충·생리장해·영양장해)는 온톨로지 밖 별도 관리 디렉토리
+`assets/pdf_images/`에 원본 그대로 저장한다. 도구 노드(node)가 아니라 **참조 전용 자산(asset)**이며,
+naming 규칙·선택 기준·페이지↔인용문서 인덱스는 `assets/pdf_images/README.md`가 SSOT다.
+
+- naming: `PDF{n}-p{NNN}-{SEQ}.{ext}` — PDF 번호·원본 페이지·페이지내 순번·원본 인코딩.
+- 선택: 진단 지식 4개 카테고리(diseases·pests·physiological·nutrients)가 **인용한 PDF 페이지**의 이미지만.
+- 연결: 각 knowledge 문서 말미 `## 원본 이미지 (source images)` 섹션이 자기 인용 페이지의 이미지를
+  상대경로로 링크한다. 이미지 링크는 `.md`가 아니라 docgraph의 relation·link 검증 대상이 아니다.

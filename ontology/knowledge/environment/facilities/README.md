@@ -1,3 +1,8 @@
+---
+type: index
+title: "시설·제어 (facilities)"
+---
+
 # environment/facilities — 시설·제어(actuator) (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

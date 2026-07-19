@@ -1,3 +1,10 @@
+---
+id: PEST_APHID
+type: knowledge
+title: "진딧물류 (aphid)"
+status: draft
+---
+
 # pests/aphid (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,10 @@
 - **증상/피해**: PDF1 p94: "흡즙으로 잎이 위축된다", "줄기 신장이 억제된다", "어린과실이 제대로 자라지 못함", "2차 병해감염을 일으킨다", "그을음 피해를 유발한다".
 - **전염/전파(매개)**: PDF1 p94: "바이러스 매개충임", "여러 바이러스를 매개로 한다". (바이러스병 매개 → DIS_VIRUS)
 - **방제/관리**: PDF1 p94: "육묘시 기본방제를 2회한다", "약제는 바꿔가며 살포한다", "무당벌레, 풀잠자리, 꽃등애, 기생봉이 천적 해충임", "힘센, 모카스, 모스피란, 세티스 사용함". 약제(PDF1 p114): "등록약제: 모카스,팬텀,오신,천하무적,모스피란,신엑스,세티스 / 미등록약제: 힘센,트랜스폼아리이미다,코니도 / 친환경약제: 참진,콜레마니진디벌,진디혹파리,무당벌레,진삼이,충잡,타루수스,아가니골드,플라즈마님".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p31: [PDF1-p031-01](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg), [PDF1-p031-02](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg), [PDF1-p031-03](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg), [PDF1-p031-04](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg)
+- PDF1 p94: [PDF1-p094-01](../../../assets/pdf_images/PDF1/PDF1-p094-01.jpg), [PDF1-p094-02](../../../assets/pdf_images/PDF1/PDF1-p094-02.jpg)

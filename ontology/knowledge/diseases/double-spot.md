@@ -1,3 +1,10 @@
+---
+id: DIS_DOUBLE_SPOT
+type: knowledge
+title: "겹무늬병 (double spot)"
+status: draft
+---
+
 # diseases/double-spot (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -6,4 +13,9 @@
 - **증상/피해**: PDF1 p92: "하엽에 적자색의 작은 반점이 생김", "1센치 이상의 부정형 대형병반으로 확대되고 자갈색으로 변한다", "병반 중심은 엷은 회색이며 소립흑점이 생긴다", "런너와 엽병에 적자색 장타원형의 움푹 들어간 병반생기고 고사한다".
 - **전염/전파**: PDF1 p92: "전년도 이병엽이나 엽병을 방치", "줄기가 과번무하여 통풍불량시".
 - **방제/관리**: PDF1 p92: "이병엽은 엽병채 조기에 제거한다", "균형시비와 적정 관주처리함", "규산영양제 살포로 조직을 강화함", "과습, 과다관수, 고랑물고임 방지함".
-- **core 진단 연관**: core 10종 진단 대상 아님.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p92: [PDF1-p092-01](../../../assets/pdf_images/PDF1/PDF1-p092-01.jpg), [PDF1-p092-02](../../../assets/pdf_images/PDF1/PDF1-p092-02.jpg), [PDF1-p092-03](../../../assets/pdf_images/PDF1/PDF1-p092-03.jpg)

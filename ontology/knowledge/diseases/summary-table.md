@@ -1,3 +1,10 @@
+---
+id: TBL_DISEASE_SUMMARY
+type: knowledge
+title: "병해 요약표 (disease summary table)"
+status: draft
+---
+
 # diseases/summary-table (draft)
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
 
@@ -26,3 +33,9 @@ PDF1 p110 표 헤더: "종류 | 병원균 | 생육온도(℃) | 전염방법 1�
 주(요약표 vs 상세 서술 대조):
 - 역병 생육온도가 요약표에선 "28~20"(원문 그대로) — 하강 표기. 상세(PDF1 p90)는 "중고온성 균". 원문 표기 보존, 임의 수정 없음.
 - 요약표엔 시들음병·아고병·뱀눈무늬병·겹무늬병·점균병 항목이 없음(개별 상세 서술은 §1부에 존재). "만할병"이 시들음병(위조병) 계열일 가능성 있으나 원문에 명시 매핑 없음 — 근거 없음.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF1 p90: [PDF1-p090-01](../../../assets/pdf_images/PDF1/PDF1-p090-01.jpg), [PDF1-p090-02](../../../assets/pdf_images/PDF1/PDF1-p090-02.jpg), [PDF1-p090-03](../../../assets/pdf_images/PDF1/PDF1-p090-03.jpg)

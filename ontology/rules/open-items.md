@@ -1,3 +1,9 @@
+---
+type: rule
+title: "규칙 OPEN 항목 (rule open items)"
+status: draft
+---
+
 # rules/open-items (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

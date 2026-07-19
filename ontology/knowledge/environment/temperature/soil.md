@@ -1,3 +1,10 @@
+---
+id: ENV_TEMP_SOIL
+type: knowledge
+title: "지온 (soil temperature)"
+status: draft
+---
+
 # environment/temperature/soil (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

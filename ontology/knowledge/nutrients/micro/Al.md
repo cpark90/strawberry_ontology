@@ -1,3 +1,12 @@
+---
+id: HARM_AL
+type: knowledge
+title: "알루미늄 (Al)"
+status: draft
+relations:
+  antagonizes: [NUT_P, NUT_B]
+---
+
 # nutrients/micro/Al (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
@@ -11,3 +20,10 @@
 - **교정/관리**: PDF1 p54: "산성토양(Al, Fe와 결합)개량"(인산 결핍 대책 맥락에서 Al 결합에 의한 인산 불용화 교정).
 - **정량기준**: 일반 식물 함량 200mg/kg, 축적식물 수천~수만mg/kg (PDF2 p6).
 - **길항/상조**: PDF2 p6: Al 과다 → 체내 인산 불용화(인산과 결합); PDF3 p46: hydroxy-Al 표면이 붕소 흡착 → 붕소 결핍.
+
+## 원본 이미지 (source images)
+
+이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+
+- PDF2 p6: [PDF2-p006-01](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg), [PDF2-p006-02](../../../../assets/pdf_images/PDF2/PDF2-p006-02.png), [PDF2-p006-03](../../../../assets/pdf_images/PDF2/PDF2-p006-03.png)
+- PDF3 p46: [PDF3-p046-01](../../../../assets/pdf_images/PDF3/PDF3-p046-01.jpg), [PDF3-p046-02](../../../../assets/pdf_images/PDF3/PDF3-p046-02.png)

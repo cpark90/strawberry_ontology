@@ -1,3 +1,9 @@
+---
+id: SUB_NUTRIENT_AVAIL
+type: knowledge
+title: "양분 유효성 (nutrient availability)"
+status: draft
+---
 # substrate/nutrient-availability (draft)
 
 > 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)

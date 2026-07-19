@@ -22,19 +22,22 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'ontology')       # ontology_straw/ontology/
 # 파일럿 범위: 어휘(terminology) 대항목만 스캔한다(어휘·도구 검증 후 확장).
 # 확장 시 이 집합에 grounding/entities/rules/templates/knowledge 를 추가한다.
-SCAN_DIRS = {'terminology', 'grounding', 'entities'}
+SCAN_DIRS = {'terminology', 'grounding', 'entities', 'rules', 'templates',
+             'knowledge', 'diagnostics'}
 SCAN_ROOT_FILES = {'ONTOLOGY.md'}            # DOCS 루트에서 스캔할 개별 파일
 EXCLUDED_DIRS = set()
 
-DOC_TYPES = {'term', 'diagnosis', 'grounding-topic', 'issue', 'registry',
-             'rule', 'knowledge', 'index', 'meta'}
+DOC_TYPES = {'term', 'diagnosis', 'diagnostic', 'grounding-topic', 'issue',
+             'registry', 'rule', 'template', 'knowledge', 'index', 'meta'}
 ID_TYPES = {'diagnosis'}                     # id가 파일명 stem과 일치해야 하는 type
 STATUS_VALUES = {
     'diagnosis': {'draft', 'verified'},
+    'diagnostic': {'draft', 'verified'},
     'grounding-topic': {'draft', 'verified'},
     'issue': {'open', 'resolved'},
     'registry': {'draft', 'verified'},
     'rule': {'draft', 'verified'},
+    'template': {'draft', 'verified'},
     'knowledge': {'draft', 'verified'},
 }
 # term 분류(색인 표시 순서). 새 category는 여기 추가.
@@ -50,7 +53,8 @@ RELATIONS = {
                 {'diagnosis', 'registry'}, True),
     'triggers': ({'rule'}, {'diagnosis'}, True),
     'consumes': ({'rule'}, {'registry'}, True),
-    'maps_to': ({'knowledge'}, {'diagnosis'}, True),
+    'refines': ({'diagnostic'}, {'diagnosis'}, True),
+    'grounded_in': ({'diagnostic'}, {'knowledge'}, True),
     'antagonizes': ({'knowledge'}, {'knowledge'}, False),
     'resolved_by': ({'issue'}, {'diagnosis', 'rule', 'registry'}, True),
     'related_to': (DOC_TYPES, DOC_TYPES, False),
@@ -59,6 +63,9 @@ INDEX_BLOCKS = {
     'terminology/README.md': ['terms'],
     'grounding/README.md': ['diagnoses', 'grounding_topics'],
     'entities/README.md': ['registries'],
+    'rules/README.md': ['rules'],
+    'templates/README.md': ['templates'],
+    'diagnostics/README.md': ['diagnostics'],
 }
 BEGIN = '<!-- generated:%s -->'
 END = '<!-- /generated -->'
@@ -320,11 +327,52 @@ def gen_registries(docs, by_key, by_stem):
     return '\n'.join(lines)
 
 
+def gen_rules(docs, by_key, by_stem):
+    lines = ['| 문서 | 규칙(한글(영어)) | 발화 진단(triggers) | 소비(consumes) | 상태 |',
+             '|---|---|---|---|---|']
+    for d in sorted(of_type(docs, 'rule'), key=lambda d: d['stem']):
+        fn = os.path.basename(d['path'])
+        rel = d['meta']['relations']
+        trig = ', '.join(rel.get('triggers', [])) or '—'
+        cons = ', '.join(rel.get('consumes', [])) or '—'
+        lines.append('| [%s](%s) | %s | %s | %s | %s |'
+                     % (fn, fn, d['meta']['title'], trig, cons,
+                        STATUS_KO[d['meta']['status']]))
+    return '\n'.join(lines)
+
+
+def gen_templates(docs, by_key, by_stem):
+    lines = ['| 문서 | 템플릿(한글(영어)) | 상태 |', '|---|---|---|']
+    for d in sorted(of_type(docs, 'template'), key=lambda d: d['stem']):
+        fn = os.path.basename(d['path'])
+        lines.append('| [%s](%s) | %s | %s |'
+                     % (fn, fn, d['meta']['title'],
+                        STATUS_KO[d['meta']['status']]))
+    return '\n'.join(lines)
+
+
+def gen_diagnostics(docs, by_key, by_stem):
+    lines = ['| 문서 | 진단 조건(한글(영어)) | 대상 진단(refines) | 근거 지식(grounded_in) | 상태 |',
+             '|---|---|---|---|---|']
+    for d in sorted(of_type(docs, 'diagnostic'), key=lambda d: d['stem']):
+        fn = os.path.basename(d['path'])
+        rel = d['meta']['relations']
+        refines = ', '.join(rel.get('refines', [])) or '—'
+        grounded = ', '.join(rel.get('grounded_in', [])) or '—'
+        lines.append('| [%s](%s) | %s | %s | %s | %s |'
+                     % (fn, fn, d['meta']['title'], refines, grounded,
+                        STATUS_KO[d['meta']['status']]))
+    return '\n'.join(lines)
+
+
 GENERATORS = {
     'terms': gen_terms,
     'diagnoses': gen_diagnoses,
+    'diagnostics': gen_diagnostics,
     'grounding_topics': gen_grounding_topics,
     'registries': gen_registries,
+    'rules': gen_rules,
+    'templates': gen_templates,
 }
 
 
