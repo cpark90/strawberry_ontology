@@ -11,13 +11,22 @@
 동등한 진단·컨설팅 보고서**를 생성하기 위한 **ontology를 구축**한다.
 
 핵심 통찰(`reference/online2/ANALYSIS.md`, 1차 분석 완료):
-- 보고서는 **rule이 진단을 확정**(decision tree 35/35 재현)하고, 서술·인과·관리 지식·이미지
+- 보고서는 **rule이 진단을 확정**(decision tree 분류)하고, 서술·인과·관리 지식·이미지
   해석·자연스러움을 **LLM + ontology**가 담당하는 **하이브리드** 구조다.
 - 수치(온도·RH·CO2·근권·actuator on-ratio·생육 Δ)는 raw CSV에서 **결정론적 계산식**으로
-  나온다 (역설계 완전 일치). ontology는 이 수치를 만들지 않는다 — **수치→의미·인과·처방**을
+  나온다 (ANALYSIS §2 역설계가 현재 계산 출처). ontology는 이 수치를 만들지 않는다 — **수치→의미·인과·처방**을
   잇는 knowledge layer다.
-- **ontology의 책임**: 진단명 10종, feature→진단 규칙, zone 인용/PZ 규칙, 라벨 임계값,
-  score 등급별 서술 템플릿, 그리고 이 모두를 `reference/` PDF의 재배 지식으로 **grounding**.
+- **ontology의 책임**: 진단(diagnosis) — **열린 집합(open set)**, feature→진단 규칙, zone 인용/PZ
+  규칙, 라벨 임계값, score 등급별 서술 템플릿, 그리고 이 모두를 `reference/` PDF의 재배 지식으로
+  **grounding**. 어떤 진단도 특권적(핵심/확장)이지 않다.
+- **진단 평가 두 메커니즘(모두 진단을 균일하게 평가, tier 없음)**: (1) feature 기반 결정론
+  분류기(feature-based deterministic classifier, `ontology/rules/decision-tree.md`)가 farm
+  feature에서 자신이 다루는 진단을 매핑하고, (2) 지식 조건 기반 진단 평가(knowledge-grounded
+  condition evaluation, `ontology/rules/extended-diagnosis-branches.md`·`diagnostics/*`)가 관측·
+  조건이 성립하는 진단(특히 분류기가 확정하지 않는 진단)을 평가한다. 두 메커니즘은 하나의 열린
+  집합을 균일하게 다루며 서로 상하 관계가 아니다. 분류기·조건 규칙은 ANALYSIS 역설계 + 재배 지식에서
+  파생된 규칙 계층이며 — reference answer는 참고자료일 뿐 필수 보존 대상이 아니고 지식 근거로 개선될
+  수 있다(§구현 규칙·`ontology/rules/extended-diagnosis-branches.md`).
 
 따라서 산출물은 "보고서 생성기"가 아니라 그 뒤의 **ontology(지식 스키마 + 규칙 + 근거 링크)**다.
 보고서 생성 파이프라인은 ontology를 소비하는 downstream이며, 이 프로젝트의 1차 산출물이 아니다.
@@ -27,7 +36,7 @@
 | 위치 | 내용 |
 |---|---|
 | `reference/` | 딸기 재배 지식 원본 PDF 3종 (영양장해 진단·해결 등) — **읽기 전용 근거** |
-| `reference/online2/ANALYSIS.md` | 1차 분석 (보고서 구조·계산식·진단 10종·decision tree·zone 규칙) |
+| `reference/online2/ANALYSIS.md` | 1차 참고 분석 (보고서 구조·계산식·진단·decision tree·zone 규칙) — 역설계 **참고/origin**이며 ontology의 진단·관측 항목·규칙을 고정하는 authority 아님 |
 | `reference/online2/answers/reference_answers/score{50,70,90}/` | 등급별 정답 보고서 (example_set 35 farm) |
 | `reference/online2/example_set/`, `reference/online2/problem_set/` | farm·기간 목록 (`case_list.csv`) |
 | `reference/online2/data/{E,R,A,G,I}_*/` | raw 관측 (환경·근권·actuator·생육·이미지) |
@@ -42,11 +51,22 @@
 `ontology/`는 사람이 읽고 기계가 소비 가능한 형태로 다음 계층을 담는다. 상세 스키마는
 `ontology/README.md`가 단일 진실 공급원이며, 최초엔 스켈레톤만 두고 orchestrator가 채운다.
 
-1. **entity**: 진단명 10종, feature(온도·RH·CO2·근권·actuator·생육 Δ·이미지), zone, 라벨.
-2. **rule**: feature→진단 decision tree (ANALYSIS §4 기반), zone 인용/PZ 판정, 라벨 임계값.
+1. **entity**: 진단(diagnosis, 열린 집합), feature(온도·RH·CO2·근권·actuator·생육 Δ·이미지), zone, 라벨.
+2. **rule**: feature 기반 결정론 분류기 decision tree (현재 트리는 ANALYSIS §4 역설계에서 출발, 지식으로 개선·확장 가능), zone 인용/PZ 판정, 라벨 임계값,
+   그리고 **지식 조건 기반 진단 평가 규칙**(`rules/extended-diagnosis-branches.md`) — 분류기를 보완해 조건 성립 진단을 평가.
 3. **grounding**: 각 진단·인과·관리 제안을 `reference/` PDF의 근거 위치(page/절)와 링크.
    근거 없는 서술은 만들지 않는다 — **주장은 반드시 reference로 소급**된다.
-4. **template**: score 등급별 문장 verbosity 규칙 (`[상태 진단]`/`[원인 분석]`/`[관리 제안]`).
+4. **diagnostic**: 지식(`knowledge/`)에서 파생된 진단 조건. 새 지식→새 진단의 authoring 지점
+   (`diagnostics/README.md` 템플릿). feature 분류기를 재발명하지 않고 지식으로 소급.
+5. **reporting**(대항목): 컨설팅 보고서 작성 계층 — `reporting/templates/`(score 등급별 문장 verbosity
+   규칙, 섹션·기전·zone·정상 변형), `reporting/report-sections.md`(`[상태 진단]`/`[원인 분석]`/`[관리 제안]`),
+   `reporting/report-notation.md`(진단명 보고서 표기). knowledge·grounding·diagnostics의 중립 지식·진단을
+   **소비**해 보고서 문장으로 서술한다(여기서 재정의하지 않음).
+
+> **확장성(extensibility)**: 관측 항목(observation items)·진단(diagnosis)·규칙(rule)은 모두 재배
+> 지식에서 확장 가능한 **열린 집합**이다. ANALYSIS 역설계에서 나온 구체값(관측 항목 집합·진단명·
+> decision tree·임계)은 이를 고정하는 제약이 아니라 **현재 참고 구현(reference implementation)** 이다.
+> ANALYSIS는 사실적 origin 참고로만 쓰고, 새 관측 항목·진단·규칙은 지식 근거로 추가·변경할 수 있다.
 
 # 작업 체계 (multi-agent 역할)
 
@@ -56,7 +76,7 @@ subagent로 정의돼 있으며, 각 세션·subagent는 시작 시 자기 역�
 | 역할 | 이 프로젝트에서의 책임 | 권한 |
 |---|---|---|
 | **orchestrator** | ontology 설계·분해, `ontology/` 스키마·규칙·근거 링크 실제 작성, vnv·inspect 산출 반영 | `ontology/`·`scratchpad/` write |
-| **vnv** (검증 및 평가) | ontology 규칙을 정답셋에 실행해 검증(진단 재현율·수치 계산식 일치·zone/라벨 규칙 정확도), reference grounding이 실제 PDF에 있는지 대조, score90 모사 충실도 평가. user feedback vet | 실행·관측만, **수정 금지** — 발견은 feedback 채널로 보고 |
+| **vnv** (검증 및 평가) | ontology 규칙을 reference answer(참고 벤치마크)에 실행해 검증(진단 참고 대조·수치 계산식 일치·zone/라벨 규칙 정확도), reference grounding이 실제 PDF에 있는지 대조, score90 모사 충실도(fidelity) 평가. user feedback vet | 실행·관측만, **수정 금지** — 발견은 feedback 채널로 보고 |
 | **inspection** | 유저에게 진행·구조 설명, feedback 문서 작성, git 관리(commit/push/branch) | 문서 write + git |
 
 # agent 간 소통 · user feedback 채널
@@ -81,10 +101,15 @@ subagent로 정의돼 있으며, 각 세션·subagent는 시작 시 자기 역�
 
 - **근거 우선(grounding-first)**: ontology의 모든 진단·인과·처방 서술은 `reference/` PDF의
   구체 위치로 소급 가능해야 한다. 근거 없는 일반화·추정은 넣지 않는다 (YAGNI + 무음 손실 금지).
-- **결정론 경계 존중**: 수치 계산식·decision tree는 이미 정답셋에서 재현 검증됐다. ontology는
-  이 결정론 층을 재발명하지 않고 **소비·문서화**한다. 규칙 변경 시 정답셋 재현율로 회귀 검증.
-- **검증 없이 확정 금지 (verify-then-proceed)**: 새 규칙·임계값·grounding은 vnv가 정답셋에
-  실행해 확인하기 전엔 "확정"으로 표시하지 않는다. 상태(재현율·일치 여부)로 확인한다.
+- **지식베이스 중립성(knowledge neutrality)**: `knowledge/`는 컨설팅 보고서와 독립인 **중립 재배 지식**이다.
+  특정 보고서 산출물(섹션 표기·score 등급·`reporting/` 연결)을 knowledge에 넣지 않는다. 보고서-작성 관심사는
+  `reporting/` 대항목이 담고, knowledge·grounding·diagnostics를 **소비**만 한다.
+- **결정론 경계 존중**: 수치 계산식·decision tree는 ANALYSIS 역설계 + 재배 지식에서 파생된 규칙
+  계층이다 — reference answer는 참고자료일 뿐 필수 보존 대상이 아니며 지식 근거로 개선될 수 있다.
+  ontology는 이 결정론 층을 재발명하지 않고 **소비·문서화**하며, 규칙 변경 시 vnv가 reference answer를
+  참고 벤치마크로 모사 충실도(fidelity)·경향을 대조한다.
+- **검증 없이 확정 금지 (verify-then-proceed)**: 새 규칙·임계값·grounding은 vnv가 reference answer를
+  참고 벤치마크로 대조해 확인하기 전엔 "확정"으로 표시하지 않는다. 상태(참고 대조·일치 여부)로 확인한다.
 - **무음 손실 금지**: 진단 오분류·수치 불일치·근거 누락을 조용히 넘기지 않고 vnv 리포트로 드러낸다.
 - **한 곳에서 분기**: 진단별 처리는 ontology의 진단 레지스트리가 흡수한다. 파이프라인·템플릿에
   `if 진단 == ...` 분기를 흩지 않는다.
