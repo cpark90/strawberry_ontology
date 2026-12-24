@@ -1,47 +1,87 @@
 ---
 id: NUT_MG
 type: knowledge
-title: "마그네슘 (Mg)"
+title: "Magnesium (Mg)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_K, NUT_CA, NUT_MN]
 ---
+# Magnesium (Mg)
 
-# nutrients/macro/Mg (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Magnesium is a constituent of chlorophyll and takes part in the activation of ATP and enzymes [PDF2.p003.q16]. Its deficiency shows as interveinal yellowing of the old leaves [PDF3.p017.q05]. The dry weight of the plant holds 0.2 to 0.8% magnesium, and the minimum critical value for harvest is 0.3% [PDF2.p003.q22]. The cations of the macronutrients are antagonistic to one another, and the optimal ratio is 4K : 2Ca : 1Mg [PDF3.p005.q04].
 
-## 마그네슘 (Mg)  [NUT_MG]
+## Role
 
-- **역할/기능**: PDF2 p3: "마그네슘은 70% 이상이 확산성이며, 무기음이온, 사과산, 구연산 등과 결합되어 있다. 또한 엽록소의 구성 성분이며 그 비율은 엽록소의 11~20%이다. 마그네슘은 광합성 이외에 ATP나 효소류의 활성화, 질소대사 또는 알칼리화에 관여한다. 인산화 과정에 관여하는 많은 효소가 마그네슘을 하나의 보조 인자로 필요로 한다."
-- **흡수형태**: PDF2 p3: "마그네슘은 Mg2+의 형태로 흡수되고, 건물중에 0.2~0.8%가 포함되어 있으며, 수확을 위한 최소 한계치는 0.3%이다."
-- **결핍증상**:
-  - PDF2 p3: "마그네슘이 부족하면 탄수화물의 생산량이 감소하고 아마이드가 증가한다. 결핍증상은 늙은 잎의 엽맥 사이에 길게 황화현상이 나타나며 ... 심하면 백화되고 결국 부스러지는데 ..." / "양액재배의 경우, 마그네슘이 부족하면 처음에는 엽맥간의 색이 약간 옅어지다가 심하면 갈색반점이 생긴다."
-  - PDF3 p32: "노엽에서 초기증상 발생 / 노엽의 엽맥간 황화 현상 (상층부로 전이) / 심화되면 엽전체로 확산 / 마그네슘 결핍 및 수분부족: 강한 일사를 받게 되면 위조현상이 나타나서 잎은 뻣뻣하고 부스러지기 쉬우며 옆맥이 꼬이고 때로는 성숙전에 떨어진다."
-  - PDF3 p17: "마그네슘 결핍(노엽의 엽맥 간 황화현상)"
-- **과잉증상**: PDF2 p3: "과잉증은 엽중 마그네슘 함량이 건물의 2% 이상일 때 일어난다."
-- **발생원인**:
-  - PDF3 p31: "1. 흡수부위가 한정되고 흡수와 이동이 증산류에 많은 영향을 받음 / 과습조건(증산작용 억제) ... (토양수 부족도 결핍 유발) / 2. 흡수 및 이동이 다른 양이온의 농도에 많은 영향을 받음 / 3. 토양 pH에 흡수율이 많은 영향을 받음 / 산성 토양에서 흡수율 저하 (Al 농도 증가 → Mg 흡수 저하)" / PDF2 p10: "상토 내의 질소, 인 그리고 칼륨의 시비로 마그네슘 결핍이 발생할 가능성이 높다."
-  - PDF1 p61 (딸기 재배 발생원인): "고토함유 비료시용을 안함 / 생육초기 과다 관주시 / 관수량 부족으로 흡수부족시 / 연속적으로 엽면살포시 / 마그네슘 고농도 다량관주시 발생 / 일시에 소석회 과다살포시"
-  - PDF1 p69 (마그네슘 결핍장해 종합대책 — 증상판단·발생원인): "과실비대 최성기에 발생함 / 과다착과시 발생이 심해짐 / 잎 가장자리는 남기고 잎맥사이가 황화 ... 무름과, 선단 백분과가 많아진다" / "12~2월 저온기에 많이 발생함 / 토양산도가 pH5.5 이하시 / 질소질퇴비, 소석회과다시용 / 저온기 인산질비료 다량관주시 / 고설에서 질소질 추비 많을때 / 연작으로 뿌리흡수 장해시 / 고농도비료, 액비 관주처리시"
-  - PDF2 p48 (백운석계 고토석회 미혼합): "작물재배 전 상토 조제과정에서 백운석계 석회(CaMg(CO₃)₂)를 혼합하지 않고 탄산석회(CaCO₃)나 기타 Ca를 함유한 비료를 이용하여 토양산도 교정을 한 경우"
-- **교정/관리**:
-  - PDF2 p3: "결핍증상이 나타나면 응급 처치로 1%의 MgSO4을 엽면 살포하면 좋다."
-  - PDF3 p33: "고토석회 비료 시비 / 황산 마그네슘을 1 - 2%로 희석하여 (1주간에 3 - 5회 정도 엽면살포) / 토양산도 교정: 약 6.0 이상 (약산성) / 질소비료: 암모늄태를 질산태질소로 전환 / 칼슘, 칼륨 비료의 과다시비 금지 (길항작용 회피) / 시설하우스내: 적절한 환풍 및 관수"
-  - PDF1 p61 (딸기 개선대책): "고토석회로 기비시용함 / 볏짚, 토양개량제 시용 / 결실기 고토함유 비료로 추비 / 착과 적을시 사용량 줄임 / 엽 신장기 엽면살포함 / 칼슘제 엽면살포로 보완함 / 결실기 일조부족시 살포함 / 착과량을 늘리고 결실관리"
-  - PDF1 p69 (종합대책 개선책): "고토석회비료로 시용한다 / 초기 발근촉진에 힘쓴다 / 기형, 불량과 적과작업 철저 / 노엽, 이병엽 조기제거 / 마그네슘 함유 관주비료 시용 / 흡수력 좋은 마그네슘제 시용"
-  - PDF2 p48 (Mg 低 관주 정량): "매달 1회 이상 황산마그네슘(MgSO₄·7H₂O)을 100L의 관개수에 119~238g을 용해시켜 토양 관주처리한다." / (백운석계 미혼합이 원인일 때) "기비로 혼합되는 비료에 적당한 양의 고토석회를 혼합한다."
-- **정량기준**: PDF2 p3: "건물중에 0.2~0.8%가 포함되어 있으며, 수확을 위한 최소 한계치는 0.3%이다." / PDF2 p3 (과잉 임계): "엽중 마그네슘 함량이 건물의 2% 이상" / PDF2 p7 (잎 분석 예): "마그네슘 0.2~0.5%"
-- **길항/상조**:
-  - PDF3 p5: "다량원소인 양이온간 길항작용: 최적 비율은 4K : 2Ca : 1Mg"
-  - PDF3 p31: "흡수: K+, NH4+와 경합 ... 이동: K+, Ca+2와 경합 ... Mn도 Mg와 경합 함. NO3는 Mg 흡수에 긍정적 효과"
-  - PDF2 p10: "대부분의 작물에서 칼륨의 흡수량이 증가하면 마그네슘의 흡수량이 감소한다. 반대로 마그네슘을 고농도로 시비하여 흡수량이 많아지면 칼륨 흡수량이 감소하여 식물체에서 K 결핍증상이 발생할 가능성이 높다."
+- **State and functions**: more than 70% of the magnesium is diffusible, and it is bound to inorganic anions, malic acid, citric acid and similar compounds. Magnesium is also a constituent of chlorophyll, of which it makes up 11 to 20%. Besides photosynthesis, magnesium takes part in the activation of ATP and of enzymes, in nitrogen metabolism and in alkalinization. Many enzymes of the phosphorylation process need magnesium as a cofactor [PDF2.p003.q16].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Uptake form
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Ion and content**: magnesium is absorbed as Mg2+; the dry weight holds 0.2 to 0.8%, and the minimum critical value for harvest is 0.3% [PDF2.p003.q17].
 
-- `PDF1-p061-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p061-01.jpg) — **관찰**: 단일 노엽 근접, 잎맥은 녹색으로 남고 잎맥간이 황화 후 갈변하며 가장자리가 괴사. **근거**: Mg 결핍은 노엽 잎맥간 황화(잎맥은 녹색 유지)로 발현(PDF1 p61; PDF3 p32). **진단 활용**: 노엽 잎맥간 황화(interveinal chlorosis) → 마그네슘(Mg, `NUT_MG`) 결핍.
-- `PDF1-p061-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p061-02.jpg) — **관찰**: 화면 촬영 딸기 상단, 잎 중앙부에 백화된 괴사 반이 보이고 주변 잎맥간이 퇴색. **근거**: Mg 결핍 심화 시 잎맥간 백화·괴사(PDF1 p61; PDF2 p3). **진단 활용**: 잎맥간 백화 → 마그네슘(Mg, `NUT_MG`) 결핍 심화.
-- `PDF1-p069-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p069-01.jpg) — **관찰**: 삼출엽 3장을 좌→우로 배열, 녹색→잎맥간 황화·황갈색 반점→잎맥 사이 심한 갈색 괴사(잎맥만 녹색)로 진행. "-MG"(마그네슘 결여) 표기. **근거**: Mg 결핍 진행(노엽 잎맥간 황화가 전엽으로 확산)(PDF1 p69; PDF3 p32). **진단 활용**: 잎맥 녹색 보존+잎맥간 황화→괴사 진행 → 마그네슘(Mg, `NUT_MG`) 결핍 단계 판정.
-- `PDF1-p069-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p069-02.jpg) — **관찰**: 꽃 달린 딸기 개체, 노엽 잎맥간이 황화되고 잎맥은 녹색을 유지. **근거**: 과실비대(착과)기 노엽 잎맥 사이 황화(PDF1 p69). **진단 활용**: 착과기 노엽 잎맥간 황화 → 마그네슘(Mg, `NUT_MG`) 결핍.
+## Deficiency
+
+- **Old leaves**: when magnesium is short, the production of carbohydrates falls and amides increase. The deficiency symptom is a yellowing in long stretches between the veins of the old leaves; in severe cases the tissue whitens and finally crumbles [PDF2.p003.q18].
+- **Hydroponics**: in hydroponic culture, when magnesium is short the color between the veins first becomes slightly paler, and in severe cases brown spots form [PDF2.p003.q19].
+- **List of symptoms**: the first symptom occurs on the old leaves; interveinal yellowing of the old leaves, which moves to the upper part; as it deepens it spreads over the whole leaf; under magnesium deficiency together with a shortage of water, strong solar radiation causes wilting, the leaves are stiff and brittle, the veins twist, and the leaves at times drop before maturity [PDF3.p032.q01].
+- **Short form**: magnesium deficiency shows as interveinal yellowing of the old leaves [PDF3.p017.q05].
+- **Symptoms for judging the magnesium deficiency disorder in strawberry**: the disorder occurs at the peak of fruit enlargement; it becomes severe under an excessive fruit load; the areas between the veins yellow while the leaf margin is spared; soft fruit and white-tip fruit increase [PDF1.p069.q01].
+
+## Excess
+
+- **Threshold**: the excess symptom occurs when the magnesium content of the leaf is 2% or more of the dry matter [PDF2.p003.q20].
+
+## Causes
+
+- **Uptake and transport**: the site of uptake is limited, and uptake and transport depend strongly on the transpiration stream; conditions of excess moisture suppress transpiration, and a shortage of soil water also induces the deficiency. Uptake and transport depend strongly on the concentration of other cations. The uptake rate depends strongly on the soil pH; the uptake rate falls in acid soil, where a rising Al concentration lowers the uptake of Mg [PDF3.p031.q01].
+- **Fertilization with N, P and K**: the application of nitrogen, phosphorus and potassium in the substrate makes magnesium deficiency likely [PDF2.p010.q02].
+- **Causes in strawberry cultivation**: no fertilizer that contains magnesia is applied; excessive drenching in early growth; insufficient uptake through an insufficient amount of irrigation; repeated foliar spraying; the disorder occurs when magnesium is drenched in large amounts at high concentration; excessive application of slaked lime at one time [PDF1.p061.q01].
+- **Causes of the magnesium deficiency disorder**: it occurs often in the low-temperature period from December to February; a soil pH of 5.5 or below; excessive application of nitrogenous compost and slaked lime; large drenches of phosphate fertilizer in the low-temperature period; much nitrogen top dressing in elevated beds; impaired root uptake through continuous cropping; drenching of high-concentration fertilizer or liquid fertilizer [PDF1.p069.q02].
+- **No dolomitic lime in the substrate**: in the preparation of the substrate before cropping, dolomitic lime (CaMg(CO₃)₂) was not mixed in, and the soil pH was corrected with calcium carbonate (CaCO₃) or another fertilizer that contains Ca [PDF2.p048.q01].
+
+## Correction
+
+- **Emergency treatment**: when the deficiency symptom appears, a foliar spray of 1% MgSO4 is a good emergency treatment [PDF2.p003.q21].
+- **Deficiency**: magnesia lime fertilizer is applied; magnesium sulfate is diluted to 1 to 2% and sprayed on the leaves about 3 to 5 times in one week; the soil pH is corrected to about 6.0 or above (slightly acid); the nitrogen fertilizer is changed from the ammonium form to nitrate nitrogen; excessive application of calcium and potassium fertilizers is forbidden, to avoid antagonism; the greenhouse is ventilated and irrigated properly [PDF3.p033.q01].
+- **Measures in strawberry**: magnesia lime is applied as basal fertilizer; rice straw and soil conditioner are applied; a fertilizer that contains magnesia is applied as top dressing in the fruiting period; the amount used is reduced when fruit set is low; the leaves are sprayed in the period of leaf elongation; a foliar spray of calcium products supplements it; the spray is applied when sunshine is short in the fruiting period; the fruit load is increased and fruiting is managed [PDF1.p061.q02].
+- **Measures against the magnesium deficiency disorder**: magnesia lime fertilizer is applied; effort goes into the promotion of early rooting; deformed and poor fruit is thinned thoroughly; old and diseased leaves are removed early; a drench fertilizer that contains magnesium is applied; a magnesium product that is absorbed well is applied [PDF1.p069.q03].
+- **Drench rate for low Mg**: once a month or more often, 119 to 238 g of magnesium sulfate (MgSO₄·7H₂O) is dissolved in 100 L of irrigation water and drenched on the soil [PDF2.p048.q02].
+- **Where dolomitic lime was not mixed in**: a suitable amount of magnesia lime is mixed into the fertilizer that is mixed in as basal fertilizer [PDF2.p048.q03].
+
+## Quantitative criteria
+
+- **Normal content and critical level**: the dry weight holds 0.2 to 0.8% magnesium, and the minimum critical value for harvest is 0.3% [PDF2.p003.q22].
+- **Excess threshold**: a magnesium content of the leaf of 2% or more of the dry matter [PDF2.p003.q23].
+- **Leaf analysis example**: magnesium 0.2 to 0.5% [PDF2.p007.q03].
+
+## Antagonism and synergism
+
+- **Macronutrient cations**: the cations of the macronutrients are antagonistic to one another, and the optimal ratio is 4K : 2Ca : 1Mg [PDF3.p005.q04].
+- **Competition**: in uptake magnesium competes with K+ and NH4+; in transport it competes with K+ and Ca+2; Mn also competes with Mg; NO3 has a positive effect on the uptake of Mg [PDF3.p031.q02].
+- **Potassium and magnesium**: in most crops, the uptake of magnesium decreases when the uptake of potassium increases. Conversely, when magnesium is applied at high concentration and its uptake becomes large, the uptake of potassium decreases and the plant is likely to show the K deficiency symptom [PDF2.p010.q01].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p061-01`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p061-01.jpg)): Observation: a close view of a single old leaf; the veins stay green, the interveinal areas yellow and then brown, and the margin becomes necrotic. Ground: magnesium deficiency is expressed as interveinal yellowing of the old leaves, with the veins staying green (PDF1 p61; PDF3 p32). Use for diagnosis: interveinal yellowing (interveinal chlorosis) of the old leaves points to magnesium (Mg, `NUT_MG`) deficiency.
+- **`PDF1-p061-02`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p061-02.jpg)): Observation: the top of a strawberry plant photographed from a screen; a whitened necrotic patch shows in the center of the leaf and the interveinal areas around it are faded. Ground: under deepened magnesium deficiency the interveinal areas whiten and become necrotic (PDF1 p61; PDF2 p3). Use for diagnosis: interveinal whitening points to deepened magnesium (Mg, `NUT_MG`) deficiency.
+- **`PDF1-p069-01`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p069-01.jpg)): Observation: three trifoliate leaves arranged from left to right, from green, through interveinal yellowing with yellow-brown spots, to severe brown necrosis between the veins with only the veins green; the image is marked "-MG" (without magnesium). Ground: the progress of magnesium deficiency, in which the interveinal yellowing of the old leaves spreads over the whole leaf (PDF1 p69; PDF3 p32). Use for diagnosis: green veins with interveinal yellowing that advances to necrosis serve to judge the stage of magnesium (Mg, `NUT_MG`) deficiency.
+- **`PDF1-p069-02`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p069-02.jpg)): Observation: a strawberry plant with flowers; the interveinal areas of the old leaves are yellowed and the veins stay green. Ground: yellowing between the veins of the old leaves in the period of fruit enlargement (fruit set) (PDF1 p69). Use for diagnosis: interveinal yellowing of the old leaves in the period of fruit set points to magnesium (Mg, `NUT_MG`) deficiency.
+
+## Limits
+
+- The cited passages on the deficiency symptom [PDF2.p003.q18], on uptake and transport [PDF3.p031.q01], on the symptoms for judging the disorder in strawberry [PDF1.p069.q01] and on competition [PDF3.p031.q02] are abridged in the unit; the omitted words are not rendered.
+- The word rendered as "the veins twist" [PDF3.p032.q01] is not the regular word for leaf vein in the source text; it reads either as a misspelling of leaf vein or as lateral vein, and the unit reads it as leaf vein.
+- The ion is written Ca+2 as the source gives it [PDF3.p031.q02].

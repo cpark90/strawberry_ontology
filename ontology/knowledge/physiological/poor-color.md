@@ -1,45 +1,94 @@
 ---
 id: PHY_POOR_COLOR
 type: knowledge
-title: "착색불량 (poor color)"
+title: "Poor color"
 status: draft
+domain: physiological
+sources: [PDF1, PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [fruiting]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# physiological/poor-color (draft)
+# Poor color
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 착색불량  [PHY_POOR_COLOR]
-- **증상 (PDF1 p77)**: `과실 전체가 적색이 나타나지 않고 옅은 핑크색만 띤다` · `과실 성숙이 너무 빠르거나 동화양분이 적을 때 발생함` · (착색불량) `비대와 성숙이 제대로 안된다` · `잎에 가려진 상태에서 다발생함` · `웃자람이 심한 포기에 발생` · `극고온 관리로 비대가 일찍끝남`. (PDF1 p50 착색불량) `성숙해도 착색이 덜되고 냄새가 심한 발효과와 착색자체가 불분명한 얼룩과로 나뉜다`.
-- **선단부 착색불량·백랍과 구분 (PDF1 p77)**: `선단부가 착색이 덜되는 칼슘부족 증상과 착색후 밀납으로 덮여 얼룩 생기는 백랍증상으로 구별됨`. `백랍과` — `저온단일조건인 12-3월에 발생`.
-- **발생원인 (PDF1 p50 착색불량)**: `겨울철 주야간온도와 지온이 낮게 관리될때` · `유기물시용이 너무 많고 산성토양에서 발생함`. (PDF1 p77 백랍과) `저온단일조건인 12-3월`.
-- **관리/대책 (PDF1 p77)**: `과실비대와 착색에 영향을 주는 가리질 추비와 영양제 살포한다` · `천정과 측창 환기를 최대한 한다`. (백랍과) `세포활력에 필요한 칼슘과 붕소, 마그네슘 시용량을 늘린다` · `착색비대제(비타민함유)살포함`. (PDF1 p50) `온도와 광선 관리 개선 및 균형시비(칼슘)한다`.
-- **관련 수치 (PDF1 p38 착색촉진)**: `주간에 23-25도 유지,야간 8-10도 유지함` · `시간대별로 변온관리하면 착색 좋아짐`. (PDF1 p44) `80% 착색된것을 수확하는 것이 유리하다`. 백랍과 발생기 `12-3월`(PDF1 p77).
+In poor color the whole fruit does not show red and takes on only a pale pink (PDF1 p77). It occurs when the maturation of the fruit is too fast or when assimilates are few (PDF1 p77). The source tells the calcium-shortage symptom of a poorly colored tip apart from waxy fruit, which occurs from December to March under conditions of low temperature and short days (PDF1 p77). The unit also holds the reddening of leaves at low temperature, which is not a symptom of phosphorus deficiency (PDF2 p65).
 
-## 저온 적자화 감별 (low-temperature reddening vs. phosphorus deficiency)  [PHY_POOR_COLOR]
-- **기작 (PDF2 p65)**: `주간에 광합성작용으로 생성된 탄수화물은 낮시간 동안에도 그 일부가 다른 기관으로 전류하지만 주로 해가 진 후 4~5시간 사이에 당의 형태로 다른 기관으로 전류한다`. `온도를 너무 높게 관리하면 호흡에 의한 광합성산물의 소모량이 증가하고, 너무 낮게 관리할 경우 전류량이 감소한다`.
-- **온도 임계 (PDF2 p65)**: `13℃ 정도로 관리하는 것이 바람직하지만 6℃ 이하의 저온에서는 전류능력이 현저히 저하한다`. `그 결과 잎에 당류가 축적되어 안토시아닌이 축적된다`.
-- **감별 (PDF2 p65)**: `저온에 의해 잎이 적자백화되는 것은 인산 결핍으로 인한 증상은 아니다`. 즉 저온성 잎 적자화(안토시아닌 축적)는 인산 결핍(phosphorus deficiency)과 감별해야 한다. `병충해 피해로 인해 잎이 적자색으로 띄는 경우는 거의 없다`.
-- **감별 관련 수치**: 전류 적온 `13℃`, 전류 현저 저하 임계 `6℃ 이하`, 해진 후 전류 시간대 `4~5시간` (PDF2 p65).
+## Symptoms
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+- **Fruit color**: the whole fruit does not show red and takes on only a pale pink (PDF1 p77).
+- **Maturation and assimilates**: the disorder occurs when the maturation of the fruit is too fast or when assimilates are few (PDF1 p77).
+- **Enlargement and maturation**: enlargement and maturation do not proceed properly (PDF1 p77).
+- **Shading**: the disorder occurs frequently on fruit that is covered by leaves (PDF1 p77).
+- **Overgrowth**: the disorder occurs on plants with severe overgrowth (PDF1 p77).
+- **Extreme heat**: under management at extremely high temperature the enlargement ends early (PDF1 p77).
+- **Two forms**: poor color divides into fermented fruit, which colors little even when mature and smells strongly, and mottled fruit, whose coloring itself is indistinct (PDF1 p50).
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+## Poor color at the tip and waxy fruit
 
-- `PDF1-p044-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg) — **관찰**: 녹색 베드 위 한 포기에 완전히 붉은 과실 1개와 백록색 미숙과 여러 개, 흰 꽃이 섞여 착색 단계가 제각각이다. **근거**: 착색 진행 단계·수확 적기 서술 `80% 착색된것을 수확하는 것이 유리하다` (PDF1 p44). **진단 활용**: 정상 착색 진행의 참조 이미지 — 착색불량(poor color, `PHY_POOR_COLOR`) 대비 기준.
-- `PDF1-p044-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg) — **관찰**: 흰 꽃 3송이와 가운데 꽃에 앉은 꿀벌 1마리, 아래에 녹색 어린 과실. 착색 이상은 보이지 않는 개화·수분 장면. **근거**: 착색불량과 직접 대응하는 시각 신호 없음 — 수분(pollination) 장면 (PDF1 p44). **진단 활용**: 착색불량 직접 신호 아님(참조 전용).
-- `PDF1-p050-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg) — **관찰**: 잎 사이에 작고 비대가 덜 된 황록색 미숙과 여러 개가 달려 있다. **근거**: `비대와 성숙이 제대로 안된다`·`잎에 가려진 상태에서 다발생함` (PDF1 p50). **진단 활용**: 잎 그늘 하 비대·성숙 저조 → 착색불량.
-- `PDF1-p050-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg) — **관찰**: 붉게 익은 과실이지만 어깨(윗부분)에 착색되지 않은 흰-크림색 부위가 뚜렷하다. **근거**: `성숙해도 착색이 덜되고`(착색불량) (PDF1 p50). **진단 활용**: 부분 착색불량(어깨·정부 백화) → poor color / 정부연질과 감별.
-- `PDF1-p050-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg) — **관찰**: 근접 촬영 과실의 어깨·정부가 백록색으로 착색되지 않았고 나머지는 적색이다. **근거**: `착색자체가 불분명한 얼룩과` (PDF1 p50). **진단 활용**: 정부·어깨 착색불량.
-- `PDF1-p050-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg) — **관찰**: 검은 멀칭 위 두 과실 — 하나는 거의 착색되지 않은 창백한 백색, 하나는 녹색 미숙과이다. **근거**: `착색자체가 불분명한 얼룩과` (PDF1 p50). **진단 활용**: 전면 착색불량/얼룩과.
-- `PDF1-p077-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p077-01.jpg) — **관찰**: 손에 든 과실 전체가 옅은 황록·연분홍만 띠고 붉은색이 나타나지 않는다. **근거**: `과실 전체가 적색이 나타나지 않고 옅은 핑크색만 띤다` (PDF1 p77). **진단 활용**: 전형적 착색불량.
-- `PDF1-p077-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p077-02.jpg) — **관찰**: 붉은 과실의 어깨·기부에 백색 밀랍상 얼룩이 덮여 있고, 옆에 녹백색 얼룩 미숙과가 있다. **근거**: `착색후 밀납으로 덮여 얼룩 생기는 백랍증상` (PDF1 p77). **진단 활용**: 백랍과(얼룩과, waxy fruit) 감별.
-- `PDF2-p065-01` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-01.jpg) — **관찰**: 인산 시비농도(0·0.5·1.0·2.0·4.0·6.0 mM)별 포기 상단 촬영 격자 — 저농도에서 잎이 작고 적자색, 고농도에서 황록·황화 경향. **근거**: 인산 시비농도 시험 및 감별 `저온에 의해 잎이 적자백화되는 것은 인산 결핍으로 인한 증상은 아니다` (PDF2 p65). **진단 활용**: 인산 결핍(phosphorus deficiency) vs 저온 적자화(안토시아닌 축적) 감별.
-- `PDF2-p065-02` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-02.jpg) — **관찰**: 다른 품종(매향·금향) 인산 농도별 포기 격자 — 저농도 적자·위축, 고농도 황화. **근거**: 인산 시비농도 시험 (PDF2 p65). **진단 활용**: 품종별 인산 결핍 vs 적자화 감별.
-- `PDF2-p065-03` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-03.jpg) — **관찰**: 백색 화분 펄라이트 위 건전한 진녹색 3출엽 포기(상단 촬영). **근거**: 인산 감별 시험의 정상 대조 포기 (PDF2 p65). **진단 활용**: 정상 대조 — 적자화·황화 비교 기준.
-- `PDF2-p065-04` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-04.jpg) — **관찰**: 근접 3출엽, 잎 가장자리가 짙은 갈색으로 괴사하고 잎면에 적자색이 돈다. **근거**: 저온 적자화/인산 결핍 잎 증상 (PDF2 p65). **진단 활용**: 잎 가장자리 괴사+적자화 → 감별 대상.
-- `PDF2-p065-05` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-05.jpg) — **관찰**: 근접 잎, 진녹색 바탕에 가장자리·일부 소엽이 적갈·자색으로 변색. **근거**: 잎 적자화(안토시아닌 축적) (PDF2 p65). **진단 활용**: 적자화 감별.
-- `PDF2-p065-06` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-06.jpg) — **관찰**: 근접 3출엽, 가장자리 갈변 괴사가 광범위하고 자색이 돈다. **근거**: 인산 결핍/적자화 잎 증상 (PDF2 p65). **진단 활용**: 가장자리 괴사형 감별.
-- `PDF2-p065-07` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-07.jpg) — **관찰**: 화분 상단 촬영, 잎이 작고 어두운 적녹색으로 위축된 포기(저인산 처리). **근거**: 저인산 조건의 위축·적자화 (PDF2 p65). **진단 활용**: 인산 결핍 위축 감별.
-- `PDF2-p065-08` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-08.jpg) — **관찰**: 역광 근접 잎에 자갈색 얼룩(엽맥 사이)이 번지고 엽맥은 녹색으로 남음. **근거**: 안토시아닌 축적에 의한 잎 적자화 (PDF2 p65). **진단 활용**: 저온 적자화 감별.
-- `PDF2-p065-09` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-09.jpg) — **관찰**: 근접 잎 중앙·엽맥 사이에 자갈색 반점이 번짐. **근거**: 안토시아닌 축적/적자화 (PDF2 p65). **진단 활용**: 적자화 감별.
-- `PDF2-p065-10` [열기](../../../assets/pdf_images/PDF2/PDF2-p065-10.jpg) — **관찰**: 근접 잎 가장자리가 적자·갈색으로 변하고 잎이 안으로 말리며 주변 노엽이 갈변. **근거**: 적자화+가장자리 괴사 (PDF2 p65). **진단 활용**: 저온 적자화 vs 인산 결핍 감별.
+- **Distinction**: the calcium-shortage symptom, in which the tip colors less, is told apart from the white-wax symptom, in which the fruit is covered with wax after coloring and mottling forms (PDF1 p77).
+- **Waxy fruit**: it occurs from December to March, under conditions of low temperature and short days (PDF1 p77).
+
+## Causes
+
+- **Low temperature in winter**: the disorder occurs when the day and night temperature and the soil temperature are managed low in winter (PDF1 p50).
+- **Organic matter and acid soil**: the disorder occurs when too much organic matter is applied and in acid soil (PDF1 p50).
+- **Waxy fruit**: conditions of low temperature and short days from December to March (PDF1 p77).
+
+## Management
+
+- **Potassium and nutrient products**: potassium topdressing and nutrient products that affect the enlargement and the coloring of the fruit are applied (PDF1 p77).
+- **Ventilation**: the roof and the side windows are ventilated to the maximum (PDF1 p77).
+- **Waxy fruit, nutrients**: the amounts of calcium, boron and magnesium applied, which are needed for the vitality of the cells, are raised (PDF1 p77).
+- **Waxy fruit, spray**: a coloring and enlargement product that contains vitamins is sprayed (PDF1 p77).
+- **Temperature, light and fertilization**: the management of temperature and light is improved, and fertilization is balanced (calcium) (PDF1 p50).
+
+## Quantitative criteria
+
+- **Promotion of coloring**: 23 to 25 °C is kept in the daytime and 8 to 10 °C at night; coloring improves when the temperature is varied by time of day (PDF1 p38).
+- **Harvest stage**: harvesting fruit that is 80% colored is advantageous (PDF1 p44).
+- **Period of waxy fruit**: December to March (PDF1 p77).
+
+## Differential of reddening at low temperature from phosphorus deficiency
+
+- **Mechanism**: part of the carbohydrates produced by photosynthesis in the daytime is translocated to other organs during the daytime too, but they are translocated to other organs mainly in the 4 to 5 hours after sunset, in the form of sugar (PDF2 p65). When the temperature is managed too high, the consumption of photosynthates by respiration rises, and when it is managed too low, the amount translocated falls (PDF2 p65).
+- **Temperature threshold**: management at about 13 °C is desirable, but at low temperatures of 6 °C or below the capacity of translocation falls markedly (PDF2 p65). As a result sugars accumulate in the leaves and anthocyanin accumulates (PDF2 p65).
+- **Differential**: the reddish purple discoloration of the leaves by low temperature is not a symptom of phosphorus deficiency (PDF2 p65). The reddening of leaves at low temperature (accumulation of anthocyanin) is therefore to be told apart from phosphorus deficiency (PDF2 p65). There is almost no case in which the leaves turn reddish purple through damage by diseases and pests (PDF2 p65).
+- **Numbers of the differential**: the proper temperature of translocation is 13 °C, the threshold of a marked fall of translocation is 6 °C or below, and the time of translocation after sunset is 4 to 5 hours (PDF2 p65).
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p044-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg)): Observation: on one plant above a green bed, one fully red fruit, several whitish green immature fruits and white flowers are mixed, at different stages of coloring. Ground: the statement on the stages of coloring and the proper time of harvest, that harvesting fruit that is 80% colored is advantageous (PDF1 p44). Use for diagnosis: a reference image of the normal progress of coloring; the baseline against which poor color (`PHY_POOR_COLOR`) is compared.
+- **`PDF1-p044-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg)): Observation: three white flowers with one honeybee on the middle flower, and green young fruit below; a scene of flowering and pollination in which no abnormality of coloring is seen. Ground: no visual signal that corresponds directly to poor color; a scene of pollination (PDF1 p44). Use for diagnosis: it is not a direct signal of poor color (reference only).
+- **`PDF1-p050-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg)): Observation: several small, yellowish green immature fruits of poor enlargement hang between the leaves. Ground: enlargement and maturation do not proceed properly; the disorder occurs frequently on fruit that is covered by leaves (PDF1 p50). Use for diagnosis: poor enlargement and maturation in the shade of leaves leads to poor color.
+- **`PDF1-p050-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg)): Observation: a fruit that is ripe and red, with a distinct uncolored white to cream area at the shoulder (upper part). Ground: the fruit colors little even when mature (poor color) (PDF1 p50). Use for diagnosis: partial poor color (whitening of the shoulder and the apex), a case for the differential between poor color and tip soft fruit.
+- **`PDF1-p050-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg)): Observation: a close-up of a fruit whose shoulder and apex are whitish green and uncolored, while the rest is red. Ground: mottled fruit, whose coloring itself is indistinct (PDF1 p50). Use for diagnosis: poor color of the apex and the shoulder.
+- **`PDF1-p050-04`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)): Observation: two fruits on black mulch; one is a pale white with almost no coloring, and one is a green immature fruit. Ground: mottled fruit, whose coloring itself is indistinct (PDF1 p50). Use for diagnosis: poor color of the whole fruit, or mottled fruit.
+- **`PDF1-p077-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p077-01.jpg)): Observation: the whole of a fruit held in the hand shows only a pale yellowish green and light pink, and no red appears. Ground: the whole fruit does not show red and takes on only a pale pink (PDF1 p77). Use for diagnosis: typical poor color.
+- **`PDF1-p077-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p077-02.jpg)): Observation: white waxy mottling covers the shoulder and the base of a red fruit, and beside it is a greenish white mottled immature fruit. Ground: the white-wax symptom, in which the fruit is covered with wax after coloring and mottling forms (PDF1 p77). Use for diagnosis: differentiation of waxy fruit (mottled fruit).
+- **`PDF2-p065-01`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-01.jpg)): Observation: a grid of plants photographed from above, by phosphate concentration of the fertilizer solution (0, 0.5, 1.0, 2.0, 4.0 and 6.0 mM); at low concentration the leaves are small and reddish purple, and at high concentration they tend toward yellowish green and yellowing. Ground: the trial of phosphate concentrations and the differential statement that the reddish purple discoloration of the leaves by low temperature is not a symptom of phosphorus deficiency (PDF2 p65). Use for diagnosis: differentiation of phosphorus deficiency from reddening at low temperature (accumulation of anthocyanin).
+- **`PDF2-p065-02`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-02.jpg)): Observation: a grid of plants of other cultivars (Maehyang, Keumhyang) by phosphate concentration; reddish purple and shrunken at low concentration, yellowed at high concentration. Ground: the trial of phosphate concentrations (PDF2 p65). Use for diagnosis: differentiation of phosphorus deficiency from reddening, by cultivar.
+- **`PDF2-p065-03`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-03.jpg)): Observation: a healthy plant with dark green trifoliate leaves on perlite in a white pot (photographed from above). Ground: the normal control plant of the phosphate differential trial (PDF2 p65). Use for diagnosis: the normal control; the baseline for the comparison of reddening and yellowing.
+- **`PDF2-p065-04`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-04.jpg)): Observation: a close-up of a trifoliate leaf; the leaf margin is necrotic and dark brown, and the leaf surface has a reddish purple tinge. Ground: the leaf symptom of reddening at low temperature or of phosphorus deficiency (PDF2 p65). Use for diagnosis: necrosis of the leaf margin together with reddening, a case for the differential.
+- **`PDF2-p065-05`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-05.jpg)): Observation: a close-up of a leaf; on a dark green ground, the margin and some leaflets are discolored reddish brown and purple. Ground: reddening of the leaf (accumulation of anthocyanin) (PDF2 p65). Use for diagnosis: differentiation of reddening.
+- **`PDF2-p065-06`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-06.jpg)): Observation: a close-up of a trifoliate leaf; the browning and necrosis of the margin is extensive, with a purple tinge. Ground: the leaf symptom of phosphorus deficiency or of reddening (PDF2 p65). Use for diagnosis: differentiation of the form with necrosis of the margin.
+- **`PDF2-p065-07`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-07.jpg)): Observation: a pot photographed from above; a plant whose leaves are small, a dark reddish green and shrunken (low phosphate treatment). Ground: shrinking and reddening under the condition of low phosphate (PDF2 p65). Use for diagnosis: differentiation of the shrinking of phosphorus deficiency.
+- **`PDF2-p065-08`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-08.jpg)): Observation: a close-up of a backlit leaf; purplish brown blotches spread between the veins, and the veins stay green. Ground: reddening of the leaf through the accumulation of anthocyanin (PDF2 p65). Use for diagnosis: differentiation of reddening at low temperature.
+- **`PDF2-p065-09`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-09.jpg)): Observation: a close-up of a leaf; purplish brown spots spread in the center of the leaf and between the veins. Ground: accumulation of anthocyanin, or reddening (PDF2 p65). Use for diagnosis: differentiation of reddening.
+- **`PDF2-p065-10`** ([image](../../../assets/pdf_images/PDF2/PDF2-p065-10.jpg)): Observation: a close-up of a leaf; the leaf margin turns reddish purple and brown, the leaf rolls inward, and the old leaves around it are browned. Ground: reddening together with necrosis of the margin (PDF2 p65). Use for diagnosis: differentiation of reddening at low temperature from phosphorus deficiency.
+
+## Limits
+
+- The source word for the discoloration of the leaves by low temperature reads literally as reddish purple whitening (PDF2 p65); it is rendered as reddish purple discoloration, and the element whitening is unverified.
+- The names fermented fruit, mottled fruit and waxy fruit are literal renderings of the source terms (PDF1 p50, PDF1 p77).
+- The ground of the image `PDF1-p050-01` cites two statements that the section Symptoms cites from PDF1 p77, whereas the image belongs to PDF1 p50.
+- The image `PDF1-p044-03` is not a direct signal of poor color and serves as a reference only.
+- The statements carry a page and no ground id.

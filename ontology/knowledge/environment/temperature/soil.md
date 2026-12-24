@@ -1,32 +1,86 @@
 ---
 id: ENV_TEMP_SOIL
 type: knowledge
-title: "지온 (soil temperature)"
+title: "Soil temperature"
 status: draft
+domain: environment
+sources: [PDF1, PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Soil temperature
 
-# environment/temperature/soil (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+This unit holds the statements on the soil temperature, the temperature of the root zone. A soil temperature of about 18 °C
+by day is good for nutrient uptake, and it is 10 °C or above at night [PDF1.p001.q08]; the optimum for the growth of the
+underground part is 18 to 20 °C [PDF1.p017.q06]. Growth abnormalities arise at the low limit of 12 to 13 °C
+[PDF1.p017.q01] and growth disorders at the high limit of 30 °C [PDF1.p017.q07]. Nutrient uptake rises with the soil
+temperature in a table of PDF2 that holds data on tomato (PDF2 p19).
 
-## 지온(근권 온도)  [ENV_TEMP_SOIL]
+## Criteria
 
-- **적정/기준**:
-  - PDF1 p1: `"지온: 낮에는 18℃정도가 양분흡수에 좋으며 야간은 10℃ 이상임"`
-  - PDF1 p17: `"지하부 생육적온은 18-20℃ 기준임"`
-  - PDF1 p15(생육초기): `"주간온도는 23-26℃로 관리하며 지온은 18℃임"`
-  - PDF1 p2: `"지온은 타 작물에 비해 약간 낮게 유지되어야 생육 좋음"`
-  - PDF1 p14(개관): `"시설내 온도와 지온이 약간 낮은게 뿌리발육과 2화방 분화에 유리함"`
-- **한계/장해**:
-  - PDF1 p17: `"저온한계 지온 12~13℃로 생육이상이 생김"` / `"고온한계 지온은 30℃로 생육장해가 생김"` / `"뿌리가 한번 손상되면 회복되기가 힘들다"`
-  - PDF1 p16: `"높은지온 상태에서는 신근발생이 저하되고 나온 뿌리도 갈변한다"`
-  - PDF1 p17(고온장해): `"뿌리가 갈변하며 신근 발생이 적다"` / `"토경에서 지온높으면 가스장해가 많아짐"`
-  - PDF1 p51(시들음병): `"지온이 16도 이하로 내려가면서 발병이 줄어듬"`
-  - PDF2 p9(표3-1, 토마토 지온별 양분흡수): `"지온 10℃에서 질산태질소 26.3mg, 인산 2.7mg, 칼리 42.9mg이 흡수된 데 비해 15℃, 25℃로 지온을 올리면 그 흡수량이 1~3배까지 증가한다"`
-  - PDF2 p9: `"재배온도를 낮게 관리할 때 흡수량이 가장 현저하게 적어지는 양분은 인산과 칼륨이며, 질산태질소도 흡수량이 적어진다"` / `"암모늄태질소는 재배 온도가 낮아져도 흡수량이 크게 변화하지 않으며, 칼슘과 마그네슘도 온도의 영향을 비교적 적게 받는다"`
-- **관리방법**:
-  - PDF1 p16: `"35% 차광막 피복하고 발근제와 칼슘제를 엽면살포한다"`(정식포장 지온 낮춤)
-  - PDF1 p17: `"차광막 피복으로 고온을 철저히 방지한다"` / `"두둑에 지온계를 꽂아 수시로 체크함"`
-  - PDF1 p10(온수순환): `"두둑 및 지중에 온수순환시켜 지온을 높인다"` / `"지온을 균일하게 하여 생장이 고르다"`
-  - PDF2 p9: `"기온만 오르고 지온이 올라가지 않으면 피복 효과가 크지 않다. 작물이 균형 있게 양분을 흡수하기 위해서는 무엇보다도 토양 온도를 적절하게 유지하는 것이 중요하다"`
-- **feature 연관**: `FT_RT`(배지온 ℃). 지온-양분흡수 연동은 `FT_REC`(배지 EC)·`FT_NUTRIENT`. 난방 `FT_FCU_PUMP`(지중가온).
+- **Day and night**: by day a soil temperature of about 18 °C is good for nutrient uptake, and at night it is 10 °C or above
+  [PDF1.p001.q08].
+- **Underground part**: the optimum temperature for the growth of the underground part has a standard of 18 to 20 °C
+  [PDF1.p017.q06].
+- **Early growth period**: the daytime temperature is managed at 23 to 26 °C and the soil temperature is 18 °C
+  [PDF1.p015.q07].
+- **Compared with other crops**: growth is good when the soil temperature is kept slightly lower than for other crops
+  [PDF1.p002.q08].
+- **Roots and second flower cluster**: a slightly low temperature inside the facility and a slightly low soil temperature
+  favor root development and the differentiation of the second flower cluster [PDF1.p014.q19].
+
+## Constraints and disorders
+
+- **Low limit**: at the low limit of soil temperature, 12 to 13 °C, growth abnormalities arise [PDF1.p017.q01].
+- **High limit**: at the high limit of soil temperature, 30 °C, growth disorders arise [PDF1.p017.q07].
+- **Root damage**: once the roots are damaged, recovery is difficult [PDF1.p017.q08].
+- **High soil temperature at transplanting**: at a high soil temperature the emergence of new roots declines, and the roots
+  that have emerged turn brown [PDF1.p016.q06].
+- **High-temperature disorder**: the roots turn brown and few new roots emerge [PDF1.p017.q09]. In soil culture, a high soil
+  temperature increases gas injury [PDF1.p017.q10].
+- **Wilt**: the occurrence of wilt declines as the soil temperature falls to 16 °C or below [PDF1.p051.q02].
+- **Nutrient uptake by soil temperature (Table 3-1, tomato)**: at a soil temperature of 10 °C, 26.3 mg of nitrate nitrogen,
+  2.7 mg of phosphate and 42.9 mg of potash are taken up; when the soil temperature is raised to 15 °C and 25 °C, the uptake
+  increases up to 1 to 3 times (PDF2 p19).
+- **Nutrients most affected by low temperature**: when the cultivation temperature is kept low, the nutrients whose uptake
+  falls most markedly are phosphate and potassium, and the uptake of nitrate nitrogen falls too [PDF2.p018.q03].
+- **Nutrients least affected by low temperature**: the uptake of ammonium nitrogen does not change much when the cultivation
+  temperature falls, and calcium and magnesium are affected relatively little by the temperature (PDF2 p18).
+
+## Management
+
+- **Lowering the soil temperature of the transplanting field**: a 35% shade screen is put on, and a rooting agent and a
+  calcium agent are applied as a foliar spray [PDF1.p016.q05].
+- **Shade screen**: covering with a shade screen prevents high temperature thoroughly [PDF1.p017.q11].
+- **Measurement**: a soil thermometer is stuck into the ridge and checked at any time [PDF1.p017.q12].
+- **Hot-water circulation**: hot water is circulated on the ridge and in the ground to raise the soil temperature
+  [PDF1.p010.q03]. The soil temperature is made uniform, so growth is even [PDF1.p010.q12].
+- **Covering and soil temperature**: when only the air temperature rises and the soil temperature does not, the effect of the
+  covering is small (PDF2 p18). For the crop to take up nutrients in balance, keeping the soil temperature adequate matters
+  above all (PDF2 p18).
+
+## Related features
+
+- **Feature**: `FT_RT` (substrate temperature in °C).
+- **Link to nutrient uptake**: the link between soil temperature and nutrient uptake concerns `FT_REC` (substrate EC) and
+  `FT_NUTRIENT`.
+- **Heating**: `FT_FCU_PUMP` (heating in the ground).
+
+## Limits
+
+- Table 3-1 of PDF2 holds data on tomato, not on the strawberry; whether the values apply directly to the strawberry is
+  unverified.
+- The Korean file cited the statements of PDF2 as `PDF2 p9` with no ground id. In `reference/text/pdf2_clean.txt` they stand
+  under the page markers 18 and 19, and page 9 holds another subject; the page references here follow the page markers, and
+  the one statement that a ground record holds word for word carries its ground id [PDF2.p018.q03]. The pages are not compared
+  with the PDF file itself.
+- The source gives the nutrient amounts of Table 3-1 in mg without a reference quantity (per plant or per period) in the quoted
+  sentence.

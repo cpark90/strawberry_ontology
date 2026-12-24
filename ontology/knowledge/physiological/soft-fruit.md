@@ -1,31 +1,74 @@
 ---
 id: PHY_SOFT_FRUIT
 type: knowledge
-title: "무름과 (soft fruit)"
+title: "Soft fruit"
 status: draft
+domain: physiological
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [fruiting, postharvest]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# physiological/soft-fruit (draft)
+# Soft fruit
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 무름과 (연질과)  [PHY_SOFT_FRUIT]
-- **증상 (PDF1 p76 무름과)**: `비대기 질소질과다로 비대는 빠르나 과육은 물러짐`. (PDF1 p50 정부연질과) `과실끝이 물러지면서 연백색으로 변한다` · `출하하여 유통중 갑자기 변색되며 부패한다` · `과실수확에 소요되는 일수가 길어질수록 다발생`. (PDF1 p44) `장희와 설향은 고온에서 경도가 약해진다` · `시설내 극고온에 처해지면 금방 물러진다`.
-- **발생원인 (PDF1 p76 무름과)**: `비대기 질소질과다` · `과도한 적엽이나 엽면적이 적어 광합성 작용이 미흡할때 발생` · `토양 과습으로 뿌리신장불량` · `생육조절용 칼슘성분 부족시`. (PDF1 p56 질소질 과잉) `선단무름과, 저장성 떨어짐`. (PDF1 p43) `칼슘결핍 장해가 다발생하여 착색불량, 무름과가 많아진다`.
-- **관리/대책 (PDF1 p76 무름과)**: `칼슘함유된 비료관주, 엽면살포`. (PDF1 p50 정부연질과) `재배환경을 개선하고 칼슘과 붕산을 엽면살포함`. (PDF1 p46) `물러짐이 심해지므로 속효성 영일칼슘 살포한다`. (PDF1 p44) `무름증상예방+착색촉진용 칼슘제 살포함`.
-- **관련 수치**: 근거 없음 (무름과 전용 온도·수치 기준 없음; 관련 정성 조건 `고온`·`질소질과다`·`과습`만 서술 — PDF1 p76·p44·p56).
+In soft fruit, an excess of nitrogen in the enlargement period makes the enlargement fast but the flesh soft (PDF1 p76). In tip soft fruit the tip of the fruit softens and turns a pale white (PDF1 p50). The cultivars Akihime and Seolhyang lose firmness at high temperature (PDF1 p44).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Flesh**: through an excess of nitrogen in the enlargement period the enlargement is fast, but the flesh softens (PDF1 p76).
+- **Tip soft fruit**: the tip of the fruit softens and turns a pale white (PDF1 p50).
+- **Distribution**: after shipping, the fruit suddenly discolors and rots during distribution (PDF1 p50).
+- **Days to harvest**: tip soft fruit occurs more frequently the longer the number of days needed to harvest the fruit (PDF1 p50).
+- **Cultivars**: Akihime and Seolhyang lose firmness at high temperature (PDF1 p44).
+- **Extreme heat**: fruit that is exposed to extremely high temperature inside the facility softens soon (PDF1 p44).
 
-- `PDF1-p044-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg) — **관찰**: 베드 위 한 포기에 붉은 완숙과 1개와 백록색 미숙과 여러 개, 흰 꽃이 섞여 있다. 무름(연질) 자체는 근접으로 드러나지 않음. **근거**: `장희와 설향은 고온에서 경도가 약해진다` (PDF1 p44). **진단 활용**: 고온기 경도 저하 배경 참조 — 무름과(soft fruit, `PHY_SOFT_FRUIT`), 직접 무름 신호는 약함.
-- `PDF1-p044-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg) — **관찰**: 흰 꽃 3송이와 꿀벌 1마리, 아래 녹색 어린 과실의 수분 장면. 무름 증상 없음. **근거**: 무름과와 직접 대응하는 시각 신호 없음(수분 장면) (PDF1 p44). **진단 활용**: 무름과 직접 신호 아님(참조 전용).
-- `PDF1-p050-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg) — **관찰**: 잎 사이 작고 비대가 덜 된 황록색 미숙과 여러 개. **근거**: p50 정부연질과 맥락의 미숙·비대 저조 (PDF1 p50). **진단 활용**: 비대 저조 — 정부연질과 배경.
-- `PDF1-p050-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg) — **관찰**: 붉게 익은 과실의 어깨·정부가 착색되지 않은 연백색이다. **근거**: `과실끝이 물러지면서 연백색으로 변한다`(정부연질과) (PDF1 p50). **진단 활용**: 정부연질과(tip soft fruit) 시각 신호.
-- `PDF1-p050-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg) — **관찰**: 근접 과실의 정부·어깨가 백록색으로 물러 보이고 나머지는 적색. **근거**: `과실끝이 물러지면서 연백색으로 변한다` (PDF1 p50). **진단 활용**: 정부연질과.
-- `PDF1-p050-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg) — **관찰**: 검은 멀칭 위 창백한 백색 과실과 녹색 미숙과. **근거**: p50 정부연질과·착색불량 맥락 (PDF1 p50). **진단 활용**: 정부 백화·연질 참조.
-- `PDF1-p056-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p056-01.jpg) — **관찰**: 백색 화분 펄라이트 위 3출엽, 노엽이 짙은 적갈색으로 괴사하고 자색이 돈다. 과실이 아닌 잎 증상. **근거**: `질소질 과잉` → `선단무름과, 저장성 떨어짐` 맥락 (PDF1 p56). **진단 활용**: 질소 과잉(N excess) 정황 — 무름과 유발 배경(잎 지표, 직접 과실 신호 아님).
-- `PDF1-p056-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p056-02.jpg) — **관찰**: 사람 손이 베드 위 포기 군락을 누르는 장면, 잎만 보이고 증상 근접 없음. **근거**: p56 질소질 과잉 정황과 연관되나 특정 증상 미표시 (PDF1 p56). **진단 활용**: 무름과 직접 신호 아님(정황 참조).
-- `PDF1-p076-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg) — **관찰**: 검은 멀칭 위 완숙 적색 과실 2개, 광택이 강하다. **근거**: `비대기 질소질과다로 비대는 빠르나 과육은 물러짐`(무름과) (PDF1 p76). **진단 활용**: 무름과(연질과).
-- `PDF1-p076-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg) — **관찰**: 물기 있는 완숙 적색 과실 1개, 광택이 강하고 무를 듯한 질감. **근거**: `과육은 물러짐`(무름과) (PDF1 p76). **진단 활용**: 무름과.
-- `PDF1-p076-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg) — **관찰**: 근접 촬영 과실, 꽃받침 아래 어깨가 연녹·창백하고 나머지는 광택 적색. **근거**: `비대기 질소질과다로 … 과육은 물러짐`(무름과) (PDF1 p76). **진단 활용**: 무름+어깨 착색불량 복합.
+## Causes
+
+- **Nitrogen**: an excess of nitrogen in the enlargement period (PDF1 p76).
+- **Photosynthesis**: the disorder occurs when photosynthesis is insufficient through excessive leaf removal or a small leaf area (PDF1 p76).
+- **Soil moisture**: poor elongation of the roots through excess moisture of the soil (PDF1 p76).
+- **Calcium**: the disorder occurs when the calcium component for the regulation of growth is short (PDF1 p76).
+- **Nitrogen excess**: under an excess of nitrogen, fruit with a soft tip occurs and storability falls (PDF1 p56).
+- **Calcium deficiency**: the calcium-deficiency disorder occurs frequently, and poor color and soft fruit increase (PDF1 p43).
+
+## Management
+
+- **Calcium fertilizer**: fertilizer that contains calcium is drenched and applied as a foliar spray (PDF1 p76).
+- **Tip soft fruit**: the cultivation environment is improved, and calcium and boric acid are applied as a foliar spray (PDF1 p50).
+- **Fast-acting calcium**: softening becomes severe, so a fast-acting calcium product that the source names by trade name is sprayed (PDF1 p46); a product name is a regulated fact and is checked against the register of the country before use.
+- **Calcium product**: a calcium product for the prevention of softening and the promotion of coloring is sprayed (PDF1 p44).
+
+## Quantitative criteria
+
+- **Numbers**: no source. The sources give no temperature or numeric criterion specific to soft fruit; they state only the related qualitative conditions high temperature, excess of nitrogen and excess moisture (PDF1 p76, PDF1 p44, PDF1 p56).
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p044-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg)): Observation: on one plant above a bed, one red ripe fruit, several whitish green immature fruits and white flowers are mixed; softening itself does not show in a close-up. Ground: Akihime and Seolhyang lose firmness at high temperature (PDF1 p44). Use for diagnosis: a background reference for the loss of firmness in the hot season, for soft fruit (`PHY_SOFT_FRUIT`); the direct signal of softening is weak.
+- **`PDF1-p044-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg)): Observation: a scene of pollination with three white flowers, one honeybee and green young fruit below; there is no symptom of softening. Ground: no visual signal that corresponds directly to soft fruit; a scene of pollination (PDF1 p44). Use for diagnosis: it is not a direct signal of soft fruit (reference only).
+- **`PDF1-p050-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg)): Observation: several small, yellowish green immature fruits of poor enlargement between the leaves. Ground: immaturity and poor enlargement in the context of tip soft fruit on the page (PDF1 p50). Use for diagnosis: poor enlargement; the background of tip soft fruit.
+- **`PDF1-p050-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg)): Observation: the shoulder and the apex of a fruit that is ripe and red are an uncolored pale white. Ground: the tip of the fruit softens and turns a pale white (tip soft fruit) (PDF1 p50). Use for diagnosis: the visual signal of tip soft fruit.
+- **`PDF1-p050-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg)): Observation: a close-up of a fruit whose apex and shoulder are whitish green and look soft, while the rest is red. Ground: the tip of the fruit softens and turns a pale white (PDF1 p50). Use for diagnosis: tip soft fruit.
+- **`PDF1-p050-04`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)): Observation: a pale white fruit and a green immature fruit on black mulch. Ground: the context of tip soft fruit and poor color on the page (PDF1 p50). Use for diagnosis: a reference for whitening and softening of the apex.
+- **`PDF1-p056-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p056-01.jpg)): Observation: trifoliate leaves on perlite in a white pot; the old leaves are necrotic, a dark reddish brown, with a purple tinge; a leaf symptom, not a fruit symptom. Ground: the context of nitrogen excess, which leads to fruit with a soft tip and reduced storability (PDF1 p56). Use for diagnosis: circumstances of nitrogen excess, the background that induces soft fruit (a leaf indicator, not a direct signal on the fruit).
+- **`PDF1-p056-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p056-02.jpg)): Observation: a scene in which a human hand presses down on a stand of plants above a bed; only leaves are seen, and there is no close-up of a symptom. Ground: related to the circumstances of nitrogen excess on the page, but no particular symptom is shown (PDF1 p56). Use for diagnosis: it is not a direct signal of soft fruit (a reference for the circumstances).
+- **`PDF1-p076-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg)): Observation: two fully ripe red fruits on black mulch, with a strong gloss. Ground: through an excess of nitrogen in the enlargement period the enlargement is fast, but the flesh softens (soft fruit) (PDF1 p76). Use for diagnosis: soft fruit.
+- **`PDF1-p076-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg)): Observation: one wet, fully ripe red fruit, with a strong gloss and a texture that looks about to soften. Ground: the flesh softens (soft fruit) (PDF1 p76). Use for diagnosis: soft fruit.
+- **`PDF1-p076-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg)): Observation: a close-up of a fruit; the shoulder below the calyx is light green and pale, and the rest is a glossy red. Ground: through an excess of nitrogen in the enlargement period the flesh softens (soft fruit) (PDF1 p76). Use for diagnosis: softening combined with poor color of the shoulder.
+
+## Limits
+
+- The sources give no numeric criterion specific to soft fruit (PDF1 p76, PDF1 p44, PDF1 p56).
+- The source names the fast-acting calcium product by trade name (PDF1 p46); the trade name is not rendered in this unit.
+- The images `PDF1-p044-03` and `PDF1-p056-02` are not direct signals of soft fruit and serve as references only.
+- The observations of the images `PDF1-p076-01`, `PDF1-p076-02` and `PDF1-p076-03` in this unit differ from the observations of the same images in the units [hard-fruit.md](hard-fruit.md) and [deformed-fruit.md](deformed-fruit.md); which observation matches each image is unverified.
+- The statements carry a page and no ground id.

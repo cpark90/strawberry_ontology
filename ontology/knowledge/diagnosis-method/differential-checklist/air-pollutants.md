@@ -1,11 +1,31 @@
 ---
+id: METHOD_AIR_POLLUTANTS
 type: knowledge
-title: "주변 대기오염물질 (air pollutants)"
+title: "Air pollutants"
 status: draft
+domain: diagnosis-method
+sources: [PDF3]
+confidence: very-low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Air pollutants
 
-# 주변 대기오염물질 (air pollutants)
+## Summary
 
-출처: `reference/about_strawberry3.pdf` p7.
+This unit holds one item of the [differential diagnosis checklist](README.md) (PDF3 p7). The item asks whether the crop was
+exposed to air pollutants in the surroundings, such as ozone (O3) and sulfur dioxide (SO2).
 
-- **주변 대기오염물질**: 오존(O3)·아황산가스(SO2) 등 대기오염 노출 여부.
+## Check item
+
+- **Air pollutants in the surroundings**: whether the crop was exposed to air pollution such as ozone (O3) or sulfur dioxide
+  (SO2) (PDF3 p7).
+
+## Limits
+
+none

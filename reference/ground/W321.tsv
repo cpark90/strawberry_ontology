@@ -1,0 +1,12 @@
+id	locator	quote
+W321.q01	section Daily light integral for strawberry	Under natural light, DLI can exceed 60 mol/m2/d during summer long day conditions and can be less than 5 mol/m2/d during overcast winter short day conditions. Greenhouse structure and glazing would cut 30-50% of DLI by reflection and shading.
+W321.q02	section Daily light integral for strawberry	We consider minimum and optimum DLI inside the greenhouse for strawberry as 10-12 mol/m2/d and 20-25 mol/m2/d, respectively. DLI exceeding 30 mol/m2/d seems to impart stress to strawberry plants.
+W321.q03	section Linear yield increase over cumulative light	Cumulative yields of fruiting crops often exhibit a linear correlation with cumulative light (sum of all DLIs).
+W321.q04	section Linear yield increase over cumulative light	For example, initial productivity of strawberry (1-2 months after transplanting) is largely dependent on the flower initiation status of the planting materials.
+W321.q05	section Photosynthetic lighting use	Until recently, supplemental photosynthetic lighting was not commonly applied over strawberry, due to its costs.
+W321.q06	section Photosynthetic lighting use	For example, the conventional lighting such as high pressure sodium lamps has an energy-to-photon conversion around 1.0 – 1.7 micro-mole/J, while high efficient LED lights today exceeds 3.0 micro-mol/J, a 2-3 time higher efficiency.
+W321.q07	section Photosynthetic lighting use	To further increase the economic impact of using LEDs, we recommend either targeted lighting over the plant canopy or a full-canopy production approach (e.g., using movable gutter system) so that wasteful use of lighting can be minimized (Kubota, 2019?).
+W321.q08	section Photosynthetic lighting use	Among limited information, a 100-200 micro-mol/m2/s PPFD seems to be a typical light intensity applied for strawberry.
+W321.q09	section Photosynthetic lighting use	For example, additional DLIs that can be achieved at these light intensities are 4.68-9.36 mol/m2/d for 13 hours and 5.76-11.52 mol/m2/d for 16 hours of lighting when operated continuously.
+W321.q10	section Photosynthetic lighting use	The goal of supplemental lighting is to achieve a minimum of 12 mol/m2/d daily light integral as a total of solar and supplemental lighting.
+W321.q11	section Photosynthetic lighting use	Photoperiod should be selected based on cultivars, specifically their photoperiodic type as well as sensitivity to a dormancy-inducing short-day condition.

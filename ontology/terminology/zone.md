@@ -1,15 +1,27 @@
 ---
 type: term
-title: "구역 (zone)"
-category: "온톨로지 체계(system)"
-summary: "farm을 나눈 4개 재배 구역(Z1~Z4), 인용·PZ의 단위"
+title: "Zone"
+category: "system"
+summary: "A part of a farm with its own sensors and actuators"
 order: 6
 ---
+# Zone
 
-# 구역 (zone)
+## Definition
 
-구역(zone)은 한 farm을 나눈 4개 재배 구역(Z1~Z4)이다. env·root·ctrl 세 축에서 worst top-2로
-인용되며, 우선 점검 구역(PZ) 판정의 단위가 된다.
+A zone is a part of a farm with its own sensors and actuators. A reading of a sensor and a log entry of an actuator belong to one
+zone of one farm, and a feature of the farm is computed over its zones. The benchmark data holds four zones per farm, `Z1` to
+`Z4`.
 
-- 정규 id: `ZONE_Z1`..`ZONE_Z4`.
-- 사용처: `entities/zones.md`, `rules/priority-zone.md`.
+## Use
+
+- **Canonical ids**: `ZONE_Z1` to `ZONE_Z4`, the zones of the benchmark data.
+- **Related features**: `FT_REC` (the mean of the substrate EC over the zones) and `FT_REC_MAX` (its maximum among the zones).
+- **Used in**: [`../entities/zones.md`](../entities/zones.md), the registry of the zones, and
+  [`../../farmdata/README.md`](../../farmdata/README.md), whose tool stores each sample under its farm and its zone.
+
+## Sources
+
+- [`../entities/zones.md`](../entities/zones.md) registers the farm and the zone, with the zone ids of the benchmark data.
+- [`../../farmdata/README.md`](../../farmdata/README.md) defines a zone as one measured area of a farm, identified by `zone_id`
+  within the farm.

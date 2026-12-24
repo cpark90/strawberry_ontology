@@ -1,25 +1,55 @@
 ---
 id: ENV_FAC_SHADE
 type: knowledge
-title: "차광 (shade)"
+title: "Shade"
 status: draft
+domain: environment
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Shade
 
-# environment/facilities/shade (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+A 35% shade screen is used for 7 to 10 days to promote establishment after transplanting [PDF1.p014.q07], and from April
+adequate shading prevents high temperature inside the house [PDF1.p013.q01]. Under weak light the plant grows well, but the
+growth is not sound [PDF1.p012.q01].
 
-## 시설·제어: 차광  [ENV_FAC_SHADE]
+## Criteria
 
-- **적정/기준**:
-  - PDF1 p14: `"35% 차광막으로 7~10일 차광을 해준다"`(정식 활착 촉진)
-  - PDF1 p22(활착기): `"30-35% 차광막으로 관리하면서 활착을 촉진한다"`
-  - PDF1 p16: `"35% 차광막 피복하고 발근제와 칼슘제를 엽면살포한다"`
-- **한계/장해**:
-  - PDF1 p12(광합성): `"약광에서도 생육은 잘되나 건전하지 못함"`(과도 차광 시 광부족)
-  - PDF1 p10(다중커튼): `"햇빛가림이 많아 웃자라기 쉽다"`
-- **관리방법**:
-  - PDF1 p13(수확중후기): `"4월부터는 적절한 차광으로 실내 고온방지"`
-  - PDF1 p17(정식): `"정식전 미리 차광막을 2중피복한다"` / `"2중을 적절히 개폐하여 햇빛을 차단한다"`
-  - PDF1 p44(품질): `"극고온시는 약한 차광막으로 부분 차광함"`
-- **feature 연관**: `FT_SHADE`(차광 %). 고온기 `FT_DAYTEMP`·`FT_RT` 하강용 — 단, 광부족(`ENV_LIGHT`)·웃자람과 상충.
+- **Establishment after transplanting**: a 35% shade screen is used for 7 to 10 days, to promote establishment after
+  transplanting [PDF1.p014.q07].
+- **Establishment period**: establishment is promoted under a 30 to 35% shade screen [PDF1.p022.q03].
+- **With foliar spray**: a 35% shade screen is put on, and a rooting agent and a calcium agent are applied as a foliar spray
+  [PDF1.p016.q05].
+
+## Constraints and disorders
+
+- **Shortage of light under excessive shading**: the plant grows well under weak light too, but the growth is not sound
+  [PDF1.p012.q01].
+- **Multi-layer curtain**: it blocks much sunlight, so overgrowth occurs readily [PDF1.p010.q09].
+
+## Management
+
+- **Middle and late harvest period**: from April, adequate shading prevents high temperature inside the house
+  [PDF1.p013.q01].
+- **Before transplanting**: before transplanting, the shade screen is put on beforehand in two layers [PDF1.p017.q04]. The two
+  layers are opened and closed as needed to block the sunlight [PDF1.p017.q05].
+- **Quality in extreme heat**: at extremely high temperature, a light shade screen gives partial shading [PDF1.p044.q08].
+
+## Related features
+
+- **Feature**: `FT_SHADE` (shading in %).
+- **Use**: shading lowers `FT_DAYTEMP` and `FT_RT` in the hot season.
+- **Conflict**: shading conflicts with the shortage of light (`ENV_LIGHT`) and with overgrowth.
+
+## Limits
+
+none

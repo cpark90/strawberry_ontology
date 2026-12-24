@@ -1,18 +1,43 @@
 ---
 id: NUT_SI
 type: knowledge
-title: "규소 (silicon, Si)"
+title: "Silicon (Si)"
 status: draft
+domain: nutrients
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Silicon (Si)
 
-# nutrients/micro/Si (draft)
+## Summary
 
-> 출처: PDF2 p5 규소(silicon) 항목 기반 신규 작성. 규칙: 모든 서술은 `PDF{n} p{N}: "직접 인용"`으로 grounding.
+Silicon is a non-essential element: it is not an essential element of plants, although it can be called essential for paddy rice [PDF2.p005.q09]. It raises the resistance to various diseases and pests and to lodging [PDF2.p005.q11], restrains the excessive uptake of nitrogen [PDF2.p005.q12] and detoxifies manganese [PDF2.p005.q13].
 
-## 규소 (silicon, Si)  [entity id: NUT_SI]  (비필수원소)
+## Essentiality
 
-- **필수성 표기**: PDF2 p5: "규소는 식물의 필수원소는 아니지만 벼과작물에는 그 함량이 극히 많으며 수도에서 필수적인 원소라고 할 수 있다. 규소는 보리와 같은 화본과 작물에 다량 요구되며 그 생육에 매우 효과적이다."(딸기 등 대상 작물의 필수원소는 아님)
-- **역할/기능**: PDF2 p5: "벼의 엽신중에서는 특히 기동세포안에 집적되어 규질화 세포를 형성하거나 또는 표피 큐티클층 아래에 층상으로 규산 겔층 및 규산 셀룰로스 혼합층을 이루고 조직기관을 튼튼하게 한다."; PDF2 p5: "규소의 작물에 대한 생리작용은 아직 잘 알려져 있지 않으나 각종 병충해에 대한 저항성이 증대되고 도복에 대한 저항성도 커진다."
-- **저항성 기작(기계적·생리적)**: PDF2 p5: "가용성 규산이 뿌리에서 흡수되면 잎이나 줄기에 축적되어 세포를 규질화하므로 식물체가 튼튼하게 된다. 따라서 병균은 식물체 내에 침입하지 못하며 설령 침입되었다고 하더라도 대부분은 발육을 못하고 만다."(기계적 저항성 증대)
-- **질소 과잉흡수 억제**: PDF2 p5: "질소가 지나치게 많이 흡수될 경우는 병균의 번식에 알맞은 배지가 되지만 규산의 시용으로 … 질소의 지나친 흡수가 억제되어 병균에 대한 생리적 저항성이 커지며"(생리적 저항성 증대)
-- **망간 해독**: PDF2 p5: "망간의 엽내분포를 균일하게 하며 토양 중 망간의 해독작용 등."
+- **Status**: silicon is not an essential element of plants, but its content is extremely high in crops of the grass family, and it can be called an essential element for paddy rice. Silicon is required in large amounts by gramineous crops such as barley and is very effective for their growth [PDF2.p005.q09]. It is not an essential element of the crops in scope such as the strawberry.
+
+## Role
+
+- **Strengthening of tissue**: in the leaf blade of rice, silicon accumulates especially within the bulliform cells and forms silicified cells, or it forms a silica gel layer and a mixed silica-cellulose layer in sheets beneath the cuticle of the epidermis, and it makes the tissues and organs sturdy [PDF2.p005.q10].
+- **Resistance**: the physiological action of silicon on crops is not yet well known, but the resistance to various diseases and pests increases and the resistance to lodging also grows [PDF2.p005.q11].
+
+## Mechanism of resistance
+
+- **Mechanical resistance**: when soluble silicic acid is taken up by the roots, it accumulates in the leaves and stems and silicifies the cells, so that the plant becomes sturdy. Pathogens therefore cannot invade the plant, and even when they have invaded, most of them fail to develop (PDF2 p5). This is the increase of mechanical resistance.
+- **Restraint of excessive nitrogen uptake**: when nitrogen is taken up in excess, the plant becomes a medium suited to the multiplication of pathogens, but with the application of silicic acid the excessive uptake of nitrogen is restrained and the physiological resistance to pathogens grows [PDF2.p005.q12]. This is the increase of physiological resistance.
+- **Detoxification of manganese**: silicon makes the distribution of manganese within the leaf uniform and detoxifies manganese in the soil, among other actions [PDF2.p005.q13].
+
+## Limits
+
+- The unit rests on the silicon entry of PDF2 p5 alone; its statements name rice and gramineous crops, and the unit holds no statement specific to the strawberry.
+- The sentence on the restraint of nitrogen uptake [PDF2.p005.q12] is abridged; a passage inside it is elided.
+- The statement on mechanical resistance carries a page reference only.
+- The unit does not cover deficiency, excess, correction or quantitative criteria of silicon.

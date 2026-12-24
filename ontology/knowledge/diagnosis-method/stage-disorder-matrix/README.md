@@ -1,25 +1,30 @@
 ---
 type: index
-title: "생육단계별 장해 다발생 매트릭스 (stage disorder matrix)"
+title: "Stage disorder matrix"
 ---
+# Stage disorder matrix
 
-# 생육단계별 장해 다발생 매트릭스 (stage disorder matrix)
+This directory holds the matrix of the disorders, diseases and pests that occur often by growth stage and by season of
+cultivation. It serves to narrow the prior probability of a symptom observed at a given time. The sources are PDF1 p54 and
+PDF2 p58, table 8-1; the text of the sources is under `reference/text/`.
 
-생육단계(growth stage)·재배시기별로 어떤 장해(disorder)·병해(disease)·충해(pest)가 자주
-발생하는지를 정리한 매트릭스. 특정 시기에 관찰된 증상의 **사전확률(prior)**을 좁히는 데 쓴다.
-출처: `reference/about_strawberry1.pdf` p54, `reference/about_strawberry2.pdf` p58 `<표 8-1>`.
+## Units of the matrix
 
-## 매트릭스 문서
-
-| 문서 | 내용 |
+| Unit | Content |
 |---|---|
-| [growth-stage-ranking.md](growth-stage-ranking.md) | 생육단계별 다발생 순위(PDF1 p54)·단계별 우세 진단 연결 |
-| [seasonal-disorder.md](seasonal-disorder.md) | 재배시기별 주요 생리장해(PDF2 p58 표8-1)·증상 발현 지연 원칙 |
-| [micronutrient-deficiency-principle.md](micronutrient-deficiency-principle.md) | 미량원소 결핍 원인 원칙(시비부족 < 길항원소 과다) |
+| [growth-stage-ranking.md](growth-stage-ranking.md) | Ranking of frequent occurrence by growth stage (PDF1 p54), and the diagnoses that dominate each stage |
+| [seasonal-disorder.md](seasonal-disorder.md) | Main physiological disorders by season of cultivation (PDF2 p58, table 8-1), and the principle of the delayed appearance of symptoms |
+| [micronutrient-deficiency-principle.md](micronutrient-deficiency-principle.md) | Principle of the cause of a micronutrient deficiency: a shortage of fertilization is a less likely cause than an excess of antagonistic elements |
 
-## 의의 · 온톨로지 연관
+## Role
 
-- 이 매트릭스는 증상→원인 후보([../symptom-cause-table/README.md](../symptom-cause-table/README.md))에 **시기 사전확률**을 곱해 후보를
-  좁히는 층이다. 예: 생육후기 칼슘결핍은 상위 다발생 → `DX_CA_DEF` 가중.
-- 관련 문서: [../symptom-cause-table/README.md](../symptom-cause-table/README.md),
-  [../nutrient-vs-disease/README.md](../nutrient-vs-disease/README.md), [../differential-checklist/README.md](../differential-checklist/README.md).
+- **Prior by time**: this matrix is the layer that multiplies the candidate causes of a symptom
+  ([../symptom-cause-table/README.md](../symptom-cause-table/README.md)) by a prior probability of the time and so narrows the
+  candidates. For example, calcium deficiency ranks high among the frequent disorders of late growth, which adds weight to
+  `DX_CA_DEF`.
+
+## Related units
+
+- [../symptom-cause-table/README.md](../symptom-cause-table/README.md)
+- [../nutrient-vs-disease/README.md](../nutrient-vs-disease/README.md)
+- [../differential-checklist/README.md](../differential-checklist/README.md)

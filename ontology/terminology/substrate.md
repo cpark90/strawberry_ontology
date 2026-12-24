@@ -1,15 +1,23 @@
 ---
 type: term
-title: "상토·배지 (substrate)"
-category: "근권·상토(root zone)"
-summary: "뿌리를 지지하고 수분·양분·공기를 공급하는 재배 배지"
+title: "Substrate"
+category: "root zone"
+summary: "The growing medium that supports the roots and supplies water, nutrients and air"
 order: 2
 ---
+# Substrate
 
-# 상토·배지 (substrate)
+## Definition
 
-상토·배지(substrate)는 뿌리를 지지하고 수분·양분·공기(air)를 공급하는 재배 배지다. 피트·코코피트·
-펄라이트·버미큘라이트 등 구성재료의 성질이 pH·EC·보수력을 좌우한다.
+The substrate is the growing medium that supports the roots and supplies water, nutrients and air. The properties of its component
+materials, such as peat, coco peat, perlite and vermiculite, govern its pH, its EC and its water-holding capacity.
 
-- 사용처: `knowledge/substrate/`(SSOT), `entities/features.md`(배지 계열 feature).
-- 근거: 경량상토 최적 pH 5.6~6.3(PDF2 p12), 구성재료별 산도(PDF2 p31).
+## Use
+
+- **Used in**: [`../knowledge/substrate/`](../knowledge/substrate/), the single original of the knowledge about the substrate, and
+  [`../entities/features.md`](../entities/features.md), for the features of the substrate.
+
+## Sources
+
+- The optimum pH of a lightweight substrate is 5.6 to 6.3 (PDF2 p12).
+- The source gives the acidity of each component material (PDF2 p31).

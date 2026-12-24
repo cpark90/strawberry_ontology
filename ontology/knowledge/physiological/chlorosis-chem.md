@@ -1,23 +1,64 @@
 ---
 id: PHY_CHLOROSIS_CHEM
 type: knowledge
-title: "퇴록 (chlorosis)"
+title: "Chlorosis"
 status: draft
+domain: physiological
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [establishment]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# physiological/chlorosis-chem (draft)
+# Chlorosis
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 퇴록 (약해성 신엽 이상)  [PHY_CHLOROSIS_CHEM]
-- **증상 (PDF1 p67)**: `고온시기에 농약 농도받은 후 정식초기에 신엽발생이 이상함` · `엽병이 가늘게 나온다` · `잎이 기형화되어 제대로 형태를 갖추지 못한다` · `뿌리 신장이 안되며 포기가 왜소해져서 정상적인 생육이 불능함`.
-- **발생원인 (PDF1 p67)**: `육묘기나 정식초기 침투력이 강한 살균제를 고농도 살포시 발생함` · `고온시기에 약제 흡수력 높아짐` · `수광량 많으면 약액이 빨리 마르면서 과다 흡수된다` · `침투성농약의 희석농도가 높을때` · `농약+침투확산제 혼용 살포시` · `연작으로 뿌리흡수 장해시` · `고농도비료, 액비 관주처리시` · `신엽발생이 안되며 오옥신 호르몬이 생성되지 못한다`.
-- **관리/대책 (PDF1 p67)**: `초기 발근촉진에 힘쓴다` · `증세가 심한 포기는 교체한다` · `활착이된 포기에서 런너를 받아 고정핀으로 꽂아둔다` · `생육초기 과도한 생리활성 영양제 사용을 금한다`.
-- **관련 수치**: 근거 없음 (PDF1 p67에 퇴록 전용 온도·수치 기준 없음; 정성 조건 `고온시기`·`고농도`만 서술).
+This unit holds the chlorosis that is an abnormality of the new leaves induced by chemical injury. After exposure to a concentrated pesticide in the hot season, the emergence of new leaves is abnormal in the early period after transplanting (PDF1 p67). It occurs when a fungicide of strong penetration is sprayed at high concentration during the nursery period or in the early period after transplanting (PDF1 p67).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **New leaves**: after exposure to a concentrated pesticide in the hot season, the emergence of new leaves is abnormal in the early period after transplanting (PDF1 p67).
+- **Petioles**: the petioles emerge thin (PDF1 p67).
+- **Leaf shape**: the leaves are deformed and do not take their proper shape (PDF1 p67).
+- **Roots and plant size**: the roots do not elongate and the plant becomes stunted, so that normal growth is impossible (PDF1 p67).
 
-- `PDF1-p067-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p067-01.jpg) — **관찰**: 진녹색 3출엽, 잎 표면이 우툴두툴하게 주름지고(rugose) 흰 가루상 약제 잔류물이 잎면에 묻어 있음. **근거**: `고농도 살균제를 고농도 살포시` 신엽 이상 — 약해성 신엽 퇴록 (PDF1 p67). **진단 활용**: 약해성 퇴록(chlorosis) — 신엽 진녹색·기형화의 시각 신호.
-- `PDF1-p067-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p067-02.jpg) — **관찰**: 뽑아 놓은 어린 포기, 엽병(petiole)이 가늘고 길게 나오고 상단 잎은 작고 기형이며 뿌리가 빈약. **근거**: `엽병이 가늘게 나온다`·`뿌리 신장이 안되며 포기가 왜소해져서 정상적인 생육이 불능함` (PDF1 p67). **진단 활용**: 약해성 신엽 이상 + 근권 신장 저해로 인한 포기 왜소.
-- `PDF1-p067-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p067-03.jpg) — **관찰**: 작게 위축·비틀려 말린 진녹색 신엽, 제대로 전개되지 못한 3출엽. **근거**: `잎이 기형화되어 제대로 형태를 갖추지 못한다`·`신엽발생이 이상함` (PDF1 p67). **진단 활용**: 신엽 기형화 = 약해성 퇴록/오옥신 생성 저해 신호.
+## Causes
+
+- **Fungicide at high concentration**: the disorder occurs when a fungicide of strong penetration is sprayed at high concentration during the nursery period or in the early period after transplanting (PDF1 p67).
+- **Hot season**: the uptake of the chemical rises in the hot season (PDF1 p67).
+- **Light**: when much light is received, the spray solution dries fast and is absorbed in excess (PDF1 p67).
+- **Dilution**: the disorder occurs when the dilution concentration of a penetrating pesticide is high (PDF1 p67).
+- **Mixture**: the disorder occurs when a pesticide is sprayed in mixture with a penetrant-spreader (PDF1 p67).
+- **Continuous cropping**: the disorder occurs when uptake by the roots is impaired through continuous cropping (PDF1 p67).
+- **Fertilizer**: the disorder occurs when fertilizer of high concentration or liquid fertilizer is drenched (PDF1 p67).
+- **Auxin**: new leaves do not emerge and the hormone auxin is not produced (PDF1 p67).
+
+## Management
+
+- **Rooting**: early rooting is promoted (PDF1 p67).
+- **Replacement**: plants with severe symptoms are replaced (PDF1 p67).
+- **Runners**: runners are taken from established plants and fastened with fixing pins (PDF1 p67).
+- **Nutrient products**: the excessive use of physiologically active nutrient products in early growth is prohibited (PDF1 p67).
+
+## Quantitative criteria
+
+- **Numbers**: no source. PDF1 p67 gives no temperature or numeric criterion specific to this chlorosis; it states only the qualitative conditions hot season and high concentration.
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p067-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p067-01.jpg)): Observation: a dark green trifoliate leaf whose surface is wrinkled and bumpy (rugose), with a white powdery residue of a chemical on the leaf surface. Ground: abnormality of the new leaves when a fungicide is sprayed at high concentration; chlorosis of the new leaves induced by chemical injury (PDF1 p67). Use for diagnosis: chlorosis induced by chemical injury; a visual signal of dark green and deformed new leaves.
+- **`PDF1-p067-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p067-02.jpg)): Observation: a young plant that was pulled out; the petioles emerge thin and long, the upper leaves are small and deformed, and the roots are poor. Ground: the petioles emerge thin; the roots do not elongate and the plant becomes stunted, so that normal growth is impossible (PDF1 p67). Use for diagnosis: abnormality of the new leaves induced by chemical injury, together with a stunted plant through inhibited elongation of the root zone.
+- **`PDF1-p067-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p067-03.jpg)): Observation: dark green new leaves that are small, shrunken, twisted and rolled; trifoliate leaves that did not unfold properly. Ground: the leaves are deformed and do not take their proper shape; the emergence of new leaves is abnormal (PDF1 p67). Use for diagnosis: deformation of the new leaves is a signal of chlorosis induced by chemical injury and of inhibited auxin production.
+
+## Limits
+
+- The passage on exposure to a pesticide in the hot season (PDF1 p67) reads literally as after receiving the concentration of a pesticide in the hot season; it is rendered as exposure to a concentrated pesticide, and this reading is unverified.
+- The sources give no numeric criterion for this disorder (PDF1 p67).
+- The statements carry a page and no ground id.

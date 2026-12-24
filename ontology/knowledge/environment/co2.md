@@ -1,28 +1,75 @@
 ---
 id: ENV_CO2
 type: knowledge
-title: "탄산가스 (CO2)"
+title: "CO2"
 status: draft
+domain: environment
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# CO2
 
-# environment/co2 (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+CO2 applied at 900 to 1,200 ppm in the morning improves growth, promotes fruit enlargement and raises quality
+[PDF1.p011.q04]. Application starts with the emergence of the second flower cluster, about 70 days after transplanting
+[PDF1.p024.q04], and stops during ventilation at high temperature [PDF1.p024.q07]. Over the growing period the total yield
+rises by 15% [PDF1.p024.q10] and the rate of marketable fruit is 18% higher [PDF1.p024.q11].
 
-## 탄산가스(CO2)  [ENV_CO2]
+## Criteria
 
-- **적정/기준(시용 농도·시기)**:
-  - PDF1 p11: `"오전중 900~1,200ppm시용시 생육이 양호해지고 과실의 비대촉진, 품질향상"`
-  - PDF1 p24(생육초기): `"맑은날 1000ppm, 흐린날 500ppm농도로 시용함"` / `"정식후 70일경 2화방 출현기부터 시용을 시작함"`
-  - PDF1 p24(생육중기): `"해가뜬후 30분후부터 본격환기전 2~3시간 시용"` / `"환기를 적게 할 때 3~4시간 시용한다"`
-  - PDF1 p24(생육후기): `"1일 2시간 내외로 시용하며 고온환기시 중단한다"`
-  - PDF1 p24(활착기): `"12-2월 과실비대와 생육을 촉진한다"` / `"특히 겨울철 밀폐된 환경에서 시용효과 높다"`
-- **효과(정량)**:
-  - PDF1 p24: `"딸기 개당 평균과중은 20g으로 3% 증가한다"` / `"재배기간동안 총수량은 15% 증가한다"` / `"상품과율은 무려 18%가 높아진다"`
-- **한계/장해**:
-  - PDF1 p24(활착기): `"정식후 환기시는 탄산가스 시용효과가 적은편이다"` / `"보온직후에 시용시 줄기가 과번무되므로 생략함"`
-  - PDF1 p23: `"볏짚유기물 시용시 토양에서 자연 발생하여 비대가 잘된다"`
-- **관리방법**:
-  - PDF1 p24(생육중기): `"환기팬으로 하우스내 농도와 온도를 균일하게 함"`
-  - PDF1 p41(월동기): `"아침일찍 가온하고 탄산가스를 시용함"` / `"열풍기나 온풍기 가스장해를 막는다"`
-- **feature 연관**: `FT_CO2`(농도 ppm)·`FT_CO2_SUPPLY`(공급 %). 라벨 `LB_ENV_CO2_LOW`(CO2 부족)·`LB_CTRL_CO2_LOW`(공급 낮음)의 근거층. 환기(`FT_CIRC_FAN`)와 상충(환기 시 효과↓·중단).
+- **Concentration in the morning**: application at 900 to 1,200 ppm in the morning improves growth, promotes fruit enlargement
+  and raises quality [PDF1.p011.q04].
+- **Concentration by weather (early growth period)**: CO2 is applied at 1000 ppm on clear days and at 500 ppm on cloudy days
+  [PDF1.p024.q03].
+- **Start (early growth period)**: application starts at the emergence of the second flower cluster, about 70 days after
+  transplanting [PDF1.p024.q04].
+- **Duration (middle growth period)**: CO2 is applied for 2 to 3 hours, from 30 minutes after sunrise until full ventilation
+  begins [PDF1.p024.q05]. When ventilation is kept low, it is applied for 3 to 4 hours [PDF1.p024.q06].
+- **Duration (late growth period)**: CO2 is applied for about 2 hours a day and is stopped during ventilation at high
+  temperature [PDF1.p024.q07].
+- **Season (under the heading of the establishment period)**: from December to February the application promotes fruit
+  enlargement and growth [PDF1.p024.q08]. The effect of application is high especially in the closed environment of winter
+  [PDF1.p024.q09].
+
+## Effect
+
+- **Fruit weight**: the mean weight per fruit is 20 g, an increase of 3% (PDF1 p24).
+- **Yield**: the total yield over the growing period rises by 15% [PDF1.p024.q10].
+- **Marketable fruit**: the rate of marketable fruit is 18% higher [PDF1.p024.q11].
+
+## Constraints and disorders
+
+- **Ventilation after transplanting (establishment period)**: when the house is ventilated after transplanting, the effect of
+  CO2 application is rather small [PDF1.p024.q12].
+- **Right after the start of insulation (establishment period)**: application right after the start of insulation makes the
+  stems overly luxuriant, so it is omitted [PDF1.p024.q13].
+- **Natural source**: when rice-straw organic matter is applied, CO2 arises naturally from the soil and fruit enlargement goes
+  well [PDF1.p023.q01].
+
+## Management
+
+- **Uniformity (middle growth period)**: ventilation fans make the concentration and the temperature uniform inside the house
+  [PDF1.p024.q14].
+- **Overwintering period**: the house is heated early in the morning and CO2 is applied [PDF1.p041.q04]. Gas injury from
+  hot-air blowers and warm-air heaters is prevented [PDF1.p041.q05].
+
+## Related features
+
+- **Features**: `FT_CO2` (concentration in ppm) and `FT_CO2_SUPPLY` (supply in %).
+- **Conditions grounded by this unit**: a low CO2 concentration read on `FT_CO2` and a low CO2 supply read on `FT_CO2_SUPPLY`.
+- **Conflict with ventilation**: CO2 application conflicts with ventilation (`FT_CIRC_FAN`); during ventilation the effect falls
+  and the application is stopped.
+
+## Limits
+
+- The statement on the mean fruit weight (20 g, an increase of 3%) has no ground id; it is cited by its page.
+- The statements on December to February and on the closed environment of winter stand under the heading of the establishment
+  period in the Korean file; the attribution to that heading is kept as given.

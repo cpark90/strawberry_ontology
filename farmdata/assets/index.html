@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>farmdata dashboard</title>
+<style>
+/*__FARMDATA_CSS__*/
+</style>
+</head>
+<body data-tz-seconds="/*__FARMDATA_TZ_SECONDS__*/0" data-tz-label="/*__FARMDATA_TZ_LABEL__*/">
+<div class="page">
+  <header class="top">
+    <h1>farmdata</h1>
+    <p id="summary" class="muted">Loading the database summary.</p>
+  </header>
+
+  <form id="filters" class="filters" autocomplete="off">
+    <label class="field">
+      <span class="field-label">Farm</span>
+      <select id="farm" disabled></select>
+    </label>
+    <label class="field">
+      <span class="field-label">Time range</span>
+      <select id="range">
+        <option value="all">All data</option>
+        <option value="7d">Last 7 days of the data</option>
+        <option value="30d">Last 30 days of the data</option>
+        <option value="custom">Custom range</option>
+      </select>
+    </label>
+    <label class="field custom-range" hidden>
+      <span class="field-label">From</span>
+      <input type="datetime-local" id="from">
+    </label>
+    <label class="field custom-range" hidden>
+      <span class="field-label">To</span>
+      <input type="datetime-local" id="to">
+    </label>
+    <label class="field">
+      <span class="field-label">Bucket</span>
+      <select id="bucket">
+        <option value="auto">Auto</option>
+        <option value="raw">Raw samples</option>
+        <option value="hour">Hour</option>
+        <option value="day">Day</option>
+      </select>
+    </label>
+    <div class="field">
+      <span class="field-label" id="zone-label">Zones</span>
+      <details class="picker" id="zone-picker">
+        <summary aria-labelledby="zone-label zone-summary"><span id="zone-summary">None</span></summary>
+        <div class="panel" id="zones"></div>
+      </details>
+    </div>
+    <div class="field">
+      <span class="field-label" id="metric-label">Metrics</span>
+      <details class="picker" id="metric-picker">
+        <summary aria-labelledby="metric-label metric-summary"><span id="metric-summary">None</span></summary>
+        <div class="panel wide" id="metrics"></div>
+      </details>
+    </div>
+  </form>
+
+  <p id="farm-facts" class="muted"></p>
+  <div id="legend" class="legend" aria-label="Legend"></div>
+  <p id="status" class="status" role="status" hidden></p>
+
+  <main id="charts" class="charts"></main>
+
+  <section class="card" id="events-section" hidden>
+    <h2>Cultivation events</h2>
+    <div id="events"></div>
+  </section>
+
+  <details class="card fold" id="database-section">
+    <summary>Database</summary>
+    <div id="database"></div>
+  </details>
+
+  <details class="card fold" id="ingest-section">
+    <summary>Ingest log</summary>
+    <div id="ingests"></div>
+  </details>
+</div>
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+<script>
+/*__FARMDATA_JS__*/
+</script>
+</body>
+</html>

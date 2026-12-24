@@ -1,22 +1,78 @@
 ---
 id: PEST_ROOT_LESION_NEMATODE
 type: knowledge
-title: "뿌리썩이선충 (root-lesion nematode)"
+title: "Root-lesion nematode"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Root-lesion nematode
 
-# pests/root-lesion-nematode (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 뿌리썩이선충  [PEST_ROOT_LESION_NEMATODE]
-- **발생조건/발생특성**: 연작지 고온관리시 급속번식, 1세대 25~30일. PDF1 p106: "연작지에서 고온관리시 급속 번식하여 흡즙피해 일으킴", "육묘상부터 감염 추세임", "1세대 경과에 25~30일 소요", "성충 1마리가 500~600개 산란", "연작지 발생빈도가 높아진다".
-- **증상/피해**: PDF1 p106: "뿌리에 기생하며 혹을 형성", "흡즙으로 잎이 황화된다", "과실비대 나쁘고 기형과 많아짐", "한낮에 잎이 쳐지기 시작함".
-- **전염/전파**: PDF1 p106: "미숙 가축분 퇴비로 전염됨", "트랙터 경운 작업시 이동함".
-- **방제/관리**: PDF1 p106: "정식후 30일경 살선충제 관주처리함", "충분히 발효된 퇴비를 사용", "휴작기 토양 담수처리함", "석회질소로 토양 소독함", "모주정식전 48도 물에 10분간 침적", "경운시 샤리프,네마킥,아파치 살포".
+In continuously cropped fields the nematode multiplies rapidly under high-temperature management and causes sucking damage
+[PDF1.p106.q02]; one generation takes 25 to 30 days [PDF1.p106.q04]. The nematode parasitizes the roots and forms galls
+[PDF1.p106.q08]. It is transmitted with immature livestock-manure compost [PDF1.p106.q01].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Continuous cropping and high temperature**: in continuously cropped fields the nematode multiplies rapidly under
+  high-temperature management and causes sucking damage [PDF1.p106.q02].
+- **Start of infection**: infection tends to start from the nursery bed [PDF1.p106.q03].
+- **Generation**: one generation takes 25 to 30 days [PDF1.p106.q04].
+- **Egg laying**: one adult lays 500 to 600 eggs [PDF1.p106.q05].
+- **Frequency**: the frequency of occurrence rises in continuously cropped fields [PDF1.p106.q06].
 
-- `PDF1-p106-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p106-01.jpg) — **관찰**: 흰 배경에서 뿌리를 근접 촬영. 잔뿌리가 검게 썩어 뭉치고 갈변·괴사한 모습. **근거**: p106의 "연작지에서 고온관리시 급속 번식하여 흡즙피해 일으킴", "뿌리에 기생하며 혹을 형성" (PDF1 p106). **진단 활용**: 잔뿌리 괴사·흑변 = 뿌리썩이선충 흡즙 피해의 근권 신호.
-- `PDF1-p106-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p106-02.jpg) — **관찰**: 뽑은 딸기 포기의 뿌리가 전반적으로 갈변·괴사하고 잔뿌리가 적음. **근거**: p106의 "과실비대 나쁘고 기형과 많아짐", "한낮에 잎이 쳐지기 시작함"의 원인이 되는 뿌리 장해 (PDF1 p106). **진단 활용**: 뿌리 발육 부진·괴사 = 지상부 위조·과실 부진의 근권 원인 신호.
+## Symptoms
+
+- **Roots**: the nematode parasitizes the roots and forms galls [PDF1.p106.q08].
+- **Leaves**: the leaves yellow from the sucking [PDF1.p106.q09].
+- **Fruit**: fruit enlargement is poor and deformed fruit increases [PDF1.p106.q10].
+- **Midday**: the leaves begin to droop at midday [PDF1.p106.q11].
+
+## Spread
+
+- **Compost**: the nematode is transmitted with immature livestock-manure compost [PDF1.p106.q01].
+- **Tillage**: it moves during tractor tillage [PDF1.p106.q07].
+
+## Management
+
+- **Nematicide drench**: a nematicide is drenched about 30 days after transplanting [PDF1.p106.q12].
+- **Compost**: fully fermented compost is used [PDF1.p106.q13].
+- **Flooding**: the soil is flooded during the fallow period [PDF1.p106.q14].
+- **Soil disinfection**: the soil is disinfected with calcium cyanamide [PDF1.p106.q15].
+- **Hot water**: before the mother plants are transplanted, they are dipped in water of 48 °C for 10 minutes [PDF1.p106.q16].
+- **Products at tillage**: the source names three products that are applied at tillage [PDF1.p106.q17]; the names are not
+  reproduced here.
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p106-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p106-01.jpg), PDF1 p106)
+  - **Observation**: close-up of roots on a white background. The fine roots are rotted black and clumped, browned and necrotic.
+  - **Ground**: the statements of p106 that in continuously cropped fields the nematode multiplies rapidly under high-temperature
+    management and causes sucking damage [PDF1.p106.q02] and that it parasitizes the roots and forms galls [PDF1.p106.q08].
+  - **Use for diagnosis**: necrosis and blackening of fine roots are the root-zone sign of sucking damage by the root-lesion
+    nematode.
+- `PDF1-p106-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p106-02.jpg), PDF1 p106)
+  - **Observation**: the roots of an uprooted strawberry plant are browned and necrotic overall, and the fine roots are few.
+  - **Ground**: the root disorder that is the cause of the statements of p106 that fruit enlargement is poor and deformed fruit
+    increases [PDF1.p106.q10] and that the leaves begin to droop at midday [PDF1.p106.q11].
+  - **Use for diagnosis**: poor root development and necrosis are the sign of a root-zone cause of wilting of the shoot and poor
+    fruit.
+
+## Limits
+
+- The product names of PDF1 p106 are not reproduced in this unit; the ground records hold the original wording.
+- Most statements of PDF1 p106 stand with the same wording on p105 ([leaf-nematode.md](leaf-nematode.md)). The repetition is
+  unverified against the original PDF; the statements are kept as the source text gives them.

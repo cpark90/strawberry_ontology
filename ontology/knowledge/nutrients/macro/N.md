@@ -1,61 +1,104 @@
 ---
 id: NUT_N
 type: knowledge
-title: "질소 (N)"
+title: "Nitrogen (N)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_K, NUT_S]
 ---
+# Nitrogen (N)
 
-# nutrients/macro/N (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Most of the nitrogen of the plant is contained in protein, and nitrogen is also contained in nucleic acids, soluble amines, chlorophyll and vitamins [PDF2.p002.q10]. A shortage shows first on the lower leaves, which yellow from the tip, become necrotic and drop [PDF2.p002.q14]. An excess gives dark green leaves and vigorous growth, and in strawberry it delays flower bud differentiation or causes fruit drop [PDF2.p060.q04]. Normally growing strawberry leaves hold roughly 1.5 to 3.0% nitrogen [PDF2.p002.q16].
 
-## 질소 (N)  [NUT_N]
+## Role
 
-- **역할/기능**:
-  - PDF2 p2: "질소의 대부분은 단백질에 포함되어 있으며, 핵산에 10%, 가용성 아민에 5% 정도 함유되어 있고 그 밖에 엽록소나 비타민 등에도 포함되어 있다."
-  - PDF2 p16: "질소는 유기물질의 합성에 이용되며, 아미노산 그리고 다양한 종류의 효소의 구조를 이루는 물질이다."
-- **흡수형태**: PDF2 p2: "토양 중에서 NO3- 또는 NH4+ 의 형태로 뿌리를 통해 흡수된다." / PDF2 p2: "요소는 물에 녹은 상태의 질소와 같이 잎을 통해 흡수될 수 있는데 이 원리를 응용한 것이 요소 엽면시비이다."
-- **결핍증상**:
-  - PDF2 p2: "질소가 부족하면 생장이 빈약하여 식물체가 작아지며, 일반적으로 개화와 착화가 불량하고 단백질 함량이 낮은 것이 특징이다."
-  - PDF2 p2: "질소가 부족하면 하위엽에서 상부의 신생엽으로 질소가 이동하므로 하위엽에서 먼저 발생하고 하위엽의 끝에서부터 황화된 후 결국 괴사하고 잎이 탈락한다. 일부 딸기 품종에서는 붉은색을 띠는 경우도 있다."
-  - PDF2 p16: "가장 하위의 노엽에서 질소 결핍 초기 증상이 나타나는데, 신생엽보다 연한 녹색을 띠고 증상이 심해지면 황화된다. 증상이 더욱 심해지면, 줄기가 가늘어지고, 새로 발생하는 잎이 충분히 전개되지 못해 크기가 작아지며, 하위엽이 탈락한다."
-  - PDF3 p20: "생육 저하 / 노엽의 황화 현상 / 노엽이 작음 / 줄기: 굵고 단단해 짐 / 꽃눈: 황화 후 탈락 / 수확량 저하 / 꽃받침: 붉게 변함"
-  - PDF3 p17: "질소 결핍(노엽의 황화)"
-  - PDF1 p56 (딸기 질소질비료 부족증상): "[주요증상] 생육부진, 성장장해 다발생 / 아래잎이 황화되고 연약해짐 / 화방신장 부진, 소형과" — 딸기 특이 증상으로 **화방신장 부진·소형과**가 지목됨. [발생원인] "단백질 구성성분 부족 / 뿌리로부터 흡수 부족시 / 과다착과, 일시착과시"
-- **과잉증상**:
-  - PDF2 p2: "질소 과다는 잎에 건물중의 5% 이상 함유될 때 나타나는데, 잎은 검은 녹색을 띠고 성숙이 늦다. 조직이 연해서 불량한 환경에 견디는 힘이 약하며, 질소 과잉 상태에서 수확한 과일은 저장성과 가공성이 떨어지고 NO3-이 과다하게 집적되어 품질이 나빠진다."
-  - PDF2 p60: "질소의 전형적인 과잉증상은 잎이 진한 녹색을 띄고 식물체의 생육이 왕성해진다. ... 식물체에서 질소가 과잉되면 화아분화와 생장점의 세포분열에 영향을 미치며 딸기의 경우 화아분화가 지연되거나 낙과현상이 발생한다."
-  - PDF1 p56 (딸기 질소질비료 과잉증상): "[주요증상] 잎이 농녹화되고 영양과다 / 불량환경에서 장해 다발생 / 선단무름과, 저장성 떨어짐. [발생원인] 퇴비나 유박비료 과다시용 / 엔케이비료 과다추비 / 아미노산영양제 과다살포"
-  - **암모늄태질소(NH4-N) 독성** — PDF2 p61: "암모늄태질소는 뿌리의 활성, 광합성, 다당류합성 등을 저해함으로써 독성을 일으킨다. 암모늄태질소의 시비량이 많을 경우 독성이 발생한다." / PDF2 p64: "암모늄 독성 증상은 하위엽에서 증상이 발현되며 아래쪽으로 처진 후 점차 괴사된다."('ME' 딸기, NO3:NH4 = 100:0~0:100 처리에서 NH4 비율이 높을수록 생육억제·증상 심화) / PDF2 p61: "정상 생장을 위해서는 10mM 이상으로 질소를 시비해야 함"('매향' 딸기, N 무처리~20mM 시비구 비교).
-- **발생원인**: PDF3 p19: "토양으로부터의 무기원소 유실 / 1. 작물의 흡수에 의한 제거 / 2. 지하수로의 용탈 / 3. 휘산 (NH3, N2, N2O, 등) / 4. 침식 (erosion) / 시비량 부족" / PDF2 p18: "재배온도를 낮게 관리할 때 흡수량이 가장 현저하게 적어지는 양분은 인산과 칼륨이며, 질산태질소도 흡수량이 적어진다."
-- **교정/관리**:
-  - PDF3 p17 (양분 부족 대책): "시비량을 늘린다. / 시비 횟수를 늘린다."
-  - PDF1 p56 (딸기 부족 개선대책): "적정 퇴비시용후 심경함 / 엔케이 추비 관주처리함 / 아미노산 발효액비 관주 / 아미노산제 엽면살포"
-  - PDF1 p56 (딸기 과잉 개선대책): "과도한 기비시용은 금물임 / 볏짚시용으로 지효성 증대 / 마그네슘제 엽면살포함 / 칼슘비료 관주처리함"
-- **정량기준**: PDF2 p2: "식물체의 건물중에 0.5%~5% 정도 함유되어 있고, 정상 생장을 하는 딸기 잎에는 대략 1.5%~3.0%로 존재하는 것으로 알려져 있다." / PDF2 p2 (과잉 임계): "건물중의 5% 이상" / PDF2 p7 (잎 분석 예): "질소 3~4.5%"
-- **길항/상조**: PDF3 p5: "질소와 칼륨: 대부분 작물에서 길항작용 ... 1N : 1K의 비율이 추천됨." / PDF2 p11: "NO3-가 흡수될 때 Ca2+ 또는 K+의 흡수량이 증가하는 현상을 예로 들 수 있다." (상조) / PDF2 p10: "NO3-의 시비량이 증가하여 흡수량이 증가하면 SO4^2- 이온의 흡수량이 감소한다." (길항)
+- **Distribution in the plant**: most of the nitrogen is contained in protein; about 10% is held in nucleic acids and about 5% in soluble amines, and nitrogen is also contained in chlorophyll, vitamins and other compounds [PDF2.p002.q10].
+- **Synthesis**: nitrogen is used in the synthesis of organic matter and is a substance that forms the structure of amino acids and of many kinds of enzymes [PDF2.p016.q06].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Uptake form
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Roots**: nitrogen is absorbed from the soil through the roots as NO3- or NH4+ [PDF2.p002.q11].
+- **Leaves**: urea can be absorbed through the leaves, like nitrogen dissolved in water; foliar application of urea applies this principle [PDF2.p002.q12].
 
-- `PDF1-p056-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p056-01.jpg) — **관찰**: 펄라이트 분화 어린 딸기, 하위(오래된) 잎이 적갈색으로 변색·괴사하고 중앙 신엽은 녹색 유지. **근거**: N 결핍은 하위엽에서 먼저 발현하여 황화 후 괴사하며 일부 품종은 붉은색을 띰(PDF1 p56; PDF2 p2). **진단 활용**: 하위엽 우선 적갈색화 → 질소(N, `NUT_N`) 결핍.
-- `PDF1-p056-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p056-02.jpg) — **관찰**: 시설 벤치 위 딸기와 사람 손이 함께 찍힌 현장 사진, 잎은 대체로 녹색이고 특정 결핍 증상은 불명확(맥락 사진). **근거**: 딸기 질소질비료 부족 항목의 재배 현장 이미지(PDF1 p56). **진단 활용**: 진단 신호 약함 — 현장 대조용.
-- `PDF2-p061-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-02.jpg) — **관찰**: 옆으로 촬영된 분화 딸기, 잎이 비교적 건전한 녹색으로 생육 양호(라벨 표기). **근거**: NO3:NH4 비율/질소 수준별 생육 비교 세트(PDF2 p61). **진단 활용**: 정상~고 NO3 생육 대조군.
-- `PDF2-p061-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-03.jpg) — **관찰**: 분화 딸기, 녹색 잎에 생육 양호. **근거**: 질소 처리별 생육 비교(PDF2 p61). **진단 활용**: 생육 대조군.
-- `PDF2-p061-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-04.jpg) — **관찰**: 분화 딸기, 녹색 잎 다소 무성, 생육 양호. **근거**: 질소 처리별 생육 비교(PDF2 p61). **진단 활용**: 생육 대조군.
-- `PDF2-p061-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-05.jpg) — **관찰**: 생육이 크게 억제된 개체, 잎 수 적고 한 잎이 황변·괴사. **근거**: NH4 비율이 높을수록 생육억제·증상 심화(PDF2 p61). **진단 활용**: 심한 생육억제+잎 괴사 → 암모늄태질소(NH4-N) 독성/질소(N, `NUT_N`) 이상.
-- `PDF2-p061-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-06.jpg) — **관찰**: 두 분화 개체(꽃 포함), 잎 녹색, 생육 비교. **근거**: 질소 수준별 생육 비교(PDF2 p61). **진단 활용**: 생육 대조군.
-- `PDF2-p061-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-07.jpg) — **관찰**: 분화 개체, 하위 잎이 주황~적갈색으로 변색되고 왜소. **근거**: 질소 결핍/NH4 독성의 하위엽 발현(PDF2 p61; PDF2 p64). **진단 활용**: 하위엽 적갈색화 → 질소(N, `NUT_N`) 이상.
-- `PDF2-p061-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-08.jpg) — **관찰**: 하위 잎이 주황빛으로 노화되고 가장자리 갈변. **근거**: 하위엽 황화·노화 발현(PDF2 p61). **진단 활용**: 하위엽 노화 → 질소(N, `NUT_N`) 결핍.
-- `PDF2-p061-09` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-09.jpg) — **관찰**: 삼출엽 황록색, 가장자리 적갈색 괴사와 갈색 반점. **근거**: 하위엽 황화·괴사(PDF2 p61). **진단 활용**: 하위엽 황화+엽연 괴사 → 질소(N)/NH4 이상.
-- `PDF2-p061-10` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-10.jpg) — **관찰**: 잎 전반 황화에 주황빛 잎맥간 얼룩과 가장자리 갈색 괴사·반점. **근거**: 하위엽 황화·괴사(PDF2 p61). **진단 활용**: → 질소(N, `NUT_N`) 결핍/NH4 독성.
-- `PDF2-p061-11` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-11.jpg) — **관찰**: 두 분화 개체, 신엽이 다소 황록색(연한 녹색), 생육 비교. **근거**: N 부족 시 신생엽보다 연한 녹색화(PDF2 p61; PDF2 p16). **진단 활용**: 전반적 연녹색 → 질소(N, `NUT_N`) 결핍 경향.
-- `PDF2-p061-12` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-12.jpg) — **관찰**: 삼출엽 전체가 균일한 황록색(chlorosis), 엽병은 붉은빛. **근거**: N 결핍의 균일 황화·연녹색(PDF2 p16). **진단 활용**: 잎 전면 균일 황화 → 질소(N, `NUT_N`) 결핍.
-- `PDF2-p061-13` [열기](../../../../assets/pdf_images/PDF2/PDF2-p061-13.jpg) — **관찰**: 벤치 위 두 개체, 하나는 녹색·개화, 다른 하나는 황록색·왜소. **근거**: 질소 수준별 황화·생육 대비(PDF2 p61). **진단 활용**: 황화+왜소 대비 → 질소(N, `NUT_N`) 결핍.
-- `PDF2-p064-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-01.jpg) — **관찰**: 옆으로 촬영된 두 분화 개체, 잎이 무성한 녹색으로 생육 양호. **근거**: 암모늄 비율·질소 수준별 생육 비교(PDF2 p64). **진단 활용**: 생육 대조군.
-- `PDF2-p064-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-02.jpg) — **관찰**: 위 개체는 무성한 녹색, 아래 개체는 소형이고 기부에 갈변. **근거**: NH4 독성/질소 이상의 하위 발현·생육 저하(PDF2 p64). **진단 활용**: 생육 저하+기부 갈변 → 질소(N)/암모늄태질소(NH4-N) 이상.
-- `PDF2-p064-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-03.jpg) — **관찰**: 분화 개체 상면, 녹색 잎에 관부·하부 일부 갈변. **근거**: 암모늄 독성 증상은 하위엽에서 발현되어 아래로 처진 후 괴사(PDF2 p64). **진단 활용**: 하위·관부 갈변 → 암모늄태질소(NH4-N) 독성.
-- `PDF2-p064-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-04.jpg) — **관찰**: 검은 배경에 잎 4장을 위→아래로 배열, 위는 크고 건전한 녹색, 아래로 갈수록 작아지며 하위 2장은 기부·선단이 갈색 괴사. **근거**: 하위엽에서 황화 후 괴사하고 잎이 작아지는 질소/NH4 이상 진행(PDF2 p64; PDF2 p16). **진단 활용**: 잎 크기 감소+하위엽 괴사 → 질소(N, `NUT_N`) 결핍/암모늄태질소(NH4-N) 독성.
+## Deficiency
+
+- **Growth**: when nitrogen is short, growth is poor and the plant becomes small; in general flowering and flower set are poor, and a low protein content is characteristic [PDF2.p002.q13].
+- **Lower leaves first**: when nitrogen is short, nitrogen moves from the lower leaves to the new upper leaves, so the symptom occurs first on the lower leaves; they yellow from the tip, finally become necrotic and drop. In some strawberry cultivars the leaves turn red [PDF2.p002.q14].
+- **Course of the symptom**: the first symptom of nitrogen deficiency appears on the lowest, oldest leaves, which are a paler green than the new leaves and turn yellow as the symptom worsens. As it worsens further, the stem becomes thin, the newly emerging leaves do not expand fully and stay small, and the lower leaves drop [PDF2.p016.q07].
+- **List of symptoms**: reduced growth; yellowing of the old leaves; small old leaves; the stem becomes thick and hard; the flower buds yellow and then drop; reduced yield; the calyx turns red [PDF3.p020.q01].
+- **Short form**: nitrogen deficiency is yellowing of the old leaves [PDF3.p017.q01].
+- **Shortage of nitrogen fertilizer in strawberry**: the main symptoms are poor growth and frequent growth disorders, lower leaves that yellow and become weak, and poor elongation of the flower cluster with small fruit [PDF1.p056.q06]. Poor elongation of the flower cluster and small fruit are the symptoms pointed out as specific to strawberry (PDF1 p56). The causes are a shortage of the constituents of protein, insufficient uptake from the roots, and an excessive fruit load or fruit set all at one time [PDF1.p056.q07].
+
+## Excess
+
+- **Threshold and symptoms**: nitrogen excess appears when the leaf holds 5% or more of its dry weight as nitrogen; the leaves are blackish green and maturity is late. The tissue is soft, so the tolerance of an adverse environment is weak; fruit harvested under nitrogen excess has lower storability and processing quality, and NO3- accumulates in excess so that quality worsens [PDF2.p002.q15].
+- **Typical symptom**: the typical symptom of nitrogen excess is that the leaves turn dark green and the growth of the plant becomes vigorous. Excess nitrogen in the plant affects flower bud differentiation and cell division at the growing point; in strawberry, flower bud differentiation is delayed or fruit drop occurs [PDF2.p060.q04].
+- **Excess of nitrogen fertilizer in strawberry**: the main symptoms are leaves that turn dark green with over-nutrition, frequent disorders under an adverse environment, and fruit with a soft tip and reduced storability. The causes are excessive application of compost or oil-cake fertilizer, excessive top dressing with NK fertilizer, and excessive spraying of amino acid nutrient products (PDF1 p56).
+- **Ammonium nitrogen (NH4-N) toxicity**: ammonium nitrogen causes toxicity by inhibiting root activity, photosynthesis, polysaccharide synthesis and similar processes; toxicity occurs when the amount of ammonium nitrogen applied is large [PDF2.p061.q04]. The symptom of ammonium toxicity appears on the lower leaves, which droop downward and then gradually become necrotic [PDF2.p064.q02]. In 'ME' strawberry under NO3:NH4 treatments from 100:0 to 0:100, the higher the share of NH4, the stronger the growth suppression and the symptoms (PDF2 p64).
+- **Nitrogen rate for normal growth**: nitrogen has to be applied at 10 mM or more for normal growth [PDF2.p061.q03]; the statement comes from a comparison of 'Maehyang' strawberry plots from no nitrogen to 20 mM (PDF2 p61).
+
+## Causes
+
+- **Loss from the soil**: mineral elements are lost from the soil by removal through crop uptake, by leaching to the groundwater, by volatilization (NH3, N2, N2O and others) and by erosion; an insufficient fertilizer rate is a further cause [PDF3.p019.q01].
+- **Low temperature**: when the growing temperature is kept low, the nutrients whose uptake falls most markedly are phosphate and potassium, and the uptake of nitrate nitrogen also falls [PDF2.p018.q03].
+
+## Correction
+
+- **Nutrient shortage**: the fertilizer rate is increased; the number of fertilizer applications is increased [PDF3.p017.q06].
+- **Shortage in strawberry**: a proper amount of compost is applied and the soil is then plowed deeply; NK fertilizer is drenched as top dressing; fermented amino acid liquid fertilizer is drenched; amino acid products are sprayed on the leaves [PDF1.p056.q08].
+- **Excess in strawberry**: excessive basal fertilization is forbidden; rice straw is applied to increase the slow-release effect; magnesium products are sprayed on the leaves; calcium fertilizer is drenched [PDF1.p056.q09].
+
+## Quantitative criteria
+
+- **Normal content**: the dry weight of the plant holds about 0.5 to 5% nitrogen, and normally growing strawberry leaves are known to hold roughly 1.5 to 3.0% [PDF2.p002.q16].
+- **Excess threshold**: 5% or more of dry weight [PDF2.p002.q17].
+- **Leaf analysis example**: nitrogen 3 to 4.5% [PDF2.p007.q04].
+
+## Antagonism and synergism
+
+- **Nitrogen and potassium**: the two are antagonistic in most crops, and a ratio of 1N : 1K is recommended [PDF3.p005.q06].
+- **Synergism with cations**: the uptake of Ca2+ or K+ increases when NO3- is absorbed [PDF2.p011.q02].
+- **Antagonism with sulfate**: when the application of NO3- increases and its uptake increases, the uptake of the SO4^2- ion decreases [PDF2.p010.q03].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p056-01`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p056-01.jpg)): Observation: a young strawberry potted in perlite; the lower (older) leaves are discolored reddish brown and necrotic, and the central new leaves stay green. Ground: nitrogen deficiency appears first on the lower leaves, which yellow and then become necrotic, and some cultivars turn red (PDF1 p56; PDF2 p2). Use for diagnosis: reddish-brown discoloration that starts on the lower leaves points to nitrogen (N, `NUT_N`) deficiency.
+- **`PDF1-p056-02`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p056-02.jpg)): Observation: a field photograph of strawberries on a greenhouse bench together with a person's hand; the leaves are mostly green and no specific deficiency symptom is clear (a context photograph). Ground: an image of the cultivation site from the item on shortage of nitrogen fertilizer in strawberry (PDF1 p56). Use for diagnosis: the diagnostic signal is weak; the image serves for comparison with the field.
+- **`PDF2-p061-02`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-02.jpg)): Observation: a potted strawberry photographed sideways; the leaves are a relatively healthy green and growth is good (a label is marked). Ground: a set that compares growth by NO3:NH4 ratio and by nitrogen level (PDF2 p61). Use for diagnosis: a control of normal growth to growth under high NO3.
+- **`PDF2-p061-03`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-03.jpg)): Observation: a potted strawberry with green leaves and good growth. Ground: comparison of growth by nitrogen treatment (PDF2 p61). Use for diagnosis: a growth control.
+- **`PDF2-p061-04`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-04.jpg)): Observation: a potted strawberry with green, somewhat lush leaves and good growth. Ground: comparison of growth by nitrogen treatment (PDF2 p61). Use for diagnosis: a growth control.
+- **`PDF2-p061-05`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-05.jpg)): Observation: a plant whose growth is strongly suppressed, with few leaves and one leaf yellowed and necrotic. Ground: the higher the share of NH4, the stronger the growth suppression and the symptoms (PDF2 p61). Use for diagnosis: severe growth suppression together with leaf necrosis points to ammonium nitrogen (NH4-N) toxicity or an abnormality of nitrogen (N, `NUT_N`).
+- **`PDF2-p061-06`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-06.jpg)): Observation: two potted plants, with flowers and green leaves, shown for comparison of growth. Ground: comparison of growth by nitrogen level (PDF2 p61). Use for diagnosis: a growth control.
+- **`PDF2-p061-07`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-07.jpg)): Observation: a potted plant; the lower leaves are discolored orange to reddish brown and the plant is dwarfed. Ground: nitrogen deficiency and NH4 toxicity are expressed on the lower leaves (PDF2 p61; PDF2 p64). Use for diagnosis: reddish-brown discoloration of the lower leaves points to an abnormality of nitrogen (N, `NUT_N`).
+- **`PDF2-p061-08`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-08.jpg)): Observation: the lower leaves are senescent with an orange tint and their margins are browned. Ground: yellowing and senescence are expressed on the lower leaves (PDF2 p61). Use for diagnosis: senescence of the lower leaves points to nitrogen (N, `NUT_N`) deficiency.
+- **`PDF2-p061-09`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-09.jpg)): Observation: a yellow-green trifoliate leaf with reddish-brown necrosis of the margin and brown spots. Ground: yellowing and necrosis of the lower leaves (PDF2 p61). Use for diagnosis: yellowing of the lower leaves together with necrosis of the leaf margin points to an abnormality of nitrogen (N) or NH4.
+- **`PDF2-p061-10`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-10.jpg)): Observation: yellowing of the whole leaf with orange interveinal mottling and brown necrosis and spots at the margin. Ground: yellowing and necrosis of the lower leaves (PDF2 p61). Use for diagnosis: the image points to nitrogen (N, `NUT_N`) deficiency or NH4 toxicity.
+- **`PDF2-p061-11`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-11.jpg)): Observation: two potted plants whose new leaves are somewhat yellow-green (pale green), shown for comparison of growth. Ground: under nitrogen shortage the leaves turn a paler green than the new leaves (PDF2 p61; PDF2 p16). Use for diagnosis: an overall pale green points to a tendency toward nitrogen (N, `NUT_N`) deficiency.
+- **`PDF2-p061-12`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-12.jpg)): Observation: the whole trifoliate leaf is a uniform yellow-green (chlorosis) and the petioles are reddish. Ground: the uniform yellowing and pale green of nitrogen deficiency (PDF2 p16). Use for diagnosis: uniform yellowing of the entire leaf surface points to nitrogen (N, `NUT_N`) deficiency.
+- **`PDF2-p061-13`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p061-13.jpg)): Observation: two plants on a bench, one green and flowering, the other yellow-green and dwarfed. Ground: the contrast of yellowing and growth by nitrogen level (PDF2 p61). Use for diagnosis: yellowing together with dwarfing, in contrast with the green plant, points to nitrogen (N, `NUT_N`) deficiency.
+- **`PDF2-p064-01`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-01.jpg)): Observation: two potted plants photographed sideways; the leaves are a lush green and growth is good. Ground: comparison of growth by ammonium ratio and by nitrogen level (PDF2 p64). Use for diagnosis: a growth control.
+- **`PDF2-p064-02`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-02.jpg)): Observation: the upper plant is a lush green; the lower plant is small and browned at the base. Ground: NH4 toxicity or an abnormality of nitrogen is expressed on the lower part and reduces growth (PDF2 p64). Use for diagnosis: reduced growth together with browning at the base points to an abnormality of nitrogen (N) or ammonium nitrogen (NH4-N).
+- **`PDF2-p064-03`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-03.jpg)): Observation: a potted plant seen from above; the leaves are green, with browning of part of the crown and of the lower part. Ground: the symptom of ammonium toxicity appears on the lower leaves, which droop downward and then become necrotic (PDF2 p64). Use for diagnosis: browning of the lower part and of the crown points to ammonium nitrogen (NH4-N) toxicity.
+- **`PDF2-p064-04`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-04.jpg)): Observation: four leaves arranged from top to bottom on a black background; the top leaf is large and a healthy green, the leaves become smaller downward, and the two lowest leaves have brown necrosis at the base and the tip. Ground: the course of an abnormality of nitrogen or NH4, in which the lower leaves yellow and then become necrotic and the leaves become smaller (PDF2 p64; PDF2 p16). Use for diagnosis: decreasing leaf size together with necrosis of the lower leaves points to nitrogen (N, `NUT_N`) deficiency or ammonium nitrogen (NH4-N) toxicity.
+
+## Limits
+
+- The sources disagree on the stem under nitrogen deficiency: one states that the stem becomes thin [PDF2.p016.q07], the other that it becomes thick and hard [PDF3.p020.q01]. Both statements stand in the section Deficiency as the sources give them.
+- The cultivar abbreviation 'ME' is given as the source gives it; the unit does not expand it.
+- The statements on the symptoms and the causes of an excess of nitrogen fertilizer in strawberry (PDF1 p56) and on the NO3:NH4 treatments of 'ME' strawberry (PDF2 p64) carry a page and no ground id.
+- The phrase "photographed sideways" in the observations of `PDF2-p061-02` and `PDF2-p064-01` is a literal rendering: the wording does not tell whether the plant was photographed from the side or the image lies on its side.
+- The phrase "a label is marked" in the observation of `PDF2-p061-02` is a literal rendering: the wording does not tell what the label states.

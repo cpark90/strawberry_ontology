@@ -1,15 +1,22 @@
 ---
 type: term
-title: "양이온교환용량 (cation exchange capacity)"
-category: "근권·상토(root zone)"
-summary: "배지가 양이온을 흡착·보유하는 능력(CEC)"
+title: "Cation exchange capacity"
+category: "root zone"
+summary: "The capacity of a substrate to adsorb and hold cations (CEC)"
 order: 10
 ---
+# Cation exchange capacity
 
-# 양이온교환용량 (cation exchange capacity)
+## Definition
 
-양이온교환용량(cation exchange capacity, CEC)은 배지가 칼륨·칼슘·마그네슘 등 양이온(cation)을
-흡착·보유하는 능력이다. CEC가 높을수록 양분 보유력이 크고 EC 변동이 완만하다.
+Cation exchange capacity (CEC) is the capacity of a substrate to adsorb and hold cations such as potassium, calcium and magnesium.
+The higher the CEC, the greater the capacity to hold nutrients and the gentler the change of EC.
 
-- 관련: 상토(substrate)·EC(`SUB_EC`).
-- 사용처: `knowledge/substrate/`(배지 특성).
+## Use
+
+- **Related**: the term [substrate](substrate.md) and the EC of the substrate (`SUB_EC`).
+- **Used in**: the units under [`knowledge/substrate/`](../knowledge/substrate/), for the properties of a substrate.
+
+## Sources
+
+none

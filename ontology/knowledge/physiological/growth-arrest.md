@@ -1,29 +1,63 @@
 ---
 id: PHY_GROWTH_ARREST
 type: knowledge
-title: "순멎이 장해 (growth arrest)"
+title: "Growth arrest"
 status: draft
+domain: physiological
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# physiological/growth-arrest (draft)
+# Growth arrest
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 순멎이 장해  [PHY_GROWTH_ARREST]
-- **증상 (PDF1 p66)**: `생육에 필요한 절대량의 양분흡수가 방해를 받을 때 생김`. 유형별:
-  - `심지현상` — `육묘시 영양부족 장해증상임` · `런너발생기 새끼모로 영양공급이 안될 때 발생한다` · `모주의 생육저하가 원인임` · `극단적인 생육저하로 조기 화아분화가 되고 뿌리발생이 안될때`.
-  - `신엽 출현 정지` — `발생한 뿌리가 칼슘, 붕소 흡수가 안되어 생리적 위조를 보일때` · `신엽 출현에 필요한 최소한의 양분 형성이 제대로 안될때` · `지온이 낮고 과습피해 입었을때` · `어린묘를 심어 영양상태가 너무 적어서 화아형성이 안되었을때`.
-  - `2화방 출현 지연` — `정식포장이 고온관리되어 뿌리신장이 안된상태에서 보온 들어갈때` · `야간온도는 너무 낮아져 2화방 발육이 제대로 안되었을때` · `1화방이 과다 착과되었을때`.
-- **발생원인**: (PDF1 p66 상단) `토양시비량이 부적절할시 다발생하는 장해임`. (PDF1 p14) `냉해 받으면 순멎이 증상이 발생한다`. (PDF1 p66 심지현상) `고온건조한 상태로 양분흡수부족` · `고온기 정식으로 뿌리발생 부족`.
-- **관리/대책**: 근거 없음 (PDF1 p66에 순멎이 전용 대책 서술 없음; 상단 요지) `장해발생은 예방조치가 중요하며 발생시는 지체하지 말고 조치한다` (PDF1 p29).
-- **관련 수치**: 근거 없음 (PDF1 p66에 순멎이 전용 온도·수치 기준 없음).
+Growth arrest arises when the uptake of the absolute amount of nutrients needed for growth is hindered (PDF1 p66). The source distinguishes three types: the simji phenomenon of the nursery period, the stop of new leaf emergence, and the delayed emergence of the second flower cluster (PDF1 p66). It is a disorder that occurs frequently when the fertilizer rate of the soil is inappropriate (PDF1 p66).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+Growth arrest arises when the uptake of the absolute amount of nutrients needed for growth is hindered (PDF1 p66). The source gives the following by type.
 
-- `PDF1-p029-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg) — **관찰**: 검은 멀칭 위 3출엽 한 장, 전체는 녹색이나 하위 소엽 가장자리가 갈색으로 괴사. **근거**: `장해발생은 예방조치가 중요하며 발생시는 지체하지 말고 조치한다`는 생육관리(예방조치) 페이지 (PDF1 p29). **진단 활용**: 잎 변연 괴사는 근권/양분 스트레스의 조기 신호 — 다만 순멎이 특이 증상은 아님(ambiguous, 일반 장해 예시).
-- `PDF1-p029-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg) — **관찰**: 밀생한 딸기 군락, 생장점 부위에 담록색 신엽이 섞여 세력이 불균일. **근거**: p29 생육·장해 예방관리 페이지 (PDF1 p29). **진단 활용**: 군락 생육 편차 관찰 — 순멎이 특이성 낮음(ambiguous).
-- `PDF1-p029-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg) — **관찰**: 포트묘를 위에서 본 장면, 포기 크기·세력이 제각각이고 일부만 개화. **근거**: p29 예방조치·육묘관리 맥락 (PDF1 p29). **진단 활용**: 육묘 세력 편차 — 순멎이 소인(모주 생육저하)의 배경 정황(ambiguous).
-- `PDF1-p066-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p066-01.jpg) — **관찰**: 검은 멀칭에 붉게 길게 신장한 관부·줄기(런너상), 상단에 작은 잎, 전체적으로 왜소한 포기. **근거**: `심지현상` — `런너발생기 새끼모로 영양공급이 안될 때`·`극단적 생육저하로 뿌리발생이 안될때` (PDF1 p66). **진단 활용**: 순멎이 심지현상(영양부족 육묘 장해).
-- `PDF1-p066-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p066-02.jpg) — **관찰**: 청색 멀칭 정식공을 위에서 본 장면, 관부에서 줄기가 방사하고 분홍 꽃 1개. **근거**: 순멎이 유형 중 `정식포장` 관련 맥락 (PDF1 p66). **진단 활용**: 정식 포기 상태 관찰 — 순멎이 특이 증상은 뚜렷하지 않음(ambiguous).
-- `PDF1-p066-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p066-03.jpg) — **관찰**: 중심 생장점이 흑갈색으로 고사, 그 아래 담황색으로 황화된 잎, 흰 꽃. **근거**: `신엽 출현 정지`·`냉해 받으면 순멎이 증상 발생`(cf p14) (PDF1 p66). **진단 활용**: 순멎이 — 생장점 정지·신엽 미출현 신호.
+- **Simji phenomenon**: it is a disorder symptom of nutrient shortage during the raising of seedlings; it occurs when nutrients are not supplied to the daughter plants in the period of runner emergence; reduced growth of the mother plant is the cause; it occurs when an extreme reduction of growth brings early flower bud differentiation and no roots emerge (PDF1 p66).
+- **Stop of new leaf emergence**: it occurs when the roots that emerged cannot absorb calcium and boron and the plant shows physiological wilting; when the minimum of nutrients needed for the emergence of new leaves is not formed properly; when the soil temperature is low and the plant suffered damage by excess moisture; and when a young seedling was planted whose nutritional state was too low for flower buds to form (PDF1 p66).
+- **Delayed emergence of the second flower cluster**: it occurs when the heat retention begins while the roots have not elongated because the field of transplanting was managed at high temperature; when the night temperature falls too low and the second flower cluster did not develop properly; and when the first flower cluster set too many fruits (PDF1 p66).
+
+## Causes
+
+- **Fertilizer rate**: it is a disorder that occurs frequently when the fertilizer rate of the soil is inappropriate (PDF1 p66).
+- **Cold injury**: after cold injury the symptom of growth arrest occurs (PDF1 p14).
+- **Simji phenomenon**: insufficient nutrient uptake in a hot and dry state; insufficient root emergence through transplanting in the hot season (PDF1 p66).
+
+## Management
+
+- **Measures specific to growth arrest**: no source. PDF1 p66 states no measure specific to growth arrest.
+- **General statement**: preventive measures are important against the occurrence of disorders, and when a disorder occurs, action is taken without delay (PDF1 p29).
+
+## Quantitative criteria
+
+- **Numbers**: no source. PDF1 p66 gives no temperature or numeric criterion specific to growth arrest.
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p029-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg)): Observation: one trifoliate leaf on black mulch; it is green overall, but the margins of the lower leaflets are necrotic and brown. Ground: the page on growth management (preventive measures), which states that preventive measures are important against the occurrence of disorders and that action is taken without delay when one occurs (PDF1 p29). Use for diagnosis: necrosis of the leaf margin is an early signal of stress of the root zone or of nutrients; it is not a symptom specific to growth arrest (ambiguous, an example of a general disorder).
+- **`PDF1-p029-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg)): Observation: a dense stand of strawberry; pale green new leaves are mixed in at the growing points and the vigor is uneven. Ground: the page on growth and the preventive management of disorders (PDF1 p29). Use for diagnosis: observation of the variation of growth in the stand; the specificity for growth arrest is low (ambiguous).
+- **`PDF1-p029-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg)): Observation: pot seedlings seen from above; the size and the vigor of the plants differ from plant to plant, and only some flower. Ground: the context of preventive measures and nursery management (PDF1 p29). Use for diagnosis: variation of vigor in the nursery; background circumstances of a predisposing factor of growth arrest, the reduced growth of the mother plant (ambiguous).
+- **`PDF1-p066-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p066-01.jpg)): Observation: a crown and stem that have elongated long and red on black mulch (runner-like), with small leaves at the top; a plant that is stunted overall. Ground: the simji phenomenon, when nutrients are not supplied to the daughter plants in the period of runner emergence and when an extreme reduction of growth leaves the roots unable to emerge (PDF1 p66). Use for diagnosis: the simji phenomenon of growth arrest (a nursery disorder of nutrient shortage).
+- **`PDF1-p066-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p066-02.jpg)): Observation: a planting hole in blue mulch seen from above; stems radiate from the crown and there is one pink flower. Ground: the context of the field of transplanting among the types of growth arrest (PDF1 p66). Use for diagnosis: observation of the state of a transplanted plant; a symptom specific to growth arrest is not distinct (ambiguous).
+- **`PDF1-p066-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p066-03.jpg)): Observation: the central growing point is dead and dark brown; below it are leaves yellowed to a pale yellow, and a white flower. Ground: the stop of new leaf emergence; after cold injury the symptom of growth arrest occurs (PDF1 p66; compare PDF1 p14). Use for diagnosis: growth arrest; a signal of a stopped growing point and of new leaves that do not emerge.
+
+## Limits
+
+- The name simji phenomenon is the romanized source term (PDF1 p66); the source does not explain the word, and its established English name is undetermined.
+- The sources give no measure and no numeric criterion specific to growth arrest (PDF1 p66).
+- The general statement on preventive measures is the heading statement of PDF1 p29; it concerns disorders in general and not growth arrest in particular.
+- The uses for diagnosis of the images `PDF1-p029-01`, `PDF1-p029-02`, `PDF1-p029-03` and `PDF1-p066-02` are marked ambiguous.
+- The statements carry a page and no ground id.

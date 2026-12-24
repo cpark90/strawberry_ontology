@@ -1,32 +1,70 @@
 ---
 id: ENV_RH
 type: knowledge
-title: "공중습도 (humidity)"
+title: "Humidity"
 status: draft
+domain: environment
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Humidity
 
-# environment/humidity (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+The air humidity is about 70% by day and about 85% at night, and diseases occur in quantity under excess humidity
+[PDF1.p001.q04]. A relative humidity of 60 to 80% gives good flowering and fertilization [PDF1.p021.q01]. Low humidity
+suppresses the growth of leaves, stems and fruit [PDF1.p021.q10], and humidity that is too high increases diseases
+[PDF1.p021.q11]. Humidity is lowered by circulation fans, dehumidifiers, heaters and ventilation [PDF1.p021.q12]
+[PDF1.p021.q13].
 
-## 공중습도  [ENV_RH]
+## Criteria
 
-- **적정/기준**:
-  - PDF1 p1: `"공중습도: 낮 70%내외, 밤 85%내외로 과습시 병해발생 많다"`
-  - PDF1 p21: `"주간에는 70~80%정도로 약간 낮게 관리함"` / `"야간에는 시설밀폐로 90%로 높아진다"` / `"상대습도가 60~80%때 양분전류가 된다"`
-  - PDF1 p21: `"상대습도가 60~80% 되도록 해야 개화 수정이 양호하다"`
-  - PDF1 p22(생육중기): `"적절히 환기하여 습도가 주간 70%기준으로 관리"`
-- **한계/장해**:
-  - PDF1 p20: `"낮에 너무 건조하면 광합성 기능이 떨어진다"` / `"과습은 무조건 피해야 안정재배된다"`
-  - PDF1 p21: `"낮으면 잎, 줄기, 과실의 생장이 억제된다"` / `"너무 높으면 병해발생이 많아진다"`
-  - PDF1 p11(습도): `"습도가 지나치게 낮으면 잎의 전개와 개화 결실이 나빠진다"`
-  - PDF1 p2: `"습도에 잘 견디나 야간과습시 잿빛곰팡이병 발생이 급격히 많아짐"`
-  - PDF1 p21(주의): `"저온+다습시 잿빛곰팡이병 많아짐"` / `"중고온+다습조건에서 탄저병 피해 증가함"` / `"고온+건조시 흰가루병 피해가 확산됨"`
-  - PDF1 p22(생육초기): `"일조량이 많을때는 50%이하로 내려가므로 주의"`
-- **관리방법**:
-  - PDF1 p7(시설관리): `"내부 공기순환팬을 가동하여 습도를 낮춘다"`
-  - PDF1 p21(제습): `"에어제습기, 공기순환팬, 온풍기를 틀어준다"` / `"기본적으로 측면, 천정환기를 철저히 한다"`
-  - PDF1 p21: `"온풍기 가온시 야간습도가 60%로 낮아짐"`
-  - PDF1 p21(가습): `"한낮에 포그노즐로 분무하여 습도 높임"`
-  - PDF1 p21: `"환기팬을 가동해 공기유동을 주어서 물방울을 없애준다"`
-- **feature 연관**: `FT_RH`(상대습도 %). 라벨 `LB_ENV_HUMID`(고습)의 근거층. 제습 제어 `FT_CIRC_FAN`·`FT_FCU_FAN`·환기.
+- **Day and night**: the air humidity is about 70% by day and about 85% at night; under excess humidity diseases occur in
+  quantity [PDF1.p001.q04].
+- **Daytime**: by day the humidity is managed slightly low, at about 70 to 80% [PDF1.p021.q07].
+- **Nighttime**: at night the humidity rises to 90% because the facility is closed [PDF1.p021.q08].
+- **Translocation**: nutrients are translocated when the relative humidity is 60 to 80% [PDF1.p021.q09].
+- **Flowering and fertilization**: the relative humidity has to be 60 to 80% for good flowering and fertilization
+  [PDF1.p021.q01].
+- **Middle growth period**: with adequate ventilation the humidity is managed to a daytime standard of 70% [PDF1.p022.q11].
+
+## Constraints and disorders
+
+- **Dry air by day**: when the air is too dry by day, the photosynthetic function declines [PDF1.p020.q03].
+- **Excess humidity**: excess humidity has to be avoided without exception for stable cultivation [PDF1.p020.q04].
+- **Low humidity**: when the humidity is low, the growth of leaves, stems and fruit is suppressed [PDF1.p021.q10]. When the
+  humidity is excessively low, leaf unfolding, flowering and fruit set deteriorate [PDF1.p011.q05].
+- **High humidity**: when the humidity is too high, diseases increase [PDF1.p021.q11].
+- **Excess humidity at night**: the strawberry tolerates humidity well, but under excess humidity at night gray mold increases
+  sharply [PDF1.p002.q04].
+- **Combinations with temperature (caution)**: low temperature with high humidity increases gray mold [PDF1.p021.q03]. Medium to
+  high temperature with high humidity increases anthracnose damage [PDF1.p021.q04]. High temperature with dry air spreads
+  powdery mildew damage [PDF1.p021.q05].
+- **Early growth period**: when the amount of sunshine is large, the humidity falls to 50% or below, which calls for caution
+  [PDF1.p022.q12].
+
+## Management
+
+- **Facility management**: the internal air circulation fans are run to lower the humidity [PDF1.p007.q01].
+- **Dehumidification**: an air dehumidifier, air circulation fans and a warm-air heater are run [PDF1.p021.q12]. As a basis,
+  side and roof ventilation are carried out thoroughly [PDF1.p021.q13].
+- **Heating**: with warm-air heating the humidity at night falls to 60% [PDF1.p021.q14].
+- **Humidification**: at midday the humidity is raised by spraying through fog nozzles [PDF1.p021.q15].
+- **Condensation**: the ventilation fans are run to move the air and remove the water droplets [PDF1.p021.q06].
+
+## Related features
+
+- **Feature**: `FT_RH` (relative humidity in %).
+- **Condition grounded by this unit**: high humidity read on `FT_RH`.
+- **Dehumidification control**: `FT_CIRC_FAN`, `FT_FCU_FAN` and ventilation.
+
+## Limits
+
+none

@@ -1,43 +1,85 @@
 ---
 id: TBL_DISEASE_SUMMARY
 type: knowledge
-title: "병해 요약표 (disease summary table)"
+title: "Disease summary table"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Disease summary table
 
-# diseases/summary-table (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-# 병해 요약표  [TBL_DISEASE_SUMMARY]
+This unit holds the table "Kinds of disease and methods of transmission" [PDF1.p109.q01] of PDF1 p109 to p110. The numbers of
+the source are kept: growth temperature, primary and secondary method of transmission, and degree of damage. The source
+introduces the table with two statements: once cultivation has started it becomes continuous cropping, so the density of disease
+rises, and because the crop is grown all year inside the facility, transmission occurs easily [PDF1.p109.q02].
 
-PDF1 p109~110의 "병해종류와 전염방법" 표 — 원소 수치(생육온도·전염방법 1차/2차·피해정도) 원문 보존.
+## Table
 
-PDF1 p109: "병해종류와 전염방법 / 한번 시작하면 연작하게 되므로 병해밀도 증가 / 시설내 연중 재배되므로 전염이 되기 쉽다".
-PDF1 p110 표 헤더: "종류 | 병원균 | 생육온도(℃) | 전염방법 1차 | 전염방법 2차 | 피해정도".
+The header of the table on PDF1 p110 reads: kind, pathogen, growth temperature (°C), primary method of transmission, secondary
+method of transmission, degree of damage [PDF1.p110.q12]. The rows below are those of the source [PDF1.p110.q13].
 
-| 종류 | 병원균 | 생육온도(℃) | 전염방법 1차 | 전염방법 2차 | 피해정도 |
+| Kind | Pathogen | Growth temperature (°C) | Primary transmission | Secondary transmission | Degree of damage |
 |---|---|---|---|---|---|
-| 역병 | 곰팡이 | 28~20 | 토양 | 토양(관개수) | +++ |
-| 탄저병 | 곰팡이 | 28~32 | 비, 바람 | (없음) | +++ |
-| 흰가루병 | 곰팡이 | 15~25 | 이병잔재 | 공기(바람) | ++ |
-| 잘록병 | 곰팡이 | 15~30 | 토양, 종자 | 토양 | + |
-| 균핵병 | 곰팡이 | 20 전후 | 토양 | 바람 | + |
-| 잿빛곰팡이병 | 곰팡이 | 20 전후 | 이병잔재 | 바람 | + |
-| 세균성 점무늬,모무늬 | 세균 | 25 전후 | 토양 | 토양 | + |
-| 뿌리썩음병 | 곰팡이 | 23~25 | 토양 | 토양(관개수) | + |
-| 만고, 만할병 | 곰팡이 | 20~30 | 토양 | 공기, 토양 | + |
-| 바이러스병 | 바이러스 | 20~30 | 이병잔재, 종자 | 진딧물, 종자 진딧물, 즙액 | +++ |
+| Phytophthora | fungus | 28 to 20 (as printed) | soil | soil (irrigation water) | +++ |
+| Anthracnose | fungus | 28 to 32 | rain, wind | none | +++ |
+| Powdery mildew | fungus | 15 to 25 | diseased residue | air (wind) | ++ |
+| Damping-off | fungus | 15 to 30 | soil, seed | soil | + |
+| Sclerotinia | fungus | around 20 | soil | wind | + |
+| Gray mold | fungus | around 20 | diseased residue | wind | + |
+| Bacterial spot, angular leaf spot | bacterium | around 25 | soil | soil | + |
+| Root rot | fungus | 23 to 25 | soil | soil (irrigation water) | + |
+| Vine blight, vine split disease | fungus | 20 to 30 | soil | air, soil | + |
+| Virus disease | virus | 20 to 30 | diseased residue, seed | aphids, seed aphids, sap | +++ |
 
-출처 전체: PDF1 p110: "역병 | 곰팡이 | 28~20 | 토양 | 토양(관개수) | +++ / 탄저병 | 곰팡이 | 28~32 | 비, 바람 | | +++ / 흰가루병 | 곰팡이 | 15~25 | 이병잔재 | 공기(바람) | ++ / 잘록병 | 곰팡이 | 15~30 | 토양, 종자 | 토양 | + / 균핵병 | 곰팡이 | 20 전후 | 토양 | 바람 | + / 잿빛곰팡이병 | 곰팡이 | 20 전후 | 이병잔재 | 바람 | + / 세균성 점무늬,모무늬 | 세균 | 25 전후 | 토양 | 토양 | + / 뿌리썩음병 | 곰팡이 | 23~25 | 토양 | 토양(관개수) | + / 만고, 만할병 | 곰팡이 | 20~30 | 토양 | 공기, 토양 | + / 바이러스병 | 바이러스 | 20~30 | 이병잔재, 종자 | 진딧물, 종자 진딧물, 즙액 | +++".
+## Comparison with the detailed descriptions
 
-주(요약표 vs 상세 서술 대조):
-- 역병 생육온도가 요약표에선 "28~20"(원문 그대로) — 하강 표기. 상세(PDF1 p90)는 "중고온성 균". 원문 표기 보존, 임의 수정 없음.
-- 요약표엔 시들음병·아고병·뱀눈무늬병·겹무늬병·점균병 항목이 없음(개별 상세 서술은 §1부에 존재). "만할병"이 시들음병(위조병) 계열일 가능성 있으나 원문에 명시 매핑 없음 — 근거 없음.
+- **Phytophthora**: the summary table prints the growth temperature of phytophthora as "28~20", a descending notation. The
+  detailed description of PDF1 p90 calls the pathogen a mid-to-high-temperature fungus [PDF1.p090.q19]. The notation of the
+  source is kept and is not corrected.
+- **Diseases with no row**: the summary table has no row for wilt, crown rot, snake eye, double spot and slime mold. Their
+  individual descriptions are in [wilt.md](wilt.md), [crown-rot.md](crown-rot.md), [snake-eye.md](snake-eye.md),
+  [double-spot.md](double-spot.md) and [slime-mold.md](slime-mold.md).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Source images
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`. (요약표 문서이므로 개별 병징 서술은 상세 문서에 있고, 여기 이미지는 표의 대표 항목 예시.)
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`. This
+unit is a summary table: the description of the symptoms of each disease is in the detailed units, and the images here are
+examples for a representative row of the table.
 
-- `PDF1-p090-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p090-01.jpg) — **관찰**: 베드의 여러 포기가 잎이 늘어지고 적갈색으로 말라 전반적으로 시든 모습. **근거**: 요약표 "역병 | 곰팡이 | 28~20 | 토양 | 토양(관개수) | +++" 행의 대표 병징(피해정도 +++) (PDF1 p90). **진단 활용**: 포기 전체 시들음 → 요약표 역병 항목 예시 이미지.
-- `PDF1-p090-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p090-02.jpg) — **관찰**: 부패한 뿌리·지제부에 회백색 곰팡이가 덮이고 뿌리가 물러진 근접 촬영. **근거**: 요약표 역병 행(1차 토양 / 2차 토양(관개수)) — 토양·근권 전염 병해 (PDF1 p90). **진단 활용**: 근권 흰곰팡이·물러짐 → 역병(토양전염) 항목 예시.
-- `PDF1-p090-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p090-03.jpg) — **관찰**: 청록 배경의 딸기 과실 3개 중 둘이 수침상 회백색으로 물러져 변색. **근거**: 요약표 역병 행 대표 병징(과실 침해) (PDF1 p90). **진단 활용**: 과실 수침상 변색 → 역병 항목 예시.
+- `PDF1-p090-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p090-01.jpg))
+  - **Observation**: several plants on a bed with drooping leaves, dried reddish brown and wilted overall.
+  - **Ground**: the representative symptom of the row for phytophthora in the summary table (fungus, growth temperature printed
+    as "28~20", soil, soil (irrigation water), degree of damage +++) (PDF1 p90).
+  - **Use for diagnosis**: wilting of the whole plant is an example image for the row for phytophthora.
+- `PDF1-p090-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p090-02.jpg))
+  - **Observation**: a close-up of rotted roots and stem base covered with grayish-white mold, with softened roots.
+  - **Ground**: the row for phytophthora in the summary table (primary transmission by soil, secondary transmission by soil
+    (irrigation water)), a disease transmitted through soil and root zone (PDF1 p90).
+  - **Use for diagnosis**: white mold and softening in the root zone are an example for the row for phytophthora (transmission
+    through soil).
+- `PDF1-p090-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p090-03.jpg))
+  - **Observation**: of three strawberry fruits on a blue-green background, two are softened and discolored water-soaked
+    grayish white.
+  - **Ground**: the representative symptom of the row for phytophthora in the summary table (invasion of the fruit) (PDF1 p90).
+  - **Use for diagnosis**: a water-soaked discoloration of the fruit is an example for the row for phytophthora.
+
+## Limits
+
+- **Phytophthora, growth temperature**: the value "28~20" is the notation of the source and requires confirmation against the
+  original PDF.
+- **Anthracnose, secondary transmission**: the cell is empty in the source; the table writes `none`.
+- **Virus disease, secondary transmission**: the cell is translated literally as "aphids, seed aphids, sap"; the source text
+  is that of a table cell, and how its words divide is undetermined.
+- **Vine blight and vine split disease**: the two names are translated literally from the terms of the source. A relation
+  between the name rendered as vine split disease and the wilt group is not stated in the source: no source.
+- **Images**: the ground statements of the three images are cited by page only (PDF1 p90).

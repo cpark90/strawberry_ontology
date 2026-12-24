@@ -1,25 +1,48 @@
 ---
+id: METHOD_LEAF_SYMPTOM_DIFFERENTIAL
 type: knowledge
-title: "딸기 잎 증상 통합 감별 (strawberry leaf symptom differential)"
+title: "Strawberry leaf symptom differential"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Strawberry leaf symptom differential
 
-# 딸기 잎 증상 통합 감별 (strawberry leaf symptom differential)
+## Summary
 
-출처: `reference/about_strawberry2.pdf` p56~57.
+This unit summarizes the section of the source on the symptoms that occur on strawberry leaves (PDF2 p57) by the part of the
+leaf and by the pattern of the symptom (PDF2 p56 to p57). Each item gives the element that is suspected first.
 
-원문 p57 "딸기 잎에서 발생하는 증상"을 잎 부위·양상별로 요약. 각 항목은 **1차 의심 원소**를 준다.
+## Leaf symptoms and the first suspect
 
-| 잎 증상 | 1차 의심(원문) |
+The rows are from PDF2 p56 to p57.
+
+| Leaf symptom | First suspect, as the source states it |
 |---|---|
-| 엽 전체 황화(노엽에서 시작) | **질소(N)** 결핍. (S·Mo 결핍도 유사하나 국내 드물어 이 증상이면 N 결핍 확신 가능) |
-| 잎 신장 억제 + 진한 녹색 | **인산(P)** 결핍 초기증상. 심하면 노엽 위·아래 면에 자주색 |
-| 노엽 반점형 괴사 또는 가장자리 마름 | 갈색 반점→**칼륨(K)** 결핍. 노엽 가장자리가 **회색으로 마르며 괴사→염류 과잉장해**(EC 과잉, 일시적 수분부족에서도) |
-| 생장점·신엽 끝 황화/괴사 | **칼슘(Ca)·붕소(B)** 결핍(초기 증상 유사). 신엽 주름·기형 동반. Ca 심화 시 신엽 전체 황화+생장점 탈락, B는 기형 심화·엽맥간 황화 |
-| 신생엽 엽맥간 황화 | **철(Fe)** 결핍(토양 pH 높을 때) 또는 B 결핍 |
+| Yellowing of the whole leaf, starting from the old leaves | Nitrogen (N) deficiency. S and Mo deficiency are similar but rare in Korea, so with this symptom nitrogen deficiency can be concluded with confidence |
+| Suppressed elongation of the leaf with a dark green color | Early symptom of phosphorus (P) deficiency. When it is severe, a purple color appears on the upper and the lower surface of the old leaves |
+| Spot necrosis of the old leaves, or drying of their margins | Brown spots point to potassium (K) deficiency. Margins of old leaves that dry gray and become necrotic point to injury from an excess of salts (excess EC; it also occurs with a temporary shortage of water) |
+| Yellowing or necrosis of the growing point and of the tips of the new leaves | Calcium (Ca) or boron (B) deficiency; the early symptoms are similar, with wrinkling and deformation of the new leaves. As Ca deficiency deepens, the whole new leaf yellows and the growing point drops off; with B the deformation deepens and interveinal yellowing occurs |
+| Interveinal yellowing of the new leaves | Iron (Fe) deficiency, when the soil pH is high, or B deficiency |
 
-- **핵심 감별 포인트**:
-  - 엽 전체 황화 = N (S/Mo와 혼동되나 국내 희소)
-  - 신장억제 + 진녹색 = P 초기
-  - 노엽 반점 = K / 회색 마름 = 염류(EC) 과잉
-  - 생장점 황화·괴사 = Ca·B 초기 유사(진행 양상으로 분리: Ca는 생장점 탈락·황화, B는 기형 심화)
+## Key points of differentiation
+
+- **Yellowing of the whole leaf**: N. It is confused with S and Mo, but these are rare in Korea.
+- **Suppressed elongation with a dark green color**: early P.
+- **Spots on the old leaves, or gray drying**: spots on the old leaves point to K; gray drying points to an excess of salts (EC).
+- **Yellowing and necrosis of the growing point**: Ca and B are similar at first and are separated by the course of the symptom:
+  with Ca the growing point drops off and yellows, with B the deformation deepens.
+
+## Limits
+
+- The unit states that S and Mo deficiency are rare in Korea. PDF2 p57 in `reference/text/pdf2_clean.txt` states that the two
+  elements are seldom deficient and names no country there; the statement on Korea stands on PDF2 p60 for sulfur only.
+- The equation of an excess of salts with excess EC in the third row is a note of this unit.

@@ -1,15 +1,26 @@
 ---
 type: term
-title: "영양생장 부족 (insufficient vegetative growth)"
-category: "진단(diagnosis)"
-summary: "저온·저CO2 등으로 생육이 정체된 전신성 상태(배지 EC 정상)"
+title: "Insufficient vegetative growth"
+category: "diagnosis"
+summary: "The systemic state in which growth stagnates because of low temperature, low CO2 or a similar cause, with a normal substrate EC"
 order: 3
 ---
+# Insufficient vegetative growth
 
-# 영양생장 부족 (insufficient vegetative growth)
+## Definition
 
-영양생장 부족(insufficient vegetative growth)은 저온(low temperature)·저CO2 등으로 생육이
-정체되나 배지 EC(substrate EC)는 정상인 전신성 진단이다. 고EC 동반형인 뿌리 발육 부진과 구분된다.
+Insufficient vegetative growth is the systemic diagnosis in which growth stagnates because of low temperature, low CO2 or a
+similar cause while the substrate EC is normal. It is distinguished from root development failure, the type that high EC
+accompanies.
 
-- 정규 id: `DX_VEG_UNDER` · scope: 전신성 · 변별: 생육 정체 + `FT_REC` 정상.
-- 사용처: `entities/diagnoses.md`, `rules/decision-tree.md`, `grounding/DX_VEG_UNDER.md`.
+## Use
+
+- **Canonical id**: `DX_VEG_UNDER`.
+- **Scope**: systemic.
+- **Discrimination**: stagnant growth together with a normal `FT_REC`.
+- **Used in**: [the index of the diagnoses](../diagnoses/README.md), [the decision tree](../rules/decision-tree.md) and the
+  diagnosis [insufficient vegetative growth](../diagnoses/insufficient-vegetative-growth.md).
+
+## Sources
+
+none

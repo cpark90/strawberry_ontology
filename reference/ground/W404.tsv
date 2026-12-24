@@ -1,0 +1,31 @@
+id	locator	quote
+W404.q01	1 (1) outline	今回、‘きらぴ香’にて、夜冷処理とｸﾗｳﾝ冷却処理により、収穫時期を10月からに前進するとともに、２番花房も12月から収穫可能となり、高単価の年内収量が増加する「超促成作型」を開発しました。
+W404.q02	1 (1) outline	これまでの10月どり作型は、頂花房の収量減少と中休み期間の増加により、年内収量が少なく、収益性が悪いことが課題でした。
+W404.q03	2 (2) night cooling and short day	夜冷短日処理開始は７月中旬とします。処理開始が早いほど頂花房の収穫開が早まりますが、高温等により不受精果が多く発生し果実も小さくなってしまいます。
+W404.q04	2 (2) night cooling and short day	処理条件は通常の夜冷短日処理の条件と同様に、庫内10℃～15℃、16時間暗黒条件（例:17時～翌9時まで処理）とします。
+W404.q05	2 (2) night cooling and short day	花芽分化に要する期間の目安は約１ヶ月です。
+W404.q06	2 (1) main features	花芽分化確認後の８月中旬頃に定植します。
+W404.q07	2 (3) crown cooling	チューブ表面が20℃以下を目標に、16℃程度の冷水を終日循環
+W404.q08	2 (3) crown cooling	先行研究から、クラウン冷却処理の花芽分化促進効果は、クラウン部を20℃～23℃に保つと効果が高いとされています。
+W404.q09	2 (3) crown cooling	定植直後から２番花房の花芽分化確認のおおむね２週間後（目安:10月上中旬）まで実施
+W404.q10	2 (3) table: flowering, first harvest, normal fruit %, fruit weight, second cluster flowering and harvest, leaves between	ｸﾗｳﾝ冷却 9/25 10/20 97 14.1 11/9 12/13 4.4 無処理 9/19 10/15 71 12.6 11/19 12/25 7.6
+W404.q11	2 (3) crown cooling	クラウン冷却処理は、葉の展開速度を若干低下させるため、冷却水温を下げ過ぎたり（15℃以下）、必要以上に処理終了を遅らせないように注意が必要です。
+W404.q12	2 (3) crown cooling	地下水が豊富にある地域では、地下水をかけ流しで利用することも可能です。
+W404.q13	2 (4) measures against heat	遮光資材（40%程度）展張や遮熱効果のある塗布剤の使用等を検討ください。
+W404.q14	2 (4) pollinating insects	ミツバチよりも活動温度域の広いヒロズキンバエ（商品名:ビーフライ）の利用も受粉を安定させる効果があります。
+W404.q15	2 (4) fruit thinning	高温時で花数も少ないため、頂花房は無摘果で管理します。
+W404.q16	2 (4) start of insulation	保温開始は少し早めに、外気温15℃以下頃から行い、葉の展開を促進します。
+W404.q17	2 (6) yield	年内収量は、２番花房（第一次腋花房）が年内から取り始めるため、普通ポット作と比べると1.5倍以上となります。
+W404.q18	2 (6) yield	5月末までの総収量は、普通ポット作と比べると1割程多い傾向にありました。
+W404.q19	5 (1) table: receiving, cutting, planting, first harvest	普通ポット（促成作型） 6/28 7/21 9/27 12/9
+W404.q20	3 extended type	‘きらぴ香’を用いる場合、特別な処理は必要とせず７月中旬頃まで収穫が可能
+W404.q21	3 extended type	暖候期に問題となるアザミウマ類の防除対策が重要
+W404.q22	6 table, early forcing against ordinary	収量 t/10a 6.8 6.2
+W404.q23	6 table, early forcing against ordinary	売上 万円/10a 959 799
+W404.q24	6 table, early forcing against ordinary	所得 万円/10a 241 201
+W404.q25	6 table, early forcing against ordinary	作業時間 時間/10a 1,981 1,788
+W404.q26	6 economic evaluation	超促成作型のクラウン冷却処理には、夜冷育苗装置(125万円/10a)、クラウン冷却装置(250万円/10a)の導入が必要です。
+W404.q27	6 economic evaluation	これら設備の投資回収期間を試算すると、約４年で回収が可能となります。
+W404.q28	6 simulation, types with harvest period and yield per 10 a	普通 12月～翌５月 6.2t 夜冷 10月～翌５月 6.8t 夜冷育苗装置 延⾧ 12月～翌７月 6.8t
+W404.q29	2 (2) night cooling and short day	夏秋季が平年より高温と予想される年は、７月下旬頃に処理開始した方が初期の結実が安定する
+W404.q30	1 (2) techniques of the new type	ヒートポンプチラーの費用ですが、5年程前の現地事例では約400万円/10aだったと聞いております。

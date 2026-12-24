@@ -1,15 +1,26 @@
 ---
 type: term
-title: "흰가루병 발생 위험 (powdery mildew risk)"
-category: "진단(diagnosis)"
-summary: "중온·주야 습도 편차 조건에서 흰가루병 위험이 높은 국소성 진단"
+title: "Powdery mildew risk"
+category: "diagnosis"
+summary: "The localized diagnosis of a high risk of powdery mildew under moderate temperature and a difference of humidity between day and night"
 order: 8
 ---
+# Powdery mildew risk
 
-# 흰가루병 발생 위험 (powdery mildew risk)
+## Definition
 
-흰가루병 발생 위험(powdery mildew risk)은 중온(moderate temperature)과 낮 저습·밤 고습의 주야
-편차(diurnal condition) 조건에서 흰가루병(powdery mildew) 위험이 높다고 보는 국소성 진단이다.
+Powdery mildew risk is the localized diagnosis that holds the risk of powdery mildew to be high under moderate temperature and
+the diurnal condition of low humidity by day and high humidity by night.
 
-- 정규 id: `DX_POWDERY` · scope: 국소성 · 관련 feature: `FT_DAY_RH`·`FT_NIGHT_RH`(설명 계층).
-- 사용처: `entities/diagnoses.md`, `rules/diurnal-conditions.md`, `knowledge/diseases/powdery-mildew.md`.
+## Use
+
+- **Canonical id**: `DX_POWDERY`.
+- **Scope**: localized.
+- **Related features**: `FT_DAY_RH` and `FT_NIGHT_RH`, of the explanatory layer.
+- **Used in**: [`../diagnoses/README.md`](../diagnoses/README.md) (the index of the diagnoses),
+  [`../rules/diurnal-conditions.md`](../rules/diurnal-conditions.md) and
+  [`../knowledge/diseases/powdery-mildew.md`](../knowledge/diseases/powdery-mildew.md).
+
+## Sources
+
+none

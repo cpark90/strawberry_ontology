@@ -1,0 +1,16 @@
+id	locator	quote
+W374.q01	figure 1, supply scheme	250株 15000株 135万株 4500万株
+W374.q02	figure 1, supply scheme	病害検定 県内15ヵ所
+W374.q03	table 1, time of the test	検定時間 14.5日 7.8日
+W374.q04	table 1, cost of the test	費用 20円/検体 370円/検体
+W374.q05	table 2, site A	A 0.0 2.0 0.0 1.5
+W374.q06	table 2, site B	B 15.3 28.0 0.0 1.0
+W374.q07	table 2, site C	C 1.1 12.0 0.0 1.5
+W374.q08	results, item 2	なお、各調査において炭疽病菌が検出された苗は随時施設から排除した。
+W374.q09	results, item 4	バルク法（10 個の試料をまとめて 1 試料として検定）は、個別検定に比べて検出率がやや低かった
+W374.q10	points of attention, item 4	バルク法では感染株が少ない場合には検出されない事があるため
+W374.q11	results, item 1	PCR 法は SDEI（従来法）に比べ迅速性に優れ（表－１）、見取り調査に比べ検出率が高く、潜在感染株から本病菌を検出することが可能であった
+W374.q12	background	イチゴ炭疽病の第一次伝染源は潜在感染株であり、健全種苗の生産・供給が極めて重要である。
+W374.q13	results, item 2	その際、調査株数 は、各生産 規 模 に合 わ せて 全 体の ３ ～ ５％ と した
+W374.q14	figure 1, tests of the first stage	炭疽病、萎黄病
+W374.q15	figure 1, tests of the first stage	ウイルス（小葉接ぎ）

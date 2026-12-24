@@ -1,16 +1,23 @@
 ---
 type: term
-title: "이중관수 (double irrigation)"
-category: "근권·상토(root zone)"
-summary: "맹물 관수를 반복해 배지 염류를 용탈시키는 관수법"
+title: "Double irrigation"
+category: "root zone"
+summary: "The irrigation method that repeats an irrigation with plain water to leach the salts of the substrate"
 order: 9
 ---
+# Double irrigation
 
-# 이중관수 (double irrigation)
+## Definition
 
-이중관수(double irrigation)는 맹물로 20~30% 배수되도록 관수한 뒤 같은 방법으로 다시 관수해 배지
-비료성분을 용탈시키는 EC 저감 관수법이다. 고EC 교정에 쓰인다.
+Double irrigation is the irrigation method that lowers EC: the substrate is irrigated with plain water until 20 to 30% drains, and
+is then irrigated again in the same way, which leaches the fertilizer components of the substrate. It is used to correct high EC.
 
-- 관련: 용탈(leaching)·EC(`SUB_EC`).
-- 사용처: `knowledge/substrate/ec.md`, `grounding/`(고EC 관리).
-- 근거: 이중관수 절차(PDF2 p40·p41).
+## Use
+
+- **Related**: the term [leaching](leaching.md) and the EC of the substrate (`SUB_EC`).
+- **Used in**: the unit [substrate EC](../knowledge/substrate/ec.md) and the diagnoses under [`diagnoses/`](../diagnoses/) that
+  state the management of high EC.
+
+## Sources
+
+- The source states the procedure of double irrigation (PDF2 p40, PDF2 p41).

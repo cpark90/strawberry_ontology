@@ -1,38 +1,175 @@
 ---
 id: PEST_FUNGUS_GNAT
 type: knowledge
-title: "작은뿌리파리 (fungus gnat)"
+title: "Fungus gnat"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Fungus gnat
 
-# pests/fungus-gnat (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 작은뿌리파리  [PEST_FUNGUS_GNAT]
-- **발생조건/발생특성**: 수분 많고 어두운 토양표면에 100~300개 산란, 근부탄저와 유사. PDF1 p97: "관부와 뿌리에 손상을 주며 약제 방제가 어려운 해충임", "곰팡이, 유기물, 작물 조직 섭식", "수분 많고 어두운 토양표면에 100~300개의 알을 낳음", "근부탄저와 유사하며 시듦증상 보이며 병해피해로 오인함". PDF1 p29: "작은뿌리파리 유충이 휘젓고 다니며 썩게 만듬".
-- **증상/피해**: PDF1 p97: "육묘에서 발생이 많아 결주의 원인이 되며 초기생육이 나빠짐", "뿌리내부조직을 손상시켜 위조증상을 보이며 병해감염이 된다". PDF1 p31: "부화한 유충이 관부를 뚫고 다니며 섭식한다", "지제부가 물러지고 병해감염을 유발한다". PDF1 p52: "1화방 신장기에 병발생을 유발하고 시들게함".
-- **전염/전파(병해 유발)**: PDF1 p51: "작은뿌리파리 유충피해로 증상이 심화된다"(시들음병 심화). PDF1 p31: "특히 육묘후반 미방제시 정식후 피해 급증함".
-- **방제/관리**: PDF1 p97: "끈끈이 트랩 설치해 성충 예찰함", "물이 고이는 곳이 없도록 한다", "1주일 간격으로 2~3회 살포함", "정식전 팬텀, 정식후 모스피란이나 디밀린, 파밤탄 관주처리함". PDF1 p52: "보온전에 관주처리로 확실히 방제해야 한다". 약제(PDF1 p114): "등록약제: 파밤탄,팬텀,오신,신속타,매치,아타라,빗장,노몰트,천하무적,델리케이트,모스피란,섹큐어,아타브론 / 미등록약제: 디밀린,토리치 / 친환경약제: 참청,타이타닉,오가닉골드,타르수스,곤충병원성선충,아큐레이퍼응애,갈색반날개".
+The fungus gnat lays 100 to 300 eggs on a moist, dark soil surface [PDF1.p097.q02]. It damages the crown and the roots and is a
+pest that is hard to control with chemicals [PDF1.p097.q04]. The damage resembles root anthracnose, shows wilting and is mistaken
+for disease damage [PDF1.p097.q03].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Damage type**: the pest damages the crown and the roots and is hard to control with chemicals [PDF1.p097.q04].
+- **Feeding**: it feeds on fungi, organic matter and crop tissue [PDF1.p097.q01].
+- **Egg laying**: it lays 100 to 300 eggs on a moist, dark soil surface [PDF1.p097.q02].
+- **Resemblance**: the damage resembles root anthracnose, shows wilting symptoms and is mistaken for disease damage
+  [PDF1.p097.q03].
+- **Larvae**: the larvae of the fungus gnat burrow around and cause rot [PDF1.p029.q05].
 
-- `PDF1-p029-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg) — **관찰**: 딸기 새순 근접. 상위 잎은 비교적 건전하나 아래 잎이 갈변하고 배지 표면에 흰 알갱이(펄라이트 등). 유충 자체는 보이지 않음. **근거**: p29의 "작은뿌리파리 유충이 휘젓고 다니며 썩게 만듬" — 육묘 배지·시듦 정황 (PDF1 p29). **진단 활용**: 유충 미노출 정황 사진 — 육묘 시듦·하위엽 갈변 배경으로만 활용, 종 특이성 낮음.
-- `PDF1-p029-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg) — **관찰**: 육묘 포장 전경. 다수 포기가 대체로 녹색이나 일부 황화·생육 불균일. **근거**: p97의 "육묘에서 발생이 많아 결주의 원인이 되며 초기생육이 나빠짐" (PDF1 p29). **진단 활용**: 포장 단위 결주·생육 불균일 정황 — 종 특이성 낮음, 예찰 배경.
-- `PDF1-p029-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg) — **관찰**: 육묘 포트 여러 개를 위에서 본 모습. 흰 꽃 핀 포기와 생육 불균일한 포기가 섞임. **근거**: 육묘기 결주·초기생육 저하 정황 (PDF1 p29). **진단 활용**: 정황 사진 — 유충 진단은 관부·뿌리 단면 이미지로 보완 필요.
-- `PDF1-p031-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg) — **관찰**: 딸기 새순 잎에 갈색 흡즙 반점. **근거**: 관부 가해가 아닌 잎 흡즙 증상 — 동일 p31의 다른 흡즙 해충(진딧물·응애) 사례로 보임 (PDF1 p31). **진단 활용**: 작은뿌리파리 진단 신호 아님 — 잎 흡즙 해충으로 감별.
-- `PDF1-p031-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg) — **관찰**: 새순이 진녹색으로 오그라들고 위축. **근거**: 잎 위축은 흡즙성 해충 증상 — 작은뿌리파리 관부 서술과 직접 대응하지 않음 (PDF1 p31). **진단 활용**: 종 특이성 낮음, 잎 흡즙 해충 감별.
-- `PDF1-p031-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg) — **관찰**: 흰 배경 딸기 3출엽, 엽면에 검은 점 산재. **근거**: 잎 위 흡즙·배설 흔적 — 진딧물·응애 사례로 보임 (PDF1 p31). **진단 활용**: 작은뿌리파리 신호 아님.
-- `PDF1-p031-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg) — **관찰**: 딸기 관부 종단면 2쪽. 내부에 갈색 괴사 반점, 물러진 조직. **근거**: p31의 "부화한 유충이 관부를 뚫고 다니며 섭식한다", "지제부가 물러지고 병해감염을 유발한다" (PDF1 p31). **진단 활용**: 관부 내부 괴사·물러짐 = 작은뿌리파리 유충 가해의 핵심 시각 신호.
-- `PDF1-p051-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg) — **관찰**: 뿌리 근접. 잔뿌리가 갈변·괴사하고 뭉쳐 물러진 모습. **근거**: p51의 "작은뿌리파리 유충피해로 증상이 심화된다"(시들음병 심화) (PDF1 p51). **진단 활용**: 근권 괴사 = 유충 피해로 심화된 시듦의 뿌리 신호.
-- `PDF1-p051-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg) — **관찰**: 뽑은 포기의 뿌리덩이가 흙과 엉킨 채 갈변, 잔뿌리가 적음. **근거**: 유충 피해로 인한 뿌리 부실·시듦 심화 (PDF1 p51). **진단 활용**: 뿌리 발육 부실·갈변 → 근권 가해 정황.
-- `PDF1-p051-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg) — **관찰**: 화방/신엽이 위축되어 오그라든 모습. **근거**: p52의 "1화방 신장기에 병발생을 유발하고 시들게함"과 통하는 신장기 시듦 (PDF1 p51). **진단 활용**: 화방 신장기 위축·시듦 정황.
-- `PDF1-p051-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg) — **관찰**: 잎 뒷면 근접, 엽맥 따라 미세한 갈색 반점. **근거**: 잎면 증상으로 작은뿌리파리 관부·뿌리 서술과 직접 대응하지 않음 (PDF1 p51). **진단 활용**: 종 특이성 낮음.
-- `PDF1-p052-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg) — **관찰**: 흰~연노랑의 구더기형 유충 1마리를 토양·유기물 배경에서 근접 촬영. **근거**: p52의 "보온전에 관주처리로 확실히 방제해야 한다" 대상인 작은뿌리파리 유충 (PDF1 p52). **진단 활용**: 토양 표면의 흰 유충 = 작은뿌리파리 유충 직접 동정 — 핵심 신호.
-- `PDF1-p052-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg) — **관찰**: 딸기 잎이 갈색으로 퇴색하고 미세 반점이 다수. **근거**: 잎 흡즙 퇴색 증상 — 동일 p52의 응애·총채벌레 사례로 보임 (PDF1 p52). **진단 활용**: 작은뿌리파리 신호 아님 — 흡즙 해충 감별.
-- `PDF1-p052-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg) — **관찰**: 딸기 꽃/화방이 갈변·기형으로 식해된 모습. **근거**: 화기 식해는 동일 p52의 나방·총채벌레 사례로 보임 — 작은뿌리파리 근권 가해와 무관 (PDF1 p52). **진단 활용**: 모호 — 화기 가해 해충으로 감별.
-- `PDF1-p052-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg) — **관찰**: 딸기 포기 잎에 구멍·식흔이 다수. **근거**: 잎 식해 구멍은 나방류 유충 사례로 보임 — 작은뿌리파리와 무관 (PDF1 p52). **진단 활용**: 작은뿌리파리 신호 아님 — 식엽성 해충 감별.
-- `PDF1-p097-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p097-01.jpg) — **관찰**: 관부/뿌리 조직 종단, 갈변 조직 속에 연갈색 유충 1마리가 박혀 있음. **근거**: p97의 "뿌리내부조직을 손상시켜 위조증상을 보이며 병해감염이 된다" (PDF1 p97). **진단 활용**: 조직 내부의 유충 = 작은뿌리파리 유충 내부 섭식의 직접 증거.
-- `PDF1-p097-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p097-02.jpg) — **관찰**: 갈변한 뿌리 표면에 흰색 유충 1마리. **근거**: p97의 관부·뿌리 손상 서술 (PDF1 p97). **진단 활용**: 뿌리 표면의 흰 유충 = 작은뿌리파리 유충 동정.
-- `PDF1-p097-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p097-03.jpg) — **관찰**: 관부 종단면 2쪽에 갈색 괴사 반점·부패 조직. **근거**: p97의 "근부탄저와 유사하며 시듦증상 보이며 병해피해로 오인함" (PDF1 p97). **진단 활용**: 관부 내부 괴사 = 병해로 오인되기 쉬운 작은뿌리파리 유충 피해 신호.
+## Symptoms
+
+- **Nursery**: the pest occurs often in seedling raising, where it is a cause of missing plants, and the early growth worsens
+  [PDF1.p097.q05].
+- **Roots**: it damages the internal tissue of the roots, the plant shows wilting symptoms and disease infection follows
+  [PDF1.p097.q06].
+- **Crown**: the hatched larvae bore through the crown and feed [PDF1.p031.q04].
+- **Stem base**: the stem base at ground level softens and disease infection is induced [PDF1.p031.q05].
+- **First flower cluster**: at the elongation stage of the first flower cluster the pest induces disease and makes the plant wilt
+  [PDF1.p052.q03].
+
+## Spread
+
+This section covers the induction of disease.
+
+- **Aggravation of wilt disease**: the symptoms of wilt disease are aggravated by the damage of fungus gnat larvae
+  [PDF1.p051.q03].
+- **After transplanting**: the damage surges after transplanting, in particular when the pest was not controlled in the late
+  nursery period [PDF1.p031.q03].
+
+## Management
+
+- **Monitoring**: sticky traps are installed to monitor the adults [PDF1.p097.q07].
+- **Water**: no place is left where water stands [PDF1.p097.q08].
+- **Spray interval**: the spray is applied 2 to 3 times at intervals of 1 week [PDF1.p097.q09].
+- **Drench around transplanting**: a drench is applied, for which the source names one product before transplanting and three
+  products after transplanting [PDF1.p097.q10]; the names are not reproduced here.
+- **Before heat retention**: the pest has to be controlled with certainty by a drench before the start of heat retention
+  [PDF1.p052.q04].
+- **Products of the summary table**: the source lists registered products, unregistered products and environment-friendly
+  products for the fungus gnat [PDF1.p114.q03]; the environment-friendly list includes natural enemies (entomopathogenic
+  nematodes, the aculeifer predatory mite and a brown rove beetle) next to product names, which are not reproduced here.
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p029-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg), PDF1 p29)
+  - **Observation**: close-up of a new strawberry shoot. The upper leaves are fairly healthy, the lower leaves are browned, and
+    white granules (perlite or similar) lie on the substrate surface. The larvae themselves are not visible.
+  - **Ground**: the circumstances of nursery substrate and wilting, in line with the statement of p29 that the larvae of the
+    fungus gnat burrow around and cause rot [PDF1.p029.q05].
+  - **Use for diagnosis**: a circumstantial photograph in which no larva is exposed; it serves only as background for wilting in
+    the nursery and browning of lower leaves, and its species specificity is low.
+- `PDF1-p029-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg), PDF1 p29)
+  - **Observation**: overall view of a nursery field. Most plants are green; some are yellowed and the growth is uneven.
+  - **Ground**: the statement of p97 that the pest occurs often in seedling raising, where it is a cause of missing plants, and
+    that the early growth worsens (PDF1 p97).
+  - **Use for diagnosis**: circumstances of missing plants and uneven growth at the scale of the field; the species specificity is
+    low and the image serves as background for monitoring.
+- `PDF1-p029-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg), PDF1 p29)
+  - **Observation**: several nursery pots seen from above. Plants with white flowers are mixed with plants of uneven growth.
+  - **Ground**: circumstances of missing plants and reduced early growth in the nursery period (PDF1 p29).
+  - **Use for diagnosis**: a circumstantial photograph; the diagnosis of larvae needs to be complemented with images of crown and
+    root sections.
+- `PDF1-p031-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg), PDF1 p31)
+  - **Observation**: brown sucking spots on the leaves of a new strawberry shoot.
+  - **Ground**: a leaf sucking symptom, not crown damage; it appears to be a case of another sucking pest (aphids, mites) on the
+    same page p31.
+  - **Use for diagnosis**: not a sign for the diagnosis of the fungus gnat; the case is differentiated as a leaf-sucking pest.
+- `PDF1-p031-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg), PDF1 p31)
+  - **Observation**: a new shoot that is dark green, curled and shriveled.
+  - **Ground**: leaf shriveling is a symptom of sucking pests; it does not correspond directly to the crown statements on the
+    fungus gnat.
+  - **Use for diagnosis**: low species specificity; the case is differentiated as a leaf-sucking pest.
+- `PDF1-p031-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg), PDF1 p31)
+  - **Observation**: a trifoliate strawberry leaf on a white background, with black dots scattered over the leaf surface.
+  - **Ground**: traces of sucking and excreta on the leaf; it appears to be a case of aphids or mites.
+  - **Use for diagnosis**: not a sign of the fungus gnat.
+- `PDF1-p031-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg), PDF1 p31)
+  - **Observation**: two halves of a longitudinal section of a strawberry crown. Brown necrotic spots and softened tissue are
+    inside.
+  - **Ground**: the statements of p31 that the hatched larvae bore through the crown and feed [PDF1.p031.q04] and that the stem
+    base at ground level softens and disease infection is induced [PDF1.p031.q05].
+  - **Use for diagnosis**: necrosis and softening inside the crown are the key visual sign of damage by fungus gnat larvae.
+- `PDF1-p051-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg), PDF1 p51)
+  - **Observation**: close-up of roots. The fine roots are browned and necrotic, clumped and softened.
+  - **Ground**: the statement of p51 that the symptoms of wilt disease are aggravated by the damage of fungus gnat larvae
+    [PDF1.p051.q03].
+  - **Use for diagnosis**: root-zone necrosis is the root sign of wilting aggravated by larval damage.
+- `PDF1-p051-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg), PDF1 p51)
+  - **Observation**: the root ball of an uprooted plant, browned and tangled with soil, with few fine roots.
+  - **Ground**: poor roots and aggravated wilting caused by larval damage (PDF1 p51).
+  - **Use for diagnosis**: poor root development and browning indicate circumstances of root-zone damage.
+- `PDF1-p051-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg), PDF1 p51)
+  - **Observation**: a flower cluster or new leaves that are shriveled and curled.
+  - **Ground**: wilting at the elongation stage, in line with the statement that at the elongation stage of the first flower
+    cluster the pest induces disease and makes the plant wilt [PDF1.p051.q19].
+  - **Use for diagnosis**: circumstances of shriveling and wilting at the elongation stage of the flower cluster.
+- `PDF1-p051-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg), PDF1 p51)
+  - **Observation**: close-up of the underside of a leaf, with fine brown spots along the veins.
+  - **Ground**: a symptom of the leaf surface; it does not correspond directly to the crown and root statements on the fungus
+    gnat.
+  - **Use for diagnosis**: low species specificity.
+- `PDF1-p052-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg), PDF1 p52)
+  - **Observation**: close-up of one white to pale yellow maggot-like larva against a background of soil and organic matter.
+  - **Ground**: the larva of the fungus gnat, which is the target of the statement of p52 that the pest has to be controlled with
+    certainty by a drench before the start of heat retention [PDF1.p052.q04].
+  - **Use for diagnosis**: a white larva on the soil surface is the direct identification of the fungus gnat larva; it is a key
+    sign.
+- `PDF1-p052-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg), PDF1 p52)
+  - **Observation**: strawberry leaves faded to brown, with many fine spots.
+  - **Ground**: a symptom of leaf fading by sucking; it appears to be a case of mites or thrips on the same page p52.
+  - **Use for diagnosis**: not a sign of the fungus gnat; the case is differentiated as a sucking pest.
+- `PDF1-p052-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg), PDF1 p52)
+  - **Observation**: a strawberry flower or flower cluster that is browned, deformed and eaten.
+  - **Ground**: feeding damage on flower organs appears to be a case of moths or thrips on the same page p52; it is unrelated to
+    the root-zone damage of the fungus gnat.
+  - **Use for diagnosis**: ambiguous; the case is differentiated as a pest that damages flower organs.
+- `PDF1-p052-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg), PDF1 p52)
+  - **Observation**: many holes and feeding marks on the leaves of a strawberry plant.
+  - **Ground**: feeding holes in leaves appear to be a case of moth larvae; they are unrelated to the fungus gnat.
+  - **Use for diagnosis**: not a sign of the fungus gnat; the case is differentiated as a leaf-feeding pest.
+- `PDF1-p097-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p097-01.jpg), PDF1 p97)
+  - **Observation**: longitudinal cut of crown or root tissue, with one light brown larva embedded in the browned tissue.
+  - **Ground**: the statement of p97 that the pest damages the internal tissue of the roots, the plant shows wilting symptoms and
+    disease infection follows [PDF1.p097.q06].
+  - **Use for diagnosis**: a larva inside the tissue is direct evidence of internal feeding by fungus gnat larvae.
+- `PDF1-p097-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p097-02.jpg), PDF1 p97)
+  - **Observation**: one white larva on the surface of a browned root.
+  - **Ground**: the statements of p97 on damage to the crown and the roots (PDF1 p97).
+  - **Use for diagnosis**: a white larva on the root surface identifies the fungus gnat larva.
+- `PDF1-p097-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p097-03.jpg), PDF1 p97)
+  - **Observation**: two halves of a longitudinal section of a crown, with brown necrotic spots and rotted tissue.
+  - **Ground**: the statement of p97 that the damage resembles root anthracnose, shows wilting symptoms and is mistaken for
+    disease damage [PDF1.p097.q03].
+  - **Use for diagnosis**: necrosis inside the crown is a sign of damage by fungus gnat larvae that is easily mistaken for a
+    disease.
+
+## Limits
+
+- The Korean term rendered as root anthracnose in [PDF1.p097.q03] is translated literally (anthracnose of the root part); the
+  source does not define it further.
+- The statement on the elongation stage of the first flower cluster stands with the same wording on two pages of the source and
+  carries two ground ids: [PDF1.p052.q03] of p52 in the symptoms and [PDF1.p051.q19] of p51 at the image `PDF1-p051-03`.
+- The images `PDF1-p031-01`, `PDF1-p031-02`, `PDF1-p031-03`, `PDF1-p051-04`, `PDF1-p052-02`, `PDF1-p052-03` and `PDF1-p052-04`
+  do not correspond to the fungus gnat statements; the images `PDF1-p029-01`, `PDF1-p029-02` and `PDF1-p029-03` are
+  circumstantial and of low species specificity.
+- The product names of PDF1 p97 and p114 are not reproduced in this unit; the ground records hold the original wording.
+- The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
+  scientific names.

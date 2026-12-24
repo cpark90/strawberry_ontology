@@ -1,23 +1,80 @@
 ---
 id: PEST_ROOT_MITE
 type: knowledge
-title: "뿌리응애 (root mite)"
+title: "Root mite"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Root mite
 
-# pests/root-mite (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 뿌리응애  [PEST_ROOT_MITE]
-- **발생조건/발생특성**: 파속작물·구근류에 다발, 적온 25℃·적습 89%, 체장 1mm. PDF1 p103: "정식후 지속적으로 뿌리에서 증식하여 흡즙피해를 일으킨다", "파속작물과 구근류에 발생 많다", "크기는 체장 1mm,흉폭 0.3mm임", "적온 25도,적습 89%를 좋아함", "미숙퇴비를 사용한 포장이 심하다".
-- **증상/피해**: PDF1 p103: "뿌리가 썩어 제기능을 다하지 못하므로 생육이 나빠진다", "뿌리에 상처를 내고 흡즙하며 선충 침입을 조장하여 생육이 나빠진다", "새뿌리 발생이 안되고 기존뿌리는 물러 썩게 된다".
-- **전염/전파**: PDF1 p103: "구근류 혼식한 하우스에 다발생함", "딸기 정식후 꾸준히 밀도가 증가함".
-- **방제/관리**: PDF1 p103: "하우스내 마늘,양파,대파 혼식을 피함", "완숙퇴비 조제하여 사용한다", "응애방제용 스퍽,대풍 입제를 살포함", "디메토유제 2000배액을 300평당 2000리터 관주처리한다".
+The root mite occurs often on Allium crops and bulb crops [PDF1.p103.q02], prefers an optimum temperature of 25 °C and an optimum
+humidity of 89% [PDF1.p103.q01], and has a body length of 1 mm [PDF1.p103.q05]. After transplanting it multiplies continuously
+on the roots and causes sucking damage [PDF1.p103.q04].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Damage type**: after transplanting, the mite multiplies continuously on the roots and causes sucking damage
+  [PDF1.p103.q04].
+- **Host crops**: it occurs often on Allium crops and bulb crops [PDF1.p103.q02].
+- **Size**: the body length is 1 mm and the thorax width is 0.3 mm [PDF1.p103.q05].
+- **Temperature and humidity**: it prefers an optimum temperature of 25 °C and an optimum humidity of 89% [PDF1.p103.q01].
+- **Compost**: the occurrence is severe in fields where immature compost was used [PDF1.p103.q03].
 
-- `PDF1-p103-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p103-01.jpg) — **관찰**: 갈색 뿌리·유기물 조직 위에 반투명 흰색·진주빛 응애가 여러 마리 무리져 있는 근접 사진. **근거**: p103의 "정식후 지속적으로 뿌리에서 증식하여 흡즙피해를 일으킨다" (PDF1 p103). **진단 활용**: 뿌리 위 흰색 응애 군집 = 뿌리응애(root mite) 직접 동정 신호.
-- `PDF1-p103-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p103-02.jpg) — **관찰**: 뿌리·관부 종단으로 조직이 파여 갈변·부패하고, 그 속·주변에 흰 응애와 알이 다수. **근거**: p103의 "뿌리가 썩어 제기능을 다하지 못하므로 생육이 나빠진다", "기존뿌리는 물러 썩게 된다" (PDF1 p103). **진단 활용**: 뿌리 내부 부패 + 응애·알 = 뿌리응애 가해에 의한 근권 부패 신호.
-- `PDF1-p103-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p103-03.jpg) — **관찰**: 부패한 갈색 조직 위에 흰색 응애 여러 마리가 밀집. **근거**: p103의 "뿌리에 상처를 내고 흡즙하며 선충 침입을 조장" (PDF1 p103). **진단 활용**: 부패 조직 위 응애 밀집 = 뿌리응애 밀도·가해 확인 신호.
+## Symptoms
+
+- **Root rot**: the roots rot and do not perform their function, so growth worsens [PDF1.p103.q08].
+- **Wounds**: the mite wounds the roots and sucks, and promotes the invasion of nematodes, so growth worsens [PDF1.p103.q09].
+- **New and existing roots**: new roots do not emerge and the existing roots soften and rot [PDF1.p103.q10].
+
+## Spread
+
+- **Mixed planting**: the mite occurs in quantity in houses with mixed planting of bulb crops [PDF1.p103.q06].
+- **Density**: the density rises steadily after the strawberry is transplanted [PDF1.p103.q07].
+
+## Management
+
+- **Mixed planting**: mixed planting of garlic, onion and Welsh onion inside the house is avoided [PDF1.p103.q11].
+- **Compost**: fully matured compost is prepared and used [PDF1.p103.q12].
+- **Granules**: granular products for mite control are applied, for which the source names two products [PDF1.p103.q13]; the
+  names are not reproduced here.
+- **Drench**: a 2000-fold dilution of dimethoate emulsifiable concentrate is drenched at 2000 liters per 300 pyeong
+  [PDF1.p103.q14].
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p103-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p103-01.jpg), PDF1 p103)
+  - **Observation**: close-up of several translucent white, pearly mites grouped on brown root and organic tissue.
+  - **Ground**: the statement of p103 that after transplanting the mite multiplies continuously on the roots and causes sucking
+    damage [PDF1.p103.q04].
+  - **Use for diagnosis**: a colony of white mites on the roots is a direct sign for the identification of the root mite.
+- `PDF1-p103-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p103-02.jpg), PDF1 p103)
+  - **Observation**: a longitudinal cut of root and crown in which the tissue is hollowed, browned and rotted, with many white
+    mites and eggs inside and around it.
+  - **Ground**: the statements of p103 that the roots rot and do not perform their function, so growth worsens [PDF1.p103.q08],
+    and that the existing roots soften and rot [PDF1.p103.q15].
+  - **Use for diagnosis**: rot inside the root together with mites and eggs is a sign of root-zone rot caused by root mite damage.
+- `PDF1-p103-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p103-03.jpg), PDF1 p103)
+  - **Observation**: several white mites crowded on rotted brown tissue.
+  - **Ground**: the statement of p103 that the mite wounds the roots and sucks, and promotes the invasion of nematodes
+    [PDF1.p103.q16].
+  - **Use for diagnosis**: mites crowded on rotted tissue are a sign that confirms the density and the damage of the root mite.
+
+## Limits
+
+- The active ingredient in [PDF1.p103.q14] is abbreviated in the source; it is read here as dimethoate emulsifiable concentrate.
+- The area unit pyeong of [PDF1.p103.q14] is kept as the source gives it.
+- The product names of PDF1 p103 are not reproduced in this unit; the ground records hold the original wording.

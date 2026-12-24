@@ -1,34 +1,104 @@
 ---
 id: NUT_NA
 type: knowledge
-title: "나트륨 (Na)"
+title: "Sodium (Na)"
 status: draft
+domain: nutrients
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Sodium (Na)
 
-# nutrients/micro/Na (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Sodium is a non-essential element that functionally substitutes for potassium: only the effect of partly replacing the physiological action of potassium is reported, and it is not recognized as an essential element [PDF2.p005.q08]. Under sodium excess the leaf margins turn white or brown and dry, starting from the old leaves, and the leaf finally drops [PDF2.p093.q07]. Even a low concentration of Na readily affects the growth of the strawberry [PDF2.p093.q08]. The correction is leaching with ample water and the application of calcium fertilizer [PDF2.p093.q10].
 
-## 나트륨 (Na)  [entity id: NUT_NA]  (비필수 · 기능적 대체원소)
+## Role
 
-- **역할/기능**: PDF2 p5: "나트륨은 … 아직까지 칼륨의 생리작용을 일부 대체할 수 있는 효과만이 보고되고 있을 뿐 필수원소로서 인정되지 않는다."; PDF2 p6: "칼륨의 결핍 시 흡수된 Na는 대부분이 잎 속에서 칼륨을 치환하여 이것을 괴경, 종자, 뿌리 등에 이동시키고 그곳에서 칼륨의 기능을 발휘할 수 있게 한다.", "세포액의 Cl의 해를 방지하고 삼투압이 낮은 외액으로부터 물을 쉽게 흡수한다."
-- **결핍증상**: 근거 없음(필수원소 아님).
-- **과잉증상**: PDF2 p6: "특히 간척지 토양에서는 다량의 염류가 함유되어 있으므로 염해가 문제가 되며"(염해 맥락).; PDF2 p93: "나트륨이 과잉될 경우 노엽부터 잎 가장자리가 흰색 또는 갈색으로 변하면서 말라들어가며, 증상이 심해지면 잎 전체로 확산되고 최종적으로 잎이 탈락한다."; PDF2 p93: "Na₂SO₄를 1mg/L 이하로 양액재배 한 경우에도 Na 피해가 나타남. 저농도의 Na도 쉽게 딸기 생육에 영향을 미침."(NaCl·Na₂SO₄ 저농도에서도 피해)
-- **발생원인**: PDF2 p6: 간척지 토양 등 다량 염류 함유 조건.; PDF2 p93: "염류집적에 의한 피해를 유발하는 것은 Na라고 판단할 수 있다."(NaCl·Na₂SO₄ 등 Na 함유 염에 의한 과잉).
-- **교정/관리**: PDF2 p93: "물을 충분히 줘서 지하수로 용탈시켜야 한다. 그러나 관수 후 다음 관수시기까지 토양을 충분히 건조시켜야 과습에 의한 뿌리의 피해를 막을 수 있다. 칼슘 비료를 시비하여 Na의 상대적인 흡수량을 줄이는 것도 한 방법이다."
-- **정량기준**: 조직 임계 — PDF2 p93: "식물체 내 Na 함량이 건물중 기준으로 0.1% 이상이거나 이 함량이 0.5% 이상일 때 피해가 나타난다."
-- **길항/상조**: PDF2 p5~6: 칼륨 결핍 시 Na가 칼륨을 치환·대체(기능적 상조/대체 관계).; PDF2 p93: "칼슘 비료를 시비하여 Na의 상대적인 흡수량을 줄이는 것"(Ca 시비 → Na 흡수 억제).
+- **Essentiality**: for sodium, only the effect of being able to substitute in part for the physiological action of potassium has been reported so far, and it is not recognized as an essential element [PDF2.p005.q08].
+- **Substitution for potassium**: under potassium deficiency, most of the Na taken up replaces potassium within the leaves, moves this potassium to the tubers, seeds, roots and other organs, and lets it exert the function of potassium there [PDF2.p006.q07].
+- **Cell sap and water uptake**: sodium prevents the harm of Cl in the cell sap and makes it easy to take up water from an external solution of low osmotic pressure [PDF2.p006.q08].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Deficiency symptoms**: no source; sodium is not an essential element.
 
-- `PDF2-p006-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg) — **관찰**: 딸기 삼출엽 근접 사진으로, 엽맥 사이가 옅은 황록색을 띠는 경미한 엽맥간황화 경향만 있고 가장자리 마름·괴사는 없다. **근거**: 나트륨(Na)을 비필수 원소로 다루는 PDF2 p6 개요 페이지의 일반 삽화이며, p6은 간척지 염해(salt injury)를 문맥상 언급할 뿐 Na 과잉의 특이 증상 사진이 아니다(PDF2 p6). **진단 활용**: Na 판정용 시각 지표가 아니다(개요 삽화). Na 염해의 특이 소견은 아래 p93 이미지로 판정한다.
-- `PDF2-p093-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-01.jpg) — **관찰**: 검은 배경 위 딸기 삼출엽 2장. 잎 가장자리가 넓게 담갈색·황갈색으로 마르고(marginal scorch) 그 안쪽으로 황변대가 이어지며, 잎 중앙부는 녹색을 유지한다. **근거**: Na 과잉 시 "노엽부터 잎 가장자리가 흰색 또는 갈색으로 변하면서 말라들어가며 … 잎 전체로 확산"이라는 서술의 전형적 예시(PDF2 p93). **진단 활용**: 노엽 가장자리 갈변·마름 → Na 과잉(염해). 발현 부위(가장자리, 노엽)와 중앙 녹색 유지가 핵심 감별점.
-- `PDF2-p093-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-02.jpg) — **관찰**: 흰 꽃이 달린 딸기 개체 전경. 전면 잎은 녹색이나 배경의 오래된 잎(노엽)들이 갈색으로 마르고 괴사해 있다. **근거**: Na 과잉의 진행상(노엽부터 마름 → 잎 전체 확산 → 최종 탈락) 중 노엽 괴사 단계를 개체 수준에서 보여줌(PDF2 p93). **진단 활용**: 노엽 우선 괴사·탈락 패턴 → Na 과잉. 신엽 우선 증상(미량원소 결핍)과 발현 부위로 감별.
-- `PDF2-p093-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-03.jpg) — **관찰**: 수경 지지판을 사이에 두고 지상부(왼쪽)와 세척한 뿌리(오른쪽)를 처리별로 비교. 위쪽 개체는 지상부가 크고 뿌리가 희고 충실하며, 아래로 갈수록 지상부가 왜소하고 뿌리량이 줄며 갈변한다. **근거**: Na 함유 염(NaCl·Na₂SO₄) 처리로 생육이 저해된다는 실험 맥락의 사진(PDF2 p93). 단, 문서 본문은 뿌리 증상을 직접 서술하지 않고 관수·건조로 뿌리 피해를 막는 관리만 언급하므로, 뿌리 소견은 실험 정황 근거다. **진단 활용**: Na 과잉의 전신 생육 억제(지상부 왜소 + 뿌리 발육 부진) 정황 참고. 잎 특이 소견은 p93 엽 이미지로 확정.
-- `PDF2-p093-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-04.jpg) — **관찰**: p93-01과 같은 지상부-뿌리 비교 구도. 두 개체 중 위쪽은 지상부·뿌리가 작고, 아래쪽은 잎이 무성하고 뿌리량이 많아 처리 간 생육 격차가 뚜렷하다. **근거**: Na 염 처리에 따른 생육 차이를 보여주는 실험 사진(PDF2 p93). 뿌리 소견은 본문 직접 서술이 아닌 실험 정황. **진단 활용**: Na 처리 강도와 생육 억제의 상관 정황 참고(비특이적).
-- `PDF2-p093-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-05.jpg) — **관찰**: 스펀지 고정구에 꽂힌 세척 뿌리 근접. 뿌리가 희끄무레·담갈색이며 일부는 갈변하고 밀도가 성긴다. **근거**: Na 염 처리 개체의 뿌리 상태를 담은 실험 사진(PDF2 p93). 문서는 과습 시 뿌리 피해를 경계하는 관리만 서술하므로 뿌리 증상 판정 근거로는 약함. **진단 활용**: Na 과잉 정황의 뿌리 피해 참고용. 단독 진단 지표로 쓰지 않는다(비특이적).
-- `PDF2-p093-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-06.jpg) — **관찰**: `CACL2`·`NA2SO4`·`NACL` 라벨이 붙은 삼출엽 3점. 세 처리 모두 잎 가장자리가 황색~황갈색으로 변색·마르고 중앙부는 녹색을 유지한다. **근거**: "Na₂SO₄를 저농도로 양액재배해도 Na 피해가 나타나며 … 염류집적 피해의 주범은 Na"라는 서술(NaCl·Na₂SO₄ 등 Na 함유 염 공통 피해)의 예시(PDF2 p93). **진단 활용**: 음이온 종류(Cl⁻·SO₄²⁻)와 무관하게 Na 공통으로 가장자리 황변·마름 → Na 과잉. 대응 음이온이 달라도 같은 잎 소견이면 Na 지목.
-- `PDF2-p093-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-07.jpg) — **관찰**: `CACL2`·`NA2SO4`·`NACL`·`CONTROL` 라벨의 낱장 잎 비교. CONTROL은 크고 균일한 짙은 녹색(무증상)인 반면, Na 염 처리 잎은 가장자리 황변, CaCl₂ 잎은 엽맥간황화 경향을 보인다. **근거**: 대조구 대비 Na 염 처리에서 잎 가장자리 피해가 발현됨을 보여주는 실험 비교(PDF2 p93). **진단 활용**: 무증상 대조와의 대비로 Na 처리 잎의 가장자리 황변을 특이 소견으로 확인. 정상 잎 기준선 참고.
-- `PDF2-p093-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p093-08.jpg) — **관찰**: 단일 딸기 낱장 잎 근접. 중앙은 짙은 녹색이나 톱니 가장자리를 따라 황색~담갈색으로 마른 좁은 괴사대(marginal necrosis)가 잎을 둘러싼다. **근거**: Na 과잉의 잎 가장자리 마름을 근접 확대로 보여주는 전형 소견(PDF2 p93). **진단 활용**: 가장자리 한정 황변·마름(엽맥간황화 아님) → Na 과잉의 특이 시각 신호. 발현 위치가 가장자리에 국한됨이 감별 핵심.
+## Excess
+
+- **Salt injury**: soils of reclaimed tidal land in particular contain large amounts of salts, so that salt injury becomes a problem [PDF2.p006.q09]. The source states this in the context of salt injury.
+- **Leaf symptoms**: when sodium is in excess, the leaf margins turn white or brown and dry inward, starting from the old leaves; as the symptom worsens it spreads over the whole leaf, and the leaf finally drops [PDF2.p093.q07].
+- **Low concentrations**: Na damage appears even when the crop is grown in nutrient solution with Na₂SO₄ at 1 mg/L or below; even a low concentration of Na readily affects the growth of the strawberry [PDF2.p093.q08]. Damage thus occurs even at low concentrations of NaCl and Na₂SO₄.
+
+## Causes
+
+- **Salt-rich soils**: conditions of a high salt content, such as soils of reclaimed tidal land (PDF2 p6).
+- **Sodium as the agent of salt damage**: it is judged that the element that causes the damage of salt accumulation is Na [PDF2.p093.q09]. The excess comes from salts that contain Na, such as NaCl and Na₂SO₄.
+
+## Correction
+
+- **Leaching and calcium**: ample water is given so that the salt is leached to the groundwater. After an irrigation, however, the soil is left to dry sufficiently until the next irrigation, so that root damage from overwetting is prevented. Applying calcium fertilizer to reduce the relative uptake of Na is also one method [PDF2.p093.q10].
+
+## Quantitative criteria
+
+- **Tissue threshold**: damage appears when the Na content of the plant is 0.1% or more on a dry-weight basis, or when this content is 0.5% or more [PDF2.p093.q11].
+
+## Interactions
+
+- **Potassium**: under potassium deficiency Na replaces and substitutes for potassium; this is a relation of functional synergy and substitution (PDF2 p5 to p6).
+- **Calcium**: applying calcium fertilizer reduces the relative uptake of Na [PDF2.p093.q12]; Ca application suppresses Na uptake.
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF2-p006-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)
+  - **Observation**: a close-up photograph of a trifoliate strawberry leaf; the areas between the veins are pale yellowish green, so that only a slight tendency to interveinal chlorosis shows, and there is no marginal drying or necrosis.
+  - **Ground**: a general illustration of the overview page PDF2 p6, which treats sodium (Na) as a non-essential element; p6 only mentions the salt injury of reclaimed tidal land in context, and the image is not a photograph of a symptom specific to Na excess (PDF2 p6).
+  - **Use for diagnosis**: the image is not a visual indicator for judging Na, because it is an overview illustration. The specific findings of Na salt injury are judged from the images of p93 below.
+- `PDF2-p093-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-01.jpg)
+  - **Observation**: two trifoliate strawberry leaves on a black background. The leaf margins are dried over a broad band to light brown and yellowish brown (marginal scorch), a yellowed zone follows inward, and the centre of the leaf stays green.
+  - **Ground**: a typical example of the statement that under Na excess the leaf margins turn white or brown and dry inward, starting from the old leaves, and the symptom spreads over the whole leaf [PDF2.p093.q13].
+  - **Use for diagnosis**: browning and drying of the margins of old leaves indicate Na excess (salt injury). The site of expression (the margin, on old leaves) and the green centre are the key points of differentiation.
+- `PDF2-p093-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-02.jpg)
+  - **Observation**: a whole strawberry plant bearing white flowers. The leaves in front are green, but the old leaves in the background are dried brown and necrotic.
+  - **Ground**: the image shows at plant level the stage of old-leaf necrosis within the course of Na excess (drying from the old leaves, spread over the whole leaf, final leaf drop) (PDF2 p93).
+  - **Use for diagnosis**: a pattern of necrosis and drop that starts with the old leaves indicates Na excess. It is told apart by the site of expression from symptoms that start with the young leaves (micronutrient deficiencies).
+- `PDF2-p093-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-03.jpg)
+  - **Observation**: shoots (left) and washed roots (right) on either side of a hydroponic support plate, compared by treatment. The upper plant has a large shoot and white, dense roots; toward the bottom the shoot is dwarfed, the root mass shrinks and the roots turn brown.
+  - **Ground**: a photograph from the experimental context in which treatment with Na-containing salts (NaCl, Na₂SO₄) inhibits growth (PDF2 p93). The text of the source does not describe root symptoms directly; it only mentions the management that prevents root damage by irrigation and drying, so the root findings are circumstantial evidence from the experiment.
+  - **Use for diagnosis**: a reference for the systemic growth inhibition of Na excess (dwarfed shoot and poor root development). The specific leaf findings are confirmed by the leaf images of p93.
+- `PDF2-p093-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-04.jpg)
+  - **Observation**: the same composition of shoot and root comparison as p93-01. Of the two plants, the upper one has a small shoot and small roots, and the lower one has abundant leaves and a large root mass, so that the growth gap between the treatments is clear.
+  - **Ground**: an experimental photograph that shows the difference in growth under Na salt treatment (PDF2 p93). The root findings are circumstantial evidence from the experiment and not a direct statement of the text.
+  - **Use for diagnosis**: a reference for the correlation between the strength of the Na treatment and the inhibition of growth (non-specific).
+- `PDF2-p093-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-05.jpg)
+  - **Observation**: a close-up of washed roots held in a sponge holder. The roots are whitish to light brown, some are browned, and their density is sparse.
+  - **Ground**: an experimental photograph of the root condition of a plant treated with Na salt (PDF2 p93). The source describes only the management that guards against root damage under overwetting, so the image is a weak ground for judging root symptoms.
+  - **Use for diagnosis**: a reference for root damage in the context of Na excess. It is not used as a stand-alone indicator for diagnosis (non-specific).
+- `PDF2-p093-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-06.jpg)
+  - **Observation**: three trifoliate leaves labelled `CACL2`, `NA2SO4` and `NACL`. In all three treatments the leaf margins are discoloured yellow to yellowish brown and dried, and the centre stays green.
+  - **Ground**: an example of the statement that Na damage appears even in nutrient-solution culture with Na₂SO₄ at a low concentration and that Na is the main agent of the damage of salt accumulation, that is, damage common to Na-containing salts such as NaCl and Na₂SO₄ (PDF2 p93).
+  - **Use for diagnosis**: marginal yellowing and drying common to Na, regardless of the kind of anion (Cl⁻, SO₄²⁻), indicate Na excess. When the leaf finding is the same although the counter anion differs, Na is identified as the cause.
+- `PDF2-p093-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-07.jpg)
+  - **Observation**: a comparison of single leaves labelled `CACL2`, `NA2SO4`, `NACL` and `CONTROL`. The CONTROL leaf is large, uniform and dark green (symptomless), whereas the leaves treated with Na salts show marginal yellowing and the CaCl₂ leaf shows a tendency to interveinal chlorosis.
+  - **Ground**: an experimental comparison that shows the expression of leaf-margin damage under Na salt treatment against the control (PDF2 p93).
+  - **Use for diagnosis**: the contrast with the symptomless control confirms the marginal yellowing of the Na-treated leaves as a specific finding. The image also serves as the baseline of a normal leaf.
+- `PDF2-p093-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p093-08.jpg)
+  - **Observation**: a close-up of a single strawberry leaf. The centre is dark green, but a narrow necrotic band dried yellow to light brown (marginal necrosis) runs along the serrated margin and surrounds the leaf.
+  - **Ground**: a typical finding that shows the marginal drying of the leaf under Na excess in close-up (PDF2 p93).
+  - **Use for diagnosis**: yellowing and drying confined to the margin (not interveinal chlorosis) are the specific visual sign of Na excess. The confinement of the expression to the margin is the key to differentiation.
+
+## Limits
+
+- The tissue threshold [PDF2.p093.q11] is translated literally: the source sentence names 0.1% or more and then 0.5% or more for what reads as the same content, and the relation between the two values is not clear from the text.
+- The sentence on essentiality [PDF2.p005.q08] is abridged; a passage inside it is elided.
+- The entry of image `PDF2-p093-04` refers to p93-01 as the image with the same composition of shoot and root comparison, although the shoot and root comparison is described under `PDF2-p093-03`; the reference is kept as written.
+- The root findings of the images `PDF2-p093-03`, `PDF2-p093-04` and `PDF2-p093-05` are circumstantial evidence from the experiment; the text of the source does not describe root symptoms of Na excess.
+- No source for deficiency symptoms of sodium.

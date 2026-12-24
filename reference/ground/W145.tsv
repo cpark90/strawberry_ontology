@@ -1,0 +1,13 @@
+id	locator	quote
+W145.q01	introduction	여름딸기는 기는줄기(런너)와 꽃대가 함께 발생하는 개화 특성을 가진다.
+W145.q02	introduction	꽃대가 생기면 기는줄기(런너) 생장이 억제돼 새끼 모 개수가 감소하므로, 농가에서는 꽃대를 자주 제거해 영양생장을 유도해야 한다.
+W145.q03	section on the experiment	어미그루 꽃대를 30일 간격으로 제거했을 때, 새끼 모가 가장 많이 발생했고, 품질에도 차이가 없었다.
+W145.q04	section on the experiment, daughter plants by removal interval	미하: (1일) 2.1 (30일) 3.4 (60일) 1.6 (방임) 2.1
+W145.q05	section on the experiment, daughter plants by removal interval	고슬: (1일) 1.5 (30일) 1.1 (60일) 0.2 (방임) 0.8
+W145.q06	section on the experiment	30일 간격으로 제거했을 때 관행 대비 꽃대 제거에 필요한 노동력이 감소해 10아르(a)당 177,679원의 경제적 이익이 발생했다.
+W145.q07	section on the nursery method	모는 뿌리 성형이 잘 될 수 있도록 80일 이상 기르고, 웃자라지 않고 중심부(관부)가 두꺼워질 수 있도록 아래쪽 오래된 잎(하엽) 제거 작업을 해주는 것이 좋다.
+W145.q08	section on the nursery method	꽃대를 제거할 때는 소독한 가위를 사용해 상처 부위로 병원균이 감염되지 않도록 방지하고 비가 오거나 습한 날은 피한다.
+W145.q09	reference material	새끼 모와 런너 발생량을 모두 고려했을 때 1일(관행)과 30일 간격에서 생산되는 모의 개수는 비슷한 수준이었음
+W145.q10	reference material	어미그루의 꽃대 제거와 관계없이 생산되는 새끼 모의 묘소질은 동일했음
+W145.q11	reference material, table of daughter plants and runners by cultivar and interval, row of the significance of the interval	B | ns | *
+W145.q12	reference material	새끼 모의 묘소질 특성 조사 결과 생육 초기 근장(뿌리길이)과 후기 엽폭(잎너비) 항목을 제외하고는 묘소질 차이가 없었음

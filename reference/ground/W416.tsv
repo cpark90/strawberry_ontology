@@ -1,0 +1,13 @@
+id	locator	quote
+W416.q01	figure 8, note	クラウン温度：ハウス気温が23℃以上の時、18℃を目標に制御
+W416.q02	figure 9, note	クラウン温度：ハウス気温が15℃以下の時、18℃を目標に制御
+W416.q03	(3) indices of the capacity	クラウン温度制御のための最大熱負荷は冷却時が 17kW/10a、加温時が 14kW/10a 程度でした
+W416.q04	(3) indices of the capacity	10a 当たり 5 馬力程度（1 馬力当たり 2.8kW 相当）の能力が必要であると考えられました。
+W416.q05	page 5, type with natural energy	設備費は 10ａ当たり 70～80 万円程度（施工費は含まず）で、運転費はポンプ等の電気料金のみであるため比較的安価です。
+W416.q06	page 5, type with natural energy	局所温度制御に周年利用（冷却・加温）できる最適水温は 18℃から 20℃ですが、18℃以下の条件でも秋季・春季のクラウン冷却の利用は可能です。
+W416.q07	page 5, type with a heat pump chiller	設備費は 10ａ当たり 180～190 万円程度（施工費は含まず）で、冬季の加温における運転経費は電気ヒーター方式のフルスペック局所温度制御システム（従来品）と比較して半分程度に低減できます。
+W416.q08	page 5, type with a heat pump chiller	冬季の外気温が5℃以下になるとデフロスト（霜取り運転）のため能力が低下する
+W416.q09	table 2, hours per 10 a: without packing centre, with it, with it at equal yield	計 2,556 2,182 2,036
+W416.q10	table 2, the same columns	調整 771 223 216
+W416.q11	table 1, note 1	この指標はH22～23年度に調査した上場地区の標準規模経営（土耕不耕起栽培）3戸の記帳データを基に作成した。
+W416.q12	business indices of the new techniques	最も農業所得が多くなるのは収穫延長に炭酸ガス（午前施用）を組み合わせた技術で、収量指数が 1.42 で、農業所得は 227 万円/10ａ程度と試算されました。

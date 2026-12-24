@@ -1,65 +1,243 @@
 ---
 id: NUT_B
 type: knowledge
-title: "붕소 (B)"
+title: "Boron (B)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_CA, NUT_MG]
 ---
+# Boron (B)
 
-# nutrients/micro/B (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Boron binds with constituents of the cell wall and raises the stability of the cell wall, and it has an important role in the cell division of the growing point and the cambium and in pollen growth [PDF2.p004.q07]. Under boron shortage the growing point dies [PDF2.p004.q09], and boron deficiency appears at a boron content of 25 ppm or less on a dry-weight basis [PDF2.p088.q03]. Under excess the tips of the lower leaves turn brown and become necrotic [PDF2.p090.q04]. The range of adequate concentration is narrow [PDF3.p048.q02].
 
-## 붕소 (B)  [entity id: NUT_B]
+## Role
 
-- **역할/기능**: PDF2 p4: "붕소의 생리적 기능은 세포벽 성분의 구성물질과 결합하여 세포벽의 안정성을 높이며 생장점의 분열 조직이나 형성층의 세포분열에 대하여 중요한 역할을 담당하고, 발아와 화분의 성장, 화분관의 안정성 등에 관여한다."; PDF2 p4: "작물이 흡수하는 붕소의 형태는 HBO3 또는 BO3^3- 이며 … 붕소는 체내에서의 이동이 잘 안되며 그 함량은 상부일수록 높다."; PDF2 p88(요구도 차이): "붕소요구도에서 식물 간의 차이를 펙틴 함유율로 설명할 수 있는데 … 붕소요구도가 낮은 식물체인 벼의 엽신은 … 펙틴이 거의 없다. 그러나 붕소요구도가 높은 토마토에서는 … 펙틴 함유율이 매우 높다."
-- **결핍증상**: PDF2 p4: "붕소가 부족하면 생장점이 죽는데 … 세포분열이 정지되고, 꽃가루 발아가 나빠지며, 유관 속이 파괴되거나 세포막 형성이 나빠진다. 또한 … 줄기의 선단이나 엽병이 약하게 되고 중심부가 흑색으로 변하며, 정아는 황화하여 새순의 선단이 고사한다."; PDF3 p47: "정단부가 안쪽으로 구부러지며 고사 · 잎이 크기가 감소하며, 안쪽으로 구부러지고 기형으로 변함 · 잎에 큰 반점이 불규칙하게 발생"; PDF1 p55: "생장점 생육정지 및 위축, 갈변고사, 뿌리장해, 축엽."; PDF2 p88(Ca 결핍과 감별): "초기 결핍증상은 칼슘 결핍증상과 매우 유사하여 혼동되는 경우가 많으며 … 토양 pH가 높은 상태에서 정단부에 증상이 나타날 경우 붕소 결핍이 유력하고, pH가 낮은 산성조건에서 증상이 나타나면 Ca 결핍을 의심할 수 있다."; PDF2 p88: "건물중 기준으로 붕소이 함량이 25ppm 이하에서 붕소 결핍이 나타난다."; PDF2 p89(저온 유발): "저온에 의해 유발되는 '설향' 딸기의 붕소 결핍 초기에는 위쪽에서 2~3번째 잎의 폭이 좁아지면서 … 크라운 부위에서 세력이 약하고 가는 엽병이 동시에 다수 발생한다."
-- **과잉증상**: PDF1 p55: "신엽 끝 갈변, 하위 잎 가장자리 황백화."; PDF1 p59: "아랫잎 가장자리가 황변함 · 엽맥사이에 갈색반점 생김 · 생장점의 생육 불량하고 기형됨 · 과비대 최성기에 발생 많다."; PDF3 p46: "고광도(high light intensity) 및 장일조건 ⇒ 붕소 결핍증상 심화, 과잉증상 완화."; PDF2 p90('매향'·'설향'): "두 품종 모두 0.25mM 붕소 시비구까지는 과잉증상이 나타나지 않았지만 0.5mM 시비구부터 하위엽의 선단부가 갈변하고, 갈변된 부위가 안쪽으로 확산되면서 괴사하고 있음. 3.0mM 이상의 고농도 붕소 시비구에서는 대부분의 잎들이 괴사 … 붕소는 다른 미량원소에 비해 낮은 농도로 시비해야 함."; PDF2 p89: "붕소 흡수량이 과다하게 많아지면 잎 가장자리에 이상 증상이 나타나고 고사하는데 대부분의 장해가 하위엽에서 발생한다 … 짙은 갈색으로 변하며 잎이 밖으로 기울어지면서 뒤로 말리는 형태 … 증상이 심해지면 낙엽된다."
-- **발생원인**: PDF3 p46: "토양수 부족 … 정단분열조직(meristem)으로 이행이 제한 됨 ⇒ 결핍증상 유발 · 알칼리 토양에서 결핍증상 유발 (이유: 알칼리 조건에서 hydroxy-Al surface 표면에 흡착) · Ca/B 비율이 높을때 ⇒ 붕소 결핍증상 심화 · Mg/B 비율이 높을때 ⇒ 붕소 결핍증상 심화."; PDF1 p59: "질소과다로 흡수장해시."
-- **교정/관리**: PDF3 p48: "10a당 붕사를 0.5-1.0kg 시용 · 작물에 대한 적정농도 폭이 좁기 때문에 과잉피해 발생가능에 주의 · 토양산도 교정: 약 6.5 이하 · 질산태질소를 암모늄태로 전환 · 석회질비료의 과다시용 금지."; PDF1 p55: "붕사 또는 붕산 시비, 300평당 1~1.5kg 붕산 기비 처리."; PDF1 p59: "결실기 붕산 엽면살포."; PDF1 p71(붕소 결핍 종합대책): "붕산을 물1말당 15그람 희석살포 · 미리근알파(7.8%) 평당 1그람 비율로 잘녹여 관수시 혼입함 · 붕소함량이 높은 미붕탄 관주함 · 1회 시용량은 적게 하되 착과기 이후 꾸준히 공급."; PDF2 p50(관주 교정): "물 100L 당 5.602 붕사(Na2B4O7·10H2O) 또는 물 100L 당 3.29의 붕산(H3BO3)을 용해시킨 후 관주처리 … 관주처리 후 경엽을 물로 씻어 잎이 타는 현상을 방지."; PDF2 p50(엽면 프로토콜): "한낮 온도가 높은 시기에는 절대로 엽면시비하지 말아야 한다 … 가급적 오전 중에 엽면시비하는 것이 … 흡수 효율이 증가 … 엽면시비 후 잎을 물로 씻어낸다."; 과잉 교정 PDF1 p55: "석회질로 토양 pH상승, 다량의 관수."
-- **정량기준**: 체내 함량 "2~95mg/kg 내외" (PDF2 p4); 시비 붕사 10a당 0.5-1.0kg (PDF3 p48) 또는 300평당 붕산 1~1.5kg (PDF1 p55); 관주 붕사(Na2B4O7·10H2O) 5.60/100L 또는 붕산(H3BO3) 3.29/100L (PDF2 p50); 붕산 물1말당 15g·미리근알파(7.8%) 평당 1g (PDF1 p71); 조직 임계 — PDF2 p88: "건물중 기준으로 붕소이 함량이 25ppm 이하에서 붕소 결핍이 나타난다."; "적정농도 폭이 좁"음(PDF3 p48).
-- **길항/상조**: PDF3 p46: "Ca/B 비율이 높을때 ⇒ 붕소 결핍증상 심화 · Mg/B 비율이 높을때 ⇒ 붕소 결핍증상 심화."; PDF2 p50: "상토의 Ca 농도가 과도하게 높을 경우 B 흡수가 억제되고 식물체 내 함량이 감소한다."; (Ca vs B 감별) PDF2 p88: "토양 pH가 높은 상태에서 정단부에 증상이 나타날 경우 붕소 결핍이 유력하고, pH가 낮은 산성조건에서 증상이 나타나면 Ca 결핍을 의심할 수 있다."
+- **Cell wall and cell division**: the physiological function of boron is that it binds with the constituent substances of the cell wall and raises the stability of the cell wall, that it has an important role in the cell division of the meristematic tissue of the growing point and of the cambium, and that it is involved in germination, in the growth of pollen and in the stability of the pollen tube [PDF2.p004.q07].
+- **Uptake and mobility**: the form of boron that the crop takes up is HBO3 or BO3^3-; boron moves poorly within the plant, and its content is higher toward the upper part [PDF2.p004.q08].
+- **Difference in requirement**: the difference between plants in boron requirement is explained by the pectin content: the leaf blade of rice, a plant with a low boron requirement, holds almost no pectin, whereas in tomato, which has a high boron requirement, the pectin content is very high [PDF2.p088.q01].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Physiology**: when boron is short the growing point dies; cell division stops, pollen germination worsens, and the vascular bundles are destroyed or the formation of the cell membrane worsens. The tips of the stems and the petioles also become weak and their centre turns black, the terminal bud yellows and the tip of the new shoot dies [PDF2.p004.q09].
+- **Apex and leaves**: the apex bends inward and dies; the leaves decrease in size, bend inward and become malformed; large spots occur irregularly on the leaves [PDF3.p047.q01].
+- **Overview (PDF1 p55)**: growth arrest and atrophy of the growing point, browning and death, root disorder, and leaf crinkle [PDF1.p055.q10].
+- **Differentiation from calcium deficiency**: the early deficiency symptoms closely resemble those of calcium deficiency and are often confused with them; when the symptom appears at the apex under a high soil pH, boron deficiency is likely, and when the symptom appears under acid conditions of low pH, Ca deficiency is suspected [PDF2.p088.q02].
+- **Tissue threshold**: boron deficiency appears at a boron content of 25 ppm or less on a dry-weight basis [PDF2.p088.q03].
+- **Induction by low temperature**: in the early stage of the boron deficiency of the Seolhyang strawberry that is induced by low temperature, the second and third leaves from the top become narrow, and many weak, thin petioles arise at the same time at the crown [PDF2.p089.q03].
 
-- `PDF1-p059-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p059-01.jpg) — **관찰**: 생장점(growth point) 부근 어린 소엽들이 안쪽으로 컵처럼 말리고 주름·기형화되었으며 신엽이 밀집·왜소하고 잎 가장자리에 약한 황변이 보임. **근거**: 붕소 과잉 시 "생장점의 생육 불량하고 기형됨 · 아랫잎 가장자리가 황변함"(PDF1 p59). **진단 활용**: 생장점 기형+엽연 황변 → 붕소(B, `NUT_B`) 과잉 신호.
-- `PDF1-p071-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p071-01.jpg) — **관찰**: 과실(fruit) 여러 개의 종자(수과) 부위가 갈색으로 딱딱하게 돌출·괴사하고 과육 발달이 안 된 미숙·기형과. **근거**: 붕소는 화분 성장·화분관 안정성·수정에 관여하며(PDF2 p4) 결핍 시 착과 장해 → 붕소 결핍 종합대책 대상(PDF1 p71). **진단 활용**: 수정불량·기형과 → 붕소(B, `NUT_B`) 결핍.
-- `PDF1-p071-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p071-02.jpg) — **관찰**: 과실 어깨(꽃받침 쪽)에 갈색 균열(cracking)과 백화가 있고 하부는 정상 착색, 선단 기형·열과. **근거**: 붕소 결핍 시 과실 발달·착과 장해(PDF1 p71). **진단 활용**: 과실 어깨 균열·기형 → 붕소(B, `NUT_B`) 결핍.
-- `PDF2-p088-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p088-01.jpg) — **관찰**: 붕소 시비농도 라벨(0.5·1.0 vs 3.0·4.0mM) 4분할 비교 — 저농도(0.5·1.0)는 정상 녹색 3소엽, 고농도(3.0·4.0mM)는 잎 가장자리부터 짙은 갈색 괴사·잎 오그라듬. **근거**: 붕소는 조직 25ppm 이하 결핍이고 "적정농도 폭이 좁"음(PDF2 p88; PDF3 p48). **진단 활용**: 저농도 정상·고농도 엽연 괴사 대비 → 붕소(B, `NUT_B`) 결핍~과잉 경계 판별 기준.
-- `PDF2-p088-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p088-02.jpg) — **관찰**: 같은 dose 비교의 저·중 농도(0.25·2.0mM) — 0.25는 정상 녹색(가장자리 붉은 톱니), 2.0mM는 엽연이 붉은 갈색으로 변색되며 안쪽으로 확산. **근거**: 붕소 과잉 시 하위엽 선단 갈변이 안쪽으로 확산·괴사(PDF2 p90); 좁은 적정폭(PDF2 p88). **진단 활용**: 농도 상승 따라 엽연 적갈변 진행 → 붕소(B, `NUT_B`) 과잉 조기 신호.
-- `PDF2-p089-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-01.jpg) — **관찰**: 위쪽 신엽의 잎폭이 좁고 가늘어졌으며 황화 없이 녹색 유지. **근거**: 저온 유발 '설향' 붕소 결핍 초기 "위쪽에서 2~3번째 잎의 폭이 좁아짐"(PDF2 p89). **진단 활용**: 신엽 협엽화(황화 없음) → 저온기 붕소(B, `NUT_B`) 결핍 초기.
-- `PDF2-p089-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-02.jpg) — **관찰**: 크라운(crown) 근접 — 가늘고 털 많은 엽병이 다수 모여 나고 작은 꽃봉오리 동반. **근거**: "크라운 부위에서 세력이 약하고 가는 엽병이 동시에 다수 발생"(PDF2 p89). **진단 활용**: 크라운 가는 엽병 다발생 → 붕소(B, `NUT_B`) 결핍.
-- `PDF2-p089-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-03.jpg) — **관찰**: 상위 3소엽이 다소 좁고 약간 뒤틀리며 잎맥 사이 밝은 녹색. **근거**: 붕소 결핍 초기 협엽·경미 변형(PDF2 p89). **진단 활용**: 신엽 협엽·경미 기형 → 붕소(B, `NUT_B`) 결핍 초기(경도).
-- `PDF2-p089-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-04.jpg) — **관찰**: 화분 상 신엽이 좁고 길쭉하며 정상 녹색. **근거**: 결핍 초기 협엽(PDF2 p89). **진단 활용**: 협엽화 → 붕소(B, `NUT_B`) 결핍 초기.
-- `PDF2-p089-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-05.jpg) — **관찰**: 짙은 녹색 잎이 다소 두껍고 뒤틀리며 톱니 뚜렷, 뚜렷한 황화·괴사 없음. **근거**: 붕소 결핍 초기 잎 변형(색 이상은 후발)(PDF2 p89). **진단 활용**: 색 이상 없는 경미 변형 → 조기 붕소(B, `NUT_B`) 결핍 의심(비특이적, 참고).
-- `PDF2-p089-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-06.jpg) — **관찰**: 여러 신엽이 짙은 녹색이고 잎 가장자리가 물결·주름짐. **근거**: 결핍 초기 잎 변형·주름(PDF2 p89). **진단 활용**: 신엽 주름·물결 → 붕소(B, `NUT_B`) 결핍(경도).
-- `PDF2-p089-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-07.jpg) — **관찰**: 손에 든 미숙 화방/과실이 작고 종자가 녹색으로 돌출한 기형. **근거**: 붕소가 화분·수정에 관여, 결핍 시 착과 장해(PDF2 p4; 결핍 맥락 p89). **진단 활용**: 기형 화방·미숙과 → 붕소(B, `NUT_B`) 결핍.
-- `PDF2-p089-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-08.jpg) — **관찰**: 식물체 상부 신엽·생장점이 짙은 자주~적갈색으로 변색되고 일부 갈변. **근거**: 저온 유발 붕소 결핍 환경(PDF2 p89); 단 적자색 변색 자체는 문서에 특정되지 않은 저온성 비특이 신호. **진단 활용**: 저온기 신엽 적자변 → 붕소(B, `NUT_B`) 결핍 정황(감별 주의).
-- `PDF2-p089-09` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-09.jpg) — **관찰**: 크라운·화방을 손으로 든 사진 — 화방 자루가 짧게 뭉치고 마른 갈변 잎 동반, 기형 화방. **근거**: 크라운 세력 약화·가는 엽병 다발(PDF2 p89). **진단 활용**: 크라운 이상·화방 위축 → 붕소(B, `NUT_B`) 결핍.
-- `PDF2-p089-10` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-10.jpg) — **관찰**: 신엽·엽병이 짙은 자주색으로 변색되고 잎맥 붉으며 노란 미숙 과실 동반. **근거**: 저온 유발 결핍 환경(PDF2 p89); 자주변색은 저온성 비특이 신호. **진단 활용**: 저온기 자주변색+협엽 정황 → 붕소(B, `NUT_B`) 결핍 의심.
-- `PDF2-p089-11` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-11.jpg) — **관찰**: 3소엽에 붉은 엽병, 잎맥 주변 어두운 미세 반점 경미. **근거**: 결핍 초기 경미 변화(PDF2 p89); 비특이적. **진단 활용**: 경미 반점·붉은 엽병 → 붕소(B, `NUT_B`) 결핍 조기(약한 근거).
-- `PDF2-p089-12` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-12.jpg) — **관찰**: 신엽이 적자색으로 변색되고 잎맥이 붉으며 약한 뒤틀림. **근거**: 저온 유발 결핍 환경(PDF2 p89). **진단 활용**: 신엽 적자변+변형 → 저온기 붕소(B, `NUT_B`) 결핍 정황.
-- `PDF2-p089-13` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-13.jpg) — **관찰**: 상위 신엽이 밝은 황록(연녹)으로 잎폭 좁고 하위엽은 녹색. **근거**: 결핍 초기 협엽(PDF2 p89). **진단 활용**: 신엽 연녹·협엽 → 붕소(B, `NUT_B`) 결핍 초기.
-- `PDF2-p089-14` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-14.jpg) — **관찰**: 짙은 녹색 상위엽, 뚜렷한 이상 없음(정상/대조로 보임). **근거**: 결핍 비교용 정상 잎(PDF2 p89). **진단 활용**: 대조(정상) — 협엽·기형과 대비 기준.
-- `PDF2-p089-15` [열기](../../../../assets/pdf_images/PDF2/PDF2-p089-15.jpg) — **관찰**: 암배경 studio — 생장점 부위 소엽이 작고 안으로 말리며 주름·컵모양 기형, 작은 화방 동반. **근거**: "생장점이 죽는데 … 새순의 선단이 고사"·정단부 안쪽 구부러짐·기형(PDF2 p4; PDF3 p47). **진단 활용**: 생장점 고사·기형 전형 → 붕소(B, `NUT_B`) 결핍 확정적 시각신호.
-- `PDF2-p090-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-01.jpg) — **관찰**: 암배경 4소엽 세트, 잎맥 사이에 짙은 흑갈색 그물·반점이 다수 나고 잎이 오그라듬. **근거**: 붕소 과잉 시 "엽맥사이에 갈색반점 생김"(PDF1 p59); 과잉 시 잎 괴사(PDF2 p90). **진단 활용**: 엽맥간 갈색 반점 밀집 → 붕소(B, `NUT_B`) 과잉.
-- `PDF2-p090-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-02.jpg) — **관찰**: 잎 한 장 확대 — 잎맥 사이가 짙은 갈색으로 함몰·주름지고 잎면이 우글거림. **근거**: 엽맥사이 갈색반점·과잉 잎 이상(PDF1 p59; PDF2 p90). **진단 활용**: 엽맥간 갈변·주름 → 붕소(B, `NUT_B`) 과잉.
-- `PDF2-p090-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-03.jpg) — **관찰**: 잎맥 근접 — 엽맥을 따라 짙은 흑갈색 괴사가 번지고 엽맥간 반점. **근거**: 엽맥사이 갈색반점(PDF1 p59). **진단 활용**: 엽맥변 갈색 괴사 → 붕소(B, `NUT_B`) 과잉.
-- `PDF2-p090-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-04.jpg) — **관찰**: 붉은 과실 표면이 우둘투둘하고 종자 주변 백색·기형, 어깨 백화. **근거**: 붕소 이상 시 과실 발달 장해(PDF2 p90 과잉 실험 과실). **진단 활용**: 과실 표면 기형 → 붕소(B, `NUT_B`) 장해(과잉 실험 정황).
-- `PDF2-p090-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-05.jpg) — **관찰**: 정상 딸기 꽃 2개(백색 꽃잎·노란 수술), 크기 대·소 비교. **근거**: 붕소가 화분 성장·화분관 안정성에 관여(PDF2 p4) — 정상 개화 대조. **진단 활용**: 정상 꽃 참조 — 붕소(B, `NUT_B`) 결핍 시 화분·수정 장해 대비 기준.
-- `PDF2-p090-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-06.jpg) — **관찰**: 정상 딸기 꽃 1개(백색 꽃잎·녹색 꽃받침·노란 수술) 온전. **근거**: 개화·화분 정상 대조(PDF2 p4). **진단 활용**: 정상 개화 참조 기준.
-- `PDF2-p090-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-07.jpg) — **관찰**: 화방의 미숙 과실 여러 개가 갈색으로 마르고 종자 돌출, 화방 자루 갈변. **근거**: 붕소 이상 시 착과·과실 장해(PDF2 p90). **진단 활용**: 미숙과 갈변·기형 → 붕소(B, `NUT_B`) 장해.
-- `PDF2-p090-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-08.jpg) — **관찰**: 가늘고 창백한 실 모양 조직 뭉치(뿌리 또는 위축 잎으로 보이나 대상 식별 모호). **근거**: 붕소 결핍 시 뿌리장해(PDF1 p55); 단 이미지 대상 불명확. **진단 활용**: (모호) 창백 실모양 조직 → 뿌리장해 가능, 단독 판단 근거로는 약함.
-- `PDF2-p090-09` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-09.jpg) — **관찰**: 붕소 시비량 라벨(B10·B05·B025 … B50·B40·B20) 화분 열 — 라벨별 생육 차이, 정상~과잉 비교. **근거**: 붕소 과잉은 낮은 농도로 시비해야 함(PDF2 p90). **진단 활용**: 시비량 series — 붕소(B, `NUT_B`) 과잉·정상 생육 대비 참조.
-- `PDF2-p090-10` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-10.jpg) — **관찰**: 위와 동일 시비량 series의 다른 각도, 화분별 초세 차이. **근거**: 붕소 농도별 생육 반응(PDF2 p90). **진단 활용**: 농도-생육 대조 참조.
-- `PDF2-p090-11` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-11.jpg) — **관찰**: 화분 상 신엽이 좁은 부채꼴로 협엽화되고 정상 녹색. **근거**: 붕소 결핍 협엽(PDF2 p89). **진단 활용**: 신엽 부채꼴 협엽 → 붕소(B, `NUT_B`) 결핍.
-- `PDF2-p090-12` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-12.jpg) — **관찰**: 화분 식물의 일부 하위엽 가장자리가 갈변·황화하고 신엽은 녹색. **근거**: 과잉 시 대부분 장해가 하위엽에서 발생하며 가장자리 갈변(PDF2 p89). **진단 활용**: 하위엽 엽연 갈변 → 붕소(B, `NUT_B`) 과잉.
-- `PDF2-p090-13` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-13.jpg) — **관찰**: 짙은 녹색 3소엽, 이상 없음(대조). **근거**: 정상 대조 잎(PDF2 p90). **진단 활용**: 정상 참조 기준.
-- `PDF2-p090-14` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-14.jpg) — **관찰**: 잎맥 사이 황화가 뚜렷하고 엽맥은 녹색 유지, 가장자리는 갈변. **근거**: 과잉 하위엽 가장자리 갈변(PDF2 p89); 붕소 이상 잎(PDF2 p90). **진단 활용**: 엽맥간 황화+엽연 갈변 → 붕소(B, `NUT_B`) 과잉(엽연형).
-- `PDF2-p090-15` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-15.jpg) — **관찰**: 짙은 녹색 소엽, 이상 없음(대조). **근거**: 정상 대조(PDF2 p90). **진단 활용**: 정상 참조.
-- `PDF2-p090-16` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-16.jpg) — **관찰**: 소엽 가장자리를 따라 넓은 갈색 괴사 띠, 엽맥간은 녹색. **근거**: 과잉 "하위엽의 선단부가 갈변하고 … 안쪽으로 확산되면서 괴사"(PDF2 p90). **진단 활용**: 엽연 갈색 괴사 띠 → 붕소(B, `NUT_B`) 과잉.
-- `PDF2-p090-17` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-17.jpg) — **관찰**: 소엽 가장자리에 갈색 괴사 테두리, 엽맥간 밝은 녹색. **근거**: 과잉 하위엽 선단·가장자리 갈변(PDF2 p90). **진단 활용**: 엽연 갈변 테두리 → 붕소(B, `NUT_B`) 과잉.
-- `PDF2-p090-18` [열기](../../../../assets/pdf_images/PDF2/PDF2-p090-18.jpg) — **관찰**: 소엽 가장자리가 광범위하게 갈색으로 말라 괴사하고 잎이 오그라듬(심한 엽연 scorch). **근거**: "3.0mM 이상의 고농도 붕소 시비구에서는 대부분의 잎들이 괴사"(PDF2 p90). **진단 활용**: 광범위 엽연 괴사 → 붕소(B, `NUT_B`) 과잉(중증).
+## Excess
+
+- **Overview (PDF1 p55)**: browning of the tips of the young leaves, and yellowish-white discoloration of the margins of the lower leaves (PDF1 p55).
+- **Symptoms (PDF1 p59)**: the growth of the growing point is poor and it becomes malformed, and the margins of the lower leaves turn yellow [PDF1.p059.q02]; brown spots arise between the veins [PDF1.p059.q03]; the disorder occurs often at the peak of fruit enlargement (PDF1 p59).
+- **Light**: high light intensity and long-day conditions worsen the boron deficiency symptoms and ease the excess symptoms (PDF3 p46).
+- **Cultivars Maehyang and Seolhyang (PDF2 p90)**: in both cultivars no excess symptom appeared up to the 0.25 mM boron treatment, but from the 0.5 mM treatment on the tips of the lower leaves turn brown, and the browned part spreads inward and becomes necrotic [PDF2.p090.q04]. In the high-concentration boron treatments of 3.0 mM or more most of the leaves are necrotic [PDF2.p090.q05]. Boron is fertilized at a lower concentration than the other micronutrients (PDF2 p90).
+- **Course**: when the uptake of boron becomes excessive, abnormal symptoms appear at the leaf margins and the margins die, and most of the damage occurs on the lower leaves; the leaves turn dark brown, tilt outward and roll backward; when the symptom is severe the leaves drop [PDF2.p089.q04].
+
+## Causes
+
+- **Causes of deficiency (PDF3 p46)**: a shortage of soil water limits the translocation to the apical meristem and induces the deficiency symptoms; alkaline soil induces the deficiency symptoms, because boron is adsorbed on the hydroxy-Al surface under alkaline conditions; a high Ca/B ratio worsens the boron deficiency symptoms; a high Mg/B ratio worsens the boron deficiency symptoms (PDF3 p46).
+- **Nitrogen**: impaired uptake through excess nitrogen (PDF1 p59).
+
+## Correction
+
+- **Fertilization and soil (PDF3 p48)**: 0.5 to 1.0 kg of borax is applied per 10 a; because the range of adequate concentration for crops is narrow [PDF3.p048.q02], attention goes to the possibility of excess damage; the soil acidity is corrected to about 6.5 or below; nitrate nitrogen is changed to the ammonium form; excessive application of lime fertilizers is avoided (PDF3 p48).
+- **Deficiency (PDF1 p55)**: borax or boric acid is applied; 1 to 1.5 kg of boric acid per 300 pyeong is given as basal fertilizer (PDF1 p55).
+- **Fruiting period**: boric acid is sprayed on the leaves in the fruiting period (PDF1 p59).
+- **Comprehensive measures against boron deficiency (PDF1 p71)**: 15 g of boric acid is diluted per mal of water and sprayed; a boron product that the source names (7.8%) is dissolved well at a rate of 1 g per pyeong and mixed into the irrigation; a product of high boron content that the source names is drenched; the amount of one application is kept small, and the supply is kept steady from the fruit-set period on (PDF1 p71). A product name is a regulated fact and is checked against the register of the country before use.
+- **Correction by drench (PDF2 p50)**: 5.602 of borax (Na2B4O7·10H2O) per 100 L of water, or 3.29 of boric acid (H3BO3) per 100 L of water, is dissolved and applied as a drench; after the drench the stems and leaves are washed with water to prevent leaf burn (PDF2 p50).
+- **Protocol of foliar application**: foliar application is never made at the time of high midday temperature; it is made in the morning as far as possible, which raises the efficiency of uptake; after the foliar application the leaves are washed with water [PDF2.p050.q01].
+- **Correction of excess (PDF1 p55)**: the soil pH is raised with lime materials, and ample water is irrigated (PDF1 p55).
+
+## Quantitative criteria
+
+- **Content in the plant**: around 2 to 95 mg/kg [PDF2.p004.q04].
+- **Fertilization**: borax 0.5 to 1.0 kg per 10 a (PDF3 p48), or boric acid 1 to 1.5 kg per 300 pyeong (PDF1 p55).
+- **Drench**: borax (Na2B4O7·10H2O) 5.60 per 100 L, or boric acid (H3BO3) 3.29 per 100 L (PDF2 p50).
+- **Spray and irrigation**: boric acid 15 g per mal of water; the boron product that the source names (7.8%) at 1 g per pyeong (PDF1 p71).
+- **Tissue threshold**: boron deficiency appears at a boron content of 25 ppm or less on a dry-weight basis [PDF2.p088.q03].
+- **Range**: the range of adequate concentration is narrow [PDF3.p048.q02].
+
+## Interactions
+
+- **Calcium and magnesium ratios**: a high Ca/B ratio worsens the boron deficiency symptoms; a high Mg/B ratio worsens the boron deficiency symptoms (PDF3 p46).
+- **Calcium in the substrate**: when the Ca concentration of the substrate is excessively high, B uptake is inhibited and the content in the plant decreases (PDF2 p50).
+- **Differentiation of calcium and boron**: when the symptom appears at the apex under a high soil pH, boron deficiency is likely, and when the symptom appears under acid conditions of low pH, Ca deficiency is suspected [PDF2.p088.q04].
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF1-p059-01` [open](../../../../assets/pdf_images/PDF1/PDF1-p059-01.jpg)
+  - **Observation**: the young leaflets near the growing point are rolled inward like a cup, wrinkled and malformed; the young leaves are crowded and dwarfed, and a weak yellowing shows at the leaf margins.
+  - **Ground**: under boron excess the growth of the growing point is poor and it becomes malformed, and the margins of the lower leaves turn yellow [PDF1.p059.q02].
+  - **Use for diagnosis**: malformation of the growing point together with marginal yellowing is a sign of boron (B, `NUT_B`) excess.
+- `PDF1-p071-01` [open](../../../../assets/pdf_images/PDF1/PDF1-p071-01.jpg)
+  - **Observation**: several immature, deformed fruits: the seed (achene) parts protrude hard and brown and are necrotic, and the flesh has not developed.
+  - **Ground**: boron is involved in pollen growth, in the stability of the pollen tube and in fertilization (PDF2 p4), and its deficiency disturbs fruit set; this is the object of the comprehensive measures against boron deficiency (PDF1 p71).
+  - **Use for diagnosis**: poor fertilization and deformed fruit indicate boron (B, `NUT_B`) deficiency.
+- `PDF1-p071-02` [open](../../../../assets/pdf_images/PDF1/PDF1-p071-02.jpg)
+  - **Observation**: brown cracks (cracking) and whitening at the shoulder (calyx side) of the fruit, normal colouring in the lower part, and a malformed, split tip.
+  - **Ground**: boron deficiency disturbs fruit development and fruit set (PDF1 p71).
+  - **Use for diagnosis**: cracking and malformation of the fruit shoulder indicate boron (B, `NUT_B`) deficiency.
+- `PDF2-p088-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p088-01.jpg)
+  - **Observation**: a comparison in four sections labelled with the boron fertilization concentration (0.5 and 1.0 against 3.0 and 4.0 mM); the low concentrations (0.5, 1.0) show normal green trifoliate leaves, and the high concentrations (3.0, 4.0 mM) show dark brown necrosis from the leaf margins and shrivelled leaves.
+  - **Ground**: boron is deficient at a tissue content of 25 ppm or less (PDF2 p88), and its range of adequate concentration is narrow [PDF3.p048.q02].
+  - **Use for diagnosis**: the contrast of normal leaves at low concentration and marginal necrosis at high concentration is a reference for judging the border between boron (B, `NUT_B`) deficiency and excess.
+- `PDF2-p088-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p088-02.jpg)
+  - **Observation**: the low and medium concentrations (0.25 and 2.0 mM) of the same dose comparison; the 0.25 leaf is normal and green (red serrations at the margin), and at 2.0 mM the leaf margins are discoloured reddish brown and the discoloration spreads inward.
+  - **Ground**: under boron excess the browning of the tips of the lower leaves spreads inward and becomes necrotic (PDF2 p90); the narrow adequate range (PDF2 p88).
+  - **Use for diagnosis**: reddish browning of the margins that progresses as the concentration rises is an early sign of boron (B, `NUT_B`) excess.
+- `PDF2-p089-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-01.jpg)
+  - **Observation**: the upper young leaves are narrow and slender and stay green without yellowing.
+  - **Ground**: in the early stage of the boron deficiency of Seolhyang induced by low temperature, the second and third leaves from the top become narrow (PDF2 p89).
+  - **Use for diagnosis**: narrowing of the young leaves without yellowing indicates the early stage of boron (B, `NUT_B`) deficiency in the low-temperature season.
+- `PDF2-p089-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-02.jpg)
+  - **Observation**: a close-up of the crown; many thin, hairy petioles arise together, with small flower buds.
+  - **Ground**: many weak, thin petioles arise at the same time at the crown [PDF2.p089.q05].
+  - **Use for diagnosis**: many thin petioles at the crown indicate boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-03.jpg)
+  - **Observation**: the upper trifoliate leaf is somewhat narrow and slightly twisted, and bright green between the veins.
+  - **Ground**: narrow leaves and slight deformation in the early stage of boron deficiency (PDF2 p89).
+  - **Use for diagnosis**: narrow young leaves with slight malformation indicate the early (mild) stage of boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-04.jpg)
+  - **Observation**: the young leaves of a potted plant are narrow and elongated and of normal green.
+  - **Ground**: narrow leaves in the early stage of deficiency (PDF2 p89).
+  - **Use for diagnosis**: narrowing of the leaves indicates the early stage of boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-05.jpg)
+  - **Observation**: dark green leaves that are somewhat thick and twisted with distinct serrations; no clear yellowing or necrosis.
+  - **Ground**: leaf deformation in the early stage of boron deficiency, with colour abnormality following later (PDF2 p89).
+  - **Use for diagnosis**: slight deformation without colour abnormality raises the suspicion of early boron (B, `NUT_B`) deficiency; it is non-specific and serves as a reference.
+- `PDF2-p089-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-06.jpg)
+  - **Observation**: several young leaves are dark green and their margins are wavy and wrinkled.
+  - **Ground**: leaf deformation and wrinkling in the early stage of deficiency (PDF2 p89).
+  - **Use for diagnosis**: wrinkled, wavy young leaves indicate mild boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-07.jpg)
+  - **Observation**: an immature truss and fruit held in a hand; the fruit is small and malformed, with protruding green seeds.
+  - **Ground**: boron is involved in pollen and fertilization, and its deficiency disturbs fruit set (PDF2 p4; the context of deficiency, p89).
+  - **Use for diagnosis**: a malformed truss and immature fruit indicate boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-08.jpg)
+  - **Observation**: the upper young leaves and the growing point of the plant are discoloured dark purple to reddish brown, with some browning.
+  - **Ground**: the environment of boron deficiency induced by low temperature (PDF2 p89); the reddish-purple discoloration itself is a non-specific sign of low temperature that the source does not specify.
+  - **Use for diagnosis**: reddish-purple young leaves in the low-temperature season are context for boron (B, `NUT_B`) deficiency; care is needed in differentiation.
+- `PDF2-p089-09` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-09.jpg)
+  - **Observation**: a crown and truss held in a hand; the stalks of the truss are short and bunched, with dry browned leaves, and the truss is malformed.
+  - **Ground**: weakened vigour of the crown and many thin petioles (PDF2 p89).
+  - **Use for diagnosis**: an abnormal crown and an atrophied truss indicate boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-10` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-10.jpg)
+  - **Observation**: the young leaves and petioles are discoloured dark purple, the veins are red, and yellow immature fruit is present.
+  - **Ground**: the environment of deficiency induced by low temperature (PDF2 p89); the purple discoloration is a non-specific sign of low temperature.
+  - **Use for diagnosis**: purple discoloration in the low-temperature season together with narrow leaves raises the suspicion of boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-11` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-11.jpg)
+  - **Observation**: a trifoliate leaf with a red petiole and slight dark fine spots around the veins.
+  - **Ground**: slight changes in the early stage of deficiency (PDF2 p89); non-specific.
+  - **Use for diagnosis**: slight spots and a red petiole point to early boron (B, `NUT_B`) deficiency; the ground is weak.
+- `PDF2-p089-12` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-12.jpg)
+  - **Observation**: the young leaves are discoloured reddish purple, the veins are red, and the leaves are weakly twisted.
+  - **Ground**: the environment of deficiency induced by low temperature (PDF2 p89).
+  - **Use for diagnosis**: reddish-purple and deformed young leaves are context for boron (B, `NUT_B`) deficiency in the low-temperature season.
+- `PDF2-p089-13` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-13.jpg)
+  - **Observation**: the upper young leaves are bright yellowish green (light green) and narrow, and the lower leaves are green.
+  - **Ground**: narrow leaves in the early stage of deficiency (PDF2 p89).
+  - **Use for diagnosis**: light green, narrow young leaves indicate the early stage of boron (B, `NUT_B`) deficiency.
+- `PDF2-p089-14` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-14.jpg)
+  - **Observation**: a dark green upper leaf with no clear abnormality; it appears to be a normal leaf or a control.
+  - **Ground**: a normal leaf for comparison with deficiency (PDF2 p89).
+  - **Use for diagnosis**: a control (normal), the reference against which narrow and malformed leaves are contrasted.
+- `PDF2-p089-15` [open](../../../../assets/pdf_images/PDF2/PDF2-p089-15.jpg)
+  - **Observation**: a studio photograph on a dark background; the leaflets at the growing point are small, rolled inward, wrinkled and malformed into a cup shape, with a small truss.
+  - **Ground**: the growing point dies and the tip of the new shoot dies [PDF2.p004.q10]; the apex bends inward and becomes malformed (PDF2 p4; PDF3 p47).
+  - **Use for diagnosis**: the typical death and malformation of the growing point are a conclusive visual sign of boron (B, `NUT_B`) deficiency.
+- `PDF2-p090-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-01.jpg)
+  - **Observation**: a set of four leaflets on a dark background; many dark blackish-brown nets and spots between the veins, and shrivelled leaves.
+  - **Ground**: under boron excess brown spots arise between the veins [PDF1.p059.q03]; leaf necrosis under excess (PDF2 p90).
+  - **Use for diagnosis**: dense brown spots between the veins indicate boron (B, `NUT_B`) excess.
+- `PDF2-p090-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-02.jpg)
+  - **Observation**: one enlarged leaf; the areas between the veins are sunken and wrinkled in dark brown, and the leaf surface is puckered.
+  - **Ground**: brown spots between the veins and leaf abnormality under excess (PDF1 p59; PDF2 p90).
+  - **Use for diagnosis**: interveinal browning and wrinkling indicate boron (B, `NUT_B`) excess.
+- `PDF2-p090-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-03.jpg)
+  - **Observation**: a close-up of the veins; dark blackish-brown necrosis spreads along the veins, with spots between the veins.
+  - **Ground**: brown spots between the veins (PDF1 p59).
+  - **Use for diagnosis**: brown necrosis along the veins indicates boron (B, `NUT_B`) excess.
+- `PDF2-p090-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-04.jpg)
+  - **Observation**: the surface of a red fruit is bumpy, white and malformed around the seeds, with a whitened shoulder.
+  - **Ground**: a disturbance of fruit development under a boron disorder (fruit of the excess experiment of PDF2 p90).
+  - **Use for diagnosis**: malformation of the fruit surface indicates a boron (B, `NUT_B`) disorder (context of the excess experiment).
+- `PDF2-p090-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-05.jpg)
+  - **Observation**: two normal strawberry flowers (white petals, yellow stamens), a large one and a small one for comparison of size.
+  - **Ground**: boron is involved in pollen growth and in the stability of the pollen tube (PDF2 p4); a control of normal flowering.
+  - **Use for diagnosis**: a reference of the normal flower, against which the disturbance of pollen and fertilization under boron (B, `NUT_B`) deficiency is contrasted.
+- `PDF2-p090-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-06.jpg)
+  - **Observation**: one intact normal strawberry flower (white petals, green calyx, yellow stamens).
+  - **Ground**: a control of normal flowering and pollen (PDF2 p4).
+  - **Use for diagnosis**: a reference of normal flowering.
+- `PDF2-p090-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-07.jpg)
+  - **Observation**: several immature fruits of a truss are dried brown with protruding seeds, and the stalk of the truss is browned.
+  - **Ground**: a disturbance of fruit set and of the fruit under a boron disorder (PDF2 p90).
+  - **Use for diagnosis**: browning and malformation of immature fruit indicate a boron (B, `NUT_B`) disorder.
+- `PDF2-p090-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-08.jpg)
+  - **Observation**: a bundle of thin, pale, thread-like tissue; it appears to be roots or shrivelled leaves, and the subject is not identified with certainty.
+  - **Ground**: root disorder under boron deficiency (PDF1 p55); the subject of the image is unclear.
+  - **Use for diagnosis**: ambiguous; pale thread-like tissue is compatible with a root disorder, and the image is a weak ground for a judgement on its own.
+- `PDF2-p090-09` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-09.jpg)
+  - **Observation**: a row of pots labelled with the boron fertilization rate (B10, B05, B025 to B50, B40, B20); the growth differs by label, a comparison from normal to excess.
+  - **Ground**: because of excess, boron is fertilized at a low concentration (PDF2 p90).
+  - **Use for diagnosis**: the series of fertilization rates is a reference for the contrast between growth under boron (B, `NUT_B`) excess and normal growth.
+- `PDF2-p090-10` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-10.jpg)
+  - **Observation**: another angle of the same series of fertilization rates as above, with differences in vigour between the pots.
+  - **Ground**: the growth response to the boron concentration (PDF2 p90).
+  - **Use for diagnosis**: a reference for the contrast of concentration and growth.
+- `PDF2-p090-11` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-11.jpg)
+  - **Observation**: the young leaves of a potted plant are narrowed into a narrow fan shape and are of normal green.
+  - **Ground**: narrow leaves under boron deficiency (PDF2 p89).
+  - **Use for diagnosis**: fan-shaped narrowing of the young leaves indicates boron (B, `NUT_B`) deficiency.
+- `PDF2-p090-12` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-12.jpg)
+  - **Observation**: the margins of some lower leaves of a potted plant are browned and yellowed, and the young leaves are green.
+  - **Ground**: under excess most of the damage occurs on the lower leaves, with marginal browning (PDF2 p89).
+  - **Use for diagnosis**: marginal browning of the lower leaves indicates boron (B, `NUT_B`) excess.
+- `PDF2-p090-13` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-13.jpg)
+  - **Observation**: a dark green trifoliate leaf with no abnormality (control).
+  - **Ground**: a normal control leaf (PDF2 p90).
+  - **Use for diagnosis**: a reference of the normal state.
+- `PDF2-p090-14` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-14.jpg)
+  - **Observation**: distinct yellowing between the veins while the veins stay green, and browned margins.
+  - **Ground**: marginal browning of the lower leaves under excess (PDF2 p89); a leaf with a boron disorder (PDF2 p90).
+  - **Use for diagnosis**: interveinal chlorosis together with marginal browning indicates boron (B, `NUT_B`) excess of the marginal type.
+- `PDF2-p090-15` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-15.jpg)
+  - **Observation**: a dark green leaflet with no abnormality (control).
+  - **Ground**: a normal control (PDF2 p90).
+  - **Use for diagnosis**: a reference of the normal state.
+- `PDF2-p090-16` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-16.jpg)
+  - **Observation**: a broad brown necrotic band along the margin of the leaflet, and green between the veins.
+  - **Ground**: under excess the tips of the lower leaves turn brown, and the browning spreads inward and becomes necrotic [PDF2.p090.q04].
+  - **Use for diagnosis**: a brown necrotic band at the margin indicates boron (B, `NUT_B`) excess.
+- `PDF2-p090-17` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-17.jpg)
+  - **Observation**: a brown necrotic rim at the margin of the leaflet, and bright green between the veins.
+  - **Ground**: browning of the tips and margins of the lower leaves under excess (PDF2 p90).
+  - **Use for diagnosis**: a browned rim at the margin indicates boron (B, `NUT_B`) excess.
+- `PDF2-p090-18` [open](../../../../assets/pdf_images/PDF2/PDF2-p090-18.jpg)
+  - **Observation**: the margins of the leaflet are dried brown and necrotic over a wide area and the leaf is shrivelled (severe marginal scorch).
+  - **Ground**: in the high-concentration boron treatments of 3.0 mM or more most of the leaves are necrotic [PDF2.p090.q05].
+  - **Use for diagnosis**: extensive marginal necrosis indicates severe boron (B, `NUT_B`) excess.
+
+## Limits
+
+- The amounts of borax and of boric acid per 100 L of water for the drench (PDF2 p50) carry no unit in the source text; the amount of borax reads 5.602 in the cited statement and 5.60 in the quantitative criteria of the unit.
+- The form of boron taken up reads HBO3 or BO3^3- in the source text [PDF2.p004.q08]; the formulae are kept as written.
+- The two boron products that PDF1 p71 names are not reproduced; a product name is checked against the register of the country before use.
+- The statements [PDF2.p004.q08], [PDF2.p004.q09], [PDF2.p088.q01], [PDF2.p088.q02], [PDF2.p089.q03], [PDF2.p089.q04] and [PDF2.p050.q01] are abridged; passages inside them are elided.
+- The reddish-purple and purple discoloration of the images `PDF2-p089-08`, `PDF2-p089-10` and `PDF2-p089-12` is a non-specific sign of low temperature that the source does not specify for boron.
+- The subject of the image `PDF2-p090-08` is not identified with certainty.
+- The statements of PDF3 p46 and p48, PDF1 p55 (excess, correction), PDF1 p59, PDF1 p71 and PDF2 p50 (drench, calcium) carry page references only.

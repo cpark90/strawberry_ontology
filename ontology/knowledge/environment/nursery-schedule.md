@@ -1,52 +1,93 @@
 ---
 id: ENV_NURSERY
 type: knowledge
-title: "육묘 일정 (nursery schedule)"
+title: "Nursery schedule"
 status: draft
+domain: environment
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [nursery]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [mother-plant, runner-propagation, flower-induction, transplanting]
+  cultivar: [CV_SEOLHYANG]
+  region: [kr]
 ---
+# Nursery schedule
 
-# environment/nursery-schedule (draft)
+## Summary
 
-> 출처: PDF1 p4~6 "설향품종 육묘일정과 주의사항".
-> 규칙: grounding-first — 모든 서술 뒤에 `PDF1 pN: "직접 인용"`. 날짜·수치는 원문 유지.
+This unit holds the nursery schedule and the cautions for the cultivar Seolhyang (PDF1 p4 to p6) [PDF1.p004.q09]. The mother
+plants are set in pots on March 1 [PDF1.p006.q12] and planted in the nursery field on April 1 [PDF1.p006.q13]; the fields are
+ready for transplanting on September 1 [PDF1.p006.q18]. Elevated-bed fields are transplanted on September 10 and soil-culture
+fields about September 20 [PDF1.p006.q19]. The management of September, when the first flower cluster develops and the second
+differentiates, is very important [PDF1.p006.q22].
 
-## 모주 육묘 타임라인  [ENV_NURSERY]
+## Timeline of the mother plants
 
-- PDF1 p6: `"3월1일: 모주를 폿트에 심어 균일하게 키우며 뿌리발육을 시킨다"` (3/1 모주 폿트 육묘)
-- PDF1 p6: `"4월1일: 모주를 육묘포장에 정식하고 적절한 보온으로 활착시킨다"` (4/1 육묘포 정식·활착)
-- PDF1 p6: `"5월1일: 본격적으로 런너를 신장시키며 새끼모를 유인한다"` (5월 런너 신장)
-- PDF1 p6: `"6월1일: 핀작업을 시작, 모주에 적절한 양분 공급, 응애, 탄저병 방제함"` (6월 핀작업 개시·응애/탄저 방제)
-- PDF1 p6: `"6월25일: 핀작업을 계속하며 발근제처리후 관수를 개시한다"` (6/25 발근제 처리 후 관수 개시)
-- PDF1 p6: `"8월1일: 화아분화 촉진을 위한 인산질 시비와 엽면살포 실시함"` (8/1 인산질 시비 + 엽면살포로 화아분화 촉진)
-- PDF1 p6: `"9월1일: 정식포장과 고설재배포장 정식준비 작업을 완료한다"` (9월 정식준비 완료)
+- **March 1**: the mother plants are set in pots, grown uniformly, and their roots are developed [PDF1.p006.q12].
+- **April 1**: the mother plants are planted in the nursery field and established with adequate insulation
+  [PDF1.p006.q13].
+- **May 1**: the runners are let to elongate in earnest and the daughter plants are trained [PDF1.p006.q14].
+- **June 1**: pinning starts, the mother plants receive an adequate supply of nutrients, and mites and anthracnose are
+  controlled [PDF1.p006.q15].
+- **June 25**: pinning continues, and irrigation starts after the treatment with a rooting agent [PDF1.p006.q16].
+- **August 1**: phosphate fertilization and foliar spraying are carried out to promote flower bud differentiation
+  [PDF1.p006.q17].
+- **September 1**: the preparation for transplanting of the transplanting field and of the elevated-bed field is completed
+  [PDF1.p006.q18].
 
-## 정식 시기
+## Transplanting time
 
-- PDF1 p6: `"9월 10일: 고설포장 정식작업 실시, 토경포장은 9월 20일경 정식함"` (고설 9/10 · 토경 9/20)
-- PDF1 p5: `"정식기는 9월중순경이며 11월 중순부터 수확된다"`
-- PDF1 p6: `"8월하순 조기정식은 1화방 화아분화와 출뢰에 나쁘므로 삼가한다"` (8월 하순 조기정식 삼가)
+- **Dates by system**: elevated-bed fields are transplanted on September 10, and soil-culture fields are transplanted about
+  September 20 [PDF1.p006.q19].
+- **Season**: the transplanting time is about mid-September, and harvest starts from mid-November [PDF1.p005.q16].
+- **Early transplanting**: early transplanting in late August is bad for the flower bud differentiation and the bud emergence
+  of the first flower cluster, so it is avoided [PDF1.p006.q20].
 
-## 모주 정식·새끼모 받기 (품종 일정)
+## Planting of mother plants and taking of daughter plants (schedule of the cultivar)
 
-- PDF1 p5: `"우리지역 모주 정식시기는 4월 상순경이다"`
-- PDF1 p5: `"일찍나온 런너와 묘는 제거하고 4월말부터 받는다"`
-- PDF1 p5: `"늦어도 7월 상순경 까지 새끼모받기를 완료하고 성숙작업을 한다"`
+- **Planting of the mother plants**: in the region of the source, the mother plants are planted in early April
+  [PDF1.p005.q17].
+- **Start of taking daughter plants**: runners and plantlets that emerge early are removed, and daughter plants are taken from
+  the end of April [PDF1.p005.q18].
+- **End of taking daughter plants**: the taking of daughter plants is completed by early July at the latest, and the
+  maturation work follows [PDF1.p005.q19].
 
-## 육묘상 관수·양분 관리
+## Irrigation and nutrition on the nursery bed
 
-- PDF1 p5: `"육묘상 관수개시 시점은 6월 하순경이 적절하다"` (육묘상 관수개시 6월 하순)
-- PDF1 p6: `"정식후 초기에 질소질 비료 흡수가 많으면 영양생장에 치중한다"`
+- **Start of irrigation**: late June is the adequate time to start irrigation on the nursery bed [PDF1.p005.q20].
+- **Nitrogen after transplanting**: when much nitrogen fertilizer is taken up in the early period after transplanting, the
+  plant leans toward vegetative growth [PDF1.p006.q02].
 
-## 9월 화아분화 관리 (핵심)
+## Management of flower bud differentiation in September (key point)
 
-- PDF1 p6: `"2화방은 9월에 분화되므로 저온단일 저질소 상태를 만들어야 한다"`
-- PDF1 p6: `"그러므로 1화방이 발육하고 2화방이 분화하는 9월 관리가 매우 중요함"`
-- PDF1 p6: `"또한 9월 초기생육이 너무 저하되면 조기수량이 떨어질수 있다"`
-- PDF1 p6: `"정식포장은 미리 차광하여 지온을 최대한 낮추어 두어야 한다"`
-- PDF1 p6: `"활착촉진 기술을 투입하여 건전한 생육을 도모하고 보온에 들어간다"`
+- **Second flower cluster**: the second flower cluster differentiates in September, so a state of low temperature, short days
+  and low nitrogen has to be created [PDF1.p006.q21].
+- **Importance of September**: the management of September, when the first flower cluster develops and the second flower
+  cluster differentiates, is therefore very important [PDF1.p006.q22].
+- **Early growth**: when early growth in September declines too far, the early yield can fall [PDF1.p006.q23].
+- **Shading of the field**: the transplanting field has to be shaded beforehand so that the soil temperature is as low as
+  possible [PDF1.p006.q24].
+- **Establishment and insulation**: techniques that promote establishment are applied to obtain sound growth, and the crop
+  then enters insulation [PDF1.p006.q25].
 
-## core 온톨로지 연관
+## Related units
 
-- 품종별 육묘 용이성은 `../cultivars/seolhyang.md`(CV_SEOLHYANG, 자묘 발생 많음) 참조.
-- 화방 출현 시기는 `flower-cluster-calendar.md`(ENV_FLOWER_CALENDAR), 정식·활착 단계 관리는 `growth-stages.md`(ENV_STAGE) 참조.
-- 차광·지온 관리는 `temperature/`·`facilities/` 교차.
+- **Cultivar**: the ease of seedling raising by cultivar is in [../cultivars/seolhyang.md](../cultivars/seolhyang.md)
+  (`CV_SEOLHYANG`, many daughter plants).
+- **Flower clusters**: the time of emergence of the flower clusters is in
+  [flower-cluster-calendar.md](flower-cluster-calendar.md) (`ENV_FLOWER_CALENDAR`).
+- **Stages**: the management of the transplanting and establishment stages is in [growth-stages.md](growth-stages.md)
+  (`ENV_STAGE`).
+- **Shading and soil temperature**: the management of shading and of the soil temperature is cross-linked with
+  [temperature/](temperature/) and [facilities/](facilities/).
+
+## Limits
+
+- The schedule is that of the cultivar Seolhyang in the region of the source; the source wording of [PDF1.p005.q17] names the
+  region only as the region of its authors.
+- The source does not define the maturation work that follows the taking of daughter plants [PDF1.p005.q19]; the term is
+  rendered literally.
+- The source does not define the pinning work of [PDF1.p006.q15] and [PDF1.p006.q16]; the term is rendered literally.

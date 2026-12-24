@@ -1,16 +1,41 @@
 ---
+id: METHOD_NEW_LEAF_IMMOBILE
 type: knowledge
-title: "신생엽·비전이성 원소 증상 (new-leaf immobile-element symptoms)"
+title: "New-leaf symptoms of the immobile elements"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# New-leaf symptoms of the immobile elements
 
-# 신생엽·비전이성 원소 증상 (new-leaf immobile-element symptoms)
+## Summary
 
-출처: `reference/about_strawberry2.pdf` p22 `<표 4-1>`.
+This unit holds the rows of table 4-1 of the source on the symptoms of the new leaves, where the immobile elements show
+(PDF2 p22). Each row lists the candidate causes of one symptom; the candidates are narrowed by exclusion
+([README.md](README.md)).
 
-| 증상 (symptom) | 원인 후보 (cause) |
+## Symptoms and candidate causes
+
+The rows are from PDF2 p22, table 4-1. The candidate causes of a row are separated by semicolons.
+
+| Symptom | Candidate causes |
 |---|---|
-| 신생엽 백화 또는 황화 | Fe·B·Ca … 또는 Cu 결핍; 상토 pH 너무 높음; 뿌리 손상; 상토 과습 관리; 식물생장 심하게 억제 |
-| 신생엽 반점형 괴사 | Ca·Cu 또는 B 결핍; 생육온도 너무 낮음; 암모늄 독성 |
-| 신생엽 상편생장(위로 꼬임) 또는 아래로 꼬임 | Ca·Zn 또는 B 결핍; 상토 EC 높음; 재배 중 광 강도 너무 높음 |
-| 신생엽 기형화(뒤틀림) | Ca 결핍; 상토 EC 너무 높음; Ca 또는 B 결핍; 무기원소 과잉증상; 에틸렌 피해; 제초제 피해; 광 강도 너무 높음 |
+| Whitening or yellowing of the new leaves | Fe, B, Ca or Cu deficiency, or deficiency of an element that is not legible in the source; substrate pH too high; damage to the roots; substrate kept over-wet; growth of the plant severely suppressed |
+| Spot necrosis of the new leaves | Ca, Cu or B deficiency; growing temperature too low; ammonium toxicity |
+| Epinasty (curling upward) or curling downward of the new leaves | Ca, Zn or B deficiency; substrate EC high; light intensity too high during cultivation |
+| Deformation (twisting) of the new leaves | Ca deficiency; substrate EC too high; Ca or B deficiency; symptoms of an excess of mineral elements; ethylene injury; herbicide injury; light intensity too high |
+
+## Limits
+
+- Table 4-1 of the source is heavily damaged by OCR; the unit holds only the legible items.
+- In the row on whitening or yellowing of the new leaves, one or more elements of the list of deficiencies are not legible in
+  the source.
+- The source glosses epinasty as curling upward; the gloss stands as the source gives it.

@@ -1,22 +1,79 @@
 ---
 id: DIS_DOUBLE_SPOT
 type: knowledge
-title: "겹무늬병 (double spot)"
+title: "Double spot"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Double spot
 
-# diseases/double-spot (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 겹무늬병  [DIS_DOUBLE_SPOT]
-- **발병조건/발생특성**: 공기전염성, 포자 발육적온 28~30℃, 비료부족·생육부진시 다발. PDF1 p92: "피해받은 잎에서 월동후 고온에서 비산하여 병반을 만든다", "비료성분이 적고 생육부진시 다발생하는 병해임", "포자 발육적온은 28-30도의 고온임", "공기전염성 병해임".
-- **증상/피해**: PDF1 p92: "하엽에 적자색의 작은 반점이 생김", "1센치 이상의 부정형 대형병반으로 확대되고 자갈색으로 변한다", "병반 중심은 엷은 회색이며 소립흑점이 생긴다", "런너와 엽병에 적자색 장타원형의 움푹 들어간 병반생기고 고사한다".
-- **전염/전파**: PDF1 p92: "전년도 이병엽이나 엽병을 방치", "줄기가 과번무하여 통풍불량시".
-- **방제/관리**: PDF1 p92: "이병엽은 엽병채 조기에 제거한다", "균형시비와 적정 관주처리함", "규산영양제 살포로 조직을 강화함", "과습, 과다관수, 고랑물고임 방지함".
+Double spot is an airborne disease [PDF1.p092.q06]. The optimum temperature for the development of its spores is high, at 28 to
+30 °C [PDF1.p092.q05], and it occurs in quantity when fertilizer is short and growth is poor [PDF1.p092.q01]. The unit holds the
+conditions, symptoms, spread and management that the source gives, with the source images of PDF1 p92.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Overwintering and dispersal**: after overwintering on damaged leaves, the pathogen disperses at high temperature and forms
+  lesions [PDF1.p092.q04].
+- **Nutrition and growth**: it is a disease that occurs in quantity when the fertilizer content is low and growth is poor
+  [PDF1.p092.q01].
+- **Temperature**: the optimum temperature for the development of the spores is high, at 28 to 30 °C [PDF1.p092.q05].
+- **Mode**: it is an airborne disease [PDF1.p092.q06].
 
-- `PDF1-p092-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p092-01.jpg) — **관찰**: 녹색 잎에 자적색 테두리 + 엷은 회색 중심의 둥근 반점 여러 개가 흩어져 있고, 잎맥·엽병을 따라 자주색 장타원형의 길쭉한 병반이 박혀 있음. **근거**: "하엽에 적자색의 작은 반점이 생김", "병반 중심은 엷은 회색이며", "런너와 엽병에 적자색 장타원형의 움푹 들어간 병반생기고" (PDF1 p92). **진단 활용**: 회색 중심 원형반점 + 엽병 장타원형 병반 → 겹무늬병 대표 병징.
-- `PDF1-p092-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p092-02.jpg) — **관찰**: 잎에 부정형의 큰 병반 — 중심은 갈색이고 둘레는 황록색으로 번지며 검은 선상 괴사가 지나감(1cm 이상 대형화). **근거**: "1센치 이상의 부정형 대형병반으로 확대되고 자갈색으로 변한다" (PDF1 p92). **진단 활용**: 소반점이 융합·확대된 자갈색 대형병반 → 겹무늬병 진전 병징.
+## Symptoms
+
+- **Onset**: small reddish-purple spots form on the lower leaves [PDF1.p092.q07].
+- **Enlargement**: they enlarge into large irregular lesions of 1 cm or more and turn purplish brown [PDF1.p092.q08].
+- **Center of the lesion**: the center of the lesion is pale gray and small black dots form in it [PDF1.p092.q09].
+- **Runners and petioles**: reddish-purple, long-elliptical, sunken lesions form on runners and petioles, which then die
+  [PDF1.p092.q10].
+
+## Spread
+
+- **Residue of the previous year**: the disease occurs when diseased leaves or petioles of the previous year are left in place
+  [PDF1.p092.q03].
+- **Poor ventilation**: it occurs when the stems are overgrown and ventilation is poor [PDF1.p092.q02].
+
+## Management
+
+- **Removal**: diseased leaves are removed early, together with the petiole [PDF1.p092.q11].
+- **Fertilization**: balanced fertilization and appropriate drench treatment are applied [PDF1.p092.q12].
+- **Silicate**: spraying a silicate nutrient agent strengthens the tissue [PDF1.p092.q13].
+- **Water**: over-wetting, over-irrigation and standing water in the furrows are prevented [PDF1.p092.q14].
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p092-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p092-01.jpg))
+  - **Observation**: several round spots with a purplish-red border and a pale gray center are scattered on a green leaf, and
+    elongated purple, long-elliptical lesions sit along the veins and the petiole.
+  - **Ground**: small reddish-purple spots form on the lower leaves [PDF1.p092.q07]; the center of the lesion is pale gray
+    [PDF1.p092.q15]; reddish-purple, long-elliptical, sunken lesions form on runners and petioles [PDF1.p092.q16] (PDF1 p92).
+  - **Use for diagnosis**: round spots with a gray center together with long-elliptical lesions on the petiole are the
+    representative symptom of double spot.
+- `PDF1-p092-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p092-02.jpg))
+  - **Observation**: a large irregular lesion on a leaf; the center is brown, the surround spreads yellowish green, and a black
+    linear necrosis runs through it (enlarged to 1 cm or more).
+  - **Ground**: the spots enlarge into large irregular lesions of 1 cm or more and turn purplish brown [PDF1.p092.q08]
+    (PDF1 p92).
+  - **Use for diagnosis**: a large purplish-brown lesion formed by fusion and enlargement of small spots is the symptom of
+    advanced double spot.
+
+## Limits
+
+- **Subject of dispersal**: the source statement on overwintering and dispersal [PDF1.p092.q04] names no subject; the
+  translation supplies "the pathogen".
+- **Transmission in the summary table**: the summary table of the source has no row for double spot; see
+  [summary-table.md](summary-table.md).

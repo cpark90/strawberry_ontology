@@ -1,18 +1,45 @@
 ---
+id: METHOD_FLOWERING_REPRODUCTION
 type: knowledge
-title: "개화·화기·번식 이상 (flowering · floral · reproduction)"
+title: "Flowering, floral organs and propagation"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Flowering, floral organs and propagation
 
-# 개화·화기·번식 이상 (flowering · floral · reproduction)
+## Summary
 
-출처: `reference/about_strawberry2.pdf` p23 `<표 4-1>`.
+This unit holds the rows of table 4-1 of the source on abnormal flowering, on the flower buds, and on the germination of seed
+and the rooting of cuttings (PDF2 p23). Each row lists the candidate causes of one symptom; the candidates are narrowed by
+exclusion ([README.md](README.md)).
 
-| 증상 (symptom) | 원인 후보 (cause) |
+## Symptoms and candidate causes
+
+The rows are from PDF2 p23, table 4-1. The candidate causes of a row are separated by semicolons.
+
+| Symptom | Candidate causes |
 |---|---|
-| 개화 불량·꽃잎 전개 불량 | 부적당한 개화조건(광주기성·광 강도·저온 피해); 생장 조절제 에틸렌 처리; 생장 조절제 처리농도·시기 부적절; 과도한 건조 스트레스; 에틸렌 피해; 유년상(juvenile phase); 식물체 질소 함량 너무 높음; 토양 통기성 불량 |
-| 화아(꽃눈) 갈변·건조·쉽게 시듦 | 생육온도 너무 높음(특히 야간); 생장 조절제 에틸렌 처리; 특정 비료 시비량 과다로 독성; 상토 통기성 불량; 건조 스트레스; … 또는 Ca 결핍 |
-| 조기 개화 | 시비량 과도; 주기적 과도한 건조 스트레스; … 결핍; 부적당한 개화조건(광주기성·광 강도·저온 피해) |
-| 종자 발아 불량 | 상토 EC 너무 높음; 발아온도 너무 높거나 낮음; 활력 떨어진 묵은 종자; 발아 중 병 감염; 분무(mist) 간격 부적절로 습도 유지 실패 |
-| 삽목 식물체 발근 불량 | 상토 EC 너무 높음; 온도 너무 높거나 낮음; 광도 너무 높거나 낮음; 삽목 부적절 상태 식물체 채취; 삽목부위 병원균 감염; 분무(mist) 간격 부적절로 습도 유지 실패 |
-| 소화(小花, 수확 관련) | 상토 EC 너무 높음; 수확 직전 N 농도(특히 암모늄) 너무 높음; 수확 직전 관수량 과도 부족; 상토 비료 농도 너무 낮게 관리 |
+| Poor flowering, or petals that do not unfold fully | Unsuitable conditions of flowering (photoperiodism, light intensity, low-temperature injury); treatment with the growth regulator ethylene; concentration or timing of a treatment with a growth regulator unsuitable; excessive drought stress; ethylene injury; juvenile phase; nitrogen content of the plant too high; poor aeration of the soil |
+| Flower buds that turn brown, dry, or wilt easily | Growing temperature too high (at night above all); treatment with the growth regulator ethylene; toxicity from an excessive application of a specific fertilizer; poor aeration of the substrate; drought stress; Ca deficiency, or deficiency of an element that is not legible in the source |
+| Early flowering | Excessive amount of fertilization; periodic excessive drought stress; deficiency of an element that is not legible in the source; unsuitable conditions of flowering (photoperiodism, light intensity, low-temperature injury) |
+| Poor germination of seed | Substrate EC too high; temperature of germination too high or too low; old seed of lowered vigor; infection by a disease during germination; interval of misting unsuitable, so that the humidity is not maintained |
+| Poor rooting of cuttings | Substrate EC too high; temperature too high or too low; light intensity too high or too low; cuttings taken from plants in a state unsuitable for cutting; infection of the cut part by a pathogen; interval of misting unsuitable, so that the humidity is not maintained |
+| Florets (related to harvest) | Substrate EC too high; N concentration (ammonium above all) too high just before harvest; severe shortage of the amount of irrigation just before harvest; fertilizer concentration of the substrate managed too low |
+
+## Limits
+
+- Table 4-1 of the source is heavily damaged by OCR; the unit holds only the legible items.
+- In the rows on the flower buds and on early flowering, the element of one deficiency is not legible in the source.
+- In the last row, the name of the symptom is damaged in the source: the legible words are florets and a relation to harvest.
+  The cell renders them literally, and the symptom that the row describes is not established.
+- The Korean original of this unit gives the concentration and the timing of a treatment with a growth regulator as
+  unsuitable; in `reference/text/pdf2_clean.txt` the passage on the timing is damaged.

@@ -1,11 +1,30 @@
 ---
+id: METHOD_PEST_DISEASE
 type: knowledge
-title: "병해충 여부 (pest / disease presence)"
+title: "Pest or disease presence"
 status: draft
+domain: diagnosis-method
+sources: [PDF3]
+confidence: very-low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Pest or disease presence
 
-# 병해충 여부 (pest / disease presence)
+## Summary
 
-출처: `reference/about_strawberry3.pdf` p7.
+This unit holds one item of the [differential diagnosis checklist](README.md) (PDF3 p7). The item asks whether the present
+problem is caused by a pest or by a plant disease.
 
-- **병해충 여부**: 현재 문제가 해충 또는 식물병에 의한 것인지.
+## Check item
+
+- **Presence of pests or diseases**: whether the present problem is caused by a pest or by a plant disease (PDF3 p7).
+
+## Limits
+
+none

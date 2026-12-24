@@ -1,42 +1,145 @@
 ---
 id: NUT_CU
 type: knowledge
-title: "구리 (Cu)"
+title: "Copper (Cu)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_FE, NUT_MN, NUT_P]
 ---
+# Copper (Cu)
 
-# nutrients/micro/Cu (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+The main physiological action of copper is the regulation of oxidation and reduction; together with Fe it takes part in the redox systems of photosynthesis and respiration [PDF2.p004.q11]. Copper deficiency symptoms appear when the Cu content of the leaves is 3 ppm or less on a dry-weight basis [PDF2.p085.q04]. Under excess, the tips of the lower leaves turn brown, then orange and necrotic [PDF2.p087.q03]. A deficiency in a soilless substrate is corrected with a drench of copper sulfate [PDF2.p051.q04], and under excess copper-containing fungicides are replaced by other pesticides [PDF2.p051.q05].
 
-## 구리 (Cu)  [entity id: NUT_CU]
+## Role
 
-- **역할/기능**: PDF2 p4: "구리의 주요한 생리적 작용은 산화 및 환원 작용의 조절이다. Cu는 약한 환원제에 의해 쉽게 환원되고 또 산소에 간단히 산화되는 성질이 있기 때문에 Fe와 함께 광합성이나 호흡 등의 산화환원계에 관여한다."; PDF2 p4: "작물체내 구리는 엽록체 안에 전체량의 70% 정도가 존재하여 철이나 망간과 유사하다."; PDF3 p44: "세포벽의 합성에 관여 (세포벽의 구성물질)."
-- **결핍증상**: PDF2 p4: "구리의 결핍증상은 선단부의 백화현상이 나타나고 어린잎은 황화되고 따라 환상으로 비틀려 나사형의 코일을 이룬다."; PDF3 p44: "곡류: 분얼기 잎의 끝이 백색으로 변하고 나중에 잎전체가 좁아진체로 뒤틀림 · 절간신장이 억제 · 이삭형성이 불량하며 덤불모양"; PDF3 p44: "대부분의 토양에서는 충분한량 함유."
-- **과잉증상**: PDF2 p85: "구리가 과다하게 시비되면 과잉장해가 먼저 뿌리 신장이 극도로 억제되며, 뿌리에 많은 양의 구리가 축적하고 지상부로 거의 이행하지 않는다. 따라서 … 잎에서 특별한 증상이 나타나지 않는다. 토경재배에서는 외관상 특별한 이상 증상이 나타나지 않으면서 단지 생육이 억제되는 경우가 많다."; PDF2 p87('설향'): "1.0mM 시비구는 하위엽 선단에 갈변 현상이 나타났고, 2.0mM 이상의 시비구에서 하위엽 선단부가 주황색으로 변하면서 괴사하는 증상이 나타남. 4.0mM 시비구에서는 엽병에 인접한 부위에서 엽맥간 갈변 현상이 나타남."; PDF2 p87('매향'): "1.0mM 시비구는 하위엽 선단에 갈변 현상 … 2.0mM 이상의 시비구에서 하위엽 선단부가 주황색으로 변하면서 괴사"; PDF2 p87: "'설향' 딸기는 '매향' 딸기보다 Cu 과잉 피해가 고농도 시비구에서 나타남."; PDF1 p65(구리비료 과잉): "하위엽 선단에 갈변현상 생김 · 하위엽 선단부가 주황색으로 변하면서 괴사함 · 잎이 비틀려 나선형이 된다."
-- **발생원인**: PDF3 p43: "시비량 부족 · 토양 산도가 7.0 이상의 알칼리성일때 (석회질 비료 과다 시용) · 관개수 속에 CaCO3의 농도가 너무 높을때 · 유기물 함량이 높은 토양조건 · Fe, Mn 및 P의 과다 시비: 식물체내 Cu의 양 감소."; PDF1 p57(인산 과잉): "철, 아연, 구리와 길항작용으로 잎이 황백화 된다."; (과잉 발생원인) PDF1 p65: "코사이드, 쿠퍼, 리도밀동은 구리함량 높으므로 주의 · 동제 과다 관주는 금물임."; PDF2 p51: "구리 함량이 높은 비료나 살균제를 처리한 경우, 또는 미량원소복합제를 기비로 상토에 너무 많이 혼합한 경우 … 상토에 축분 등이 포함된 경우 … 상토의 Fe, Mn 또는 Zn 농도가 높아지면 구리의 흡수가 억제된다 … 상토의 Mo 농도가 높아지면 Cu 흡수가 억제된다."
-- **교정/관리**: PDF3 p45: "산성토양에서는 10a당 0.5-1kg정도, 유기물이 많은 토양이나 중성토양에서는 2-4kg · 토양산도 교정: 약 6.5 이하 · 질산태질소를 암모늄태로 전환 · 석회질비료의 과다시용 금지."; PDF2 p51(결핍 교정): "무토양 상토에서 작물을 재배할 경우 구리 농도가 9.3600이 되도록 조절하여 토양에 관주처리한다(물 100L 당 3.70의 황산구리를 용해시켜 관주하는데 이 이상으로 농도를 높이지 말아야 한다). 처리 후 물을 관수하여 잎을 씻어 낸다."; (과잉 대책) PDF2 p51: "구리를 함유한 살균제를 살포하지 말고 다른 종류의 농약으로 대치한다."; PDF1 p65: "동제 과다 관주는 금물임 · 수질검사로 구리함량 확인 · 구리함유 영양제 살포 주의."
-- **정량기준**: 체내 함량 "1~20mg/kg 범위" (PDF2 p4); 시비 산성토 10a당 0.5-1kg, 유기물多/중성토 2-4kg (PDF3 p45); 관주 황산구리 3.70/100L(=9.36ppm, PDF2 p51 "구리 농도가 9.3600이 되도록"); 조직 임계 — PDF2 p85: "잎의 Cu 함량이 건물중 기준으로 3ppm 이하일 때 Cu 결핍증상이 나타난다."
-- **길항/상조**: PDF3 p43: "Fe, Mn 및 P의 과다 시비: 식물체내 Cu의 양 감소."; PDF3 p5: "인 농도가 높아지면 아연, 철 또는 구리 결핍."; PDF2 p51: "상토의 Fe, Mn 또는 Zn 농도가 높아지면 구리의 흡수가 억제된다 … 상토의 Mo 농도가 높아지면 Cu 흡수가 억제된다."
+- **Oxidation and reduction**: the main physiological action of copper is the regulation of oxidation and reduction. Cu is easily reduced by weak reducing agents and readily oxidized by oxygen, and for this reason it takes part, together with Fe, in redox systems such as those of photosynthesis and respiration [PDF2.p004.q11].
+- **Location**: about 70% of the total copper in the crop is in the chloroplasts, which resembles iron and manganese [PDF2.p004.q12].
+- **Cell wall**: copper is involved in the synthesis of the cell wall, as a constituent of the cell wall (PDF3 p44).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Symptoms**: the deficiency symptoms of copper are whitening of the tips; the young leaves turn yellow and then twist in a ring and form a screw-shaped coil [PDF2.p004.q13].
+- **Cereals**: at the tillering stage the leaf tips turn white, and later the whole leaf twists while staying narrow; internode elongation is inhibited; ear formation is poor and the plant has a bushy form [PDF3.p044.q01].
+- **Soil content**: most soils contain a sufficient amount (PDF3 p44).
 
-- `PDF1-p057-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p057-01.jpg) — **관찰**: 펄라이트 위 딸기 삼출엽 근접. 잎면에 짙은 자갈색~흑갈색 괴사 얼룩이 번지고 그 주변으로 엽맥간 황백화(chlorosis)가 섞여 있다. **근거**: 이 문서에서 p57은 인산(P) 과잉이 "철·아연·구리와 길항작용으로 잎이 황백화" 되는 맥락으로 인용되며, 구리(Cu)는 그 길항 상대다(PDF1 p57). **진단 활용**: 인산 과잉에 의한 황백화·괴사를 예시 — Cu·Fe·Zn 결핍 유발 경로의 방증. Cu 과잉 자체의 특이 소견은 아니다.
-- `PDF1-p057-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p057-02.jpg) — **관찰**: 딸기 개체를 위에서 본 전경. 청보라색 촬영 색조 때문에 세부 증상 판별이 제한적이며, 잎은 대체로 옅은 녹색이다. **근거**: p57-01과 같은 인산 과잉 맥락의 전체 초형 사진(PDF1 p57). **진단 활용**: 인산 과잉 정황의 전신 상태 참고. 색조 왜곡으로 Cu 특이 소견 판정 불가(비특이적).
-- `PDF1-p065-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p065-01.jpg) — **관찰**: 검은 배경 위 붉은 과실이 달린 딸기 전경. 잎마다 색이 달라 일부 하위·노엽이 옅은 황록색으로 바래 있다. **근거**: p65는 구리비료 과잉 맥락으로, "하위엽 선단에 갈변 … 주황색으로 변하면서 괴사 … 잎이 비틀려 나선형"이라는 서술을 담는다(PDF1 p65). **진단 활용**: Cu 과잉의 개체 수준 초형 참고. 낱장 선단 갈변·괴사·나선 뒤틀림 소견은 아래 p85·p87 확대 이미지로 확정.
-- `PDF2-p085-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p085-01.jpg) — **관찰**: 검은 배경 위 딸기 개체 전경, 잎이 대체로 짙은 녹색으로 잎 자체엔 뚜렷한 변색·괴사가 없다. **근거**: p85는 "구리 과다 시 뿌리 신장이 극도로 억제되고 지상부로 거의 이행하지 않아 잎에서 특별한 증상이 나타나지 않으면서 생육만 억제"된다는 서술을 담는다(PDF2 p85). **진단 활용**: "잎 무증상 + 생육 억제" Cu 과잉형의 예시. 잎 소견만으로 배제하지 말 것(뿌리 제한형).
-- `PDF2-p085-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p085-02.jpg) — **관찰**: p85-01과 유사한 개체 전경, 잎은 녹색이며 특이 병징이 뚜렷하지 않다. **근거**: 잎 증상 없이 생육이 억제되는 Cu 과잉 서술의 개체 사진(PDF2 p85). **진단 활용**: 잎 무증상 Cu 과잉형 참고. 생육 지표(초형·크기)와 병행 판정.
-- `PDF2-p085-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p085-03.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 라벨의 삼출엽 2×2 패널. 고농도(3.0·4.0mM)에서 잎 톱니 가장자리·선단이 적갈색으로 변색되고, 저농도(0.5·1.0mM)는 녹색을 유지한다. **근거**: Cu 시비 농도 상승에 따른 하위엽 선단·가장자리 갈변 시작을 보여줌(PDF2 p85; p87 '설향'·'매향' 농도 서술과 연속). **진단 활용**: 선단·가장자리 국한 적갈색 변색(엽맥간황화 아님) → Cu 과잉 초기. 농도-증상 용량반응 참고.
-- `PDF2-p085-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p085-04.jpg) — **관찰**: 0.25·2.0mM 라벨 패널. 0.25mM는 녹색 정상, 2.0mM는 잎 가장자리를 따라 적자색~갈색 변색대가 나타난다. **근거**: 저~중농도에서 가장자리 갈변이 발현되는 Cu 과잉 용량반응 예시(PDF2 p85). **진단 활용**: 가장자리 적자색화 → Cu 과잉 진행 지표. 발현 부위(가장자리·선단)가 Na 염해와 유사하므로 원소 이력과 병행 감별.
-- `PDF2-p087-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-01.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 4.0mM 잎은 소엽 대부분이 적갈색 괴사로 덮이고, 3.0mM는 가장자리부터 갈변이 번지며, 0.5·1.0mM는 녹색. **근거**: '설향'/'매향' Cu 과잉에서 "하위엽 선단부가 주황색으로 변하면서 괴사"하는 서술의 고농도 예시(PDF2 p87). **진단 활용**: 선단→소엽 전면으로 확대되는 갈색 괴사 → Cu 과잉 심화. 용량 의존적 괴사 진행이 핵심 신호.
-- `PDF2-p087-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-02.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM 녹색 정상, 2.0mM는 소엽 전체가 갈색으로 괴사하되 엽맥 주변에 붉은 기가 남는다. **근거**: 2.0mM 이상에서 선단부 주황색화·괴사가 나타난다는 서술의 예시(PDF2 p87). **진단 활용**: 엽맥은 상대적으로 유지되며 엽육이 갈변 괴사 → Cu 과잉 고농도. 진행 속도·부위로 판정.
-- `PDF2-p087-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-03.jpg) — **관찰**: 개체 전경. 잎은 녹색이나 일부 신엽이 옅고 백화·말림(뒤틀림)을 보이는 잎이 아래쪽에 섞여 있다. **근거**: Cu 과잉·결핍 공통으로 언급되는 "잎이 비틀려 나선형" 소견과 연결되는 개체 사진(PDF2 p87; 뒤틀림 서술 PDF1 p65). **진단 활용**: 신엽 백화·나선 뒤틀림 → Cu 이상(과잉/결핍)의 형태 신호. 선단 괴사 동반 여부로 과잉 쪽 지목.
-- `PDF2-p087-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-04.jpg) — **관찰**: 화분 개체 전경. 중앙은 녹색 로제트지만 바깥 하위엽들이 갈색으로 말라 괴사해 둘러싸고 있다. **근거**: "하위엽 선단부가 주황색으로 변하면서 괴사"하는 Cu 과잉 서술을 개체 수준에서 보여줌(PDF2 p87). **진단 활용**: 하위엽 우선 갈변·괴사 + 신엽 유지 → Cu 과잉. 발현이 하위엽(노엽)에서 시작함이 감별점.
-- `PDF2-p087-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-05.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 4.0mM 소엽은 넓게 적갈색 괴사, 1.0mM 소엽 기부에 국소 갈변·엽맥간 변색 반점, 0.5mM 짙은 녹색. **근거**: 농도별 선단·엽맥간 갈변("4.0mM 엽병 인접부 엽맥간 갈변" 포함) 서술의 예시(PDF2 p87). **진단 활용**: 엽맥간·기부 갈변 반점 → Cu 과잉 중등도. 저농도 국소 반점에서 고농도 전면 괴사로의 진행 참고.
-- `PDF2-p087-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-06.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM 짙은 녹색 정상, 2.0mM는 녹색 바탕에 가장자리·선단에 경미한 갈변만 있다. **근거**: 2.0mM 부근에서 갈변이 시작되는 Cu 과잉 용량반응의 초기 예시(PDF2 p87). **진단 활용**: 경미한 선단 갈변 → Cu 과잉 초기 경계. 무증상 대조와 대비해 판정.
-- `PDF2-p087-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-07.jpg) — **관찰**: 화분 개체 전경, 잎이 비교적 녹색으로 무성해 뚜렷한 괴사가 적다. **근거**: 낮은~중간 처리에서 잎 증상이 약한 Cu 과잉 개체 사진(PDF2 p87; 잎 무증상형 서술 PDF2 p85와 연속). **진단 활용**: 저강도 Cu 과잉의 개체 기준선 참고(잎 증상 경미).
-- `PDF2-p087-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p087-08.jpg) — **관찰**: 화분 개체 전경. 중앙 신엽 로제트가 옅은 황록색으로 바래 있고, 좌상단에 갈색으로 마른 괴사 잎이 떨어져 있다. **근거**: 하위엽 괴사 + 신엽 퇴록이 함께 나타나는 Cu 과잉 진행상(PDF2 p87). **진단 활용**: 하위엽 괴사·탈락 + 신엽 퇴록 동반 → Cu 과잉 심화 개체. 발현 순서(하위엽→신엽)로 감별.
+## Excess
+
+- **Root-limited form (PDF2 p85)**: when copper is fertilized in excess, the excess disorder first inhibits root elongation extremely; a large amount of copper accumulates in the roots and hardly moves to the shoot. No particular symptom therefore appears on the leaves. In soil culture there are many cases in which no particular abnormal symptom shows externally and only growth is inhibited (PDF2 p85).
+- **Cultivar Seolhyang**: in the 1.0 mM treatment browning appeared at the tips of the lower leaves, and in the treatments of 2.0 mM or more the tips of the lower leaves turned orange and became necrotic. In the 4.0 mM treatment interveinal browning appeared in the part adjacent to the petiole [PDF2.p087.q03].
+- **Cultivar Maehyang**: in the 1.0 mM treatment browning appeared at the tips of the lower leaves; in the treatments of 2.0 mM or more the tips of the lower leaves turned orange and became necrotic [PDF2.p087.q04].
+- **Comparison of cultivars**: in the Seolhyang strawberry the damage of Cu excess appears in treatments of higher concentration than in the Maehyang strawberry [PDF2.p087.q05].
+- **Excess of copper fertilizer (PDF1 p65)**: browning arises at the tips of the lower leaves; the tips of the lower leaves turn orange and become necrotic; the leaves twist into a spiral [PDF1.p065.q05].
+
+## Causes
+
+- **Causes of deficiency (PDF3 p43)**: an insufficient amount of fertilizer; alkaline soil with a soil pH of 7.0 or above (excessive application of lime fertilizers); too high a concentration of CaCO3 in the irrigation water; soil conditions with a high content of organic matter; excessive fertilization with Fe, Mn and P, which lowers the amount of Cu in the plant (PDF3 p43).
+- **Phosphate excess**: through antagonism with iron, zinc and copper the leaves turn yellowish white [PDF1.p057.q02].
+- **Causes of excess (PDF1 p65)**: the source names three copper-containing products and states that care is needed because their copper content is high; excessive drenching of copper agents is to be avoided (PDF1 p65). A product name is a regulated fact and is checked against the pesticide register of the country before use.
+- **Causes of excess and of inhibited uptake (PDF2 p51)**: a fertilizer or fungicide with a high copper content has been applied, or too much micronutrient mix has been blended into the substrate as basal fertilizer; the substrate contains livestock manure and the like; the uptake of copper is inhibited when the Fe, Mn or Zn concentration of the substrate rises; Cu uptake is inhibited when the Mo concentration of the substrate rises (PDF2 p51).
+
+## Correction
+
+- **Fertilization and soil (PDF3 p45)**: about 0.5 to 1 kg per 10 a on acid soil, and 2 to 4 kg on soil rich in organic matter or on neutral soil; the soil acidity is corrected to about 6.5 or below; nitrate nitrogen is changed to the ammonium form; excessive application of lime fertilizers is avoided (PDF3 p45).
+- **Correction of deficiency**: when a crop is grown in a soilless substrate, the copper concentration is adjusted to 9.3600 and the solution is applied to the soil as a drench: 3.70 of copper sulfate is dissolved per 100 L of water and drenched, and the concentration is not raised above this. After the treatment water is irrigated to wash the leaves [PDF2.p051.q04].
+- **Countermeasure against excess**: fungicides that contain copper are not sprayed and are replaced by other kinds of pesticide [PDF2.p051.q05].
+- **Countermeasures (PDF1 p65)**: excessive drenching of copper agents is to be avoided; the copper content is checked by a water analysis; care is taken with the spraying of nutrient products that contain copper (PDF1 p65).
+
+## Quantitative criteria
+
+- **Content in the plant**: a range of 1 to 20 mg/kg [PDF2.p004.q14].
+- **Fertilization**: 0.5 to 1 kg per 10 a on acid soil; 2 to 4 kg on soil rich in organic matter or on neutral soil (PDF3 p45).
+- **Drench**: copper sulfate 3.70 per 100 L, read as 9.36 ppm; the source states that the copper concentration is adjusted to 9.3600 [PDF2.p051.q06].
+- **Tissue threshold**: Cu deficiency symptoms appear when the Cu content of the leaves is 3 ppm or less on a dry-weight basis [PDF2.p085.q04].
+
+## Interactions
+
+- **Iron, manganese and phosphorus**: excessive fertilization with Fe, Mn and P lowers the amount of Cu in the plant (PDF3 p43).
+- **Phosphorus**: when the phosphorus concentration rises, zinc, iron or copper deficiency follows [PDF3.p005.q08].
+- **Substrate**: the uptake of copper is inhibited when the Fe, Mn or Zn concentration of the substrate rises; Cu uptake is inhibited when the Mo concentration of the substrate rises (PDF2 p51).
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF1-p057-01` [open](../../../../assets/pdf_images/PDF1/PDF1-p057-01.jpg)
+  - **Observation**: a close-up of a trifoliate strawberry leaf on perlite. Dark purplish-brown to blackish-brown necrotic blotches spread over the leaf surface, and interveinal yellowish-white discoloration (chlorosis) is mixed in around them.
+  - **Ground**: in this unit p57 is cited for the context in which excess phosphorus (P) turns the leaves yellowish white through antagonism with iron, zinc and copper [PDF1.p057.q02]; copper (Cu) is one of the antagonized partners (PDF1 p57).
+  - **Use for diagnosis**: the image illustrates yellowish-white discoloration and necrosis caused by phosphorus excess, and is supporting evidence for the pathway that induces Cu, Fe and Zn deficiency. It is not a finding specific to Cu excess itself.
+- `PDF1-p057-02` [open](../../../../assets/pdf_images/PDF1/PDF1-p057-02.jpg)
+  - **Observation**: a whole strawberry plant seen from above. The blue-violet colour cast of the photograph limits the reading of detailed symptoms; the leaves are mostly pale green.
+  - **Ground**: a photograph of the whole plant habit in the same context of phosphorus excess as p57-01 (PDF1 p57).
+  - **Use for diagnosis**: a reference for the state of the whole plant in the context of phosphorus excess. Findings specific to Cu cannot be judged because of the colour distortion (non-specific).
+- `PDF1-p065-01` [open](../../../../assets/pdf_images/PDF1/PDF1-p065-01.jpg)
+  - **Observation**: a whole strawberry plant with red fruit on a black background. The colour differs from leaf to leaf, and some lower and old leaves have faded to pale yellowish green.
+  - **Ground**: p65 is the context of excess copper fertilizer and holds the statement that browning arises at the tips of the lower leaves, that the tips turn orange and become necrotic, and that the leaves twist into a spiral [PDF1.p065.q05].
+  - **Use for diagnosis**: a reference for the plant-level habit under Cu excess. The findings on single leaves (tip browning, necrosis, spiral twisting) are confirmed by the enlarged images of p85 and p87 below.
+- `PDF2-p085-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p085-01.jpg)
+  - **Observation**: a whole strawberry plant on a black background; the leaves are mostly dark green, and the leaves themselves show no clear discoloration or necrosis.
+  - **Ground**: p85 holds the statement that under excess copper root elongation is extremely inhibited and copper hardly moves to the shoot, so that no particular symptom appears on the leaves and only growth is inhibited (PDF2 p85).
+  - **Use for diagnosis**: an example of the type of Cu excess with symptomless leaves and inhibited growth. Cu excess is not ruled out from the leaf findings alone (the root-limited type).
+- `PDF2-p085-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p085-02.jpg)
+  - **Observation**: a whole plant similar to p85-01; the leaves are green and no specific symptom is clear.
+  - **Ground**: a plant photograph for the statement on Cu excess in which growth is inhibited without leaf symptoms (PDF2 p85).
+  - **Use for diagnosis**: a reference for the type of Cu excess with symptomless leaves. It is judged together with growth indicators (plant habit, size).
+- `PDF2-p085-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p085-03.jpg)
+  - **Observation**: a 2 by 2 panel of trifoliate leaves labelled 1.0, 4.0, 0.5 and 3.0 mM. At high concentration (3.0, 4.0 mM) the serrated margins and tips of the leaves are discoloured reddish brown; at low concentration (0.5, 1.0 mM) the leaves stay green.
+  - **Ground**: the image shows the onset of browning at the tips and margins of the lower leaves with a rising Cu fertilization concentration (PDF2 p85; continuous with the statements of p87 on the concentrations for Seolhyang and Maehyang).
+  - **Use for diagnosis**: reddish-brown discoloration confined to the tips and margins (not interveinal chlorosis) indicates the early stage of Cu excess. The image is a reference for the dose response of concentration and symptom.
+- `PDF2-p085-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p085-04.jpg)
+  - **Observation**: a panel labelled 0.25 and 2.0 mM. The 0.25 mM leaf is green and normal; at 2.0 mM a band of reddish-purple to brown discoloration appears along the leaf margin.
+  - **Ground**: an example of the dose response of Cu excess in which marginal browning is expressed at low to medium concentration (PDF2 p85).
+  - **Use for diagnosis**: reddish-purple margins are an indicator of advancing Cu excess. Because the site of expression (margin, tip) resembles that of Na salt injury, it is differentiated together with the history of the elements applied.
+- `PDF2-p087-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-01.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. In the 4.0 mM leaf most of the leaflets are covered by reddish-brown necrosis; at 3.0 mM browning spreads from the margins; the 0.5 and 1.0 mM leaves are green.
+  - **Ground**: a high-concentration example of the statement on Cu excess in Seolhyang and Maehyang that the tips of the lower leaves turn orange and become necrotic [PDF2.p087.q06].
+  - **Use for diagnosis**: brown necrosis that extends from the tip over the whole leaflet indicates advanced Cu excess. The dose-dependent progress of necrosis is the key sign.
+- `PDF2-p087-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-02.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is green and normal; in the 2.0 mM leaf the whole leaflets are necrotic and brown, with a red tinge left around the veins.
+  - **Ground**: an example of the statement that at 2.0 mM or more the tips turn orange and become necrotic (PDF2 p87).
+  - **Use for diagnosis**: brown necrosis of the mesophyll with comparatively retained veins indicates Cu excess at high concentration. The judgement rests on the speed and the site of progress.
+- `PDF2-p087-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-03.jpg)
+  - **Observation**: a whole plant. The leaves are green, but some young leaves are pale, and leaves that show whitening and rolling (twisting) are mixed in below.
+  - **Ground**: a plant photograph linked to the finding that the leaves twist into a spiral [PDF1.p065.q06], which is mentioned for both Cu excess and Cu deficiency (PDF2 p87; the statement on twisting, PDF1 p65).
+  - **Use for diagnosis**: whitening and spiral twisting of the young leaves are a morphological sign of a Cu disorder (excess or deficiency). Whether tip necrosis accompanies it points to the side of excess.
+- `PDF2-p087-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-04.jpg)
+  - **Observation**: a whole potted plant. The centre is a green rosette, but the outer lower leaves, dried brown and necrotic, surround it.
+  - **Ground**: the image shows at plant level the statement on Cu excess that the tips of the lower leaves turn orange and become necrotic [PDF2.p087.q06].
+  - **Use for diagnosis**: browning and necrosis that start with the lower leaves while the young leaves are retained indicate Cu excess. That the expression starts on the lower (old) leaves is the point of differentiation.
+- `PDF2-p087-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-05.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. The 4.0 mM leaflets are necrotic and reddish brown over a wide area; the 1.0 mM leaflets have local browning and spots of interveinal discoloration at the base; the 0.5 mM leaf is dark green.
+  - **Ground**: an example of the statements on browning of the tips and between the veins by concentration, including the interveinal browning adjacent to the petiole at 4.0 mM (PDF2 p87).
+  - **Use for diagnosis**: brown spots between the veins and at the base indicate Cu excess of medium degree. The image is a reference for the progress from local spots at low concentration to necrosis of the whole surface at high concentration.
+- `PDF2-p087-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-06.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is dark green and normal; the 2.0 mM leaf has only slight browning at the margins and tips on a green ground.
+  - **Ground**: an early example of the dose response of Cu excess in which browning begins near 2.0 mM (PDF2 p87).
+  - **Use for diagnosis**: slight tip browning marks the early borderline of Cu excess. It is judged against the symptomless control.
+- `PDF2-p087-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-07.jpg)
+  - **Observation**: a whole potted plant; the leaves are fairly green and lush, with little clear necrosis.
+  - **Ground**: a plant photograph of Cu excess with weak leaf symptoms at low to medium treatment (PDF2 p87; continuous with the statement of PDF2 p85 on the type with symptomless leaves).
+  - **Use for diagnosis**: a reference for the plant baseline of low-intensity Cu excess (slight leaf symptoms).
+- `PDF2-p087-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p087-08.jpg)
+  - **Observation**: a whole potted plant. The central rosette of young leaves has faded to pale yellowish green, and a necrotic leaf dried brown lies fallen at the upper left.
+  - **Ground**: the course of Cu excess in which necrosis of the lower leaves and chlorosis of the young leaves appear together (PDF2 p87).
+  - **Use for diagnosis**: necrosis and drop of the lower leaves together with chlorosis of the young leaves indicate a plant with advanced Cu excess. It is differentiated by the order of expression (lower leaves, then young leaves).
+
+## Limits
+
+- The target copper concentration reads 9.3600 with no unit in the source text, and the amount 3.70 of copper sulfate per 100 L of water carries no unit either [PDF2.p051.q04] [PDF2.p051.q06]; the reading as 9.36 ppm is that of the unit and is not stated by the source.
+- The sentence on the deficiency symptoms [PDF2.p004.q13] is damaged by OCR between the yellowing of the young leaves and the twisting; it is translated literally.
+- The deficiency symptoms of PDF3 p44 [PDF3.p044.q01] are stated by the source for cereals.
+- The fertilization rates of PDF3 p45 (0.5 to 1 kg and 2 to 4 kg per 10 a) name no material in the cited passage.
+- The three copper-containing products that PDF1 p65 names are not reproduced; a product name is checked against the pesticide register of the country before use.
+- The image `PDF1-p057-02` has a blue-violet colour cast and does not allow a judgement of findings specific to copper.
+- The statements of PDF2 p85 on the root-limited form and the statements of PDF3 p43 and p45, PDF2 p51 (causes) and PDF1 p65 carry page references only.

@@ -1,0 +1,35 @@
+id	locator	quote
+W418.q01	chapter 2, head of the calendar	栽培暦は一般化したものではなく、特定の産地（栃木県）を想定して作成したものです。
+W418.q02	technique 1, outline	易分解性の有機物（米ぬか、糖蜜・糖資材等）を土壌に混和し、灌水・密閉することで微生物に土壌中の酸素を消費させ還元状態とし、病害虫を殺菌・防除する。
+W418.q03	technique 1, time	地温が高くなる6月から9月上旬までに実施（平均地温が30℃以上）
+W418.q04	technique 1, target	①土壌還元消毒 萎黄病
+W418.q05	technique 1, step 2	有機物資材(米ぬか、糖蜜・糖資材等)を10aあたり約1t散布し
+W418.q06	technique 1, step 5	ハウスの開口部を全て閉じて密封状態にする。消毒期間を20日間以上維持
+W418.q07	technique 1, cost	糖蜜吸着資材、糖含有珪藻土 10～15万円/10a
+W418.q08	technique 2, outline	密閉された空間内でイチゴ苗に高濃度の炭酸ガス（CO₂）を一定時間暴露することで、
+W418.q09	technique 2, time	定植前（2日前が一般的）
+W418.q10	technique 2, step 3	処理装置内に炭酸ガスを注入し、濃度が約60%になるように調整
+W418.q11	technique 2, step 4	炭酸ガス注入後、密閉状態で約24時間保持
+W418.q12	technique 2, points of attention	処理時の温度は約25℃が推奨。
+W418.q13	technique 2, cost	設備導入 約100～200万円/1機
+W418.q14	technique 2, cost	運転費用 約3万円～4.5万円/1回
+W418.q15	technique 3, outline	UV-Bランプを用いてイチゴに紫外線B波（UV-B）を照射することで、植物の免疫機能を活性化させ、うどんこ病の発生を抑制する。
+W418.q16	technique 3, time	定植後、うどんこ病の発生が予想される時期（10月下旬頃）から収穫終了まで
+W418.q17	technique 3, step 2	夜間の22:00～1:00の間、3時間の照射を行う
+W418.q18	technique 3, points of attention	冬期にはUV-B照射による葉焼けが発生しやすいため、照射時間を2時間程度に短縮するなどの調整が必要
+W418.q19	technique 3, step 1	単棟ハウス（間口6m×奥行30m）の場合、UV-Bランプを16個、4m間隔で設置。ランプの取り付け高さは1.5mが推奨
+W418.q20	technique 3, cost	UV-Bランプ導入の初期費用 約130万円/10a
+W418.q21	chapter 4, case 8	点灯中はハウス内への立ち入りを制限し、注意喚起の表示を行うことが重要。
+W418.q22	chapter 4, case 8, two charts read from the page image	うどんこ病（果実）発生率 慣行 15.6% UV-B 0.6% 化学農薬使用回数（回） 慣行 7 UV-B 4
+W418.q23	technique 4, time	ハダニの発生初期。（10月から11月）
+W418.q24	technique 4, step 1	ハダニの発生が確認されたらミヤコカブリダニ・チリカブリダニを葉面に直接放飼（それぞれ5000頭/10a）
+W418.q25	technique 4, points of attention	定着の判断目安は、ハダニ30匹に対し天敵が１頭以上いること
+W418.q26	chapter 4, case 7	10月下旬～11月下旬 • 年始（状況に応じて追加放飼）
+W418.q27	technique 4, cost	カブリダニ（ミヤコカブリダニ・チリカブリダニ） 約3万円/10a
+W418.q28	chapter 4, case 7, failures	天敵放飼前にハダニの密度が高くなりすぎてしまい、天敵の捕食が間に合わなかったことが判明
+W418.q29	technique 4, time	アブラムシの発生初期、特に春先(3月以降）
+W418.q30	technique 4, step 1	放飼は7日間隔で3回程度
+W418.q31	chapter 4, case 9, result	アザミウマ類防除において農薬散布回数が削減された（最大5→1回）。
+W418.q32	chapter 4, case 9	花を20回くらい叩いて調査板に落とし、密度を確認する。
+W418.q33	chapter 2, case of Shizuoka with natural enemies, cost	ミヤコカブリダニ・チリカブリダニ 5000～10000円/10a
+W418.q34	chapter 2, case of Shizuoka with UV-B, cost	設備導入：150万円/10a

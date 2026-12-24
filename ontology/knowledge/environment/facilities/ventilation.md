@@ -1,27 +1,56 @@
 ---
 id: ENV_FAC_VENTILATION
 type: knowledge
-title: "환기 (ventilation)"
+title: "Ventilation"
 status: draft
+domain: environment
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Ventilation
 
-# environment/facilities/ventilation (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Ventilation lets in fresh air and keeps the optimum temperature [PDF1.p022.q04], and the ventilation fans are run so that the
+temperature inside is uniform [PDF1.p014.q08]. When excess ventilation produces an extremely dry state, fruit set worsens
+[PDF1.p022.q05], and excessive side or roof ventilation lowers the soil temperature [PDF1.p015.q04].
 
-## 시설·제어: 환기·순환팬  [ENV_FAC_VENTILATION]
+## Criteria
 
-- **적정/기준**:
-  - PDF1 p22(개관): `"신선한 공기를 유입시키고 적온으로 관리함"`
-  - PDF1 p14: `"내부온도가 균일하도록 환기팬을 돌린다"`
-  - PDF1 p15(생육중기): `"내부환기팬을 적극적으로 돌려준다"`
-- **한계/장해**:
-  - PDF1 p22: `"과다환기시 극단적인 건조상태가 되면 착과가 나빠진다"`
-  - PDF1 p15(생육초기): `"과도한 측면이나 천정환기는 지온을 떨어뜨린다"`
-  - PDF1 p22(생육후기): `"환기 때문에 지온이 너무 내려가지 않도록 주의함"`
-- **관리방법**:
-  - PDF1 p14: `"개폐기 자동조절 장치를 달아 환기 관리함"` / `"오후 부터는 지온 관리하며 환기량 조절함"`
-  - PDF1 p7: `"내부 공기순환팬을 가동하여 습도를 낮춘다"`
-  - PDF1 p21: `"환기팬을 가동해 공기유동을 주어서 물방울을 없애준다"`
-  - PDF1 p13(수확초기): `"적절한 환기로 잎이 흔들려야 광합성 좋아진다"`
-- **feature 연관**: `FT_CIRC_FAN`(순환팬 %). 습도 제어(`FT_RH`↓·결로 제거)·온도 균일화(`FT_DAYTEMP`)·CO2 균일화(`FT_CO2`)에 관여. 환기↔보온·CO2와 상충.
+- **Purpose**: fresh air is let in and the temperature is managed at the optimum [PDF1.p022.q04].
+- **Uniform temperature**: the ventilation fans are run so that the temperature inside is uniform [PDF1.p014.q08].
+- **Middle growth period**: the internal ventilation fans are run actively [PDF1.p015.q03].
+
+## Constraints and disorders
+
+- **Excess ventilation**: when excess ventilation produces an extremely dry state, fruit set worsens [PDF1.p022.q05].
+- **Early growth period**: excessive side or roof ventilation lowers the soil temperature [PDF1.p015.q04].
+- **Late growth period**: care is taken that ventilation does not lower the soil temperature too far [PDF1.p022.q06].
+
+## Management
+
+- **Automatic openers**: an automatic control device is fitted to the vent openers to manage ventilation [PDF1.p014.q09].
+- **Afternoon**: from the afternoon the amount of ventilation is adjusted while the soil temperature is managed
+  [PDF1.p014.q10].
+- **Humidity**: the internal air circulation fans are run to lower the humidity [PDF1.p007.q01].
+- **Condensation**: the ventilation fans are run to move the air and remove the water droplets [PDF1.p021.q06].
+- **Early harvest period**: with adequate ventilation the leaves have to move for photosynthesis to improve
+  [PDF1.p013.q02].
+
+## Related features
+
+- **Feature**: `FT_CIRC_FAN` (circulation fan in %).
+- **Role**: the fan takes part in the control of humidity (lowering `FT_RH`, removing condensation), in making the temperature
+  uniform (`FT_DAYTEMP`) and in making the CO2 uniform (`FT_CO2`).
+- **Conflict**: ventilation conflicts with insulation and with CO2.
+
+## Limits
+
+none

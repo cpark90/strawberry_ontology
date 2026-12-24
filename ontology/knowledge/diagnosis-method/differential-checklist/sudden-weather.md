@@ -1,11 +1,30 @@
 ---
+id: METHOD_SUDDEN_WEATHER
 type: knowledge
-title: "최근 일기 급변 (sudden weather change)"
+title: "Sudden weather change"
 status: draft
+domain: diagnosis-method
+sources: [PDF3]
+confidence: very-low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Sudden weather change
 
-# 최근 일기 급변 (sudden weather change)
+## Summary
 
-출처: `reference/about_strawberry3.pdf` p7.
+This unit holds one item of the [differential diagnosis checklist](README.md) (PDF3 p7). The item asks whether the weather
+changed abruptly in the recent period.
 
-- **최근 일기 급변**: 급격한 기상 변화가 있었는지.
+## Check item
+
+- **Recent sudden change of weather**: whether there was an abrupt change of the weather (PDF3 p7).
+
+## Limits
+
+none

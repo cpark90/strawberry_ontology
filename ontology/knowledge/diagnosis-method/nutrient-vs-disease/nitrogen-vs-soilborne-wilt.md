@@ -1,18 +1,39 @@
 ---
+id: METHOD_NITROGEN_VS_SOILBORNE_WILT
 type: knowledge
-title: "질소 결핍 vs 토양 병해충 (nitrogen deficiency vs soilborne wilt)"
+title: "Nitrogen deficiency versus soilborne wilt"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Nitrogen deficiency versus soilborne wilt
 
-# 질소 결핍 vs 토양 병해충 (nitrogen deficiency vs soilborne wilt)
+## Summary
 
-질소(N) 장해 vs 병해 감별의 1-2 단계 — 핵심 감별선: 위조현상(시들음) 유무. 출처: `reference/about_strawberry2.pdf` p60.
+This unit holds step 1-2 of the differentiation of nitrogen (N) disorders from diseases: nitrogen deficiency against the
+soilborne diseases and pests (PDF2 p60). The key line of differentiation is the presence of wilting (PDF2 p60). Pest damage
+can yellow the whole leaf, filamentous fungi such as Fusarium that rot the vessels show as yellowing of the lower leaves, and
+the root-knot nematode also shows as yellowing of the lower leaves (PDF2 p60).
 
-원문 p60: 해충 피해로 잎 전체가 황화되기도 하고, 도관이 부패하는 **푸사리움 등 사상균**은 하위엽
-황화로, **뿌리혹선충**도 하위엽 황화로 나타난다. 그러나:
+## Differentiation
 
-- **병해충은 황화와 함께 잎이 시드는 위조현상이 동반**되지만, **질소 결핍은 위조되지 않는다.**
-  → 위조현상 유무가 기본 감별선.
-- 뿌리 관찰: 사상균 피해는 **도관이 갈변**, 뿌리혹선충은 **혹(gall) 형성**.
-- 원리: 병원균의 독소·도관조직 붕괴 → 물 흡수·지상부 이동 곤란 → 위조. 질소 결핍은 도관 정상이라
-  위조 없음.
+- **Wilting**: a disease or a pest brings wilting of the leaves together with the yellowing, whereas nitrogen deficiency does
+  not wilt (PDF2 p60). The presence of wilting is the basic line of differentiation.
+- **Observation of the roots**: with damage by a filamentous fungus the vessels are brown; the root-knot nematode forms galls
+  (PDF2 p60).
+- **Principle**: the toxins of the pathogen and the collapse of the vascular tissue make the uptake of water and its movement
+  to the above-ground part difficult, and the plant wilts (PDF2 p60). In nitrogen deficiency the vessels are sound, so there is
+  no wilting.
+
+## Limits
+
+- The statement that the vessels are sound in nitrogen deficiency is a note of this unit; PDF2 p60 in
+  `reference/text/pdf2_clean.txt` states only that nitrogen deficiency does not wilt.

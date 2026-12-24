@@ -1,0 +1,11 @@
+id	locator	quote
+W338.q01	introduction	It has been noted that low humidity during the daytime reduces plant growth and fruit yield under strawberry forcing culture in Japan.
+W338.q02	introduction	A vapor pressure deficit (VPD) ranging from 8 to 12 hPa is suitable for strawberry production
+W338.q03	introduction	Because the maximum VPD in the daytime in a greenhouse often exceeds 12 hPa throughout the cultivation period under strawberry forcing culture, humidification techniques have received increasing attention.
+W338.q04	introduction	Continuous high humidity also reduced the fruit-set rate, fruit firmness, and fruit storability in strawberry
+W338.q05	abstract	Regression of RCFSDt on VPD and VPD′ revealed that VPD′ greater than 0.069 hPa·min−1 led to negative RCFSDt when VPD was 8.0 hPa or higher.
+W338.q06	abstract	The novel humidification system humidified the air when VPD, VPD′, and VPD″ exceeded each threshold for avoiding the condition, where VPD, VPD′, and VPD″ exceeded 8.0 hPa, 0.069 hPa·min−1, and −0.00426 hPa·min−2, respectively.
+W338.q07	results and discussion	It was also assumed that the fruit-stalk diameter shrunk due to a rapid increase in VPD even if VPD was less than 8 hPa.
+W338.q08	materials and methods, plant materials and cultivation condition	The June-bearing strawberry cultivars ‘Koiminori’ and ‘Kaorino’ were used to measure changes in fruit-stalk diameter (n = 3–4).
+W338.q09	results and discussion	The thresholds of 0.108 hPa·min−1 for VPD′ and −0.06962 hPa·min−2 for VPD″, which tended to a negative RCFSDt at 8.0 hPa of VPD, were also obtained from the ‘Kaorino’ data
+W338.q10	introduction	Continuous high humidity reduced transpiration and caused tip burn in tomato (Ehret and Ho, 1986), lisianthus (Islam et al., 2004), and strawberry (Lieten, 2002).

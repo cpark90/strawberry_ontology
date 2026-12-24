@@ -1,110 +1,181 @@
 ---
 type: meta
-title: "온톨로지 어휘 정의 (ontology vocabulary)"
+title: "The schema of the knowledge base"
 ---
+# The schema of the knowledge base
 
-# 온톨로지 어휘 정의 (ontology vocabulary)
+This document is the original of every type, head field, value, relation and facet of the documents under `ontology/`, and of the
+scheme by which the knowledge base stores uncertainty. The checker `tools/kb.py` reads the same vocabulary; a change here is a
+change there. How a document is written is stated in [`../docs/rules/authoring.md`](../docs/rules/authoring.md), and the survey
+behind the scheme of uncertainty in
+[`../docs/research/uncertainty-frameworks.md`](../docs/research/uncertainty-frameworks.md).
 
-`ontology/` 문서망을 **typed relation graph**로 관리하기 위한 어휘(클래스/상태/관계)의 **단일 진실
-공급원(SSOT)**. 각 문서의 YAML frontmatter가 기계가 읽는 원본이고, 본문 링크는 사람이 읽는
-표현이다. 둘이 다르면 frontmatter가 우선(본문을 고친다).
+## Types
 
-도구: `tools/docgraph.py` (validate / index / impact / graph). 참고 방법론:
-`reference/ref_repo_docs/ONTOLOGY.md`(cpark90/agrtls lpranging에서 이식).
-
-> 상태: **전 계층 적용 완료** — terminology·grounding·entities·rules·reporting·knowledge·diagnostics
-> 전체에 frontmatter 적용(350+ 문서). validate/index가 전 계층을 처리한다.
-
-## Frontmatter 문법 (제한된 YAML subset)
-
-외부 라이브러리 없이 파싱하기 위해 아래 형태만 쓴다(도구가 이 subset만 이해):
-
-```yaml
----
-id: DX_COLD                    # 스칼라 (id/type/status/order/summary)
-type: diagnosis                # 필수
-title: "동해 (난방 실패, cold injury)"   # 필수, 항상 큰따옴표, 한글(영어) 병기
-status: draft
-relations:                     # 관계는 이 블록 안에 flow list로만
-  grounds: [DX_COLD]
-  related_to: [DX_CA_DEF]
----
-```
-
-중첩 블록·여러 줄 문자열·`-` 항목 리스트는 쓰지 않는다.
-
-## 노드 (문서 = 인스턴스)
-
-frontmatter 공통 필드: `type`(필수), `title`(필수), `id`(정규 id 있으면), `status`,
-`order`(색인 순서), `summary`(색인 한 줄 설명), `relations`.
-
-| type | id | status 어휘 | 설명 |
+| type | place | id | states |
 |---|---|---|---|
-| `diagnosis` | `DX_*` | draft, verified | 진단별 근거 문서(grounding/DX_*.md) — 진단 노드. **열린 집합(open set)**(고정 개수 아님) |
-| `diagnostic` | `DGN_*` | draft, verified | 진단 조건(임계) 정의(diagnostics/*.md) — knowledge에 `grounded_in`으로 소급, 새 진단·조건 추가 지점 |
-| `grounding-topic` | — | draft, verified | 라벨·pdf2 보강·출처 등 주제 grounding 문서 |
-| `issue` | `OPEN-*`·`X-*` | open, resolved | 미결·충돌(open-conflicts 등) |
-| `registry` | — | draft, verified | 항목을 묶어 정의하는 SSOT 등록부(entities/*) |
-| `rule` | — | draft, verified | 규칙 문서(rules/*) — ANALYSIS 역설계+지식 파생 분류기·평가 계층 |
-| `template` | — | draft, verified | 서술 템플릿(reporting/templates/*) |
-| `knowledge` | `NUT_*`·`PHY_*`·… | draft, verified | grounded 도메인 지식(knowledge/*) — 진단과 독립적 |
-| `term` | — | — | 용어 정의(terminology/*) — 개념당 한 문서 |
-| `index` | — | — | 폴더 README(색인) |
-| `meta` | — | — | 체계 자체 문서(이 문서·ONTOLOGYSTYLE 등) |
+| `knowledge` | `knowledge/<domain>/<name>.md` | a domain prefix and a name, `DIS_GRAY_MOLD` | `draft`, `confirmed`, `retired` |
+| `diagnosis` | `diagnoses/<name>.md` | `DX_<NAME>` | `draft`, `confirmed`, `retired` |
+| `rule` | `rules/<name>.md` | none; the rule ids inside it | `draft`, `confirmed`, `retired` |
+| `registry` | `entities/<name>.md` | none; the ids of its rows (`FT_*`, `OBS_*`) | `draft`, `confirmed`, `retired` |
+| `term` | `terminology/<term>.md` | none; the file name | n/a |
+| `source` | `sources/<id>.md` | `PDF<n>` for a stored document, `W<nnn>` for a source of the web | `current`, `due`, `retired` |
+| `issue` | `open-items.md` | none; the ids of its rows (`OI-*`) | `open`, `resolved` |
+| `index` | `README.md` of a directory | none | n/a |
+| `meta` | this document | none | n/a |
 
-- 노드 키: `id`가 있으면 id, 없으면 파일명 stem. 중복 stem은 `folder/stem`으로 한정.
-- 상태 한글 표기(설계 초기/검증됨/OPEN/RESOLVED)는 도구가 색인 생성 시 변환.
+An id is never changed and never used again. A retired id of a diagnosis stands in the head field `aliases` of the unit that
+replaced it. A unit is `draft` until a reviewer that did not write it runs `python3 tools/kb.py confirm <path>`; the command writes
+`status: confirmed` and `reviewed`, the first 12 hexadecimal digits of the SHA-256 of the file without its lines `status`,
+`reviewed` and `confidence`. A confirmed unit whose content changed fails the check until it returns to `draft`.
 
-## 관계 (typed relations)
+## The head
 
-| relation | domain → range | 의미 | 의존 간선* |
+The head is a restricted subset of YAML between two lines `---`: a scalar `key: value`, a title in double quotes, a flow list
+`key: [a, b]`, and the two blocks `applies_to:` and `relations:` whose entries are flow lists indented by two spaces.
+
+| field | types | value |
+|---|---|---|
+| `id` | knowledge, diagnosis, source | the id of the document |
+| `type` | every type | a type of the table above |
+| `title` | every type | one double-quoted string in English |
+| `status` | every type with states | a state of the type |
+| `reviewed` | knowledge, diagnosis, rule, registry | the fingerprint that `kb.py confirm` writes |
+| `domain` | knowledge | the directory below `knowledge/` |
+| `sources` | knowledge, diagnosis | the ids of the source units whose statements the document renders |
+| `confidence` | knowledge, diagnosis | `high`, `moderate`, `low`, `very-low` or `undetermined` (section Confidence) |
+| `agreement` | knowledge, diagnosis; optional | the ids of two or more sources that a reviewer found to state the same; it carries step 2 of the confidence grade |
+| `indirect` | knowledge, diagnosis; optional | `none`, `crop`, `system`, `climate`, `cultivar`, `method` or `undetermined`: the facet in which the source speaks of something else than the unit applies to |
+| `applies_to` | knowledge, diagnosis | the six facets below |
+| `relations` | every type; optional | the relations below |
+| `aliases` | diagnosis; optional | retired ids that resolve to this unit |
+| `base_rate`, `base_rate_origin`, `base_rate_basis` | diagnosis; optional | a number in (0, 1) with its origin and its basis, or `undetermined`, `n/a`, `n/a` |
+| `tier`, `read` | source | the tier `T1` to `T4`, and the date the source was read |
+| `url` or `file`, `text`, `publisher`, `language`, `published`, `cycle_days`, `family` | source; optional | where the source is, who publishes it, its language, the days after which it is read again, and the family that two dependent sources share |
+| `category`, `summary`, `order` | term | the category of the index, one sentence, and the place in the category |
+
+## Facets of application
+
+Each unit of knowledge and each diagnosis states where it holds. A facet holds values of its vocabulary, `all` (the source states
+that it holds everywhere) or `undetermined` (the source does not say). A facet is never filled by a guess.
+
+| facet | vocabulary |
+|---|---|
+| `system` | `open-field`, `soil-greenhouse`, `elevated-hydroponic`, `nursery` |
+| `practice` | `conventional`, `gap`, `pesticide-free`, `organic` |
+| `cropping_type` | `forcing`, `semi-forcing`, `open-field-season`, `summer-autumn` |
+| `stage` | `mother-plant`, `runner-propagation`, `flower-induction`, `transplanting`, `establishment`, `vegetative`, `flowering`, `fruiting`, `harvest`, `postharvest` |
+| `cultivar` | the id `CV_*` of a cultivar unit |
+| `region` | a lower-case ISO 3166-1 alpha-2 code of the country the source speaks for |
+
+## Relations
+
+| relation | from | to | meaning | counts for `impact` |
+|---|---|---|---|---|
+| `grounded_in` | diagnosis, rule | knowledge | the unit of knowledge that grounds a condition | yes |
+| `triggers` | rule | diagnosis | the rule can raise the diagnosis | yes |
+| `consumes` | rule, diagnosis | registry | the document reads rows of the registry | yes |
+| `broader` | knowledge, term | knowledge, term | the more general document | yes |
+| `antagonizes` | knowledge | knowledge | two nutrients or factors that suppress each other | no |
+| `conflicts_with` | knowledge, diagnosis | knowledge, diagnosis | the sources of the two units disagree; each names the other | no |
+| `supersedes` | knowledge, diagnosis, rule, source | the same types | the document replaces a retired one | no |
+| `resolved_by` | issue | any type | the document that closes the item | yes |
+| `related_to` | any type | any type | a reader of one profits from the other | no |
+
+Knowledge never points at a diagnosis or at a rule. The set of diagnoses is open: no rule forces a case into one of them, and a
+result always carries the mass that no listed diagnosis holds.
+
+## Citations
+
+A statement ends with the ground id of the statement of the source that it renders. `[PDF1.p086.q12]` is record 12 of page 86 of
+the source `PDF1`; `[W140.q02]` is record 2 of the source `W140`. The record is a row of `../reference/ground/<source id>.tsv` with
+the wording of the source in its own language. A page reference `(PDF1 p110)` stands where a statement has no record. The source of
+every ground id of a unit stands in its head field `sources`.
+
+## Uncertainty
+
+The knowledge base meets five kinds of uncertainty, and each has its own field and its own formalism. One number never mixes them.
+
+| kind | example | formalism | stored as |
 |---|---|---|---|
-| `grounds` | diagnosis·grounding-topic → diagnosis·registry | 근거를 제공(grounding→진단/라벨) | ✓ |
-| `triggers` | rule → diagnosis | 규칙이 진단을 발화 | ✓ |
-| `consumes` | rule → registry | 규칙이 feature/label 소비 | ✓ |
-| `refines` | diagnostic → diagnosis | 진단 조건이 그 진단을 정의·정밀화(진단은 지식에서 파생) | ✓ |
-| `grounded_in` | diagnostic → knowledge | 진단 조건(임계)이 이 지식 사실에 근거 | ✓ |
-| `antagonizes` | knowledge → knowledge | 원소 길항 | — |
-| `resolved_by` | issue → diagnosis·rule·registry | 이슈를 해결한 결정/문서 (resolved면 필수) | ✓ |
-| `related_to` | any → any | 약한 연관(위 어디에도 안 맞을 때만) | — |
+| vagueness of a condition | "cool and humid", "the EC is high" | a fuzzy set with a piecewise linear membership function | a term with breakpoints and their origins, in [`entities/terms.md`](entities/terms.md) |
+| strength of a relation | "occurs mainly under", "in most cases" | an ordinal level that a named table turns into a mass of support | a level with its origin, its basis and its wording, in a row of a diagnosis |
+| reliability of a source and confidence in a unit | a lecture handout against two agency manuals | a tier of the source and a grade of the unit derived by fixed steps | `tier` on the source unit, `confidence` on the unit |
+| combination of evidence | humid nights, a symptom and a stage together | belief, disbelief and ignorance per diagnosis, with a base rate | nothing; it is computed by [`rules/graded-evidence.md`](rules/graded-evidence.md) |
+| a cause outside the set | a disorder that no unit describes | the mass that no listed diagnosis holds, and the list of unexplained observations | nothing; it is computed |
 
-\* 의존 간선 = `impact` 분석에 포함되는 관계. `related_to`·`antagonizes`는 제외.
+### The rule of origin
 
-**지식-진단 방향**: 지식(knowledge)은 진단과 **독립적인 grounded 사실**이다. 진단·임계 조건은
-`diagnostics/`의 `diagnostic` 문서가 `grounded_in`으로 지식을 근거 삼아 정의한다(지식→진단 매핑이
-아니라 **진단←지식 소급**). 따라서 새 지식이 정리되면 그 지식을 근거로 새 진단·조건을 추가할 수 있다.
+A degree is a breakpoint of a term, a strength, a base rate, a level of a prior or a default.
 
-**규칙**
-- 관계 어휘는 위 표가 전부다. 새 관계가 필요하면 **이 문서를 먼저 갱신**하고 `tools/docgraph.py`의
-  `RELATIONS`를 함께 갱신한다. 임의 관계명 금지.
-- **역방향 관계는 저장하지 않는다** — 도구가 유도한다(이중 관리 방지 = churn 방지).
+1. A degree is stored only together with its origin and its basis.
+2. A degree that cannot be determined is stored as `undetermined` with origin `n/a` and basis `n/a`. No number stands in its place.
+   The computation takes the named default and reports the degree as `assumed`.
+3. A result is presented as grounded only when every degree that entered it has the origin `source` or `calibrated`. Any other
+   result names the origins that entered it.
 
-## 제약 (validate가 강제)
+| origin | meaning | basis | value |
+|---|---|---|---|
+| `source` | the number stands in the source | the ground id whose record holds the number | a number |
+| `elicited` | a level mapped from the wording of the source by the table `verbal-table-1` | the ground id whose record holds the wording | a level |
+| `calibrated` | fitted from the data of farms | the id of a data set record, which names the farms, the period, the count of cases and the method | a number |
+| `assumed` | a default or a decision, named as such | the id of a default (`D-*`) or the reference of a decision (`D<n>-<letter>`) | a number or a level |
 
-1. `ontology/` 아래 frontmatter 대상 문서는 유효 frontmatter 보유(전 SCAN_DIRS 계층 + `ONTOLOGY.md`).
-2. id 유일. 3. status는 type별 어휘 내. resolved issue는 `resolved_by` 필수.
-4. 모든 관계가 domain/range 제약 만족 + target 존재. 5. 본문 상대 링크가 실제 파일로 해석.
-6. 색인 README의 generated 블록이 frontmatter와 일치.
+### Terms
 
-## 사용법
+A term is a fuzzy set over one quantity. Its degree is 0 outside `[a, d]`, 1 inside the core `[b, c]` and linear between. The
+shapes are `trapezoid` (a range), `triangle` (one number), `right` (a bound "x or above": `a` and `b`; `c` and `d` are `n/a`),
+`left` (a bound "x or below": `c` and `d`; `a` and `b` are `n/a`) and `word` (the source gives no number; the term is not
+evaluable). The core comes from the source; a breakpoint that the source does not give is `undetermined`, and the computation
+places it at the default margin `D-MARGIN` of the quantity from its neighbour. A term is evaluated on the statistic of one phase of
+the day (`day`, 06 to 18 h; `night`, 18 to 06 h; `all`), never on a mean that hides the opposite course of day and night. A value
+whose degree lies strictly between 0 and 1 raises a notice that names the value and the transition.
 
-```bash
-python3 tools/docgraph.py validate     # 전체 검증 — 문서 변경 후 항상 실행
-python3 tools/docgraph.py index        # 색인 README generated 블록 재생성
-python3 tools/docgraph.py impact DX_COLD
-python3 tools/docgraph.py graph
-```
+### Rows of a diagnosis
 
-색인 README의 `<!-- generated:{block} -->` … `<!-- /generated -->` 사이는 도구가 생성한다 —
-**손으로 편집하지 않는다**(frontmatter를 고치고 `index`를 돌린다).
+A diagnosis holds its evidence in two tables with fixed headers.
 
-## 원본 이미지 자산 (source-image assets)
+The section `## Conditions` holds the table `cond | polarity | terms | stat | strength | origin | basis | wording | group`.
 
-reference PDF의 **진단 증상 이미지**(병해충·생리장해·영양장해)는 온톨로지 밖 별도 관리 디렉토리
-`assets/pdf_images/`에 원본 그대로 저장한다. 도구 노드(node)가 아니라 **참조 전용 자산(asset)**이며,
-naming 규칙·선택 기준·페이지↔인용문서 인덱스는 `assets/pdf_images/README.md`가 SSOT다.
+| column | value |
+|---|---|
+| `cond` | an id unique in the unit, `C1`, `C2` |
+| `polarity` | `supports` or `opposes` |
+| `terms` | clauses joined by ` & `; a clause is `<phase>:<term id>` with the phase `day`, `night`, `all` or `any`, or `obs:<observation id>=<finding>`, an observation of the registry with a finding in lower case and hyphens; the clauses of a row are a conjunction, evaluated as the minimum |
+| `stat` | `mean`, `min` or `max` of the phase |
+| `strength` | a level `decisive`, `strong`, `moderate`, `weak`, `slight`; a number in (0, 1) that a source states; or `undetermined` |
+| `origin`, `basis` | as the rule of origin states; a level has the origin `elicited` or `assumed` |
+| `wording` | the English rendering of the words of the source that qualify the relation; `none` where the sentence has no such word |
+| `group` | rows that read the same sensor in the same phase share one group; a group contributes its largest mass |
 
-- naming: `PDF{n}-p{NNN}-{SEQ}.{ext}` — PDF 번호·원본 페이지·페이지내 순번·원본 인코딩.
-- 선택: 진단 지식 4개 카테고리(diseases·pests·physiological·nutrients)가 **인용한 PDF 페이지**의 이미지만.
-- 연결: 각 knowledge 문서 말미 `## 원본 이미지 (source images)` 섹션이 자기 인용 페이지의 이미지를
-  상대경로로 링크한다. 이미지 링크는 `.md`가 아니라 docgraph의 relation·link 검증 대상이 아니다.
+The section `## Priors` holds the table `facet | value | level | origin | basis | wording`: the facet is `stage`, `season`,
+`system`, `practice` or `cultivar`, the value a value of the facet (for `season` a month range or `cold-season`, `warm-season`),
+and the level `much-higher`, `higher`, `baseline`, `lower`, `much-lower`, `excluded` or `undetermined`. A prior reorders candidates
+and confirms nothing: it acts only through the mass that the evidence leaves uncommitted.
+
+### Confidence
+
+The grade of a unit is derived, not chosen: `python3 tools/kb.py confidence --write` stores it, and the check fails on a stored
+grade that differs from the derived one.
+
+| step | rule |
+|---|---|
+| 1. start | the best tier among the sources of the unit: T1 or T2 gives `moderate`, T3 gives `low`, T4 or an undetermined tier gives `very-low` |
+| 2. agreement | one grade up when the head field `agreement` names at least two independent sources; two sources are independent when their source units name different families |
+| 3. ceiling by tier | `high` for T1 and T2, `moderate` for T3, `low` for T4 |
+| 4. conflict | one grade down while the unit names an unresolved conflict under `conflicts_with` |
+| 5. indirectness | one grade down when `indirect` names a facet |
+| 6. recency | one grade down when a source unit is past its cycle |
+| 7. review | at most `moderate` while the unit is not confirmed |
+
+A unit whose grade nobody derived yet holds `undetermined`, which the computation reads as `very-low`. Conflicting sources are never
+merged: each statement keeps its ground record, the two units name each other under `conflicts_with`, and a term that holds two
+numbers for one boundary keeps both as the ends of its transition.
+
+### What is computed and what it means
+
+The computation, the table `verbal-table-1` and the defaults `defaults-1` stand in
+[`rules/graded-evidence.md`](rules/graded-evidence.md), and `python3 tools/graded.py` carries them out. Its result per diagnosis is
+a belief `b`, a disbelief `d`, an ignorance `u` and a score `P` with an interval; per case it gives the mass of the unknown and the
+unexplained observations. A score orders candidates. It is labelled `uncalibrated` and is not a frequency until the degrees behind
+it are calibrated from confirmed cases that the tool `farmdata/` records.

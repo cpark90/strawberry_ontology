@@ -1,23 +1,83 @@
 ---
 id: DIS_SLIME_MOLD
 type: knowledge
-title: "점균병 (slime mold)"
+title: "Slime mold"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Slime mold
 
-# diseases/slime-mold (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 점균병  [DIS_SLIME_MOLD]
-- **발병조건/발생특성**: 변형균문, 저온다습·오염물질 많을 때 발생. PDF1 p93: "변형균문에 속하는 병균으로 포자낭과 변형체를 형성한다", "시설내부에 오염물질이 많을 때 발생한다", "저온다습 환경에서 자실체를 만듬".
-- **증상/피해**: PDF1 p93: "잎 전체가 파리똥 같은 까만점으로 뒤덮이며 문지르면 잘 떨어진다", "잎자루에선 타원형의 긴 포자낭이 많이 매달려 있다".
-- **전염/전파**: PDF1 p93: "바람, 물, 농기구에 묻어서 전염함", "미숙돈분 과다시용시 발생 많음", "관수후 배수가 불량한 점질토양에 과다관수나 환기부족시 발생함".
-- **방제/관리**: PDF1 p93: "포장정돈과 청결에 신경쓴다", "시설내 잡초를 없애고 고사엽 제거", "완숙된 토비 사용, 균형시비함", "베노밀, 캡탄, 지오판약제 살포함".
+Slime mold is caused by an organism of the Myxomycota that forms sporangia and a plasmodium [PDF1.p093.q01]. It occurs when
+contaminants are abundant inside the facility [PDF1.p093.q02] and forms fruiting bodies in a cool, humid environment
+[PDF1.p093.q03]. The unit holds the conditions, symptoms, spread and management that the source gives, with the source images
+of PDF1 p93.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Pathogen**: the pathogen belongs to the Myxomycota and forms sporangia and a plasmodium [PDF1.p093.q01].
+- **Contaminants**: the disease occurs when contaminants are abundant inside the facility [PDF1.p093.q02].
+- **Temperature and humidity**: it forms fruiting bodies in a cool, humid environment [PDF1.p093.q03].
 
-- `PDF1-p093-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p093-01.jpg) — **관찰**: 딸기 하부 줄기·지표면에 회백색의 알갱이 같은 자실체가 덩어리로 붙어 있음, 그늘진 지제부. **근거**: "저온다습 환경에서 자실체를 만듬", "포자낭과 변형체를 형성한다" (PDF1 p93). **진단 활용**: 지제부·지표의 회백색 자실체 → 점균병 정황 신호.
-- `PDF1-p093-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p093-02.jpg) — **관찰**: 잎자루(엽병)를 따라 회흑색의 자잘한 알갱이(포자낭)가 빽빽하게 매달려 코팅하듯 덮여 있음. **근거**: "잎자루에선 타원형의 긴 포자낭이 많이 매달려 있다", "파리똥 같은 까만점으로 뒤덮이며" (PDF1 p93). **진단 활용**: 엽병의 까만점·포자낭 밀집 → 점균병 대표 병징.
-- `PDF1-p093-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p093-03.jpg) — **관찰**: 줄기·관부가 갈색~주황색 알갱이(포자낭 덩이)로 뒤덮인 근접 촬영. **근거**: "포자낭과 변형체를 형성한다", "문지르면 잘 떨어진다" (PDF1 p93). **진단 활용**: 줄기 표면 포자낭 덩이 → 점균 부착성 오염(진성 조직 병해 아님) 확인.
+## Symptoms
+
+- **Leaves**: the whole leaf is covered with black dots like fly specks, which come off easily when rubbed [PDF1.p093.q04].
+- **Petioles**: many long elliptical sporangia hang on the petioles [PDF1.p093.q05].
+
+## Spread
+
+- **Carriers**: it is transmitted on wind, on water and on farm tools [PDF1.p093.q11].
+- **Manure**: it occurs often when immature pig manure is applied in excess [PDF1.p093.q12].
+- **Soil and water**: it occurs with over-irrigation or insufficient ventilation on clayey soil that drains poorly after
+  irrigation [PDF1.p093.q13].
+
+## Management
+
+- **Field hygiene**: attention is given to the tidiness and cleanliness of the field [PDF1.p093.q06].
+- **Weeds and dead leaves**: weeds inside the facility are eliminated and dead leaves are removed [PDF1.p093.q07].
+- **Compost and fertilization**: fully matured compost is used and fertilization is balanced [PDF1.p093.q08].
+- **Fungicides**: benomyl, captan and thiophanate-methyl agents are sprayed [PDF1.p093.q09]. The registration of an agent is
+  a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p093-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p093-01.jpg))
+  - **Observation**: grayish-white, granule-like fruiting bodies stick in clumps to the lower stems of the strawberry and to
+    the ground surface, at a shaded stem base.
+  - **Ground**: it forms fruiting bodies in a cool, humid environment [PDF1.p093.q03]; it forms sporangia and a plasmodium
+    [PDF1.p093.q14] (PDF1 p93).
+  - **Use for diagnosis**: grayish-white fruiting bodies at the stem base and on the ground surface are a circumstantial sign
+    of slime mold.
+- `PDF1-p093-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p093-02.jpg))
+  - **Observation**: fine grayish-black granules (sporangia) hang densely along the petiole and cover it like a coating.
+  - **Ground**: many long elliptical sporangia hang on the petioles [PDF1.p093.q05]; the leaf is covered with black dots like
+    fly specks [PDF1.p093.q15] (PDF1 p93).
+  - **Use for diagnosis**: black dots and dense sporangia on the petiole are the representative symptom of slime mold.
+- `PDF1-p093-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p093-03.jpg))
+  - **Observation**: a close-up of stems and crown covered with brown to orange granules (clumps of sporangia).
+  - **Ground**: it forms sporangia and a plasmodium [PDF1.p093.q14]; the dots come off easily when rubbed [PDF1.p093.q16]
+    (PDF1 p93).
+  - **Use for diagnosis**: clumps of sporangia on the stem surface confirm an adhering contamination by slime mold, which is
+    not a true disease of the tissue.
+
+## Limits
+
+- **Third agent**: the source gives the third agent of the statement [PDF1.p093.q09] by a Korean pesticide item name; the
+  translation gives the active ingredient that this name denotes, thiophanate-methyl. The Korean wording stands in the ground
+  record.
+- **Compost**: the word of the source for the compost in [PDF1.p093.q08] is translated as compost; the source text is OCR
+  text, and the reading of the word is unverified.
+- **Transmission in the summary table**: the summary table of the source has no row for slime mold; see
+  [summary-table.md](summary-table.md).

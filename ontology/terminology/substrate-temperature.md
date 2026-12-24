@@ -1,16 +1,27 @@
 ---
 type: term
-title: "배지온 (substrate temperature)"
-category: "feature(관측 지표)"
-summary: "기간 전체 배지(근권) 온도 평균(℃)"
+title: "Substrate temperature"
+category: "feature"
+summary: "The mean temperature (°C) of the substrate (the root zone) over the whole period"
 order: 7
 ---
+# Substrate temperature
 
-# 배지온 (substrate temperature)
+## Definition
 
-배지온(substrate temperature)은 기간 전체 배지(근권) 온도 평균(℃)으로, 지온(soil temperature)에
-해당한다. 양분흡수·뿌리활력을 좌우한다.
+The substrate temperature is the mean temperature (°C) of the substrate (the root zone) over the whole period; it corresponds to
+the soil temperature. It governs nutrient uptake and root vigor.
 
-- 정규 id: `FT_RT` · 계산: `substrate_temp_c` 전체 평균 — `entities/features.md` §2.2.
-- 사용처: `rules/decision-tree.md`(동해·뿌리 발육 부진 저온 축), 라벨 `LB_ROOT_COLD`.
-- 근거: 지하부 생육적온 18~20℃·저온한계 12~13℃·고온한계 30℃(PDF1 p17).
+## Use
+
+- **Canonical id**: `FT_RT`.
+- **Computation**: the mean of `substrate_temp_c` over the whole period, stated in section 2.2 of
+  [`../entities/features.md`](../entities/features.md).
+- **Used in**: [`../rules/decision-tree.md`](../rules/decision-tree.md), as the low-temperature axis of cold injury and of root
+  development failure.
+- **Condition**: a cold root zone is read from `FT_RT`.
+
+## Sources
+
+- The optimum temperature for the growth of the underground part is 18 to 20 °C, the low-temperature limit is 12 to 13 °C and the
+  high-temperature limit is 30 °C (PDF1 p17).

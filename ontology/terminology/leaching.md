@@ -1,16 +1,23 @@
 ---
 type: term
-title: "용탈 (leaching)"
-category: "근권·상토(root zone)"
-summary: "관수량을 늘려 배수공으로 축적 염류를 씻어내는 것"
+title: "Leaching"
+category: "root zone"
+summary: "The washing out of accumulated salts through the drainage holes by a larger amount of irrigation"
 order: 8
 ---
+# Leaching
 
-# 용탈 (leaching)
+## Definition
 
-용탈(leaching)은 관수량을 늘려 배수공(drainage hole)을 통해 상토에 집적된 무기염을 씻어내는 것이다.
-배수율(drainage ratio)이 높으면 염 농도가 낮아지고 낮으면 집적된다.
+Leaching is the washing out of the mineral salts accumulated in the substrate through the drainage holes by a larger amount of
+irrigation. A high drainage rate lowers the salt concentration, and a low drainage rate lets the salts accumulate.
 
-- 관련: EC(`SUB_EC`)·이중관수(double irrigation).
-- 사용처: `knowledge/substrate/ec.md`.
-- 근거: 배수율 30%↑ 용탈·20%↓ 집적(PDF2 p33), 고EC 대책=관개수 증가 용탈(PDF3 p18).
+## Use
+
+- **Related**: the EC of the substrate (`SUB_EC`) and the term [double irrigation](double-irrigation.md).
+- **Used in**: the unit [substrate EC](../knowledge/substrate/ec.md).
+
+## Sources
+
+- A drainage rate of 30% or more leaches the salts, and one of 20% or less lets them accumulate (PDF2 p33).
+- The measure against high EC is to leach with a larger amount of irrigation water (PDF3 p18).

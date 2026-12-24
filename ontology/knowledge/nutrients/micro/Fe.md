@@ -1,65 +1,243 @@
 ---
 id: NUT_FE
 type: knowledge
-title: "철 (Fe)"
+title: "Iron (Fe)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_P, NUT_MN, NUT_CU, NUT_ZN]
 ---
+# Iron (Fe)
 
-# nutrients/micro/Fe (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Iron forms complex salts with constituents such as proteins, amino acids and nucleic acids and transfers electrons through change of valence [PDF2.p004.q15]. Because iron is poorly mobile, its deficiency appears on the young leaves [PDF2.p004.q16], and iron deficiency symptoms appear at a leaf Fe content of 40 ppm or less on a dry-weight basis [PDF2.p075.q01]. Excess symptoms begin on the lower leaves [PDF2.p077.q03]. Correction is by foliar application of iron, by correction of the soil acidity [PDF3.p036.q01] and by a drench of iron chelate or iron sulfate [PDF3.p011.q03].
 
-## 철 (Fe)  [entity id: NUT_FE]
+## Role
 
-- **역할/기능**: PDF2 p4: "철의 생리작용은 생체 내에서 단백질, 아미노산, 핵산 등과 같은 구성성분에 결합하여 착염을 형성하려는 성질과 원자가 변화(Cu, Fe 등)에 의하여 전자전달을 하는 역할도 한다."; PDF3 p35: "철분결핍은 광합성 작용에 직접적 영향 (철이 엽록체의 구성물질)."
-- **결핍증상**: PDF2 p4: "철 결핍으로 엽록소의 생성이 감소되는 것은 마그네슘의 결핍과 같으나 철은 이동성이 좋지 않으므로 마그네슘과 달리 어린잎 쪽에서 나타난다."; PDF3 p35: "신생엽에서 초기증상 발생 · 신생엽의 엽맥간 황화 현상 (하층부로 전이) 초기에 엽맥은 진한 녹색) · 심화되면 엽전체로 확산"; PDF1 p55: "신엽의 엽맥을 제외한 황백화, 기형과(잘록)."
-- **과잉증상**: PDF1 p62(철분비료 과잉): "하위잎의 가장자리가 갈변함 · 하위엽의 잎맥부위도 진한 갈색 반점이 나타남 · 어린잎이 전체적으로 황백화 · 뿌리신장 억제되고 갈변함."; PDF2 p77('설향', 4mM 처리): "과잉증상은 하위엽에서 초기 증상이 나타남."; PDF2 p78('매향'): "과잉증상은 하위엽의 엽신 가장자리가 갈변하는 증상으로 나타남."; PDF2 p78('금향'): "4mM 시비구에서는 하위엽 가장자리가 갈변하는 증상이 발생하고 있으나 동일한 철 시비농도에서 '설향' 딸기보다 증상이 심하지 않음."; PDF2 p77: "0.5mM 이상의 철 시비농도에서 생장이 억제되기 시작함. 그러나 완충력이 높은 피트모쓰를 상토로 이용하면 2.0mM 철 시비농도에서도 생장이 억제되지 않음."; 시비 관련 엽소로 PDF3 p11: "관주 후 철에 의한 엽소현상을 방지하기 위하여 물을 살수하여 잎을 세척."
-- **발생원인**: PDF2 p4: "배지에서의 중금속(특히 Mn, Cu)의 과잉, 석회 과다로 pH 상승, 작물체내에 인산이온이 고농도로 많은 경우 철의 흡수 및 이동이 방해된다."; PDF3 p34: "토양 pH: 알칼리 조건에서 결핍"; PDF3 p34: "초산태질소(질산태질소 과다시용) : 결핍 유발 / 망간 과다시용: 결핍 유발"; PDF3 p34: "토양중 CO2의 농도 증가로 철 결핍 초래", "(HCO3의 양의 증가) ⇒ Fe 흡수량 저하"; PDF3 p11(관비): "중탄산(HCO3) 농도에 영향"(PDF2 p4 동일 취지); PDF1 p50대: "알칼리성 될수록 철분흡수장해 다발생함."; PDF1 p62(부족 발생원인): "저온으로 철분흡수 부족 · 생육초기 과다한 관수시 · 망간, 구리, 칼슘 과다시 방해 · 결실용액비를 과다한 관주 · pH가 6.6이상으로 높아질때 · 철분영양제 고농도 살포."; PDF2 p52: "뿌리의 [손상] 또는 과다관수로 인한 상토의 함수량이 높게 유지될 때, 재배온도를 저온으로 관리하여 뿌리 생장이 원활하지 못할 때 Fe 흡수량이 저하됨."
-- **교정/관리**: PDF3 p36: "철분 엽면시비 0.1-0.2% 유산제일철 또는 염화 제2철을 격일로 5-6회 엽면 살포 · 토양산도 교정: 약 6.5 이하 (약산성) · 질소비료: 질산태질소를 암모늄태로 전환 · 칼슘, 마그네슘 비료의 과다시비 금지 (길항작용 회피)"; PDF3 p11: "(a) 철-EDDHA를 100L의 물에 37.4g 을 용해시켜 관주. (b) 철-DTPA를 100L의 물에 37.4g 을 용해시켜 관주. (c) 황산철(FeSO4ㆍ7H2O)를 100L의 물에 30∼60g 을 용해시켜 관주."; PDF3 p11: "관개수의 최종 pH를 5.8(대략 1.5～2.0 meq/L 알칼리도)로 산성화 시킴."; PDF1 p55: "유산 제1철 등 시용, 석회 시용중지(pH6~6.5유지)."; PDF1 p62(개선대책): "저온기 토양온도 보온함 · 정식초기 뿌리발근에 주력 · 고온기 차광막 피복, 산도교정 · 수질검사로 철분함량 확인 · 정식후 15일경 철분함유비료를 관주나 엽면살포 · 철분영양제 과다살포 금지."; PDF2 p52: "황산철(FeSO4·7H2O)을 물 100L에 120~300g 용해시킨 후 토양에 관주처리한다 … 병 발생을 예방하기 위한 살균제 처리, 재배온도의 상승 또는 상토의 과습 방지 등을 통해 생장 조건을 개선할 경우 Fe 흡수가 증가한다."
-- **정량기준**: 시비농도 — 엽면 0.1-0.2% 유산제일철/염화 제2철 (PDF3 p36); 관주 Fe-EDDHA/Fe-DTPA 37.4g/100L, FeSO4·7H2O 30~60g/100L (PDF3 p11); 관개수 pH 5.8 (PDF3 p11), 토양 pH 6.5 이하 (PDF3 p36); 관주 FeSO4·7H2O 120~300g/100L (PDF2 p52); 조직 임계 — PDF2 p75: "건물중 기준으로 잎의 Fe 함량이 40ppm 이하에서 철 결핍증상이 나타난다."
-- **길항/상조**: PDF3 p5: "인산과 미량금속원소: 근권부의 인 농도가 높아지면 아연, 철 또는 구리 결핍."; PDF2 p4: "배지에서의 중금속(특히 Mn, Cu)의 과잉 … 철의 흡수 및 이동이 방해된다."; PDF1 p55(아연 과잉): "철 결핍유발."; PDF2 p52: "상토의 P 농도가 너무 높을 때 Fe 흡수가 억제된다 … 상토의 Cu, Mn 또는 Zn 농도가 높아지면 Fe의 흡수가 억제된다."
+- **Complex formation and electron transfer**: the physiological action of iron rests on its tendency to bind in the living body to constituents such as proteins, amino acids and nucleic acids and to form complex salts, and iron also transfers electrons through change of valence (Cu, Fe and others) [PDF2.p004.q15].
+- **Photosynthesis**: iron deficiency affects photosynthesis directly, because iron is a constituent of the chloroplast (PDF3 p35).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Site**: the decrease in the formation of chlorophyll under iron deficiency is the same as under magnesium deficiency, but because iron is poorly mobile the symptom appears, unlike that of magnesium, on the side of the young leaves [PDF2.p004.q16].
+- **Course**: the first symptoms occur on the newly emerged leaves; the newly emerged leaves show interveinal chlorosis, which moves to the lower part, and at first the veins are dark green; as it worsens it spreads over the whole leaf [PDF3.p035.q01].
+- **Leaves and fruit (PDF1 p55)**: yellowish-white discoloration of the young leaves except for the veins [PDF1.p055.q11], and deformed (constricted) fruit [PDF1.p055.q12].
 
-- `PDF1-p050-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg) — **관찰**: 상위 어린잎(신엽)이 밝은 황록~황백으로 변하고 하위엽은 녹색 유지. **근거**: "신엽의 엽맥을 제외한 황백화"(PDF1 p55); 알칼리성일수록 철분흡수장해 다발생(PDF1 p50). **진단 활용**: 신엽 황백화(하위엽 녹색) → 철(Fe, `NUT_FE`) 결핍 전형.
-- `PDF1-p050-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg) — **관찰**: 과실 어깨(꽃받침 쪽)가 연노랑으로 백화·미숙하고 하부는 붉게 착색된 착색 불균일과. **근거**: 철 결핍 "기형과(잘록)"(PDF1 p55). **진단 활용**: 과실 어깨 백화·기형 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF1-p050-03` [열기](../../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg) — **관찰**: 과실 상단이 백색·연녹으로 미숙하고 하단만 붉음 — 부분 백화 기형과. **근거**: 철 결핍 기형과(잘록)(PDF1 p55). **진단 활용**: 과실 부분 백화 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF1-p050-04` [열기](../../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg) — **관찰**: 두 과실 중 하나는 백화 미숙, 다른 하나는 녹색 종자 돌출 미숙과. **근거**: 철 결핍 기형·미숙과(PDF1 p55). **진단 활용**: 미숙·기형과 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF1-p062-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p062-01.jpg) — **관찰**: 상위 신엽이 전반적으로 밝은 황록~황백화되고 하위엽은 녹색. **근거**: 철분비료 과잉 시 "어린잎이 전체적으로 황백화"(PDF1 p62). **진단 활용**: 어린잎 전면 황백화 → 철(Fe, `NUT_FE`) 과잉; 단 신엽 황화는 결핍과 유사하므로 하위엽 갈변·뿌리 갈변 동반 여부로 감별.
-- `PDF2-p075-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-01.jpg) — **관찰**: 적색 배경, 라벨된 딸기 3주 — 위는 정상 녹색, 아래로 갈수록 신엽 황화·잎 가장자리 갈변(중증도 series). **근거**: 조직 Fe 40ppm 이하 결핍(PDF2 p75); 신엽 황백화(PDF1 p55). **진단 활용**: 신엽 황화 심화 series → 철(Fe, `NUT_FE`) 결핍 등급 척도.
-- `PDF2-p075-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-02.jpg) — **관찰**: 화살표로 표시된 소엽 세트 — 위 잎은 가장자리 갈변·황화, 아래는 정상 녹색. **근거**: Fe 결핍 진행(엽 황화·가장자리 갈변)(PDF2 p75; PDF3 p35). **진단 활용**: 잎 황화·엽연 갈변 대비 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p075-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-03.jpg) — **관찰**: 식물체 여러 잎의 가장자리가 갈색·회백으로 마름(marginal scorch)이고 신엽은 비교적 녹색. **근거**: Fe 결핍 진행 시 엽연 괴사(PDF2 p75). **진단 활용**: 엽연 괴사 → 철(Fe, `NUT_FE`) 결핍 진행형.
-- `PDF2-p075-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-04.jpg) — **관찰**: 두 소엽 비교 — 위는 청록 정상, 아래는 가장자리부터 넓게 갈색 마름, 중앙 엽맥변 녹색 잔존. **근거**: Fe 결핍 심화 시 엽연 괴사·엽맥 진한 녹색 유지(PDF3 p35). **진단 활용**: 엽맥 녹색+엽연 갈변 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p075-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-05.jpg) — **관찰**: 잎 대부분이 갈색으로 말랐고 중앙 엽맥 주변만 녹색 잔존(심한 잎마름). **근거**: Fe 결핍 심화·엽맥 진한 녹색 잔존(PDF3 p35). **진단 활용**: 엽맥간 갈변·엽맥 녹색 → 철(Fe, `NUT_FE`) 결핍 말기.
-- `PDF2-p075-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-06.jpg) — **관찰**: 4소엽 — 위 녹색에서 아래로 가장자리부터 갈색 마름이 진행하고 엽맥 녹색. **근거**: Fe 결핍 진행(엽맥간 황화→가장자리 괴사)(PDF3 p35). **진단 활용**: 엽연 괴사 진행 series → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p075-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-07.jpg) — **관찰**: 잎 확대 — 잎맥 사이·가장자리에 주황갈색 반점과 갈색 괴사, 엽맥은 녹색. **근거**: 엽맥간 황화·반점(Fe 결핍, PDF3 p35); 하위엽이면 과잉 잎맥부 갈색반점(PDF1 p62)과 감별. **진단 활용**: 엽맥간 주황 반점 → 철(Fe, `NUT_FE`) 이상(결핍 우선, 발현 부위로 과잉 감별).
-- `PDF2-p075-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-08.jpg) — **관찰**: 잎 확대 — 엽맥 사이가 노랗게 황화(interveinal chlorosis)되고 엽맥은 녹색 그물로 뚜렷, 일부 주황 반점. **근거**: "신생엽의 엽맥간 황화 … 엽맥은 진한 녹색"(PDF3 p35). **진단 활용**: 엽맥간 황화+엽맥 녹색 → 철(Fe, `NUT_FE`) 결핍 확정적 시각신호.
-- `PDF2-p075-09` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-09.jpg) — **관찰**: 창백한 갈색 실 모양 뿌리 뭉치 — 뿌리 신장 빈약·갈변. **근거**: 철 과잉 시 "뿌리신장 억제되고 갈변"(PDF1 p62). **진단 활용**: 뿌리 갈변·부실 → 철(Fe, `NUT_FE`) 과잉(또는 근권 장해).
-- `PDF2-p075-10` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-10.jpg) — **관찰**: 딸기 과실 4개(절단면 포함) — 과육 중심이 백색 공동으로 비고 착색 불량한 기형과. **근거**: 철 결핍 기형과(잘록)(PDF1 p55). **진단 활용**: 과육 백화·기형 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p075-11` [열기](../../../../assets/pdf_images/PDF2/PDF2-p075-11.jpg) — **관찰**: 과실 확대 — 표면 종자 주변에 백색 물집형 반점·착색 불균일. **근거**: 철 결핍 기형과(PDF1 p55). **진단 활용**: 과실 표면 백화 반점 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p077-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-01.jpg) — **관찰**: 5장 잎을 위(짙은 녹색)→아래(황록→황백)로 배열한 색 단계도. **근거**: 어린잎 황백화(PDF2 p4); 40ppm 임계(PDF2 p75). **진단 활용**: 잎 황화 정도 척도 → 철(Fe, `NUT_FE`) 결핍 등급 기준(color chart).
-- `PDF2-p077-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-02.jpg) — **관찰**: 화분 식물 — 신엽이 밝게 황화되고 하위엽은 녹색. **근거**: Fe 이동성 낮아 어린잎에 황백화 발현(PDF2 p4). **진단 활용**: 신엽 황화 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p077-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-03.jpg) — **관찰**: 잎 확대 — 잎 전체가 백황화되고 가장자리에 갈색 괴사 테두리. **근거**: 신엽 황백화·진행 시 괴사(PDF1 p55; PDF2 p77). **진단 활용**: 전엽 백화+엽연 괴사 → 철(Fe, `NUT_FE`) 결핍 심화.
-- `PDF2-p077-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-04.jpg) — **관찰**: 잎 — 엽맥간 황화에 주황갈색 반점, 가장자리 갈변, 엽맥 녹색. **근거**: 과잉 "하위엽의 잎맥부위도 진한 갈색 반점 … 가장자리 갈변"(PDF1 p62); '설향' 과잉 하위엽 초기(PDF2 p77). **진단 활용**: 하위엽 잎맥부 갈색반점+엽연 갈변 → 철(Fe, `NUT_FE`) 과잉.
-- `PDF2-p077-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-05.jpg) — **관찰**: 잎 확대 — 가장자리 큰 갈색 괴사 반점과 잎맥사이 주황 반점, 엽맥 녹색. **근거**: 과잉 하위엽 가장자리 갈변·잎맥부 갈색반점(PDF1 p62; PDF2 p77). **진단 활용**: 엽연·엽맥부 갈변 → 철(Fe, `NUT_FE`) 과잉.
-- `PDF2-p077-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-06.jpg) — **관찰**: 잎 확대 — 엽맥 사이가 선명히 황화되고 엽맥은 청록 그물로 유지(interveinal chlorosis). **근거**: 엽맥간 황화·엽맥 녹색(PDF3 p35). **진단 활용**: 엽맥간 황화 → 철(Fe, `NUT_FE`) 결핍 전형.
-- `PDF2-p077-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-07.jpg) — **관찰**: 창백한 실 모양 뿌리 뭉치 2개 — 뿌리 부실·백화. **근거**: 과잉 시 뿌리신장 억제·갈변(PDF1 p62); 근권 장해로 Fe 흡수 저하(PDF2 p52). **진단 활용**: 뿌리 부실 → 철(Fe, `NUT_FE`) 과잉/근권 장해 정황.
-- `PDF2-p077-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-08.jpg) — **관찰**: 딸기 과실 5쌍 세로 배열(절단면) — 과육 중심 백색 공동·착색 불량 기형과. **근거**: 철 결핍 기형과(잘록)(PDF1 p55). **진단 활용**: 과육 백화·기형 → 철(Fe, `NUT_FE`) 결핍/장해.
-- `PDF2-p077-09` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-09.jpg) — **관찰**: 철 시비량 라벨(Fe10·Fe25 … Fe60) 화분 열 — 좌측 저농도구는 왜소·황화, 우측은 건전. **근거**: "0.5mM 이상의 철 시비농도에서 생장이 억제되기 시작"(PDF2 p77). **진단 활용**: 농도-생육 series → 철(Fe, `NUT_FE`) 결핍(저농도)·과잉(고농도) 대조 참조.
-- `PDF2-p077-10` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-10.jpg) — **관찰**: 위와 유사한 Fe 시비량 series 다른 각도, 화분별 초세 차이. **근거**: 철 농도별 생장 반응(PDF2 p77). **진단 활용**: 농도-생육 대조 참조.
-- `PDF2-p077-11` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-11.jpg) — **관찰**: 암배경 식물 — 좌측 잎들이 백화(어린잎 황백)되고 우측은 녹색. **근거**: 어린잎 황백화(PDF2 p4). **진단 활용**: 신엽 백화 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p077-12` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-12.jpg) — **관찰**: 암배경 식물 — 좌측 신엽이 밝은 황백으로 변색. **근거**: 어린잎 황백화(PDF2 p4). **진단 활용**: 신엽 황백 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p077-13` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-13.jpg) — **관찰**: 시비농도 4분할(0.5·1.0·3.0·4.0mM) — 대체로 녹색이나 고농도(4.0mM) 잎 가장자리가 붉은 갈색으로 변색. **근거**: '설향' 과잉 하위엽 초기 갈변(PDF2 p77). **진단 활용**: 고농도 엽연 갈변 → 철(Fe, `NUT_FE`) 과잉(설향 민감).
-- `PDF2-p077-14` [열기](../../../../assets/pdf_images/PDF2/PDF2-p077-14.jpg) — **관찰**: 0.25·2.0mM 4분할 — 소엽 대체로 녹색, 2.0mM에서 가장자리 약한 갈변. **근거**: 과잉 하위엽 가장자리 갈변 시작(PDF2 p77). **진단 활용**: 중농도 엽연 경미 갈변 → 철(Fe, `NUT_FE`) 과잉 초기.
-- `PDF2-p078-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-01.jpg) — **관찰**: 화분 식물, 잎 대체로 녹색이며 신엽만 약간 밝음(경미). **근거**: '매향'은 과잉 증상이 하위엽 가장자리 갈변으로 약하게 발현(PDF2 p78). **진단 활용**: 경미 이상 → 철(Fe, `NUT_FE`) 상태 경계('매향' 내성 대조).
-- `PDF2-p078-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-02.jpg) — **관찰**: 신엽 일부에 백색 얼룩·가장자리 백화(variegation)가 섞이고 대체로 녹색. **근거**: 어린잎 황백화(부분)(PDF2 p4). **진단 활용**: 신엽 부분 백화 → 철(Fe, `NUT_FE`) 결핍 초기.
-- `PDF2-p078-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-03.jpg) — **관찰**: 좌측 신엽이 완전히 백색으로 백화(극심 chlorosis)되고 나머지 잎은 녹색. **근거**: "엽록소의 생성이 감소 … 어린잎 쪽에서 나타남" 신엽 황백화(PDF2 p4; PDF1 p55). **진단 활용**: 신엽 완전 백화 → 철(Fe, `NUT_FE`) 결핍 확정적 신호.
-- `PDF2-p078-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-04.jpg) — **관찰**: 식물 전반이 밝은 황록으로 연녹화되고 신엽이 황화. **근거**: 어린잎 황백화·엽록소 감소(PDF2 p4). **진단 활용**: 신엽 황화 → 철(Fe, `NUT_FE`) 결핍.
-- `PDF2-p078-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-05.jpg) — **관찰**: 시비농도 4분할(0.5·1.0·3.0·4.0mM) — 4.0mM 소엽 가장자리가 노랑·갈색 테두리로 변색되고 나머지 녹색. **근거**: '매향'·'금향' 4mM 하위엽 가장자리 갈변(PDF2 p78). **진단 활용**: 고농도 엽연 황·갈변 → 철(Fe, `NUT_FE`) 과잉.
-- `PDF2-p078-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-06.jpg) — **관찰**: 0.25·2.0mM 4분할 — 소엽 녹색 정상, 가장자리 매우 약한 갈변. **근거**: 과잉 하위엽 가장자리 갈변(경미)(PDF2 p78). **진단 활용**: 중농도 정상~경미 → 철(Fe, `NUT_FE`) 과잉 미발현(내성 품종 대조).
-- `PDF2-p078-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-07.jpg) — **관찰**: 시비농도 4분할 — 소엽 대체로 녹색이고 가장자리 미미한 갈변. **근거**: "'금향'은 동일한 철 시비농도에서 '설향'보다 증상이 심하지 않음"(PDF2 p78). **진단 활용**: 고농도서도 경미 → 철(Fe, `NUT_FE`) 과잉 저감수성('금향') 대조.
-- `PDF2-p078-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p078-08.jpg) — **관찰**: 0.25·2.0mM 4분할 — 소엽 온전한 녹색, 이상 거의 없음. **근거**: 저·중농도 과잉 미발현(PDF2 p78). **진단 활용**: 정상 대조 — 철(Fe, `NUT_FE`) 과잉 역치 하 참조.
+## Excess
+
+- **Excess of iron fertilizer (PDF1 p62)**: the margins of the lower leaves turn brown; dark brown spots also appear along the veins of the lower leaves; the young leaves turn yellowish white overall [PDF1.p062.q06]; root elongation is inhibited and the roots turn brown [PDF1.p062.q07].
+- **Cultivar Seolhyang, 4 mM treatment**: the excess symptom first appears on the lower leaves [PDF2.p077.q03].
+- **Cultivar Maehyang**: the excess symptom appears as browning of the margins of the leaf blades of the lower leaves [PDF2.p078.q02].
+- **Cultivar Keumhyang**: in the 4 mM treatment browning of the margins of the lower leaves occurs, but the symptom is less severe than in the Seolhyang strawberry at the same iron fertilization concentration [PDF2.p078.q03].
+- **Growth**: growth begins to be inhibited at iron fertilization concentrations of 0.5 mM or more. When peat moss with a high buffering capacity is used as the substrate, however, growth is not inhibited even at an iron fertilization concentration of 2.0 mM [PDF2.p077.q04].
+- **Leaf scorch after fertilization**: after a drench, water is sprinkled to wash the leaves so as to prevent leaf scorch by iron [PDF3.p011.q02].
+
+## Causes
+
+- **Substrate and plant**: an excess of heavy metals (Mn and Cu in particular) in the substrate, a rise of pH through excessive liming, and a high concentration of phosphate ions within the crop hinder the uptake and the translocation of iron [PDF2.p004.q17].
+- **Soil pH**: deficiency under alkaline conditions [PDF3.p034.q01].
+- **Nitrogen form and manganese**: nitrate nitrogen (excessive application of nitrate nitrogen) induces deficiency; excessive application of manganese induces deficiency [PDF3.p034.q02].
+- **Carbon dioxide and bicarbonate**: a rise in the CO2 concentration of the soil brings about iron deficiency [PDF3.p034.q03]; the amount of HCO3 increases and the uptake of Fe falls [PDF3.p034.q04].
+- **Bicarbonate in fertigation**: iron uptake is affected by the bicarbonate (HCO3) concentration (PDF3 p11, fertigation); PDF2 p4 states the same [PDF2.p004.q18].
+- **Alkalinity**: the more alkaline the soil becomes, the more often the disorder of iron uptake occurs (PDF1, a page in the range p50 to p59).
+- **Causes of shortage (PDF1 p62)**: insufficient iron uptake at low temperature; excessive irrigation in the early stage of growth; hindrance when manganese, copper or calcium is in excess; excessive drenching of the liquid fertilizer for fruiting; a rise of pH to 6.6 or above; spraying of iron supplements at high concentration (PDF1 p62).
+- **Root zone (PDF2 p52)**: the uptake of Fe falls when the roots are damaged or when the water content of the substrate stays high through over-irrigation, and when root growth is poor because the cultivation temperature is kept low (PDF2 p52).
+
+## Correction
+
+- **Foliar application and soil (PDF3 p36)**: for foliar application of iron, 0.1 to 0.2% ferrous sulfate or ferric chloride is sprayed on the leaves 5 to 6 times, every other day; the soil acidity is corrected to about 6.5 or below (slightly acid); for the nitrogen fertilizer, nitrate nitrogen is changed to the ammonium form; excessive fertilization with calcium and magnesium fertilizers is avoided, to avoid antagonism [PDF3.p036.q01].
+- **Drench**: (a) 37.4 g of iron-EDDHA is dissolved in 100 L of water and drenched; (b) 37.4 g of iron-DTPA is dissolved in 100 L of water and drenched; (c) 30 to 60 g of iron sulfate (FeSO4·7H2O) is dissolved in 100 L of water and drenched [PDF3.p011.q03].
+- **Irrigation water**: the irrigation water is acidified to a final pH of 5.8 (an alkalinity of roughly 1.5 to 2.0 meq/L) [PDF3.p011.q04].
+- **Deficiency (PDF1 p55)**: ferrous sulfate and similar materials are applied, and the application of lime is stopped (pH is kept at 6 to 6.5) (PDF1 p55).
+- **Improvement measures (PDF1 p62)**: the soil temperature is kept up in the low-temperature season; the effort in the early period after transplanting goes into rooting; in the high-temperature season a shading screen is put on and the acidity is corrected; the iron content is checked by a water analysis; about 15 days after transplanting a fertilizer that contains iron is drenched or sprayed on the leaves; excessive spraying of iron supplements is avoided (PDF1 p62).
+- **Drench and growth conditions (PDF2 p52)**: 120 to 300 g of iron sulfate (FeSO4·7H2O) is dissolved in 100 L of water and applied to the soil as a drench; when the growth conditions are improved through fungicide treatment to prevent disease, a rise of the cultivation temperature or the prevention of overwetting of the substrate, the uptake of Fe increases [PDF2.p052.q01].
+
+## Quantitative criteria
+
+- **Foliar concentration**: 0.1 to 0.2% ferrous sulfate or ferric chloride (PDF3 p36).
+- **Drench**: Fe-EDDHA or Fe-DTPA 37.4 g/100 L; FeSO4·7H2O 30 to 60 g/100 L (PDF3 p11); FeSO4·7H2O 120 to 300 g/100 L (PDF2 p52).
+- **pH**: irrigation water pH 5.8 (PDF3 p11); soil pH 6.5 or below (PDF3 p36).
+- **Tissue threshold**: iron deficiency symptoms appear when the Fe content of the leaves is 40 ppm or less on a dry-weight basis [PDF2.p075.q01].
+
+## Interactions
+
+- **Phosphorus**: phosphate and trace metal elements: when the phosphorus concentration of the root zone rises, zinc, iron or copper deficiency follows [PDF3.p005.q07].
+- **Heavy metals**: an excess of heavy metals (Mn and Cu in particular) in the substrate hinders the uptake and the translocation of iron [PDF2.p004.q19].
+- **Zinc**: zinc excess induces iron deficiency (PDF1 p55).
+- **Substrate (PDF2 p52)**: Fe uptake is inhibited when the P concentration of the substrate is too high; the uptake of Fe is inhibited when the Cu, Mn or Zn concentration of the substrate rises (PDF2 p52).
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF1-p050-01` [open](../../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg)
+  - **Observation**: the upper young leaves have turned bright yellowish green to yellowish white, and the lower leaves stay green.
+  - **Ground**: yellowish-white discoloration of the young leaves except for the veins [PDF1.p055.q11]; the more alkaline the soil, the more often the disorder of iron uptake occurs (PDF1 p50).
+  - **Use for diagnosis**: yellowish-white young leaves with green lower leaves are typical of iron (Fe, `NUT_FE`) deficiency.
+- `PDF1-p050-02` [open](../../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg)
+  - **Observation**: a fruit of uneven colouring: the shoulder (calyx side) is whitened to light yellow and immature, and the lower part is coloured red.
+  - **Ground**: deformed (constricted) fruit under iron deficiency [PDF1.p055.q12].
+  - **Use for diagnosis**: whitening and malformation of the fruit shoulder indicate iron (Fe, `NUT_FE`) deficiency.
+- `PDF1-p050-03` [open](../../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg)
+  - **Observation**: a partly whitened, deformed fruit: the top of the fruit is white to light green and immature, and only the bottom is red.
+  - **Ground**: deformed (constricted) fruit under iron deficiency (PDF1 p55).
+  - **Use for diagnosis**: partial whitening of the fruit indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF1-p050-04` [open](../../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)
+  - **Observation**: of two fruits, one is whitened and immature, and the other is an immature fruit with protruding green seeds.
+  - **Ground**: deformed and immature fruit under iron deficiency (PDF1 p55).
+  - **Use for diagnosis**: immature and deformed fruit indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF1-p062-01` [open](../../../../assets/pdf_images/PDF1/PDF1-p062-01.jpg)
+  - **Observation**: the upper young leaves have turned bright yellowish green to yellowish white overall, and the lower leaves are green.
+  - **Ground**: under an excess of iron fertilizer the young leaves turn yellowish white overall [PDF1.p062.q06].
+  - **Use for diagnosis**: yellowish-white discoloration of the whole young leaves indicates iron (Fe, `NUT_FE`) excess; because the yellowing of young leaves resembles deficiency, it is differentiated by whether browning of the lower leaves and browning of the roots accompany it.
+- `PDF2-p075-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-01.jpg)
+  - **Observation**: three labelled strawberry plants on a red background; the top one is normal and green, and toward the bottom the young leaves are yellowed and the leaf margins browned (a series of severity).
+  - **Ground**: deficiency at a tissue Fe content of 40 ppm or less (PDF2 p75); yellowish-white discoloration of the young leaves (PDF1 p55).
+  - **Use for diagnosis**: the series of worsening yellowing of the young leaves is a grading scale for iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-02.jpg)
+  - **Observation**: a set of leaflets marked with arrows; the upper leaf has browned margins and yellowing, and the lower one is normal and green.
+  - **Ground**: the progress of Fe deficiency (leaf yellowing, marginal browning) (PDF2 p75; PDF3 p35).
+  - **Use for diagnosis**: the contrast of leaf yellowing and marginal browning indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-03.jpg)
+  - **Observation**: the margins of several leaves of the plant are dried brown to greyish white (marginal scorch), and the young leaves are comparatively green.
+  - **Ground**: marginal necrosis as Fe deficiency progresses (PDF2 p75).
+  - **Use for diagnosis**: marginal necrosis indicates the progressed form of iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-04.jpg)
+  - **Observation**: a comparison of two leaflets; the upper one is blue-green and normal, and the lower one is dried brown over a wide area from the margin, with green remaining along the central veins.
+  - **Ground**: marginal necrosis with veins that stay dark green as Fe deficiency worsens (PDF3 p35).
+  - **Use for diagnosis**: green veins together with marginal browning indicate iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-05.jpg)
+  - **Observation**: most of the leaf is dried brown and only the surroundings of the central veins remain green (severe leaf drying).
+  - **Ground**: worsened Fe deficiency with dark green remaining in the veins (PDF3 p35).
+  - **Use for diagnosis**: interveinal browning with green veins indicates the final stage of iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-06.jpg)
+  - **Observation**: four leaflets; from green at the top, brown drying progresses downward from the margins, and the veins are green.
+  - **Ground**: the progress of Fe deficiency (interveinal chlorosis, then marginal necrosis) (PDF3 p35).
+  - **Use for diagnosis**: the series of progressing marginal necrosis indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-07.jpg)
+  - **Observation**: an enlarged leaf; orange-brown spots and brown necrosis between the veins and at the margins, and green veins.
+  - **Ground**: interveinal chlorosis and spots (Fe deficiency, PDF3 p35); on a lower leaf it is differentiated from the brown spots along the veins under excess (PDF1 p62).
+  - **Use for diagnosis**: orange interveinal spots indicate an iron (Fe, `NUT_FE`) disorder; deficiency comes first, and excess is differentiated by the site of expression.
+- `PDF2-p075-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-08.jpg)
+  - **Observation**: an enlarged leaf; the areas between the veins are yellowed (interveinal chlorosis) and the veins stand out as a green net, with some orange spots.
+  - **Ground**: interveinal chlorosis of the newly emerged leaves with dark green veins [PDF3.p035.q02].
+  - **Use for diagnosis**: interveinal chlorosis with green veins is a conclusive visual sign of iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-09` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-09.jpg)
+  - **Observation**: a bundle of pale brown, thread-like roots; root elongation is poor and the roots are browned.
+  - **Ground**: under iron excess root elongation is inhibited and the roots turn brown [PDF1.p062.q07].
+  - **Use for diagnosis**: browned, poor roots indicate iron (Fe, `NUT_FE`) excess, or a root-zone disorder.
+- `PDF2-p075-10` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-10.jpg)
+  - **Observation**: four strawberry fruits, including cut surfaces; deformed fruit with a white hollow in the centre of the flesh and poor colouring.
+  - **Ground**: deformed (constricted) fruit under iron deficiency (PDF1 p55).
+  - **Use for diagnosis**: whitening and malformation of the flesh indicate iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p075-11` [open](../../../../assets/pdf_images/PDF2/PDF2-p075-11.jpg)
+  - **Observation**: an enlarged fruit; white blister-like spots around the seeds on the surface and uneven colouring.
+  - **Ground**: deformed fruit under iron deficiency (PDF1 p55).
+  - **Use for diagnosis**: white spots on the fruit surface indicate iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-01.jpg)
+  - **Observation**: a colour scale of five leaves arranged from top (dark green) to bottom (yellowish green, then yellowish white).
+  - **Ground**: yellowish-white discoloration of the young leaves (PDF2 p4); the threshold of 40 ppm (PDF2 p75).
+  - **Use for diagnosis**: the scale of the degree of leaf yellowing is a grading reference (colour chart) for iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-02.jpg)
+  - **Observation**: a potted plant; the young leaves are brightly yellowed and the lower leaves are green.
+  - **Ground**: because of the low mobility of Fe the yellowish-white discoloration is expressed on the young leaves (PDF2 p4).
+  - **Use for diagnosis**: yellowing of the young leaves indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-03.jpg)
+  - **Observation**: an enlarged leaf; the whole leaf is whitish yellow, with a brown necrotic rim at the margin.
+  - **Ground**: yellowish-white discoloration of the young leaves, and necrosis as it progresses (PDF1 p55; PDF2 p77).
+  - **Use for diagnosis**: whitening of the whole leaf together with marginal necrosis indicates worsened iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-04.jpg)
+  - **Observation**: a leaf with interveinal chlorosis and orange-brown spots, browned margins and green veins.
+  - **Ground**: under excess, dark brown spots also appear along the veins of the lower leaves and the margins turn brown (PDF1 p62); the early stage of excess on the lower leaves of Seolhyang (PDF2 p77).
+  - **Use for diagnosis**: brown spots along the veins of the lower leaves together with marginal browning indicate iron (Fe, `NUT_FE`) excess.
+- `PDF2-p077-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-05.jpg)
+  - **Observation**: an enlarged leaf; large brown necrotic spots at the margin and orange spots between the veins, with green veins.
+  - **Ground**: under excess, marginal browning of the lower leaves and brown spots along the veins (PDF1 p62; PDF2 p77).
+  - **Use for diagnosis**: browning of the margins and along the veins indicates iron (Fe, `NUT_FE`) excess.
+- `PDF2-p077-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-06.jpg)
+  - **Observation**: an enlarged leaf; the areas between the veins are distinctly yellowed and the veins stay as a blue-green net (interveinal chlorosis).
+  - **Ground**: interveinal chlorosis with green veins (PDF3 p35).
+  - **Use for diagnosis**: interveinal chlorosis is typical of iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-07.jpg)
+  - **Observation**: two bundles of pale, thread-like roots; the roots are poor and whitened.
+  - **Ground**: under excess, root elongation is inhibited and the roots turn brown (PDF1 p62); Fe uptake falls through a root-zone disorder (PDF2 p52).
+  - **Use for diagnosis**: poor roots are context for iron (Fe, `NUT_FE`) excess or a root-zone disorder.
+- `PDF2-p077-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-08.jpg)
+  - **Observation**: five pairs of strawberry fruits arranged vertically (cut surfaces); deformed fruit with a white hollow in the centre of the flesh and poor colouring.
+  - **Ground**: deformed (constricted) fruit under iron deficiency (PDF1 p55).
+  - **Use for diagnosis**: whitening and malformation of the flesh indicate iron (Fe, `NUT_FE`) deficiency or disorder.
+- `PDF2-p077-09` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-09.jpg)
+  - **Observation**: a row of pots labelled with the iron fertilization rate (Fe10, Fe25 to Fe60); the low-concentration treatments on the left are dwarfed and yellowed, and those on the right are sound.
+  - **Ground**: growth begins to be inhibited at iron fertilization concentrations of 0.5 mM or more [PDF2.p077.q05].
+  - **Use for diagnosis**: the series of concentration and growth is a reference for the contrast between iron (Fe, `NUT_FE`) deficiency (low concentration) and excess (high concentration).
+- `PDF2-p077-10` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-10.jpg)
+  - **Observation**: another angle of a series of Fe fertilization rates similar to the one above, with differences in vigour between the pots.
+  - **Ground**: the growth response to the iron concentration (PDF2 p77).
+  - **Use for diagnosis**: a reference for the contrast of concentration and growth.
+- `PDF2-p077-11` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-11.jpg)
+  - **Observation**: a plant on a dark background; the leaves on the left are whitened (yellowish-white young leaves) and those on the right are green.
+  - **Ground**: yellowish-white discoloration of the young leaves (PDF2 p4).
+  - **Use for diagnosis**: whitening of the young leaves indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-12` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-12.jpg)
+  - **Observation**: a plant on a dark background; the young leaves on the left are discoloured to bright yellowish white.
+  - **Ground**: yellowish-white discoloration of the young leaves (PDF2 p4).
+  - **Use for diagnosis**: yellowish-white young leaves indicate iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p077-13` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-13.jpg)
+  - **Observation**: four sections by fertilization concentration (0.5, 1.0, 3.0, 4.0 mM); the leaves are mostly green, but the leaf margins at high concentration (4.0 mM) are discoloured reddish brown.
+  - **Ground**: early browning of the lower leaves under excess in Seolhyang (PDF2 p77).
+  - **Use for diagnosis**: marginal browning at high concentration indicates iron (Fe, `NUT_FE`) excess (Seolhyang is sensitive).
+- `PDF2-p077-14` [open](../../../../assets/pdf_images/PDF2/PDF2-p077-14.jpg)
+  - **Observation**: four sections at 0.25 and 2.0 mM; the leaflets are mostly green, with weak marginal browning at 2.0 mM.
+  - **Ground**: the onset of marginal browning of the lower leaves under excess (PDF2 p77).
+  - **Use for diagnosis**: slight marginal browning at medium concentration indicates the early stage of iron (Fe, `NUT_FE`) excess.
+- `PDF2-p078-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-01.jpg)
+  - **Observation**: a potted plant; the leaves are mostly green and only the young leaves are slightly brighter (slight).
+  - **Ground**: in Maehyang the excess symptom is expressed weakly, as browning of the margins of the lower leaves (PDF2 p78).
+  - **Use for diagnosis**: a slight abnormality marks the borderline of the iron (Fe, `NUT_FE`) status (a contrast for the tolerance of Maehyang).
+- `PDF2-p078-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-02.jpg)
+  - **Observation**: some young leaves carry white blotches and whitened margins (variegation), and the plant is mostly green.
+  - **Ground**: yellowish-white discoloration of the young leaves, in part (PDF2 p4).
+  - **Use for diagnosis**: partial whitening of the young leaves indicates the early stage of iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p078-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-03.jpg)
+  - **Observation**: the young leaves on the left are whitened completely to white (extreme chlorosis), and the other leaves are green.
+  - **Ground**: the formation of chlorophyll decreases and the symptom appears on the side of the young leaves, as yellowish-white discoloration of the young leaves (PDF2 p4; PDF1 p55).
+  - **Use for diagnosis**: complete whitening of the young leaves is a conclusive sign of iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p078-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-04.jpg)
+  - **Observation**: the whole plant has paled to bright yellowish green and the young leaves are yellowed.
+  - **Ground**: yellowish-white discoloration of the young leaves and decrease of chlorophyll (PDF2 p4).
+  - **Use for diagnosis**: yellowing of the young leaves indicates iron (Fe, `NUT_FE`) deficiency.
+- `PDF2-p078-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-05.jpg)
+  - **Observation**: four sections by fertilization concentration (0.5, 1.0, 3.0, 4.0 mM); the margins of the 4.0 mM leaflets are discoloured into a yellow and brown rim, and the rest is green.
+  - **Ground**: browning of the margins of the lower leaves at 4 mM in Maehyang and Keumhyang (PDF2 p78).
+  - **Use for diagnosis**: yellowing and browning of the margins at high concentration indicate iron (Fe, `NUT_FE`) excess.
+- `PDF2-p078-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-06.jpg)
+  - **Observation**: four sections at 0.25 and 2.0 mM; the leaflets are green and normal, with very weak marginal browning.
+  - **Ground**: slight browning of the margins of the lower leaves under excess (PDF2 p78).
+  - **Use for diagnosis**: a normal to slight state at medium concentration shows that iron (Fe, `NUT_FE`) excess is not expressed (a contrast for a tolerant cultivar).
+- `PDF2-p078-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-07.jpg)
+  - **Observation**: four sections by fertilization concentration; the leaflets are mostly green with negligible marginal browning.
+  - **Ground**: in Keumhyang the symptom is less severe than in Seolhyang at the same iron fertilization concentration (PDF2 p78).
+  - **Use for diagnosis**: a slight symptom even at high concentration is a contrast for the low susceptibility of Keumhyang to iron (Fe, `NUT_FE`) excess.
+- `PDF2-p078-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p078-08.jpg)
+  - **Observation**: four sections at 0.25 and 2.0 mM; the leaflets are intact and green, with almost no abnormality.
+  - **Ground**: excess is not expressed at low and medium concentration (PDF2 p78).
+  - **Use for diagnosis**: a normal control, a reference for the state below the threshold of iron (Fe, `NUT_FE`) excess.
+
+## Limits
+
+- The statement on bicarbonate in fertigation is cited to PDF3 p11 and carries the ground id [PDF2.p004.q18] of PDF2 p4, which is named as stating the same; the page and the ground id belong to different sources.
+- The statement that the disorder of iron uptake grows more frequent with alkalinity is cited to PDF1 without an exact page, as a page in the range p50 to p59; the image entry `PDF1-p050-01` cites it to PDF1 p50.
+- In the statement of PDF2 p52 on the root zone, the word rendered as damaged is a reconstruction of a damaged passage and is marked as such.
+- The iron salt of the foliar application of PDF3 p36 and of the measure of PDF1 p55 is named in the sources by an older compound name, which is read here as ferrous sulfate; the reading is an interpretation, and the name also admits the reading ferrous lactate. PDF3 p11 and PDF2 p52 name iron sulfate with its formula FeSO4·7H2O.
+- The cultivar name Keumhyang is a romanization; the project holds no cultivar id for it.
+- The statements of PDF1 p62 (causes, improvement measures), PDF2 p52 (root zone, interactions) and PDF3 p35 (photosynthesis) carry page references only.

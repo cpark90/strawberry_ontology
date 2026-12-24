@@ -1,22 +1,60 @@
 ---
 id: NUT_CL
 type: knowledge
-title: "염소 (Cl)"
+title: "Chlorine (Cl)"
 status: draft
+domain: nutrients
+sources: [PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_FE]
 ---
+# Chlorine (Cl)
 
-# nutrients/micro/Cl (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Chlorine takes part, in cooperation with manganese, in the photolysis of water in photosystem II [PDF2.p005.q03]. An excessively high chlorine concentration of the irrigation water [PDF3.p004.q05] lowers the uptake of other elements [PDF3.p004.q06], iron above all [PDF3.p004.q07]. Under an excessive salt concentration of the root zone the margins of the lower leaves turn brown first [PDF3.p004.q03].
 
-## 염소 (Cl)  [entity id: NUT_CL]
+## Role
 
-- **역할/기능**: PDF2 p5: "염소의 생리적 기능은 광합성 작용중 광반응계 II에서 물이 광분해 되어 O2를 발생하고 환원물질이 생성되는데 염소는 망간과 협동으로 광 분해 작용에 관여한다. 그리고 세포액의 pH 조절기능, 세포의 삼투포텐셜을 낮추는 수화작용 기능"(이후 OCR상 문장 미완).
-- **결핍증상**: 근거 없음.
-- **과잉증상**: PDF3 p4: "관개용수의 염소농도가 과도하게 높아 뿌리에 피해를 유발하고 다른 원소의 흡수량이 저하되는 원인이 됨. · 철의 흡수량 저하가 대표적인 현상."; PDF3 p4(근권 염농도 과도시): "초기에 하위엽의 가장자리가 갈변, · 심하면 괴사하면서 엽전체가 탈락한다."
-- **발생원인**: PDF3 p4: "해안에 인접한 지역", "관개용수의 염소농도가 과도하게 높아"; 근권부 염농도 과도.
-- **교정/관리**: 근거 없음(염소 자체 교정 직접 서술 없음).
-- **정량기준**: 근거 없음.
-- **길항/상조**: PDF3 p4: 염소 과잉 → "다른 원소의 흡수량이 저하", 특히 "철의 흡수량 저하"; PDF2 p5: 광분해에서 "망간과 협동."
+- **Photolysis and cell sap**: in photosystem II of photosynthesis water is split by light, O2 is evolved and reducing substances are formed; chlorine takes part in this photolysis in cooperation with manganese. Chlorine also has the function of regulating the pH of the cell sap and the hydration function of lowering the osmotic potential of the cell [PDF2.p005.q03].
+
+## Deficiency
+
+- **Deficiency symptoms**: no source.
+
+## Excess
+
+- **Irrigation water**: the chlorine concentration of the irrigation water is excessively high, which causes damage to the roots and becomes a cause of reduced uptake of other elements; the reduced uptake of iron is the representative phenomenon (PDF3 p4).
+- **Excessive salt concentration of the root zone**: at first the margins of the lower leaves turn brown; when it is severe they become necrotic and the whole leaf drops [PDF3.p004.q03].
+
+## Causes
+
+- **Location**: areas adjacent to the coast [PDF3.p004.q04].
+- **Irrigation water**: an excessively high chlorine concentration of the irrigation water [PDF3.p004.q05].
+- **Root zone**: an excessive salt concentration of the root zone (PDF3 p4).
+
+## Correction
+
+- **Correction**: no source; the sources hold no direct statement on the correction of chlorine itself.
+
+## Quantitative criteria
+
+- **Criteria**: no source.
+
+## Interactions
+
+- **Other elements**: under chlorine excess the uptake of other elements falls [PDF3.p004.q06], in particular the uptake of iron [PDF3.p004.q07].
+- **Manganese**: chlorine acts in cooperation with manganese in the photolysis of water (PDF2 p5).
+
+## Limits
+
+- The sentence on the physiological functions [PDF2.p005.q03] is incomplete in the OCR text after the hydration function.
+- No source for the deficiency symptoms, the correction or the quantitative criteria of chlorine.

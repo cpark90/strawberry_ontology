@@ -1,0 +1,23 @@
+id	locator	quote
+W341.q01	Introduction	딸기는 조직배양 시 품종 본연의 특성을 유지하기 위해 생장점 배양만을 통해 조직배양묘를 생산해 왔는데, 증식률이 1.8배로 매우 낮아(Lee et al. 2010)
+W341.q02	Introduction	2013년에 민간 조직배양업체에서 보급한 딸기 조직배양묘에서 변이주가 발생함으로써 딸기 재배농가의 피해가 매우 컸다.
+W341.q03	Introduction	1980년대에 우리나라의 딸기 조직배양묘의 보급은 호르몬 처리를 통해 대량 증식하여 조기 보급에 성공하였으나, 생산력 및 후대검정을 거치지 않고 조직배양묘가 농가로 직접 보급되면서 종묘 사고가 발생하여 조직배양을 통한 딸기 종묘보급체계가 사라졌다.
+W341.q04	Methods	1/3MS 무기염, 30 g·L-1 sucrose, 8 g·L-1 plant agar, pH5.6-5.8)에 치상하여 6주간 배양하여 기내 유식물체를 얻었다.
+W341.q05	Methods	각 처리 별로 indole-3-butyric acid (IBA)를 0.1 mg·L-1의 농도로 혼합 처리 하였다.
+W341.q06	Methods	처리 별로 6주간 배양 후 기본 배지(MS 무기염(Murashige and Skoog 1962), 30 g·L-1 sucrose, 8 g·L-1 plant agar, pH5.6-5.8)에 4주 간격으로 3회 계대 배양하여 하나의 온전한 조직배양묘(whole plant)를 생산하였다.
+W341.q07	Table 2 (Goha, Seolhyang)	BA 0.5 + IBA 0.1 47±3 40±2
+W341.q08	Table 2 (Goha, Seolhyang)	BA 1.0 + IBA 0.1 38±2 22±1
+W341.q09	Table 2 (Goha, Seolhyang)	BA 2.0 + IBA 0.1 33±1 31±1
+W341.q10	Table 2 (Goha, Seolhyang)	BA 4.0 + IBA 0.1 26±1 42±1
+W341.q11	Results	BA 처리 시 ‘고하’는 기내 유식물체 1주당 평균 36.0개, ‘설향’은 33.8개가 발생되었고, CPPU 처리 시 ‘고하’는 22.3개, ‘설향’은 26.8개 발생되었으며, TDZ 처리 시 ‘고하’에서 21.3개가 발생되었다.
+W341.q12	Results	‘고하’의 형태적 변이주는 전 재배기간동안 화방이 출현하지 않아(Fig. 1D) 영양생장이 과도하여 잎이 크고 두꺼운 형태였으며(Fig. 1E)
+W341.q13	Results	변이주의 과일 모양은 닭벼슬 모양이나 과탁이 길어지는 등의 비정상적인 과일의 모양을 지속적으로 생산하였다
+W341.q14	Results	‘설향’의 형태적 변이주들은 약(葯)이 소실된 꽃(Fig. 2C)이 피고 그로 인해 수정이 불량하여 기형과(Fig. 2B) 등이 발생하는 경향을 보였다.
+W341.q15	Results	‘고하’는 무처리에서 0.0%, BA 처리에서 4.9%, CPPU 처리에서 8.3%, TDZ 처리에서 5.3%로
+W341.q16	Results	‘설향’은 무처리에서 0.0%, BA 처리에서 2.8%, CPPU 처리에서 18.7%로 CPPU 처리에서 형태적 변이가 매우 높게 발생하였다
+W341.q17	Results	‘고하’의 유전적 변이율은 무처리에서 0.0%, BA 처리에서 1.1%, CPPU 처리에서 5.6%, TDZ 처리에서 0.3%로 나타났고
+W341.q18	Results	‘설향’의 유전적 변이율은 무처리에서 0.0%, BA 처리에서 0.6%, CPPU 처리에서 5.6%로
+W341.q19	Abstract	Therefore, CPPU should not be treated during strawberry tissue culture, and BA and TDZ should be treated at low concentration.
+W341.q20	Results	반드시 후대검정을 통해 품종 본연의 특성이 유지되는지 확인해야 한다.
+W341.q21	Results	‘설향’에 BA를 농도 별로 처리한 결과(Fig. 4), 형태적 변이 발생은 0.5 mg·L-1에서 5.0%로 가장 높게 나타났고, 유전적 변이 발생은 4.0 mg·L-1에서 2.3%로 가장 높게 나타났다.
+W341.q22	Results	‘고하’에 BA를 농도 별로 처리한 결과(Fig. 4), 형태적 변이는 0.5 mg·L-1에서 10.8%로 가장 높게 나타났으나 그 중 1.1%만이 유전적 변이임을 확인하였다.

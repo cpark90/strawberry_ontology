@@ -1,15 +1,26 @@
 ---
 type: term
-title: "영양생장 과다 (excessive vegetative growth)"
-category: "진단(diagnosis)"
-summary: "초장 급증 등 영양생장이 생식생장 대비 과도한 전신성 상태"
+title: "Excessive vegetative growth"
+category: "diagnosis"
+summary: "The systemic state in which vegetative growth is excessive relative to reproductive growth, for example a sharp increase of plant height"
 order: 2
 ---
+# Excessive vegetative growth
 
-# 영양생장 과다 (excessive vegetative growth)
+## Definition
 
-영양생장 과다(excessive vegetative growth)는 초장(plant height)이 급증하는 등 영양생장이
-생식생장(reproductive growth) 대비 과도하게 진행되는 전신성 진단이다.
+Excessive vegetative growth is the systemic diagnosis in which vegetative growth advances to excess relative to reproductive
+growth, for example with a sharp increase of plant height.
 
-- 정규 id: `DX_VEG_OVER` · scope: 전신성 · 변별: 초장 급증(`FT_DH` 큼)·기간말 초장 큼(`FT_LASTH`).
-- 사용처: `entities/diagnoses.md`, `rules/decision-tree.md`, `grounding/DX_VEG_OVER.md`.
+## Use
+
+- **Canonical id**: `DX_VEG_OVER`.
+- **Scope**: systemic.
+- **Discrimination**: a sharp increase of plant height (a large `FT_DH`) and a large plant height at the end of the period
+  (`FT_LASTH`).
+- **Used in**: [the index of the diagnoses](../diagnoses/README.md), [the decision tree](../rules/decision-tree.md) and the
+  diagnosis [excessive vegetative growth](../diagnoses/excessive-vegetative-growth.md).
+
+## Sources
+
+none

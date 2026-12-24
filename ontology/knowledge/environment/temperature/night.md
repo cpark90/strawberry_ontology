@@ -1,29 +1,68 @@
 ---
 id: ENV_TEMP_NIGHT
 type: knowledge
-title: "야간 적온 (nighttime temperature)"
+title: "Nighttime temperature"
 status: draft
+domain: environment
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Nighttime temperature
 
-# environment/temperature/night (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+The night is kept at 8 to 10 °C to reduce the consumption of nutrients [PDF1.p014.q17]. The adequate night temperature is 5 to
+10 °C as a standard, with 10 °C for fruit enlargement [PDF1.p016.q12], and the minimum temperature of management at night is
+5 °C [PDF1.p016.q14]. A night temperature that is too high worsens root formation [PDF1.p014.q18], and at 5 °C or below at
+night the pollen loses its ability to fertilize [PDF1.p036.q02].
 
-## 야간 적온  [ENV_TEMP_NIGHT]
+## Criteria
 
-- **적정/기준**:
-  - PDF1 p14: `"야간은 8~10℃로 하여 양분소비를 줄인다"`
-  - PDF1 p16: `"야간 적정온도는 5~10℃를 기준으로 하며 과실비대에는 10도를 맞춘다"` / `"웃자람이 많을때는 8도로 약간 낮춘다"` / `"야간 최저 관리온도는 5도로 한다"`
-  - PDF1 p15(생육중기): `"야간 최저온도는 8도 내외로 관리한다"` / `"주간과 야간의 온도편차가 8~10℃가 되도록한다"`
-  - PDF1 p15(생육후기): `"새벽녘 최저온도는 7℃내외가 되어야한다"`
-  - PDF1 p8(난방기관리): `"양분이동하는 저녁시간대는 13℃ 기준이다"` / `"야간온도는 최저 8℃로 관리한다"`
-  - PDF1 p34(보온초기): `"밤의 온도는 최저 10℃로 하여 보온 관리에 유의함"`
-- **한계/장해**:
-  - PDF1 p14: `"야간온도 너무 높으면 뿌리발생이 나빠진다"`
-  - PDF1 p48(런너과다): `"밤온도 17도이상에서 생육촉진 관리시 다발생함"`
-  - PDF1 p36(수정불량): `"야간 5도이하에서 꽃가루 수정능력 상실"` / `"주야간온도 편차 없이 야간온도 높을때"`(세력저조)
-- **관리방법**:
-  - PDF1 p12: `"흐린날로 광량 적을시 야간온도를 낮춘다"`
-  - PDF1 p15(생육초기): `"흐리고 비가 온날은 야간온도를 낮춘다"`
-  - PDF1 p16: `"저녁기간 동화양분 전류를 위해 보온하며 점차 온도 낮춘다"`
-- **feature 연관**: `FT_NIGHTTEMP`(야간 온도 ℃, 18≤hour or hour<6). 라벨 `LB_ENV_NIGHT_COLD`(야간 저온)의 근거층. 보온 제어 `FT_CURTAIN`·난방 `FT_FCU_FAN`.
+- **Night range**: the night is kept at 8 to 10 °C to reduce the consumption of nutrients [PDF1.p014.q17].
+- **Standard and fruit enlargement**: the adequate night temperature is 5 to 10 °C as a standard, and 10 °C is set for fruit
+  enlargement [PDF1.p016.q12].
+- **Under overgrowth**: when overgrowth is strong, the temperature is lowered slightly, to 8 °C [PDF1.p016.q13].
+- **Minimum of management**: the minimum temperature of management at night is 5 °C [PDF1.p016.q14].
+- **Middle growth period**: the minimum night temperature is managed at about 8 °C [PDF1.p015.q11]. The difference between
+  the daytime and the nighttime temperature is kept at 8 to 10 °C [PDF1.p015.q10].
+- **Late growth period**: the minimum temperature at dawn has to be about 7 °C [PDF1.p015.q13].
+- **Heater management**: the evening hours, when nutrients move, have a standard of 13 °C [PDF1.p008.q10]. The night
+  temperature is managed at a minimum of 8 °C [PDF1.p008.q11].
+- **Early insulation period**: the night temperature is held at a minimum of 10 °C, with attention to the management of
+  insulation [PDF1.p034.q01].
+
+## Constraints and disorders
+
+- **High night temperature**: when the night temperature is too high, root formation worsens [PDF1.p014.q18].
+- **Excess runners**: runners occur in quantity under growth-promoting management at a night temperature of 17 °C or above
+  [PDF1.p048.q01].
+- **Poor fertilization**: at 5 °C or below at night the pollen loses its ability to fertilize [PDF1.p036.q02].
+- **Low vigor**: under the heading of low vigor, the source lists the case of a high night temperature with no difference
+  between the daytime and the nighttime temperature (PDF1 p36).
+
+## Management
+
+- **Cloudy days**: when the amount of light is small on a cloudy day, the night temperature is lowered [PDF1.p012.q08].
+- **Early growth period**: on cloudy and rainy days the night temperature is lowered [PDF1.p015.q17].
+- **Evening**: in the evening the house is kept warm for the translocation of assimilates, and the temperature is lowered
+  gradually [PDF1.p016.q15].
+
+## Related features
+
+- **Feature**: `FT_NIGHTTEMP` (nighttime temperature in °C, 18 <= hour or hour < 6).
+- **Condition grounded by this unit**: low nighttime temperature read on `FT_NIGHTTEMP`.
+- **Control**: the insulation control `FT_CURTAIN` and the heating `FT_FCU_FAN`.
+
+## Limits
+
+- The statement on a high night temperature with no day-night difference has no ground id; it is cited by its page
+  (PDF1 p36).
+- The night criteria differ between sections of the source (8 to 10 °C, 5 to 10 °C, a minimum of 8 °C, a minimum of 10 °C in
+  the early insulation period); no unified criterion is chosen.

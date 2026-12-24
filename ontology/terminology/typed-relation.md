@@ -1,14 +1,25 @@
 ---
 type: term
-title: "타입 관계 (typed relation)"
-category: "온톨로지 체계(system)"
-summary: "grounds·triggers 등 정해진 어휘로만 맺는 문서 간 관계"
+title: "Typed relation"
+category: "system"
+summary: "A relation between documents that is named only by a word of a fixed vocabulary, such as grounded_in and triggers"
 order: 8
 ---
+# Typed relation
 
-# 타입 관계 (typed relation)
+## Definition
 
-타입 관계(typed relation)는 `grounds`·`triggers`·`consumes`·`maps_to`·`antagonizes`·`resolved_by`·
-`related_to` 등 정해진 어휘로만 맺는 문서 간 관계다. 임의 관계명은 금지되며 역방향은 도구가 유도한다.
+A typed relation is a relation between two documents that is named by a word of a fixed vocabulary: `grounded_in`, `triggers`,
+`consumes`, `broader`, `antagonizes`, `conflicts_with`, `supersedes`, `resolved_by` and `related_to`. A relation stands in the
+block `relations` of the head, and each relation is bound to the types of the document it starts from and of the document it
+points at. A name outside the vocabulary is rejected, and the reverse direction is not stored: the tool derives it.
 
-- 사용처: `ONTOLOGY.md`(관계 정의), `tools/docgraph.py`(`RELATIONS`).
+## Use
+
+- **Used in**: [`../ONTOLOGY.md`](../ONTOLOGY.md) (section Relations), which defines the relations, and
+  [`../../tools/kb.py`](../../tools/kb.py) (`RELATIONS`), which checks them with `python3 tools/kb.py validate` and derives the
+  reverse direction with `python3 tools/kb.py impact <id>`.
+
+## Sources
+
+- [`../ONTOLOGY.md`](../ONTOLOGY.md) (section Relations) states the vocabulary, the types a relation joins and its meaning.

@@ -1,19 +1,43 @@
 ---
+id: METHOD_WHOLE_PLANT_INSPECTION
 type: knowledge
-title: "전 부위 점검 (whole-plant inspection)"
+title: "Whole-plant inspection"
 status: draft
+domain: diagnosis-method
+sources: [PDF3]
+confidence: very-low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Whole-plant inspection
 
-# 전 부위 점검 (whole-plant inspection)
+## Summary
 
-식물체의 모든 부위를 계통적으로 점검하는 단계. 출처: `reference/about_strawberry3.pdf` p6.
+This unit holds the step of the systematic inspection in which every part of the plant is inspected in order (PDF3 p6). It
+names the parts to inspect and states that the part where a deficiency symptom appears differs by the mobility of the element.
 
-- PDF3 p6: 잎의 **상부와 하부**, 토양과 접촉하는 **줄기 아랫부분**, **뿌리** 등 식물체의 모든 부위를
-  점검한다(증상이 특정 부위에만 나타날 수 있으므로 부위별 확인이 중요).
-- 이동성(mobility)에 따라 결핍증상이 나타나는 부위가 다르다 — 이동성 원소(N·P·K·Mg)는 노엽(하위엽),
-  비이동성 원소(Ca·B·Fe·Mn 등)는 신엽(상위엽)부터. (원소별 상세는 `../../nutrients/`.)
+## Parts to inspect
 
-## 온톨로지 연관
+- **All parts of the plant**: the upper and the lower part of the leaves, the lower part of the stem that touches the soil,
+  the roots and every other part of the plant are inspected (PDF3 p6). A symptom can appear on one specific part only, so the
+  check part by part is important.
+- **Mobility**: the part where a deficiency symptom appears differs by mobility. The mobile elements (N, P, K, Mg) show the
+  symptom from the old (lower) leaves, and the immobile elements (Ca, B, Fe, Mn and others) from the new (upper) leaves. The
+  details by element are in [../../nutrients/](../../nutrients/README.md).
 
-- 원소별 이동성·결핍 상세: `../../nutrients/`.
-- 같은 방법 단계: [recording.md](recording.md), [extent-trend-progression.md](extent-trend-progression.md).
+## Related units
+
+- **Mobility and deficiency by element**: [../../nutrients/](../../nutrients/README.md).
+- **Steps of the same method**: [recording.md](recording.md), [extent-trend-progression.md](extent-trend-progression.md).
+
+## Limits
+
+- The reason given for the check part by part (a symptom can appear on one specific part only) is a note of this unit; PDF3 p6
+  in `reference/text/pdf3.txt` states only the parts to inspect.
+- The statement on mobility carries no page of a source in this unit; the units of the elements under `../../nutrients/` hold
+  the sourced statements.

@@ -1,27 +1,77 @@
 ---
 id: PHY_UNPOLLINATED_FRUIT
 type: knowledge
-title: "불수정과 (unpollinated fruit)"
+title: "Unpollinated fruit"
 status: draft
+domain: physiological
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [flowering, fruiting]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# physiological/unpollinated-fruit (draft)
+# Unpollinated fruit
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 불수정과  [PHY_UNPOLLINATED_FRUIT]
-- **증상 (PDF1 p74)**: `개화는 되어도 자세히 보면 꽃가루가 퇴화돼 형성되지 않았을때` · `부분수정으로 종자가 몰린다` · `여러형태의 기형과로 생육함` · `기형된 과실은 비대가 늦어져서 정형과 못되고 상품성 상실함`. (PDF1 p50 불수정과) `개화기이후 낮은 기온은 불수정의 직접 원인임` · `저온다습조건에서 일조부족시 수정율 저하됨` · `12-2월 저온, 저일조 상태에서 수확과에 발생함`.
-- **발생원인 (PDF1 p74)**: `저온으로 꽃가루 활력이 낮을때` · `퇴비와 영양부족으로 생육억제` · `생식조절용 칼슘, 붕소 흡수부족` · `과번무로 영양생장에 치중함` · `저온다습으로 뿌리가 노화될때` · `저온 과습조건이 오래갈때`. (PDF1 p36 수정불량) `꿀벌을 늦게 넣으면 수정율이 낮아진다` · `저온과습 조건에서 수분수정이 안된다` · `야간 5도이하에서 꽃가루 수정능력 상실`.
-- **관리/대책 (PDF1 p74)**: `일조량 적은시기에는 수광상태가 좋도록 권취하고 전조재배한다` · `잎의 동화기능을 높인다` · `마그네슘제 관주, 엽면살포함` · `뿌리기능 강화용 활력근 관주` · `심한기형과는 빨리 제거한다` · `아데노신 살포, 꿀벌 방사 관리`.
-- **관련 수치 (PDF1 p36)**: `야간 5도이하에서 꽃가루 수정능력 상실`. (PDF1 p16) `0도에서는 꽃가루가 동해를 받아 수정능력을 상실한다`. 발생기 `12-2월 저온, 저일조`(PDF1 p50).
+Unpollinated fruit arises when the flower opens but, on close inspection, the pollen has degenerated and is not formed (PDF1 p74). A low air temperature after the flowering period is the direct cause of failed fertilization (PDF1 p50). At 5 °C or below at night the pollen loses its ability to fertilize (PDF1 p36).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Pollen**: the flower opens but, on close inspection, the pollen has degenerated and is not formed (PDF1 p74).
+- **Seeds**: through partial fertilization the seeds are crowded (PDF1 p74).
+- **Shape**: the fruit grows as deformed fruit of various shapes (PDF1 p74).
+- **Marketability**: the enlargement of a deformed fruit is late, it does not become a fruit of regular shape, and it loses its marketability (PDF1 p74).
+- **Low temperature**: a low air temperature after the flowering period is the direct cause of failed fertilization (PDF1 p50).
+- **Sunshine**: under conditions of low temperature and high humidity, the fertilization rate falls when sunshine is insufficient (PDF1 p50).
+- **Period**: it occurs on the harvested fruit in the state of low temperature and low sunshine from December to February (PDF1 p50).
 
-- `PDF1-p050-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg) — **관찰**: 잎 사이 작고 비대가 덜 된 황록색 미숙과 여러 개. **근거**: p50 불수정과 맥락 `12-2월 저온, 저일조 상태에서 수확과에 발생함`(비대 저조) (PDF1 p50). **진단 활용**: 저온·저일조 하 비대 저조 미숙과 — 불수정과(unpollinated fruit, `PHY_UNPOLLINATED_FRUIT`) 배경.
-- `PDF1-p050-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg) — **관찰**: 붉은 과실 어깨가 연백색으로 미착색. 종자 편중·기형보다는 착색·연질 성격의 신호. **근거**: p50 공유 도판 — 불수정 기형 신호는 약함 (PDF1 p50). **진단 활용**: 불수정 직접 신호 아님(기형 신호는 p074 도판에 명확).
-- `PDF1-p050-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg) — **관찰**: 근접 과실 정부·어깨가 백록색 미착색, 형태는 비교적 정형. **근거**: p50 공유 도판 (PDF1 p50). **진단 활용**: 불수정 직접 신호 아님(착색불량 성격).
-- `PDF1-p050-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg) — **관찰**: 검은 멀칭 위 창백한 백색 과실과 울퉁불퉁한 녹색 미숙과. **근거**: p50 저온·저일조 미숙·비대 저조 (PDF1 p50). **진단 활용**: 저온기 비대 저조 참조.
-- `PDF1-p074-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p074-01.jpg) — **관찰**: 손가락 사이 작은 기형 녹색 과실, 종자가 한쪽으로 몰리고 형태가 불규칙하며 붉은 반점이 있다. **근거**: `부분수정으로 종자가 몰린다`·`여러형태의 기형과로 생육함` (PDF1 p74). **진단 활용**: 불수정과/기형과 전형 신호.
-- `PDF1-p074-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p074-02.jpg) — **관찰**: 매달린 녹색 미숙과 여러 개가 길쭉·울퉁불퉁 불규칙하고 종자 분포가 고르지 않다. **근거**: `기형된 과실은 비대가 늦어져서 정형과 못되고` (PDF1 p74). **진단 활용**: 불수정 기형과(비대 지연).
-- `PDF1-p074-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p074-03.jpg) — **관찰**: 접시 위 6과 중 여러 개가 형태가 뒤틀리고 백색 미착색 부위가 있다. **근거**: `정형과 못되고 상품성 상실함` (PDF1 p74). **진단 활용**: 불수정 기형+착색불량 복합.
+## Causes
+
+- **Pollen vigor**: it occurs when the vigor of the pollen is low through low temperature (PDF1 p74).
+- **Nutrition**: growth is suppressed through a shortage of compost and nutrition (PDF1 p74).
+- **Calcium and boron**: the uptake of calcium and boron, which regulate reproduction, is insufficient (PDF1 p74).
+- **Dense canopy**: through an overly dense canopy the plant is weighted toward vegetative growth (PDF1 p74).
+- **Root aging**: it occurs when the roots age through low temperature and high humidity (PDF1 p74).
+- **Duration**: it occurs when conditions of low temperature and excess moisture last long (PDF1 p74).
+- **Honeybees**: when the honeybees are introduced late, the fertilization rate falls (PDF1 p36).
+- **Low temperature and excess moisture**: under conditions of low temperature and excess moisture, pollination and fertilization fail (PDF1 p36).
+- **Night temperature**: at 5 °C or below at night the pollen loses its ability to fertilize (PDF1 p36).
+
+## Management
+
+- **Light**: in the period of little sunshine, the covers are rolled up so that the interception of light is good, and supplemental lighting is applied (PDF1 p74).
+- **Assimilation**: the assimilation function of the leaves is raised (PDF1 p74).
+- **Magnesium**: a magnesium product is drenched and applied as a foliar spray (PDF1 p74).
+- **Roots**: a root-vigor product that the source names by trade name is drenched to strengthen the function of the roots (PDF1 p74); a product name is a regulated fact and is checked against the register of the country before use.
+- **Removal**: severely deformed fruit is removed early (PDF1 p74).
+- **Adenosine and honeybees**: adenosine is sprayed, and the release of honeybees is managed (PDF1 p74).
+
+## Quantitative criteria
+
+- **Night temperature**: at 5 °C or below at night the pollen loses its ability to fertilize (PDF1 p36).
+- **Freezing**: at 0 °C the pollen suffers freezing injury and loses its ability to fertilize (PDF1 p16).
+- **Period of occurrence**: low temperature and low sunshine from December to February (PDF1 p50).
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p050-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg)): Observation: several small, yellowish green immature fruits of poor enlargement between the leaves. Ground: the context of unpollinated fruit on the page, that it occurs on the harvested fruit in the state of low temperature and low sunshine from December to February (poor enlargement) (PDF1 p50). Use for diagnosis: immature fruit of poor enlargement under low temperature and low sunshine; the background of unpollinated fruit (`PHY_UNPOLLINATED_FRUIT`).
+- **`PDF1-p050-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg)): Observation: the shoulder of a red fruit is an uncolored pale white; the signal is one of coloring and softness more than of crowded seeds or deformity. Ground: a figure shared on the page; the signal of deformity through failed fertilization is weak (PDF1 p50). Use for diagnosis: it is not a direct signal of failed fertilization (the signal of deformity is clear in the figures of PDF1 p74).
+- **`PDF1-p050-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg)): Observation: a close-up of a fruit whose apex and shoulder are whitish green and uncolored; the shape is comparatively regular. Ground: a figure shared on the page (PDF1 p50). Use for diagnosis: it is not a direct signal of failed fertilization (it has the character of poor color).
+- **`PDF1-p050-04`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)): Observation: a pale white fruit and a bumpy green immature fruit on black mulch. Ground: immaturity and poor enlargement under low temperature and low sunshine (PDF1 p50). Use for diagnosis: a reference for poor enlargement in the low-temperature season.
+- **`PDF1-p074-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p074-01.jpg)): Observation: a small deformed green fruit between fingers; the seeds are crowded to one side, the shape is irregular, and there are red spots. Ground: through partial fertilization the seeds are crowded; the fruit grows as deformed fruit of various shapes (PDF1 p74). Use for diagnosis: the typical signal of unpollinated fruit and deformed fruit.
+- **`PDF1-p074-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p074-02.jpg)): Observation: several hanging green immature fruits are elongated, bumpy and irregular, and the distribution of the seeds is uneven. Ground: the enlargement of a deformed fruit is late and it does not become a fruit of regular shape (PDF1 p74). Use for diagnosis: deformed fruit through failed fertilization (delayed enlargement).
+- **`PDF1-p074-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p074-03.jpg)): Observation: of six fruits on a plate, several are twisted in shape and have white uncolored areas. Ground: the fruit does not become a fruit of regular shape and loses its marketability (PDF1 p74). Use for diagnosis: deformity through failed fertilization combined with poor color.
+
+## Limits
+
+- The source names the root-vigor product by trade name (PDF1 p74); the trade name is not rendered in this unit.
+- The images `PDF1-p050-02` and `PDF1-p050-03` are not direct signals of failed fertilization.
+- The statement on rolling up in the period of little sunshine (PDF1 p74) does not name what is rolled up; it is rendered as the covers.
+- The statements carry a page and no ground id.

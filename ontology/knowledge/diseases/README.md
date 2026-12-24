@@ -1,48 +1,50 @@
 ---
 type: index
-title: "병해 (Disease)"
+title: "Disease"
 ---
+# Disease
 
-# diseases/ — 병해 (Disease) 대항목
+## Scope
 
-> 상태: draft
-> 소스: `scratchpad/ref_text/pdf1_clean.txt` (원본 PDF1 = `reference/`의 딸기 재배 지식 PDF). 모든 인용은 PDF1의 페이지 번호 그대로 표기한다.
-> 규칙: grounding-first — 모든 서술 뒤에 `PDF1 pN: "직접 인용"`. 근거 없으면 "근거 없음". 온도·수치·약제명·병해명은 원문 유지, 추정·창작 금지.
-> 출처: `../(원본 diseases/·pests/, 분할 후 제거)`의 "1부. 병해(Disease)" + 병해 요약표 분할.
+This directory holds the diseases of the strawberry, one unit per disease. Each unit keeps four axes of the source: conditions
+of occurrence, symptoms, spread and management. Every statement carries its ground id or its page of PDF1; a statement with no
+source is marked "no source". Temperatures, numbers and disease names follow the source. The text of the source is under
+`reference/text/`.
 
-## 대항목 설명
+## Units
 
-원본 `(원본 diseases/·pests/, 분할 후 제거)`의 **병해(Disease)** 부문을 병해별 개별 문서로 분해한 디렉토리다.
-각 문서는 발병조건/증상/전염/방제 4축과 `PDF1 pN: "인용"`·"근거 없음" 표기를
-원문 그대로 보존한다.
-
-
-## 하위 병해 목록
-
-| 문서 | 병해 | entity id |
+| Unit | Disease | Id |
 |---|---|---|
-| [phytophthora.md](phytophthora.md) | 역병 — 토양·수매전염, 중고온성, 과습·환기부족 다발 | DIS_PHYTOPHTHORA |
-| [anthracnose.md](anthracnose.md) | 탄저병 — 고온다습 다발, 최적 23℃ | DIS_ANTHRAX |
-| [powdery-mildew.md](powdery-mildew.md) | 흰가루병 — 고온건조·초세저하·온도편차 | DIS_POWDERY |
-| [gray-mold.md](gray-mold.md) | 잿빛곰팡이병 — 저온다습·환기부족, 사물기생균 | DIS_GRAY_MOLD |
-| [wilt.md](wilt.md) | 시들음병 — 고온·산성토, 후막포자 뿌리전염 | DIS_WILT |
-| [crown-rot.md](crown-rot.md) | 아고병(크라운 갈변) — 초기 저온·과습, 새순 물방울 | DIS_CROWN_ROT |
-| [sclerotinia.md](sclerotinia.md) | 균핵병 — 토양전염 연작장해, 저온다습 | DIS_SCLEROTINIA |
-| [snake-eye.md](snake-eye.md) | 뱀눈무늬병 — 중점토양, 육묘초기 18~22℃ | DIS_SNAKE_EYE |
-| [double-spot.md](double-spot.md) | 겹무늬병 — 공기전염, 비료부족·생육부진 다발 | DIS_DOUBLE_SPOT |
-| [slime-mold.md](slime-mold.md) | 점균병 — 변형균문, 저온다습·오염물질 | DIS_SLIME_MOLD |
-| [virus.md](virus.md) | 바이러스병 — 진딧물 매개, 유묘 감염, 4종 | DIS_VIRUS |
-| [misc-summary-only.md](misc-summary-only.md) | 요약표 수록 병해(잘록·세균성 점무늬·뿌리썩음·만고/만할) — 개별 상세 근거 없음 | — |
+| [phytophthora.md](phytophthora.md) | Phytophthora: soil-borne and water-borne, a mid-to-high-temperature fungus, frequent with over-wetting and poor ventilation | DIS_PHYTOPHTHORA |
+| [anthracnose.md](anthracnose.md) | Anthracnose: frequent under hot, humid conditions, optimum 23 °C | DIS_ANTHRAX |
+| [powdery-mildew.md](powdery-mildew.md) | Powdery mildew: hot, dry conditions, loss of vigor, temperature difference | DIS_POWDERY |
+| [gray-mold.md](gray-mold.md) | Gray mold: cool, humid conditions, poor ventilation, a saprophytic fungus | DIS_GRAY_MOLD |
+| [wilt.md](wilt.md) | Wilt: high temperature and acid soil, chlamydospores transmitted through the roots | DIS_WILT |
+| [crown-rot.md](crown-rot.md) | Crown rot (crown browning): early low temperature and over-wetting, water drops on the new shoots | DIS_CROWN_ROT |
+| [sclerotinia.md](sclerotinia.md) | Sclerotinia: a soil-borne disease of continuous cropping, cool, humid conditions | DIS_SCLEROTINIA |
+| [snake-eye.md](snake-eye.md) | Snake eye: heavy clay soil, early nursery period at 18 to 22 °C | DIS_SNAKE_EYE |
+| [double-spot.md](double-spot.md) | Double spot: airborne, frequent with a shortage of fertilizer and poor growth | DIS_DOUBLE_SPOT |
+| [slime-mold.md](slime-mold.md) | Slime mold: Myxomycota, cool, humid conditions and contaminants | DIS_SLIME_MOLD |
+| [virus.md](virus.md) | Virus disease: vectored by aphids, infection of young plants, four viruses | DIS_VIRUS |
+| [misc-summary-only.md](misc-summary-only.md) | Diseases listed only in the summary table (damping-off, bacterial spot and angular leaf spot, root rot, vine blight and vine split disease): no individual detail in the source | DIS_MISC_SUMMARY |
 
-## 요약표·참고 문서
+## Summary table and related units
 
-- [summary-table.md](summary-table.md) — PDF1 p109~110 "병해종류와 전염방법" 요약표 (원문 수치 보존) [TBL_DISEASE_SUMMARY]
+- **Summary table**: [summary-table.md](summary-table.md) holds the table "Kinds of disease and methods of transmission"
+  [PDF1.p109.q01] of PDF1 p109 to p110, with the numbers of the source (TBL_DISEASE_SUMMARY).
+- **Integrated pest management**: integrated control and the practice of control are a separate domain, not a part of the
+  diseases: [../ipm/README.md](../ipm/README.md) (IPM_SEASONAL, the prescriptions by season, in
+  [../ipm/ipm-seasonal.md](../ipm/ipm-seasonal.md); IPM_SPRAY_PRACTICE, the procedure of spraying, in
+  [../ipm/spray-practice.md](../ipm/spray-practice.md)). Control that cuts across diseases and pests is read there.
 
-> **종합 방제(IPM)·방제 실무** 는 병해 하위가 아니라 별도 대항목으로 관리한다 → `../ipm/`
-> (IPM_SEASONAL 시기별 처방 · IPM_SPRAY_PRACTICE 방제 실무 절차). 병해·해충 cross-cutting 방제는 그쪽 참조.
+## Limits
 
-## vnv 미해결/재확인 (원본 말미에서 승계)
-
-- (2) 시들음병 p30 "세균성" vs p84 "후막포자 곰팡이성" 표현 불일치 — 원본 PDF 대조 필요 (해당 서술은 wilt.md에 인라인 보존).
-- (3) 역병 요약표 생육온도 "28~20" 표기 확인 (summary-table.md 주석 참조).
-- (1) 딸기잎벌레·딸기꽃바구미·애검은거위벌레 p99~101 본문 중복 — 해충 부문 이슈, `../pests/README.md` 및 `../pests/strawberry-leaf-beetle.md` 참조.
+- **Wilt, bacterial or fungal**: PDF1 p30 calls wilt a bacterial disease and PDF1 p84 describes transmission by the
+  chlamydospores of a fungus. The two wordings conflict; a comparison with the original PDF is required. The statement is kept
+  inline in [wilt.md](wilt.md).
+- **Phytophthora, growth temperature**: the summary table prints the growth temperature of phytophthora as "28~20". The notation
+  requires confirmation against the original PDF; see the limits of [summary-table.md](summary-table.md).
+- **Duplicate text on pests**: the body text of PDF1 p99 to p101 on the strawberry leaf beetle, the flower weevil and a third
+  insect, whose name translates literally as small black leaf-rolling weevil, is duplicated in the source. This is an issue of
+  the pests; see [../pests/README.md](../pests/README.md) and
+  [../pests/strawberry-leaf-beetle.md](../pests/strawberry-leaf-beetle.md).

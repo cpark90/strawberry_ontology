@@ -1,68 +1,105 @@
 ---
 type: rule
-title: "생육단계·계절 prior 가중 (growth-stage & season prior weighting)"
+title: "Growth-stage and season prior weighting"
 status: draft
 relations:
   consumes: [features]
-  related_to: [rules/decision-tree, extended-diagnosis-branches]
+  related_to: [graded-evidence, diagnosis-pipeline]
 ---
+# Growth-stage and season prior weighting
 
-# rules/stage-season-prior (draft)
+## Summary
 
-> 표기: 정규화 표현 + 한글(영어) 병기 (CLAUDE.md)
-> feature 참조는 entity id로 — 정의는 `../entities/features.md`(SSOT). 진단 id는 **산문에서만** 참조.
-> 근거: `../knowledge/diagnosis-method/stage-disorder-matrix/**`(growth-stage-ranking PDF1 p54, seasonal-disorder PDF2 p58).
-> 설계 입력: `../../scratchpad/diagnosis-logic-design.md` §4D.
+A prior is a level on the base rate of a diagnosis in the context of a case: its growth stage, its season, its cultivation
+system, its practice and its cultivar. It is stored as a row of the table `Priors` of that diagnosis, with its origin, its basis
+and its wording ([`../ONTOLOGY.md`](../ONTOLOGY.md), section Uncertainty). This rule states how a statement of a source becomes
+such a row and where the statements on the growth stage and on the season stand. It holds no level, no factor and no list of
+weighted diagnoses of its own: the levels stand in the diagnoses, and the factor of each level is the default `D-PRIOR` of
+[`graded-evidence.md`](graded-evidence.md).
 
+## How a prior acts
 
-> **소비 feature(consumed)**: `OBS_STAGE`·`OBS_SEASON`. (frontmatter `consumes: [features]`는 registry 참조 — 개별 feature는 노드 아님이라 여기 명시.)
+- **On the base rate**: the computation of [`graded-evidence.md`](graded-evidence.md) applies the factors of the matching rows
+  to the odds of the base rate of the diagnosis, and the result is the base rate `a` of the case.
+- **Only through the uncommitted mass**: the score is `P = b + a u`. A prior enters only through `u`, the mass that the evidence
+  of the case leaves uncommitted, so evidence overrides it and a case without evidence returns it.
+- **No confirmation**: a prior reorders candidates. It confirms no diagnosis and removes none from the list; the level
+  `excluded` takes the share of the base rate away and leaves the belief that the evidence commits.
+- **Matching**: a row matches when the context of the case names its value for its facet (`stage`, `season`, `system`,
+  `practice` or `cultivar`). The growth stage and the season of a case are the observation items `OBS_STAGE` and `OBS_SEASON` of
+  [`../entities/features.md`](../entities/features.md). A case without a context takes the base rate unchanged.
 
-## 0. 역할 (role) — 정렬·가중, 확정 아님
+## From a statement to a level
 
-생육단계·계절로 후보 진단의 **우선순위(순위·가중)를 조정**하는 계층이다. 진단을 확정하거나 배제하지
-않는다 — 상류(`symptom-cause-mapping.md`·`nutrient-localization.md`·`differential-exclusion.md`)가 만든
-후보 집합의 순위만 재조정한다(non-exclusive, 열린 집합). 단계·계절 정보가 강한 prior일 뿐 결정적 신호가
-아니라는 원문 정합: 다발생 순위는 "많음 > 적음"의 경향치다 (PDF1 p54).
+A level is read from the form of the statement of the source and is never chosen. Its origin is `elicited`, its basis the ground
+id of the statement and its wording the English rendering of the words that carry it.
 
-## 1. 입력 feature (consumed)
+| form of the statement | level |
+|---|---|
+| the first entry of a list that the source orders from many to few | `much-higher` |
+| a further entry of such a list | `higher` |
+| a word of season, of cultivation system or of susceptibility ("in the cold season", "in soil culture", "a susceptible cultivar") | `higher` |
+| the negation of such a word | `lower` |
+| a statement that the diagnosis cannot occur in the context | `excluded` |
+| no statement | no row; the base rate stays as it is |
 
-- 생육단계(활착·초기·중기·후기)·계절은 case 기간(`case_list.csv`의 기간)·생육 관측
-  (`FT_LASTH`·`FT_DH`·`FT_DCROWN`, `../entities/features.md` §2.4)에서 유도한다. 단계 판정 자체가
-  관측·메타 유래이면 "관측 필요"로 표기(무음 손실 방지).
+## Growth stage
 
-## 2. 생육단계별 우세 진단 prior (stage prior)
+The source ranks, for each of four growth stages, the disorders, the diseases and the pests from many to few [PDF1.p054.q02]. The
+unit
+[`growth-stage-ranking.md`](../knowledge/diagnosis-method/stage-disorder-matrix/growth-stage-ranking.md) renders the lists; the
+table below names the ground record of each list and the value of the facet `stage` that a row takes for it.
 
-근거: [`stage-disorder-matrix/growth-stage-ranking.md`](../knowledge/diagnosis-method/stage-disorder-matrix/growth-stage-ranking.md) (PDF1 p54, `>`=다발순).
-각 단계에서 상위 순위 후보의 prior 가중을 높인다(확정 아님).
+| stage of the source | state of growth | value of the facet `stage` | list of disorders | list of diseases | list of pests |
+|---|---|---|---|---|---|
+| establishment | [PDF1.p054.q04] | `establishment` | [PDF1.p054.q05] | [PDF1.p054.q06] | [PDF1.p054.q07] |
+| early growth | [PDF1.p054.q08] | `vegetative` and `flowering` | [PDF1.p054.q09] | [PDF1.p054.q10] | [PDF1.p054.q11] |
+| mid growth | [PDF1.p054.q12] | `fruiting` | [PDF1.p054.q13] | [PDF1.p054.q14] | [PDF1.p054.q15] |
+| late growth | [PDF1.p054.q16] | `harvest` | [PDF1.p054.q17] | [PDF1.p054.q18] | [PDF1.p054.q19] |
 
-| 생육단계 | 장해 우세 순위(많음>적음) | 병해 우세 | 후보 가중(산문 id) |
-|---|---|---|---|
-| 활착기 | 활착부진 > 가스장해 > 신엽노화 > 칼슘결핍 | 뿌리고사증 > 탄저병 > 시들음병 | `DX_ROOT_POOR`·`DX_CA_DEF`·`DX_ANTHRAX`·`DX_WILT` |
-| 생육초기 | 시들음 > 착과불량 > 기형과 > 2화방 미출현 | 시들음병 > 잿빛곰팡이 > 흰가루 > 역병 | `DX_ROOT_POOR`·`DX_DEFORM`·`DX_GRAY_MOLD`·`DX_POWDERY`·`DX_PHYTOPHTHORA` |
-| 생육중기 | 축엽 > 기형과 > 착색불량 > 뿌리활력저하 > 칼슘결핍 | 잿빛곰팡이 > 흰가루 > 아고병 > 역병 | `DX_LEAF_CURL`·`DX_DEFORM`·`DX_POOR_COLOR`·`DX_ROOT_POOR`·`DX_CA_DEF`·`DX_GRAY_MOLD`·`DX_POWDERY`·`DX_CROWN_ROT` |
-| 생육후기 | 칼슘결핍 > 웃자람 > 무름과 > 런너다발 > 변색잎 | 흰가루 > 잿빛곰팡이 > 시들음 > 탄저 | `DX_CA_DEF`·`DX_VEG_OVER`·`DX_SOFT_FRUIT`·`DX_POWDERY`·`DX_GRAY_MOLD` |
+- **One row per entry and value**: a diagnosis whose disorder, disease or pest stands in a list receives a row for each value of
+  the stage of that list. The level follows the place of the entry, the basis is the ground id of the list, and the wording names
+  the place and the list.
+- **Entries without a diagnosis**: an entry that no diagnosis renders gives no row. The link from an entry to a diagnosis is a
+  statement of the unit of knowledge, not of the source.
+- **Lists are separate**: the source orders the entries inside one list. It states no order between the lists of disorders, of
+  diseases and of pests, so the first entries of two lists carry the same level and are not ranked against each other.
 
-**대표 규칙**: IF 생육단계 = 중기·후기 THEN 칼슘결핍(`DX_CA_DEF`)·웃자람(`DX_VEG_OVER`) prior 가중 상향
-(PDF1 p54). 충해 순위(활착기 작은뿌리파리·응애·진딧물 등)도 동 문서에 있어 해충 후보 정렬에 사용
-([`growth-stage-ranking.md`](../knowledge/diagnosis-method/stage-disorder-matrix/growth-stage-ranking.md), PDF1 p54).
+## Season
 
-## 3. 계절·시기 prior (seasonal prior)
+- **The passage of the source**: the source announces a table of the main physiological disorders by time of cultivation
+  [PDF2.p058.q01] [PDF2.p058.q05] and states that the nutritional state differs with the period of growth, the cultivar and the
+  way of cultivation [PDF2.p058.q02]. The body of the table stands on the following page as an image that the stored text does
+  not hold, and its legible fragments name no season. No row of a prior is drawn from this passage
+  ([`seasonal-disorder.md`](../knowledge/diagnosis-method/stage-disorder-matrix/seasonal-disorder.md)).
+- **What the passage states instead**: a physiological disorder shows its symptoms only some time after the conditions worsened
+  [PDF2.p058.q03], and nitrogen is the exception, whose deficiency shows comparatively fast [PDF2.p058.q04]. The two statements
+  concern the delay between a condition and its symptom; they are no level on a base rate and stay in the unit of knowledge.
+- **A row by season**: a diagnosis receives a row of the facet `season` only from a ground record of its own that names a season
+  or a time of the year. The record is the basis of the row, and the value is a value of the facet as
+  [`../ONTOLOGY.md`](../ONTOLOGY.md) states it.
 
-근거: [`stage-disorder-matrix/seasonal-disorder.md`](../knowledge/diagnosis-method/stage-disorder-matrix/seasonal-disorder.md) (PDF2 p58, `<표 8-1>` 본문 p59는 OCR 불가).
+## Other facets
 
-- **증상 발현 지연 원칙**: 생리장해는 재배 조건 악화 후 지연 발현하며, 발현 후 대책은 늦다 → **시기별
-  예방 > 사후 대응**으로 prior를 둔다 (PDF2 p58).
-- **질소 예외**: 질소는 비교적 빨리 결핍증상이 나타나고 대책도 쉬움 → 질소 관련 후보(`DX_N_DEF`·`DX_N_EXCESS`)는
-  즉시 발현·대응 가능 신호로 취급(다른 원소 대비 지연 가정 완화) (PDF2 p58).
+A row of the facet `system`, `practice` or `cultivar` follows the same method: a ground record of the diagnosis names the
+cultivation system, the practice or the cultivar, the form of the statement gives the level, and the value is a value of the
+vocabulary of [`../ONTOLOGY.md`](../ONTOLOGY.md) or the id of a cultivar unit.
 
-## 4. 하류 처리 (downstream)
+## Limits
 
-가중 조정된 후보 순위는 최종 진단 서술(reporting)이 소비한다. 이 계층은 feature 분류기·지식 조건 평가의
-확정을 덮어쓰지 않고 후보 **순위만** 조정한다(non-exclusive) — `diagnosis-pipeline.md` §오케스트레이션.
-
-## OPEN 항목 (rule)
-
-- **OPEN-SSP-1**: 계절 매트릭스 `<표 8-1>`(PDF2 p59)이 OCR 불가라 원소별 시기 prior 정량은 미확보 —
-  vnv가 PDF 원문 대조로 복구 여부 확인(브리프 §5.5 승계). 현재는 p58 본문 원칙(예방>사후·질소 예외)만 사용.
-- **OPEN-SSP-2**: 생육단계 판정을 case 기간·생육 Δ에서 유도하는 규칙이 미정 — vnv가 정답셋에서 단계
-  레이블 제공 형태 확인 필요.
+- **Assumed effect**: the level of a row is read from a source, and its effect is not. The base rate of a diagnosis without a
+  counted share is the default `D-BASE`, and the factor of a level is the default `D-PRIOR`; both have the origin `assumed`, and
+  a result that a prior entered names it.
+- **Stages of the source**: the source names four stages of its own. The mapping of early growth to `vegetative` and
+  `flowering`, of mid growth to `fruiting` and of late growth to `harvest` is a reading of this rule from the state of growth that
+  the source gives for each stage; the source does not use the vocabulary of stages.
+- **Stage of a case**: how the growth stage of a case is determined from the data of a farm is undetermined. It is an
+  observation, or it is given with the case.
+- **One source**: the lists by growth stage come from one source of tier T3 and from one page of it. A second source that ranks
+  disorders by stage is absent.
+- **Root necrosis**: the first entry of the list of diseases at establishment renders the Korean name of the source
+  [PDF1.p054.q06]; no unit of knowledge holds a disease of that name. A row that rests on this entry rests on the link that the
+  unit of the ranking states, not on a statement of the source.
+- **Season**: the passage of PDF2 p58 lists no disorder by season of the year. The legible fragments of its table name the
+  classes "within 20 days" and "within 30 days"; whether they count the days of cultivation or the days until a symptom appears
+  is undetermined.

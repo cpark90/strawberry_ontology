@@ -1,45 +1,93 @@
 ---
 id: NUT_P
 type: knowledge
-title: "인 (P)"
+title: "Phosphorus (P)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_FE, NUT_ZN, NUT_CU]
 ---
+# Phosphorus (P)
 
-# nutrients/macro/P (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Phosphorus is a constituent of sugar phosphates, ATP, nucleic acids, phospholipids and several coenzymes, and it is closely related to the yield of seeds and fruit [PDF2.p002.q18]. A shortage suppresses growth, delays flowering and maturation [PDF2.p002.q20], and turns the blades of the old leaves purple [PDF3.p022.q02]. A high phosphorus concentration in the root zone makes zinc, iron or copper insoluble and causes their deficiency [PDF2.p018.q04]. The minimum critical leaf concentration for harvest is about 0.3% [PDF2.p002.q22].
 
-## 인 (P)  [NUT_P]
+## Role
 
-- **역할/기능**: PDF2 p2: "인은 당인산, ATP, 핵산, 인지질 및 여러 종류 보조 효소의 구성 성분으로 세포 분열 촉진, 초기의 뿌리 생장, 분화 촉진, 성숙과 꽃눈 분화 등에 크게 관여하며 종자와 열매의 수량과 관계가 깊다."
-- **흡수형태**: PDF2 p2: "식물체에 흡수되는 P는 H2PO4- 나 HPO4^2- 이지만 H2PO4- 를 더 많이 흡수한다."
-- **결핍증상**:
-  - PDF2 p2: "P이 부족하면 생장이 억제되고, 뿌리 발육과 신엽 출현이 불량하며, 개화와 성숙이 늦고, 아마이드가 많아져서 단백질 합성이 저하된다." / "부족하면 잎에 엽록소가 많이 집적되어 암녹색이 되니 때때로 안토시아닌이 집적되어 잎이나 줄기가 붉은색을 띠기도 한다."
-  - PDF3 p22: "생육 저하 (느림) 및 숙기 지연 / 노엽의 엽신이 자주색으로 변함 / 줄기가 가늘어 짐"
-  - PDF3 p17: "인산 결핍(노엽부터 자주색을 띄며 황화됨)"
-  - **딸기 인산 결핍 3특징** — PDF2 p64: "인산 결핍의 증상에는 3가지의 특징이 있다. 첫째로 질소 결핍처럼 하위엽에서 황화 또는 백화현상이 나타나지만 질소 결핍과 달리 황화 후 곧장 그 부위가 고사하는 경우가 많다. 둘째 딸기에서 나타나는 특징으로 하위엽이 광택이 적은 농록색 또는 자주색으로 변한다. 셋째로 과실성숙의 지연현상이 발생한다. ... 인산이 결핍된 식물체의 꽃을 보면 암술의 주두 발육이 억제된다." (즉 ①황화 후 즉시 고사, ②암술 주두 발육억제, ③숙기 지연)
-- **과잉증상**:
-  - PDF2 p18: "인산 시비량이 과도할 경우도 문제가 된다. 근권부의 인 농도가 높아지면 근권부에서 또는 흡수 후 식물체 내에서 이동되는 과정 중 인이 아연, 철 또는 구리와 결합하여 이들 원소를 불용화시키고 결핍이 발현되는 원인이 된다."
-  - PDF1 p57 (딸기 인산질비료 과잉증상): "[주요증상] 신엽출현 나쁘고 암녹색됨 / 꽃받침이 붉어지고 연질과됨 / 철, 아연, 구리와 길항작용으로 잎이 황백화 된다 / 안토시안 집적되어 붉은잎됨. [발생원인] 축분비료 과다시용 / 엔케이복비 위주 추비시용시 / 연작재배시 인산축척으로 과잉 흡수시"
-- **발생원인**:
-  - PDF3 p21: "1. 토양에 존재하는 전체 인산염중 가용성 인산염의 비율이 낮음 / 2. 토양 산도 (pH)가 강산성이거나 알칼리일때 유효도 감소 / 3. 석회(Ca)나 고토(Mg)의 시비량을 증가시킬 경우 인산의 불용화 촉진" / PDF2 p8: "강산성 조건하에서 인은 알루미늄이나 철과 강하게 결합하거나, 불용성인 인산알루미늄 또는 인산제2철의 형태로 침전되어 식물이 흡수할 수 없게 된다."
-  - PDF2 p42~43 (P 흡수 제한·억제 원인): "관수를 자주하여 상토의 함수량이 높아지면 식물에 의하여 P 흡수가 제한되고 상토에 P가 축적된다." / "상토의 질산태질소 농도가 높으면 식물체의 P 흡수가 억제된다" / "상토의 불소 농도가 낮을 때 P 흡수가 억제된다" / "상토의 철 농도가 높을 때 P 흡수가 억제된다" / "상토의 아연 농도가 높을 때 P 흡수가 억제된다"
-- **교정/관리**:
-  - PDF3 p23: "유묘기에 고농도 인산 요구 / 정식 후 고농도 인산 시비 필요 / 10:52:17 비료를 1.4 kg/200L 용해 후 250mL 컵으로 식물체 당 한컵씩 관주 / 토양산도 교정: 약 6.0 (약산성)"
-  - PDF1 p57 (과잉 개선대책): "토양검정후 저인산비료사용 / 생육저조시 인산시비량조절 / 미량성분 엽면살포로 보충 / 심경작업, 제염작업 실시"
-  - PDF2 p42~43 (P 低 교정): "관수 빈도를 감소시킴. 보수력이 적은 상토를 작물재배에 이용한다." / (중탄산 중화용 인산 사용 시) "인산을 통해 공급되는 인의 농도가 너무 높을 경우 15ppm 이상을 초과하지 않도록 인산 첨가량을 줄이고 나머지는 황산이나 질산을 이용하여 관개수의 중탄산을 중화시킨다." / "인산이 포함된 비료를 시비한다. ... 이때 첨가되는 인산은 인 농도를 기준으로 10~15ppm 이상이 되지 않도록 조절한다." / "관비 횟수를 늘림 ... 시비농도를 높인다."
-- **정량기준**: PDF2 p2: "식물체의 건물에는 0.1~0.5% 함유되어 있고, 수확을 위한 엽중 최저한계 농도는 약 0.3%로 알려져 있다." / PDF2 p7 (잎 분석 예): "인 0.3~0.6%"
-- **길항/상조**: PDF2 p2: "Fe, Zn, Cu의 길항작용이 있다." / PDF3 p5: "인산과 미량금속원소: 근권부의 인 농도가 높아지면 아연, 철 또는 구리 결핍." / PDF2 p18: "철과 망간은 근권부에 1:1의 비율로 존재할 경우 두 원소 중 한 원소의 결핍증상을 방지할 수 있다."
+- **Constituent and functions**: phosphorus is a constituent of sugar phosphates, ATP, nucleic acids, phospholipids and several kinds of coenzymes; it takes a large part in the promotion of cell division, early root growth, the promotion of differentiation, maturation and flower bud differentiation, and it is closely related to the yield of seeds and fruit [PDF2.p002.q18].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Uptake form
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Ions**: the P that the plant absorbs is H2PO4- or HPO4^2-, and the plant absorbs more H2PO4- [PDF2.p002.q19].
 
-- `PDF1-p057-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p057-01.jpg) — **관찰**: 잎 근접, 짙은 녹색 바탕에 자줏빛 색조와 중앙부 흑갈색 괴사 반. **근거**: P 과잉 시 신엽 암녹색화·안토시안 집적(붉은잎)(PDF1 p57). **진단 활용**: 암녹색+자줏빛 → 인(P, `NUT_P`) 과잉(단, P 결핍의 자주색화와 감별 필요).
-- `PDF1-p057-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p057-02.jpg) — **관찰**: 화면 촬영 딸기 상단, 잎은 짙은 녹색이나 한 소엽의 잎맥간이 희끗하게 황백화. **근거**: P 과잉 시 철·아연·구리와의 길항작용으로 잎이 황백화(PDF1 p57). **진단 활용**: 잎맥간 황백화 → 인(P, `NUT_P`) 과잉에 의한 미량원소 길항 결핍.
-- `PDF2-p064-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-01.jpg) — **관찰**: 옆으로 촬영된 두 분화 개체, 잎이 무성한 녹색으로 생육 양호. **근거**: 인산 수준별 생육 비교 세트(PDF2 p64). **진단 활용**: 생육 대조군.
-- `PDF2-p064-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-02.jpg) — **관찰**: 위 개체는 무성한 녹색, 아래 개체는 소형이고 기부에 갈변. **근거**: P 결핍 시 생육 억제·하위엽 이상(PDF2 p64). **진단 활용**: 생육 저하 → 인(P, `NUT_P`) 결핍 가능.
-- `PDF2-p064-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-03.jpg) — **관찰**: 분화 개체 상면, 녹색 잎에 하부·관부 일부 갈변. **근거**: P 결핍은 하위엽 황화 후 곧장 고사하는 특징(PDF2 p64). **진단 활용**: 하위엽 갈변 고사 → 인(P, `NUT_P`) 결핍.
-- `PDF2-p064-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p064-04.jpg) — **관찰**: 검은 배경에 잎 4장을 위→아래로 배열, 위는 크고 건전한 녹색, 아래로 갈수록 작아지며 하위 2장은 기부·선단이 갈색 괴사. **근거**: 인산 결핍 3특징 중 하위엽 황화 후 곧장 고사·잎 왜소화(PDF2 p64). **진단 활용**: 하위엽 즉시 고사+왜소 → 인(P, `NUT_P`) 결핍(질소 결핍과 감별: 황화 후 즉시 고사).
+## Deficiency
+
+- **Growth and metabolism**: when P is short, growth is suppressed, root development and the emergence of new leaves are poor, flowering and maturation are late, and amides increase so that protein synthesis falls [PDF2.p002.q20].
+- **Leaf color**: when P is short, much chlorophyll accumulates in the leaf, which turns dark green, and at times anthocyanin accumulates so that the leaves or the stems turn red [PDF2.p002.q21].
+- **List of symptoms**: reduced (slow) growth and delayed maturity; the blades of the old leaves turn purple; the stems become thin [PDF3.p022.q02].
+- **Short form**: in phosphate deficiency the leaves take on a purple color and yellow, starting from the old leaves [PDF3.p017.q07].
+- **Three features of phosphate deficiency in strawberry**: the symptoms of phosphate deficiency have three features. First, yellowing or whitening appears on the lower leaves as in nitrogen deficiency, but unlike nitrogen deficiency the affected part often dies directly after it yellows. Second, as a feature seen in strawberry, the lower leaves turn a dull dark green with little gloss, or purple. Third, the maturation of the fruit is delayed. In the flowers of a phosphate-deficient plant, the development of the stigma of the pistil is suppressed [PDF2.p064.q03]. In short form the three features are restated as death directly after yellowing, suppressed development of the stigma of the pistil, and delayed maturity (PDF2 p64).
+
+## Excess
+
+- **Insolubilization of trace metals**: an excessive phosphate rate is also a problem. When the phosphorus concentration of the root zone rises, phosphorus binds zinc, iron or copper in the root zone, or during translocation within the plant after uptake, makes these elements insoluble and becomes a cause of their deficiency [PDF2.p018.q04].
+- **Excess of phosphate fertilizer in strawberry**: the main symptoms are poor emergence of new leaves, which turn dark green; a calyx that reddens and fruit that becomes soft; leaves that turn yellowish white through antagonism with iron, zinc and copper; and red leaves through accumulation of anthocyanin. The causes are excessive application of livestock manure fertilizer, top dressing that relies on NK compound fertilizer, and excessive uptake of the phosphate that accumulates under continuous cropping (PDF1 p57).
+
+## Causes
+
+- **Soil phosphate**: the share of soluble phosphate in the total phosphate of the soil is low; availability falls when the soil pH is strongly acid or alkaline; an increased rate of lime (Ca) or magnesia (Mg) promotes the insolubilization of phosphate [PDF3.p021.q01].
+- **Strongly acid conditions**: under strongly acid conditions phosphorus binds strongly to aluminum or iron, or precipitates as insoluble aluminum phosphate or ferric phosphate, and the plant cannot absorb it [PDF2.p008.q01].
+- **High water content of the substrate**: when frequent irrigation raises the water content of the substrate, the uptake of P by the plant is limited and P accumulates in the substrate [PDF2.p042.q01].
+- **Nitrate nitrogen**: a high concentration of nitrate nitrogen in the substrate suppresses the uptake of P by the plant [PDF2.p042.q02].
+- **Fluorine**: the uptake of P is suppressed when the fluorine concentration of the substrate is low [PDF2.p042.q03].
+- **Iron**: the uptake of P is suppressed when the iron concentration of the substrate is high [PDF2.p042.q04].
+- **Zinc**: the uptake of P is suppressed when the zinc concentration of the substrate is high [PDF2.p042.q05].
+
+## Correction
+
+- **Seedlings and transplants**: the seedling stage requires phosphate at high concentration; phosphate at high concentration has to be applied after transplanting; 10:52:17 fertilizer is dissolved at 1.4 kg per 200 L and drenched with a 250 mL cup, one cup per plant; the soil pH is corrected to about 6.0 (slightly acid) [PDF3.p023.q01].
+- **Excess in strawberry**: low-phosphate fertilizer is used after a soil test; the phosphate rate is adjusted when growth is poor; the trace elements are supplemented by foliar spray; deep plowing and desalination are carried out [PDF1.p057.q01].
+- **Low P, irrigation**: the irrigation frequency is reduced; a substrate with a low water-holding capacity is used for the crop [PDF2.p042.q06].
+- **Phosphoric acid used to neutralize bicarbonate**: where the phosphorus concentration supplied through phosphoric acid is too high, the amount of phosphoric acid added is reduced so that the concentration does not exceed 15 ppm, and for the rest the bicarbonate of the irrigation water is neutralized with sulfuric acid or nitric acid [PDF2.p042.q07].
+- **Low P, phosphate fertilizer**: a fertilizer that contains phosphate is applied; the phosphate added is adjusted so that it does not exceed 10 to 15 ppm on the basis of the phosphorus concentration [PDF2.p042.q08].
+- **Low P, fertigation**: the number of fertigations is increased; the fertilizer concentration is raised [PDF2.p042.q09].
+
+## Quantitative criteria
+
+- **Normal content and critical level**: the dry matter of the plant holds 0.1 to 0.5% phosphorus, and the minimum critical leaf concentration for harvest is known to be about 0.3% [PDF2.p002.q22].
+- **Leaf analysis example**: phosphorus 0.3 to 0.6% [PDF2.p007.q05].
+
+## Antagonism and synergism
+
+- **Trace metals**: phosphorus is antagonistic to Fe, Zn and Cu [PDF2.p002.q23].
+- **Phosphate and the trace metal elements**: when the phosphorus concentration of the root zone rises, zinc, iron or copper becomes deficient [PDF3.p005.q07].
+- **Iron and manganese**: when iron and manganese are present in the root zone at a ratio of 1:1, the deficiency symptom of one of the two elements can be prevented [PDF2.p018.q05].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p057-01`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p057-01.jpg)): Observation: a close view of a leaf; a purplish tint on a dark green ground and a blackish-brown necrotic patch in the center. Ground: under phosphorus excess the new leaves turn dark green and anthocyanin accumulates, giving red leaves (PDF1 p57). Use for diagnosis: dark green with a purplish tint points to phosphorus (P, `NUT_P`) excess; it has to be distinguished from the purple color of phosphorus deficiency.
+- **`PDF1-p057-02`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p057-02.jpg)): Observation: the top of a strawberry plant photographed from a screen; the leaves are dark green, and the interveinal area of one leaflet is a pale yellowish white. Ground: under phosphorus excess the leaves turn yellowish white through antagonism with iron, zinc and copper (PDF1 p57). Use for diagnosis: interveinal yellowish white points to a trace element deficiency through antagonism under phosphorus (P, `NUT_P`) excess.
+- **`PDF2-p064-01`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-01.jpg)): Observation: two potted plants photographed sideways; the leaves are a lush green and growth is good. Ground: a set that compares growth by phosphate level (PDF2 p64). Use for diagnosis: a growth control.
+- **`PDF2-p064-02`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-02.jpg)): Observation: the upper plant is a lush green; the lower plant is small and browned at the base. Ground: under phosphorus deficiency growth is suppressed and the lower leaves are abnormal (PDF2 p64). Use for diagnosis: reduced growth is compatible with phosphorus (P, `NUT_P`) deficiency.
+- **`PDF2-p064-03`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-03.jpg)): Observation: a potted plant seen from above; the leaves are green, with browning of part of the lower part and of the crown. Ground: a feature of phosphorus deficiency is that the lower leaves die directly after they yellow (PDF2 p64). Use for diagnosis: lower leaves that brown and die point to phosphorus (P, `NUT_P`) deficiency.
+- **`PDF2-p064-04`** ([image](../../../../assets/pdf_images/PDF2/PDF2-p064-04.jpg)): Observation: four leaves arranged from top to bottom on a black background; the top leaf is large and a healthy green, the leaves become smaller downward, and the two lowest leaves have brown necrosis at the base and the tip. Ground: among the three features of phosphate deficiency, the death of the lower leaves directly after yellowing, and the dwarfing of the leaves (PDF2 p64). Use for diagnosis: lower leaves that die at once, together with dwarfing, point to phosphorus (P, `NUT_P`) deficiency; the death directly after yellowing distinguishes it from nitrogen deficiency.
+
+## Limits
+
+- The restatement of the three features of phosphate deficiency names suppressed development of the stigma of the pistil as a feature, whereas the cited passage gives the dull dark green or purple color of the lower leaves as its second feature [PDF2.p064.q03]; both are kept as written.
+- The statement on the symptoms and the causes of an excess of phosphate fertilizer in strawberry (PDF1 p57) carries a page and no ground id.
+- The statement that a low fluorine concentration of the substrate suppresses the uptake of P [PDF2.p042.q03] is rendered literally.
+- The phrase "photographed sideways" in the observation of `PDF2-p064-01` is a literal rendering: the wording does not tell whether the plants were photographed from the side or the image lies on its side.
+- The unit reads the images `PDF2-p064-01` to `PDF2-p064-04` for phosphorus; the unit [`N.md`](./N.md) reads the same four images for nitrogen and ammonium.

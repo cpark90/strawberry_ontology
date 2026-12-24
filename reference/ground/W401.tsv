@@ -1,0 +1,42 @@
+id	locator	quote
+W401.q01	2 (3) flower bud differentiation	「とちおとめ」の花芽分化期は、平地育苗では９月25日頃である。早期夜冷育苗（８月上旬に処理を開始する夜冷育苗）では夜冷処理後26〜27日で花芽が分化し、普通夜冷育苗（８月下旬に処理を開始する夜冷育苗）では夜冷処理後20〜22日で分化期に達する。
+W401.q02	2 (3) flower bud differentiation	ポット育苗では、７月上旬に採苗すれば、９月中旬に花芽が分化する。７月中旬に子苗を無仮植で高冷地（標高1400ｍ）に山上げすると、花芽分化期は９月中旬頃となる
+W401.q03	2 (4) dormancy	休眠は「女峰」とほぼ同程度かわずかに浅い。５℃以下の低温遭遇時間が200時間をこえると葉柄の伸長はおう盛となり
+W401.q04	2 (4) dormancy	休眠は150時間前後の時、最も深く、時期的には11月中下旬となる
+W401.q05	table 5, flowers of the top cluster, start of harvest, flowers, yield g per plant, marketable %, fruit weight	早期夜冷 とちおとめ 17.5 11. 4 17.5 1015 91.2 16.8
+W401.q06	table 5, the same columns	普通夜冷 とちおとめ 12.0 11.20 12.0 775 92.0 18.0
+W401.q07	table 5, the same columns	低温暗黒 とちおとめ 13.7 11.20 13.7 757 91.7 18.2
+W401.q08	table 5, the same columns	高 冷 地 とちおとめ 11.8 11.11 11.8 683 88.4 16.2
+W401.q09	table 5, the same columns	ポ ッ ト とちおとめ 16.0 11.27 16.0 620 89.2 17.2
+W401.q10	table 5, note	注．収量は８ｇ以上を可販果として４月まで調査
+W401.q11	3 (2) a night-cooling nursery	夜冷処理は、日長時間を８時間、暗期の気温を10℃に設定して行う。
+W401.q12	3 (2) c dark cold treatment	処理開始は８月20〜25日頃を目標とする。これより処理時期が早いと花芽分化が不安定になりやすい。
+W401.q13	3 (2) c dark cold treatment	処理温度を13℃に設定し、入庫は苗温の低い早朝に行う。
+W401.q14	3 (2) c dark cold treatment	分化していなくても15日間を限度に出庫し、出庫後２日程度順化を行ってから定植する。
+W401.q15	3 (2) b pot nursery	窒素の施用は８月10日を目安に打ち切ることを基本とするが、「とちおとめ」では心止まり株の発生や定植後の初期生育の遅れにつながるので育苗後半の極端な肥切れはさける。定植時のクラウン径は10〜11mmを目標にする。
+W401.q16	3 (3) b planting	花芽分化７日後の定植では、分化時に定植したものに比べ、収量が約15％減少している。
+W401.q17	3 (3) a preparation of the field	基肥の窒素施用量は10ａ当たり15〜20kgを基準とし、堆肥を多く投入したり、残存肥料が多い場合には土壌診断に基づいて減肥をする。
+W401.q18	3 (3) a preparation of the field	定植床は畝幅110〜120cmの高畝とし
+W401.q19	3 (3) b planting	株間は収量、果実品質や管理労力の面から24cm程度に植え付ける。
+W401.q20	3 (4) a irrigation	活着後は土壌水分をｐＦ1.8程度に維持して草勢を確保する。
+W401.q21	3 (4) a irrigation	ドリップチューブを用い、総かん水量を同じにしてかん水間隔を変えた試験では、週２回または毎日少量かん水すると土壌水分が安定し、増収につながる
+W401.q22	3 (4) b start of insulation	保温開始は、花房の連続性を良くするため、第１次腋花房の花芽分化を確認してから行う。保温開始が早いと収穫期は早まるが、第１次腋花房の分化が遅れ、連続的な収穫が図れない。
+W401.q23	3 (4) b start of insulation	早期夜冷が10月10日、普通夜冷、ポット、高冷地、低温暗黒育苗では10月10〜15日、平地育苗では10月20〜25日頃となる。
+W401.q24	3 (4) b start of insulation	ハウス内温度が15℃以下となる10月下旬になったら夜間は天窓とサイドビニルも閉め、完全保温に入る。
+W401.q25	3 (4) b start of insulation, on the time from October 10 to 25	日中の温度は25℃を目標に管理する
+W401.q26	3 (4) b start of insulation	収穫期の温度管理は昼温25℃、夜温８℃を目標に管理するが、11月までは日中の高温に注意し、厳寒期はとくに夜温の確保につとめる。
+W401.q27	table 14, day temperature, yield g per plant, fruit weight, Brix, acid, firmness	21 455 15.7 9.6 0.70 81 25 529 16.4 9.2 0.70 79 29 513 16.2 9.5 0.71 71
+W401.q28	3 (4) b start of insulation	草丈24〜25cm、葉柄長14〜15cmを目標に葉面積と根量を十分に確保するように管理する
+W401.q29	3 (5) vigour in the cold season	頂花房の着果負担が大きい場合には、２次腋花房の出蕾、開花が遅れ、２月下旬から３月上旬にかけて収穫の中休みも生じる。
+W401.q30	3 (5) vigour in the cold season	「とちおとめ」の電照開始時期は、生育の停滞が早くから始まる早期作型では11月下旬、その他の作型では12月上中旬が適当である。
+W401.q31	3 (5) vigour in the cold season	開始時期が早すぎると過繁茂となって品質の低下やがく焼け果の発生を招くので草勢が強い場合には遅らせる
+W401.q32	3 (5) vigour in the cold season	電照処理での葉柄長は20cm以内を目標にする。
+W401.q33	3 (5) vigour in the cold season	開始時期が遅いと効果が少なく１月中旬に開始した場合には全く効果はみられない。
+W401.q34	3 (5) vigour in the cold season	深さ15cmの地温を16℃程度に加温してやると、厳寒期の葉の展開が促進され、第２次腋花房以降の収量が顕著に増加する。
+W401.q35	3 (5) vigour in the cold season	遅くとも12月上旬から加温を始める必要がある
+W401.q36	3 (6) lighting, carbon dioxide and soil heating	ハウス内炭酸ガス濃度の低下する日の出から換気する時間まで、ハウス内濃度を700〜1000ppmに維持するように施用する
+W401.q37	3 (6) lighting, carbon dioxide and soil heating	電照と炭酸ガス施用の組合せで相乗効果が高く17％増収し、電照・炭酸ガス施用・地中加温の３つとも実施した場合には24％増収した。
+W401.q38	table 20, yield t, gross return, cost, difference in 10,000 yen per 10 a	無処理 5.4 661 0 661
+W401.q39	table 20, the same columns	電照＋炭酸ガス 6.3 754 25 729
+W401.q40	table 20, the same columns	電照＋炭酸ガス＋地中加温 6.7 799 57 742
+W401.q41	table 20, note	収量は7600株／10ａとし

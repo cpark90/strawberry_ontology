@@ -1,13 +1,22 @@
 ---
 type: term
-title: "수막 (water curtain)"
-category: "환경(environment)"
-summary: "물을 흘려 야간 보온·주간 냉방하는 시설"
+title: "Water curtain"
+category: "environment"
+summary: "The installation that runs water to retain heat at night and to cool by day"
 order: 8
 ---
+# Water curtain
 
-# 수막 (water curtain)
+## Definition
 
-수막(water curtain)은 지하수를 피복재 사이로 흘려 야간에 보온하고 주간에 냉방하는 시설이다.
+A water curtain is the installation that runs groundwater between the covering materials to retain heat at night and to cool by
+day.
 
-- 사용처: `knowledge/environment/facilities/`(보온·냉방 관리).
+## Use
+
+- **Used in**: [`../knowledge/environment/facilities/`](../knowledge/environment/facilities/), for the management of heat
+  retention and of cooling.
+
+## Sources
+
+none

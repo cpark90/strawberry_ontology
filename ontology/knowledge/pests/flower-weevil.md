@@ -1,23 +1,80 @@
 ---
 id: PEST_FLOWER_WEEVIL
 type: knowledge
-title: "딸기꽃바구미 (flower weevil)"
+title: "Flower weevil"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Flower weevil
 
-# pests/flower-weevil (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 딸기꽃바구미  [PEST_FLOWER_WEEVIL]
-- **발생조건/발생특성**: PDF1 p100: "뿌리와 잎을 가해하여 생육부진과 시듦 증상을 일으킨다", "성충은 7~8mm의 진한황색", "유충은 10mm의 긴 원통형임", "성충은 토양부근에서 월동함", "작물주위 토양에 500개 산란", "성충은 7~8월 최대 발생함". (주의: p99 딸기잎벌레와 동일 원문 — 위 OCR 주의 참조.)
-- **증상/피해**: PDF1 p100: "성충은 잎을 둥근 고리모양으로 갉아먹어 잎이 마른다", "유충은 잔뿌리를 갉아먹다가 점차 굵은 뿌리로 이동한다", "건전 포기가 갑자기 시들고 점차 말라 죽는다".
-- **전염/전파**: PDF1 p100: "10일후 부화하여 뿌리가해", "유충은 1개월후 번데기가 됨".
-- **방제/관리**: PDF1 p100: "정식전 토양살충제 뿌린다", "정식후 10일경 살충제를 관주하여 유충발생을 최소화한다", "성충발생초기에 엽면살포함". PDF1 p100: "등록약제가 없으므로 관행 방제한다".
+This unit holds the entry of the strawberry flower weevil on PDF1 p100. The pest damages the roots and the leaves and causes poor
+growth and wilting [PDF1.p100.q13]; the adults occur at their maximum in July to August [PDF1.p100.q03]. No product is registered,
+so control follows conventional practice [PDF1.p100.q12]. The text of p100 is identical to the text of the strawberry leaf beetle
+on p99 (see Limits).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Damage type**: the pest damages the roots and the leaves and causes poor growth and wilting symptoms [PDF1.p100.q13].
+- **Adult**: the adult measures 7 to 8 mm and is deep yellow [PDF1.p100.q14].
+- **Larva**: the larva is a long cylinder of 10 mm [PDF1.p100.q15].
+- **Overwintering**: the adults overwinter near the soil [PDF1.p100.q01].
+- **Egg laying**: 500 eggs are laid in the soil around the crop [PDF1.p100.q02].
+- **Peak**: the adults occur at their maximum in July to August [PDF1.p100.q03].
 
-- `PDF1-p100-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p100-01.jpg) — **관찰**: 잎 위 갈색 딱정벌레형 성충 1마리 근접. 둥근 몸통, 짧은 주둥이형 두부. **근거**: p100의 "성충은 7~8mm의 진한황색", "성충은 잎을 둥근 고리모양으로 갉아먹어 잎이 마른다" (PDF1 p100). **진단 활용**: 잎 위 갈색 성충 = 딸기꽃바구미(flower weevil) 성충 동정 신호.
-- `PDF1-p100-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p100-02.jpg) — **관찰**: 딸기 신엽이 오그라들고 말려 위축된 모습. 잎이 정상 전개되지 못함. **근거**: p100의 "뿌리와 잎을 가해하여 생육부진과 시듦 증상을 일으킨다", "건전 포기가 갑자기 시들고 점차 말라 죽는다" (PDF1 p100). **진단 활용**: 신엽 위축·시듦 = 뿌리·잎 가해에 따른 생육부진 신호.
-- `PDF1-p100-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p100-03.jpg) — **관찰**: 흰 배경의 성충 표본. 긴 주둥이(rostrum)와 무릎처럼 꺾인 더듬이가 뚜렷한 전형적 바구미(weevil) 형태. **근거**: p100의 성충 형태 서술(바구미류) (PDF1 p100). **진단 활용**: 긴 주둥이·꺾인 더듬이 = 바구미과 동정의 핵심 형태 특징.
+## Symptoms
+
+- **Leaves**: the adults gnaw the leaves in the shape of round rings and the leaves dry out [PDF1.p100.q06].
+- **Roots**: the larvae gnaw the fine roots and move gradually to the thick roots [PDF1.p100.q07].
+- **Whole plant**: healthy plants wilt suddenly, then gradually dry out and die [PDF1.p100.q08].
+
+## Spread
+
+- **Hatching**: the eggs hatch after 10 days and the larvae damage the roots [PDF1.p100.q04].
+- **Pupation**: the larvae become pupae after 1 month [PDF1.p100.q05].
+
+## Management
+
+- **Before transplanting**: a soil insecticide is applied before transplanting [PDF1.p100.q09].
+- **After transplanting**: an insecticide is drenched about 10 days after transplanting to minimize the occurrence of larvae
+  [PDF1.p100.q10].
+- **Adults**: a foliar spray is applied at the beginning of adult occurrence [PDF1.p100.q11].
+- **Registration**: no product is registered, so control follows conventional practice [PDF1.p100.q12].
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p100-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p100-01.jpg), PDF1 p100)
+  - **Observation**: close-up of one brown beetle-like adult on a leaf. The body is round and the head has a short snout.
+  - **Ground**: the statements of p100 that the adult measures 7 to 8 mm and is deep yellow [PDF1.p100.q14] and that the adults gnaw
+    the leaves in the shape of round rings and the leaves dry out [PDF1.p100.q06].
+  - **Use for diagnosis**: a brown adult on a leaf is a sign for the identification of the adult of the strawberry flower weevil.
+- `PDF1-p100-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p100-02.jpg), PDF1 p100)
+  - **Observation**: new strawberry leaves that are curled, rolled and shriveled. The leaves do not expand normally.
+  - **Ground**: the statements of p100 that the pest damages the roots and the leaves and causes poor growth and wilting symptoms
+    [PDF1.p100.q13] and that healthy plants wilt suddenly, then gradually dry out and die [PDF1.p100.q08].
+  - **Use for diagnosis**: shriveled and wilted new leaves are a sign of poor growth that follows damage to the roots and the
+    leaves.
+- `PDF1-p100-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p100-03.jpg), PDF1 p100)
+  - **Observation**: an adult specimen on a white background. It has the typical form of a weevil, with a distinct long snout
+    (rostrum) and antennae bent like a knee.
+  - **Ground**: the description of the adult form on p100 (weevils) (PDF1 p100).
+  - **Use for diagnosis**: a long snout and bent antennae are the key morphological features for the identification of the weevil
+    family.
+
+## Limits
+
+- The text of PDF1 p100 (strawberry flower weevil) is the same as the text of p99 (strawberry leaf beetle). The source gives no
+  description that separates the species, or the repetition is an OCR duplication; the original PDF needs to be checked again.
+  The note on this repetition is in [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md).

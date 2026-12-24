@@ -1,15 +1,30 @@
 ---
 id: HARM_NI
 type: knowledge
-title: "니켈 (Ni)"
+title: "Nickel (Ni)"
 status: draft
+domain: nutrients
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Nickel (Ni)
 
-# nutrients/harmful/Ni (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Nickel is held here as a harmful element. Aluminium (Al), nickel (Ni) and selenium (Se) in particular are known to be, on the contrary, harmful to the growth of plants [PDF2.p001.q03].
 
-## 니켈 (Ni)  [entity id: HARM_NI]  (유해원소)
+## Mention
 
-- **언급**: PDF2 p1: "특히 알루미늄(Al), 니켈(Ni), 셀레늄(Se) … 은 식물의 생육에는 오히려 해로운 것으로 알려져 있다."
-- **그 외 역할·증상·정량·교정**: 근거 없음(reference에 유해원소 목록 언급 외 상세 서술 없음).
+- **Harmful element**: aluminium (Al), nickel (Ni) and selenium (Se) in particular are known to be, on the contrary, harmful to the growth of plants [PDF2.p001.q03].
+
+## Limits
+
+- No source for the role, the symptoms, the quantitative criteria or the correction of nickel: the sources hold no detailed statement beyond the mention of nickel in the list of harmful elements.
+- The cited sentence on harmful elements is abridged: the passage between selenium (Se) and the predicate is elided.

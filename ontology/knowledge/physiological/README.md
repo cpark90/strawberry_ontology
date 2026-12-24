@@ -1,45 +1,38 @@
 ---
 type: index
-title: "생리장해 (physiological disorders)"
+title: "Physiological disorders"
 ---
-# physiological — 생리장해 지식 (draft)
+# Physiological disorders
 
-> 상태: draft
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md) (대항목 개요 + 하위 장해 목록)
+The units of this directory hold the knowledge of the physiological disorders of the strawberry: an overview of the domain and the list of its disorders.
 
-**소스 (read-only, 페이지 마커 포함)**
-- `scratchpad/ref_text/pdf1_clean.txt` (주 소스: 딸기 재배 일반·생리장해) — 인용 표기 `PDF1 p{N}`
-- `scratchpad/ref_text/pdf3.txt` (보조: 양분 결핍·EC·pH 진단) — 인용 표기 `PDF3 p{N}`
+The units draw on two sources in the main: PDF1 (`reference/text/pdf1_clean.txt`, strawberry cultivation in general and physiological disorders, the main source, cited as `PDF1 p{N}`) and PDF3 (`reference/text/pdf3.txt`, diagnosis of nutrient deficiency, EC and pH, a supporting source, cited as `PDF3 p{N}`). The unit [poor-color.md](poor-color.md) also cites PDF2 (`reference/text/pdf2_clean.txt`), cited as `PDF2 p{N}`. The source texts carry page markers and are read-only. Every statement is grounded in the source text and carries its page. An item for which the sources give nothing is stated as "no source". Numbers, cultivar names and terms are kept as the source gives them; nothing is estimated or invented.
 
-**규칙**: 모든 서술은 원문 직접 인용으로 grounding한다. 근거가 없으면 "근거 없음"으로 명시한다.
-수치·품종명·용어는 원문 그대로 유지하며 추정·창작하지 않는다.
+## Organization
 
-## 조직 규칙
+Each disorder of this domain is one unit. Each unit holds the statements of the sources on its disorder, with every page citation and every "no source" mark kept. A unit of knowledge is grounded domain knowledge that is independent of diagnosis; the diagnoses and their threshold conditions are defined and extended in `../../diagnoses/`, with these units as their ground (`grounded_in`).
 
-이 대항목(생리장해)의 각 `## <장해>` 섹션은 개별 문서로 분할했다. 각 하위 문서는 원본의 해당
-섹션을 그대로(모든 `PDF{n} p{N}: "인용"`·"근거 없음" 보존) 옮긴 것이다. 지식 문서는 진단과
-독립적인 **grounded 도메인 지식**이며, 진단·임계 조건은 `../../diagnostics/`에서 이
-지식을 근거(`grounded_in`)로 삼아 정의·확장한다.
+## Disorders
 
-## 하위 장해 목록
+| Unit | Disorder | Id |
+|---|---|---|
+| [cold-injury.md](cold-injury.md) | Cold injury | `PHY_COLD_INJURY` |
+| [deformed-fruit.md](deformed-fruit.md) | Deformed fruit | `PHY_DEFORM_FRUIT` |
+| [plant-fatigue.md](plant-fatigue.md) | Plant fatigue | `PHY_PLANT_FATIGUE` |
+| [overgrowth.md](overgrowth.md) | Overgrowth | `PHY_OVERGROWTH` |
+| [tip-burn.md](tip-burn.md) | Tip burn | `PHY_TIP_BURN` |
+| [root-disorder.md](root-disorder.md) | Fruiting-stage root disorder | `PHY_ROOT_DISORDER` |
+| [chemical-injury.md](chemical-injury.md) | Chemical injury | `PHY_CHEMICAL_INJURY` |
+| [chlorosis-chem.md](chlorosis-chem.md) | Chlorosis | `PHY_CHLOROSIS_CHEM` |
+| [growth-arrest.md](growth-arrest.md) | Growth arrest | `PHY_GROWTH_ARREST` |
+| [hard-fruit.md](hard-fruit.md) | Hard fruit | `PHY_HARD_FRUIT` |
+| [leaf-curl.md](leaf-curl.md) | Leaf curl | `PHY_LEAF_CURL` |
+| [low-sugar.md](low-sugar.md) | Low sugar | `PHY_LOW_SUGAR` |
+| [poor-color.md](poor-color.md) | Poor color | `PHY_POOR_COLOR` |
+| [soft-fruit.md](soft-fruit.md) | Soft fruit | `PHY_SOFT_FRUIT` |
+| [unpollinated-fruit.md](unpollinated-fruit.md) | Unpollinated fruit | `PHY_UNPOLLINATED_FRUIT` |
 
-| 문서 | 장해 (entity id) |
-|---|---|
-| [cold-injury.md](cold-injury.md) | 동해/냉해 (cold injury) `[PHY_COLD_INJURY]` |
-| [deformed-fruit.md](deformed-fruit.md) | 기형과 (deformed fruit) `[PHY_DEFORM_FRUIT]` |
-| [plant-fatigue.md](plant-fatigue.md) | 주 피로현상 (plant fatigue) `[PHY_PLANT_FATIGUE]` |
-| [overgrowth.md](overgrowth.md) | 웃자람/도장 (overgrowth) `[PHY_OVERGROWTH]` |
-| [tip-burn.md](tip-burn.md) | 잎끝마름 (tip burn) `[PHY_TIP_BURN]` |
+## Disorders held in other domains
 
-> 이전됨: **염류장해**(salt injury)는 EC 기반이라 `../substrate/salt-injury.md`(SUB_SALT_INJURY)로,
-> **영양 과부족 장해**(nutrient imbalance)는 원소 균형이라 `../nutrients/nutrient-imbalance.md`(NUT_IMBALANCE)로 이동.
-| [root-disorder.md](root-disorder.md) | 결실기 근권 장해 (fruiting-stage root disorder) `[PHY_ROOT_DISORDER]` |
-| [chemical-injury.md](chemical-injury.md) | 약해 (chemical injury) `[PHY_CHEMICAL_INJURY]` |
-| [chlorosis-chem.md](chlorosis-chem.md) | 퇴록 (chlorosis) `[PHY_CHLOROSIS_CHEM]` |
-| [growth-arrest.md](growth-arrest.md) | 순멎이 장해 (growth arrest) `[PHY_GROWTH_ARREST]` |
-| [hard-fruit.md](hard-fruit.md) | 딱딱한과 (hard fruit) `[PHY_HARD_FRUIT]` |
-| [leaf-curl.md](leaf-curl.md) | 축엽 (leaf curl) `[PHY_LEAF_CURL]` |
-| [low-sugar.md](low-sugar.md) | 당도저하 (low sugar) `[PHY_LOW_SUGAR]` |
-| [poor-color.md](poor-color.md) | 착색불량 (poor color) `[PHY_POOR_COLOR]` |
-| [soft-fruit.md](soft-fruit.md) | 무름과 (soft fruit) `[PHY_SOFT_FRUIT]` |
-| [unpollinated-fruit.md](unpollinated-fruit.md) | 불수정과 (unpollinated fruit) `[PHY_UNPOLLINATED_FRUIT]` |
+- **Salt injury**: the disorder is based on EC and is held in [`../substrate/salt-injury.md`](../substrate/salt-injury.md) (`SUB_SALT_INJURY`).
+- **Nutrient imbalance**: the disorder concerns the balance of the elements and is held in [`../nutrients/nutrient-imbalance.md`](../nutrients/nutrient-imbalance.md) (`NUT_IMBALANCE`).

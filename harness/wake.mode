@@ -1,0 +1,5 @@
+# Wake switch of the role sessions, read at every hook run: the first line that starts with a letter.
+#   rewake  the Stop hook wait-inbox.sh (asyncRewake) waits on the inbox and wakes the session; the safety net passes
+#   guard   the waiter exits at once; the safety net stop-check.sh blocks a turn end while the role's watch.sh is not alive
+#   off     no wake hook acts; the session keeps its watch by hand (harness/README.md, Receive watch)
+guard

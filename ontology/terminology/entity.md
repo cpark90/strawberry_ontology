@@ -1,15 +1,25 @@
 ---
 type: term
-title: "엔티티 (entity)"
-category: "온톨로지 체계(system)"
-summary: "진단·feature·zone·label 등 온톨로지가 정의하는 기본 개체"
+title: "Entity"
+category: "system"
+summary: "A basic object that the knowledge base defines, such as a diagnosis, a feature or a zone"
 order: 4
 ---
+# Entity
 
-# 엔티티 (entity)
+## Definition
 
-엔티티(entity)는 진단(diagnosis)·feature·zone·label 등 온톨로지가 정의하는 기본 개체다. 규칙·산문은
-엔티티를 정규 id로 참조한다.
+An entity is a basic object that the knowledge base defines, such as a diagnosis, a feature or a zone. Rules and prose refer to an
+entity by its canonical id.
 
-- 관련: registry(SSOT 등록부), 정규화 표현(normalized expression).
-- 사용처: `entities/`(diagnoses·features·zones·labels).
+## Use
+
+- **Related**: the registry, the one document that registers the entities of one kind, and the term
+  [normalized expression](normalized-expression.md).
+- **Used in**: the registries under [`entities/`](../entities/README.md): [features](../entities/features.md),
+  [zones](../entities/zones.md) and [quantities and graded terms](../entities/terms.md). The diagnoses stand under
+  [`diagnoses/`](../diagnoses/README.md).
+
+## Sources
+
+none

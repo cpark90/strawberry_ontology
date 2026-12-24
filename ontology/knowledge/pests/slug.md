@@ -1,23 +1,82 @@
 ---
 id: PEST_SLUG
 type: knowledge
-title: "민달팽이류 (slug)"
+title: "Slug"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Slug
 
-# pests/slug (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 민달팽이류  [PEST_SLUG]
-- **발생조건/발생특성**: 낮에 숨고 밤에 활동, 몸길이 60mm 담갈색, 유기물 다투입시 다발. PDF1 p104: "낮에는 그늘에 숨어 있다가 밤에 활동하며 피해를 준다", "몸길이가 60mm로 담갈색임", "다량의 유기물 투입시 다발생한다", "관수량이 많고 가온포장에서 많음".
-- **증상/피해**: PDF1 p104: "잎,꽃,열매에 불규칙한 식흔을 만들며 병해 발생의 원인이 된다", "주로 육묘기에 잎,신초등 연약한 부위를 식해하며 심할땐 그물모양된다", "보온후 딸기를 갉아 상품성을 잃음".
-- **전염/전파(병해 매개)**: PDF1 p104: "잿빛곰팡이병균을 옮긴다", "가온포장은 겨울에도 활발히 활동함".
-- **방제/관리**: PDF1 p104: "포장내 정밀관수로 과습 방지함", "수박,메론껍질이나 배추잎으로 유인하여 포살한다", "판매되는 미끼제 메수롤을 이용한다", "곤충병원성선충인 천적을 이용한다".
+Slugs hide during the day and are active at night [PDF1.p104.q02], have a body length of 60 mm and a light brown color
+[PDF1.p104.q03], and occur in quantity when a large amount of organic matter is applied [PDF1.p104.q04]. They make irregular
+feeding marks on leaves, flowers and fruit [PDF1.p104.q06] and carry the pathogen of gray mold [PDF1.p104.q09].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Activity**: slugs hide in the shade during the day, are active at night and cause damage then [PDF1.p104.q02].
+- **Form**: the body length is 60 mm and the color is light brown [PDF1.p104.q03].
+- **Organic matter**: slugs occur in quantity when a large amount of organic matter is applied [PDF1.p104.q04].
+- **Irrigation and heating**: slugs are frequent where the amount of irrigation is large and in heated fields [PDF1.p104.q05].
 
-- `PDF1-p104-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p104-01.jpg) — **관찰**: 4분할 세로 도표. 잎 위 여러 색(흑회색·담갈색·갈색)의 민달팽이 성체가 더듬이를 내밀고 있음. **근거**: p104의 "몸길이가 60mm로 담갈색임" — 민달팽이 형태 (PDF1 p104). **진단 활용**: 담갈색 무각(no shell) 연체 = 민달팽이(slug) 성체 직접 동정 신호.
-- `PDF1-p104-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p104-02.jpg) — **관찰**: 잎 위 갈색·적갈색 민달팽이 1마리와 주변의 검은 배설물, 잎 식흔. **근거**: p104의 "잎,꽃,열매에 불규칙한 식흔을 만들며 병해 발생의 원인이 된다" (PDF1 p104). **진단 활용**: 민달팽이 + 검은 배설물·식흔 = 가해 확인 신호.
-- `PDF1-p104-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p104-03.jpg) — **관찰**: 잎 위 회갈색·연보라 민달팽이와 잎 가장자리의 불규칙·그물모양 식흔. 잎이 상추류로 보여 딸기가 아닐 수 있음. **근거**: p104의 "심할땐 그물모양된다" (PDF1 p104). **진단 활용**: 그물모양 식흔 = 민달팽이 심한 식해의 잎 신호(기주는 딸기 외 잎일 가능성 유의).
+## Symptoms
+
+- **Feeding marks**: slugs make irregular feeding marks on leaves, flowers and fruit, and these become a cause of disease
+  [PDF1.p104.q06].
+- **Nursery period**: mainly in the nursery period, slugs feed on tender parts such as leaves and new shoots, and in severe cases
+  these parts become net-like [PDF1.p104.q07].
+- **Fruit**: after the start of heat retention, slugs gnaw the strawberries, which lose their marketability [PDF1.p104.q08].
+
+## Spread
+
+This section covers the vectoring of disease.
+
+- **Gray mold**: slugs carry the pathogen of gray mold [PDF1.p104.q09].
+- **Winter**: in heated fields, slugs are active even in winter [PDF1.p104.q01].
+
+## Management
+
+- **Irrigation**: excess moisture is prevented by precise irrigation inside the field [PDF1.p104.q10].
+- **Luring**: slugs are lured with rinds of watermelon or melon or with leaves of Chinese cabbage, then caught and killed
+  [PDF1.p104.q11].
+- **Bait**: a bait product on sale is used, for which the source names one product [PDF1.p104.q12]; the name is not reproduced
+  here.
+- **Natural enemy**: entomopathogenic nematodes are used as a natural enemy [PDF1.p104.q13].
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p104-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p104-01.jpg), PDF1 p104)
+  - **Observation**: a vertical chart of four panels. Adult slugs of several colors (black-gray, light brown, brown) on leaves
+    extend their tentacles.
+  - **Ground**: the form of the slug, in line with the statement of p104 that the body length is 60 mm and the color is light
+    brown [PDF1.p104.q03].
+  - **Use for diagnosis**: a light brown mollusc with no shell is a direct sign for the identification of an adult slug.
+- `PDF1-p104-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p104-02.jpg), PDF1 p104)
+  - **Observation**: one brown to reddish-brown slug on a leaf, with black excreta around it and feeding marks on the leaf.
+  - **Ground**: the statement of p104 that slugs make irregular feeding marks on leaves, flowers and fruit, and that these become
+    a cause of disease [PDF1.p104.q06].
+  - **Use for diagnosis**: a slug together with black excreta and feeding marks is a sign that confirms the damage.
+- `PDF1-p104-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p104-03.jpg), PDF1 p104)
+  - **Observation**: a gray-brown to pale purple slug on a leaf, with irregular, net-like feeding marks at the leaf margin. The
+    leaf looks like a lettuce-type leaf; the host is not confirmed as strawberry.
+  - **Ground**: the statement of p104 that in severe cases the parts become net-like [PDF1.p104.q14].
+  - **Use for diagnosis**: net-like feeding marks are the leaf sign of severe feeding by slugs; the host leaf is not confirmed as a
+    strawberry leaf.
+
+## Limits
+
+- The image `PDF1-p104-03` shows a leaf that looks like a lettuce-type leaf; the host is not confirmed as strawberry.
+- The product name of PDF1 p104 is not reproduced in this unit; the ground record holds the original wording.

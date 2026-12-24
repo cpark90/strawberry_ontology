@@ -1,16 +1,25 @@
 ---
 type: term
-title: "EC 전기전도도 (electrical conductivity)"
-category: "근권·상토(root zone)"
-summary: "근권 무기양분 총 농도를 전기전도도로 나타낸 값(dS/m)"
+title: "Electrical conductivity"
+category: "root zone"
+summary: "The total concentration of dissolved mineral nutrients in the root zone, expressed as conductivity in dS/m"
 order: 3
 ---
+# Electrical conductivity
 
-# EC 전기전도도 (electrical conductivity)
+## Definition
 
-EC(전기전도도, electrical conductivity)는 근권부에 용해된 무기양분 총 농도(total salt concentration)를
-전기전도도로 나타낸 값(dS/m)이다. 개별 원소 농도는 EC로 측정되지 않는다.
+Electrical conductivity (EC) is the total concentration of the mineral nutrients dissolved in the root zone (the total salt
+concentration), expressed as electrical conductivity in dS/m. The concentration of a single element is not measured by EC.
 
-- entity id: `SUB_EC` · 관련 feature: `FT_REC`·`FT_REC_MAX`, 라벨 `LB_ROOT_EC_LOW`·`LB_ROOT_ECHIGH`.
-- 사용처: `knowledge/substrate/ec.md`(SSOT).
-- 근거: EC 정의(PDF2 p16·p18), 결핍 하한 0.30 dS/m 이하(PDF3 p3), 혼합상토 해석표(PDF3 p16).
+## Use
+
+- **Unit id**: `SUB_EC`.
+- **Related features**: `FT_REC` and `FT_REC_MAX`, with the conditions of low and of high EC of the root zone.
+- **Used in**: the unit [substrate EC](../knowledge/substrate/ec.md), which is the original of the definition.
+
+## Sources
+
+- The source defines EC (PDF2 p16, PDF2 p18).
+- The lower limit, at which deficiencies appear, is 0.30 dS/m or below (PDF3 p3).
+- The source gives an interpretation table for a mixed substrate (PDF3 p16).

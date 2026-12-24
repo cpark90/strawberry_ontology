@@ -1,21 +1,25 @@
 ---
 type: index
-title: "뿌리·시들음 의심 증상 체크리스트 (root/wilt symptom checklist)"
+title: "Root and wilt symptom checklist"
 ---
+# Root and wilt symptom checklist
 
-# 뿌리·시들음 의심 증상 체크리스트 (root/wilt symptom checklist)
+This directory holds the checklist of the symptoms that point to the roots and to wilting. When the symptoms of its unit are
+seen, root development failure or a disorder of the root zone is suspected (`DX_ROOT_POOR`,
+[../../../diagnoses/root-development-failure.md](../../../diagnoses/root-development-failure.md)), and the root zone is checked:
+the temperature of the substrate, its water content and its EC. The source is PDF1 p107; the text of the source is under
+`reference/text/`.
 
-아래 증상이 보이면 **뿌리 발육 부진·근권 장해(→ `../../../grounding/DX_ROOT_POOR.md`)**를 의심해
-근권(배지온·함수율·EC)을 점검한다. 출처: `reference/about_strawberry1.pdf` p107.
+## Units of observation
 
-## 관찰 문서
-
-| 문서 | 내용 |
+| Unit | Content |
 |---|---|
-| [root-observation-items.md](root-observation-items.md) | 뿌리·줄기·잎·시들음 관찰 항목(PDF1 p107) |
+| [root-observation-items.md](root-observation-items.md) | Items of observation on the roots, the stem, the leaves and wilting (PDF1 p107) |
 
-## 온톨로지 연관
+## Related units
 
-- 진단 결과: `../../../grounding/DX_ROOT_POOR.md`(고EC·삼투·저온·과습→뿌리 억제), `../../substrate/ec.md`.
-- 관찰 프로토콜: [../inspection-protocol/README.md](../inspection-protocol/README.md) · 비영양 원인 배제:
-  [../differential-checklist/README.md](../differential-checklist/README.md).
+- **Result of diagnosis**: `DX_ROOT_POOR`
+  ([../../../diagnoses/root-development-failure.md](../../../diagnoses/root-development-failure.md)): high EC, osmotic pressure,
+  low temperature and over-wetting suppress the roots. The substrate EC is in [../../substrate/ec.md](../../substrate/ec.md).
+- **Protocol of observation**: [../inspection-protocol/README.md](../inspection-protocol/README.md).
+- **Exclusion of non-nutritional causes**: [../differential-checklist/README.md](../differential-checklist/README.md).

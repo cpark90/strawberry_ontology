@@ -1,0 +1,17 @@
+id	locator	quote
+W400.q01	1 summary of the result	とちあいかの促成作型（収穫期間 10～7 月）において、赤色 LED による日長延長処理、炭酸ガスの日中施用、クラウン部温度制御技術などの複合的な環境制御により、単収 12t/10a 以上が確保できた。
+W400.q02	4 conditions of the demonstration, 2020	栽培様式 閉鎖型養液栽培システム（給液：栃木いちご処方）
+W400.q03	4 conditions of the demonstration, 2020	作型 夜冷作型（9/3定植 収穫期間：10～7月）
+W400.q04	4 conditions of the demonstration, 2020	栽植密度 8,230株/10a（畝間135cm、株間18cm）
+W400.q05	4 conditions, temperature: morning, afternoon, minimum	保温開始（11/4~) 25℃ 23℃ 8℃以上 厳寒期(12/15~) 27℃ 27℃ 8℃以上 暖候期(2/12~) 25℃ 23℃ 8℃以上
+W400.q06	4 conditions of the demonstration, 2020	赤色LED処理 15時間日長（11/25~1/31）、12～13時間日長（2/1～2/11）
+W400.q07	4 conditions of the demonstration, 2020	炭酸ガス処理 600~800ppm日中施用（11/5~3/31）
+W400.q08	4 conditions of the demonstration, 2020	培地加温 15℃以下で加温(11/4~3/31)
+W400.q09	4 conditions, control of the crown temperature	冷却･･･ 18℃の冷水をハウス内気温が20℃以上の時に通水する（9/3~10/2、4/1~7/31)
+W400.q10	4 conditions, control of the crown temperature	35℃の温水をハウス内気温が10℃以下の時に通水する（11/4~2/12)
+W400.q11	5 results (1)	赤色 LED による日長延長処理は、二次腋花房以降の着果数が増え、一果重が大きくなり無処理区よりも 1 割程度増収となった
+W400.q12	5 results (2)	炭酸ガス施用は、午前午後の換気温度を 27℃とし、600～800ppm で施用することにより、葉の展開が早くなり、二次腋花房以降の収量が増加したことで、2 割程度の増収効果が認められた
+W400.q13	5 results (3)	とちあいかはなつおとめより１割程度多収で、密植栽培区（株間 18cm）が最も多収で、単収 10.9t/10a となった。
+W400.q14	5 results (4)	単収はいずれの区も 12t/10a 以上となった（図１）。クラウン加温区は、無処理区より三次腋花房以降の開花が早まり、収穫果数が増加し、収量は５％増加した
+W400.q15	table 2, marketable yield per plant by month, sum, fruits, mean weight	クラウン加温区 116 79 141 186 160 242 341 165 123 1,554 (105) 89.3 17.4 無処理区 113 62 150 201 190 199 249 206 116 1,486 (100) 86.9 17.1
+W400.q16	5 results (3), 2016 to 2019	クラウン部加温処理により、とちあいかでは先端障害果の減少が認められたが、一果重が小さくなり多収とはならず

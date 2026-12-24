@@ -1,0 +1,16 @@
+id	locator	quote
+W186.q01	introduction	배액을 재활용하는 순환식 수경재배 비율은 우리나라 5% 미만인 실정이며 대부분 비순환식 수경재배로 양액을 공급하고 있다(Lee와 Kim, 2019).
+W186.q02	materials and methods, 1	2019년 8월 28일 빗물저류조에서 집수한 빗물(EC 0.14dS·m-1, pH 7.42)로 코이어 배지를 7일동안 포수한 후 9월 4일 EC 1.0dS·m-1 배양액으로 6일동안 포수하여 양이온이 흡착되도록 하였다.
+W186.q03	materials and methods, 1	코이어 배지는 효성오앤비(HyoSung ONB, Daejeon, Korea)에서 수입한 칩:더스트 비율 6:4(100cm×20cm×10cm), 정식 구멍 10공, 배액 구멍 4공 슬라브를 사용하였다.
+W186.q04	materials and methods, 1	양액은 딸기 전용 국립원예특작과학원 표준 배양액을 공급하였다(다량원소 No3-N 6.0me∙L-1, NH4-N 0.2me∙L-1, PO4-P 2.0me∙L-1, K 3.5me∙L-1, Ca 3.0me∙L-1, Mg 1.0me∙L-1, SO4-S 1.0me∙L-1; 미량원소 Fe 1.30mg∙L-1, B 0.30mg∙L-1, Mn 0.30mg∙L-1, Zn 0.30mg∙L-1, Cu 0.02mg∙L-1, Mo 0.01mg∙L-1).
+W186.q05	materials and methods, 2	모든 처리에서 1회 급액량은 50mL로 설정하였고, 일출 1시간 30분 후 1회 급액, 일몰 2시간 전 급액 종료하였다.
+W186.q06	materials and methods, 2	외부 일사량을 측정하여 일정 적산 일사량 기준 100J∙cm-2, 150J∙cm-2, 250J∙cm-2에 도달하면 1회 급액하고, 30분 대기 후 일사량이 다시 누적되도록 설정하였다.
+W186.q07	materials and methods, 2	FDR 타입의 토양수분센서(CS616, Campbell Scientific Inc., Utah, USA)를 이용하여 측정한 배지 수분 함량이 60% 미만이면 1회 강제 급액 후 30분 대기 하는 급액 조건을 12시 이전 오전 시간대에 추가로 설정하였다.
+W186.q08	materials and methods, 2	대조구인 타이머 제어는 급액 시간을 농가 관행으로 가장 많이 쓰고 있는 하루 5회 8시, 10시, 12시, 14시, 16시로 고정하였다.
+W186.q09	results and discussion	타이머 제어 시 평균 일일 주당 급액량은 220mL로 나타났고, 100, 150, 250J∙cm-2에서 각각 249, 230 및 171mL로 조사되었다.
+W186.q10	results and discussion	딸기 재배 시 일일 관수량은 주당 200－300mL로 알려져 있으며(RDA, 2019) 250J∙cm-2 기준으로 급액 시 작물이 적정 생육을 유지하기 위한 필요량보다 적은 양이 급액된 것으로 판단된다.
+W186.q11	results and discussion	배액량에서 급액량을 나눈 배액률은 전체 복합 제어 처리구에서 47－49%로 비슷한 수준이었다(Data not shown).
+W186.q12	results and discussion	타이머 제어, 100, 150, 250J∙cm-2에서 평균 배액 EC는 각각 1.06, 1.05, 1.09 및 1.17ds∙m-1로 측정되었다.
+W186.q13	results and discussion	급액 pH는 모든 처리구에서 평균 7.03－7.13 수준으로 공급하였고 배액 pH는 7.27－7.50 수준으로 처리 간 유의한 차이가 나타나지 않았다(Data not shown).
+W186.q14	Korean abstract	타이머 급액 방법은 재배 환경, 작물의 생육 단계, 배지 수분 함량 등을 고려하기 어려워 작물을 최적 수준으로 관리하지 못하고, 급액 관리의 정확성이 결여되는 문제점이 있다.
+W186.q15	Korean abstract	수량 또한 타이머 제어 방법보다 복합 제어 방법에서 유의하게 높았으며 적산 일사량 기준이 작을수록 초기 수량이 증가하였다.

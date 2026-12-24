@@ -1,16 +1,27 @@
 ---
 type: term
-title: "뿌리 발육 부진 (root development failure)"
-category: "진단(diagnosis)"
-summary: "고EC·저온·과습으로 뿌리 활력과 지상부 생육이 함께 둔화되는 전신성 장해"
+title: "Root development failure"
+category: "diagnosis"
+summary: "The systemic disorder in which high EC, low temperature and excess moisture slow root vigor and shoot growth together"
 order: 4
 ---
+# Root development failure
 
-# 뿌리 발육 부진 (root development failure)
+## Definition
 
-뿌리 발육 부진(root development failure)은 근권의 고EC(high EC)·저온·과습/과건으로 뿌리 활력
-(root vigor)이 떨어지고 지상부 생육(shoot growth)이 함께 둔화되는 전신성 진단이다.
+Root development failure is the systemic diagnosis in which high EC, low temperature and excess moisture or excess dryness of the
+root zone lower root vigor, and shoot growth slows together with it.
 
-- 정규 id: `DX_ROOT_POOR` · scope: 전신성 · 관련 feature: `FT_REC`·`FT_REC_MAX`·`FT_RT`·`FT_RWC`.
-- 사용처: `entities/diagnoses.md`, `rules/decision-tree.md`, `grounding/DX_ROOT_POOR.md`.
-- 근거: EC 1.2 이상 뿌리 갈변(PDF1 p39), 고농도 염류 삼투압 피해(PDF1 p49).
+## Use
+
+- **Canonical id**: `DX_ROOT_POOR`.
+- **Scope**: systemic.
+- **Related features**: `FT_REC`, `FT_REC_MAX`, `FT_RT` and `FT_RWC`.
+- **Used in**: [`../diagnoses/README.md`](../diagnoses/README.md) (the index of the diagnoses),
+  [`../rules/decision-tree.md`](../rules/decision-tree.md) and
+  [`../diagnoses/root-development-failure.md`](../diagnoses/root-development-failure.md).
+
+## Sources
+
+- Roots turn brown at an EC of 1.2 or above (PDF1 p39).
+- Salts at a high concentration cause damage by osmotic pressure (PDF1 p49).

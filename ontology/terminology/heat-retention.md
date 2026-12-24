@@ -1,15 +1,22 @@
 ---
 type: term
-title: "보온 (heat retention)"
-category: "환경(environment)"
-summary: "커튼 등으로 야간 방열을 줄여 온도를 유지하는 관리"
+title: "Heat retention"
+category: "environment"
+summary: "The management that keeps the temperature by reducing heat loss at night, for example with a curtain"
 order: 7
 ---
+# Heat retention
 
-# 보온 (heat retention)
+## Definition
 
-보온(heat retention)은 보온 커튼(thermal curtain) 등으로 야간 방열(heat loss)을 줄여 시설 온도를
-유지하는 관리다.
+Heat retention is the management that keeps the temperature of the facility by reducing heat loss at night, for example with a
+thermal curtain.
 
-- 관련 feature: `FT_CURTAIN`(보온 커튼 가동률).
-- 사용처: `knowledge/environment/facilities/insulation.md`.
+## Use
+
+- **Related feature**: `FT_CURTAIN`, the on-ratio of the thermal curtain.
+- **Used in**: the unit [insulation](../knowledge/environment/facilities/insulation.md).
+
+## Sources
+
+none

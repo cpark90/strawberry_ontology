@@ -1,0 +1,33 @@
+id	locator	quote
+W411.q01	I 1 guideline	収量目標 8 t / 10a ■栽植密度 7,000株/10a
+W411.q02	I 2 (2) carbon dioxide	イチゴの CO2 施用は⽇中 700ppm(換気扇動作時には外気並みの 400ppm を維持)とすることを推奨します。
+W411.q03	I 2 (2) carbon dioxide	700ppm 区は 400ppm 区より、「ゆめのか」で 29％、「章姫」で 12％増収しました
+W411.q04	table 2 on the return, t per 10 a and 1,000 yen to the end of February, Yumenoka and Akihime	700ppm区 3.99 5830 4.97 7170 400ppm区 3.08 4650 4.41 6540
+W411.q05	column on the cost of carbon dioxide	10a 当たりの灯油経費は、700ppm 区で 400ppm 区より 52 千円多くなる一方
+W411.q06	column, 700 ppm is suitable	可販果収量は高 CO2 とした 1,000-700ppm 区で、700ppm 一律施用とした700ppm 区とほぼ同じでしたが、1,000-700ppm 区では奇形果の発生が多くなりました
+W411.q07	I 2 (4) temperature	圃場の最低気温は５〜８℃以上を目安に管理します。また、⽇中の平均気温は光合成適温とされる 20〜25℃を保つことが目安となります。
+W411.q08	table III-1, date of covering, highest day and lowest night temperature	紅ほっぺ 10月20⽇頃 25〜27℃ 6〜7℃
+W411.q09	I 1 guideline, November and December: highest, then lowest temperature	25℃ 28℃ 8℃(クラウン加温する場合は5℃)
+W411.q10	I 2 (3) humidity	冬季(11 月〜１月)の間、⽇中平均相対湿度が 50％以下となる圃場で効果があります
+W411.q11	I 2 (3) humidity	冬季に⽇中平均相対湿度が 50％以上の圃場では、微粒ミスト噴霧の効果はほとんどありません
+W411.q12	I 2 (4) heating in the early morning	今回の早朝加温では、生育及び総収量への効果はほとんどないものの、着果した果実の肥大成⻑が促進され、早朝加温期間中は一時的に収量が増加したと考えられました。
+W411.q13	I 2 (4) temperature varied in the night	４月中旬までの総収量も変温区で慣行区の 92％に留まりました
+W411.q14	table III-2	午前4時から午前8時：12℃以上
+W411.q15	I 2 (5) crown heating	クラウン表面の温度（以下、クラウン温度）を 15〜18℃程度に維持します。
+W411.q16	I 2 (5) crown heating	クラウン加温は 10 月末から翌年２月末にかけて行うことで、施設内加温を最低５℃以上とした条件下でも⼗分な生育と収量増加の効果を得られます。
+W411.q17	I 2 (5) crown heating	一次腋花房の花芽分化前にクラウン加温を始めると、高温により花芽分化が遅れる可能性があります。
+W411.q18	I 2 (5) crown heating	４月末までの収量は、加温区で無加温区より「ゆめのか」で 19％、「章姫」で 16％増加しました
+W411.q19	I 2 (5) crown heating	夜間(午後８時〜翌朝８時)の間にクラウン表面温度を 18℃目標として加温することで、暖房設定温度５℃の条件下で⼗分な生育と収量が得られることが判明しました。
+W411.q20	I 2 (5) crown heating	クラウン加温は初期経費、ランニングコストともに大きく、厳寒期の増収効果のみでは過剰投資となり得ます。
+W411.q21	I 2 (6) supply of the nutrient solution	施設外積算⽇射量 4.32 MJ m-2 当たり 72 ml 株-1 の給液を行うことが適当と算出されます。
+W411.q22	I 2 (6) supply of the nutrient solution	4 月中旬までの可販果収量は 11〜12％(2 月末までは 8〜27%)増加しました
+W411.q23	II (2) result of 2020, Akihime	摘果により 5 月末までの収量は 9%増え（図 3）、3L 品以上（17g 以上）の発生率が重量ベースで 12%増えました
+W411.q24	table 3 of the demonstration, 2020	25 果以上 18 果残して摘果 16〜24 果 15 果残して摘果
+W411.q25	I 2 (1) measurement of the environment	現状では統合環境制御機器の導入は過剰投資となり、導入事例は少ない状況です。
+W411.q26	4 business model, hours of the farm and per 10 a	収穫 1,869 623
+W411.q27	4 business model, hours of the farm and per 10 a	選別・出荷 2,304 768
+W411.q28	4 business model, hours of the farm and per 10 a	育苗 258 86
+W411.q29	4 business model, income per farm and per 10 a in 1,000 yen; hours per farm and per 10 a	農業所得 10,650 3,550 合 計 5,874 1,958
+W411.q30	I 1 guideline, setting of the supply, November to March	積算⽇射量4MJ/m2当たり72ml/株の給液
+W411.q31	3 (1) result of 2019, Akihime	摘果により 5 月末までの収量は 4%減りましたが（図 1）、平均果重は 1.9g 増えました。
+W411.q32	column on fine mist, trial of 2012	ミスト有区で「ゆめのか」は 18%、「章姫」は４％、「紅ほっぺ」は５％収量が増え

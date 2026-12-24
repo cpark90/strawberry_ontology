@@ -1,0 +1,23 @@
+"""strawberry-ontology: the Bazel module of the gates of the strawberry knowledge base.
+
+`bazel test //...` runs the tests of the harness package and of the checkers of this project. The Rust tool `farmdata/` is built with
+Cargo and is outside this module.
+"""
+
+module(
+    name = "strawberry_ontology",
+    version = "0.0.0",
+)
+
+# The harness package: the role sessions, the channel, the questionnaires and the common gates. Release 0.1.7 judges Hangul in every
+# stored file and has no parameter `other_language_paths`, which the Korean sources under `reference/` need, so the module is taken
+# from the repository cpark90/agent-harness (former address cpark90/harness) at the commit below, whose module version is 0.1.8. When
+# release 0.1.8 stands, this block becomes an `archive_override` with its checksum, as package/README.md of that repository states.
+# An update moves the commit and then renders again (`bazel run @agent_harness//package:render -- --root "$PWD"`).
+bazel_dep(name = "agent_harness", version = "0.1.8")
+
+git_override(
+    module_name = "agent_harness",
+    commit = "ac16b64b4ae12fb68d16df143265db41575eb87c",
+    remote = "git@github.com:cpark90/harness.git",
+)

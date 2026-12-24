@@ -1,0 +1,60 @@
+id	locator	quote
+W147.q01	page 3, section 2, measures	촉성 재배를 위해서는 조기정식과 화아분화 촉진이 중요하기 때문에 비가림하우스를 이용한 포트 육묘 또는 차근 육묘를 권장함
+W147.q02	page 3, section 2, measures	비가림 포트 육묘시 육묘 포장은 재배 면적의 약 1/6 필요
+W147.q03	page 3, section 2, measures	모주 정식 1달전부터 포트에 가식하여 생육을 촉진(야간 보온)
+W147.q04	page 3, section 2, measures	모주는 3월 중하순까지 정식하여 생육을 촉진(비배 관리)
+W147.q05	page 3, section 2, measures	모주당 채묘량 20주 기준으로 모주 정식 필요 (정식간격 20cm, 2조식)
+W147.q06	page 3, section 2, measures	고온기 6~8월 30~50% 차광을 실시
+W147.q07	page 3, section 2, measures	4월 하순부터 발생한 자묘를 6월 중순~7월 중순까지 포트 받기 완료
+W147.q08	page 3, section 2, measures	포트받기 이후 60일이 경과된 묘를 정식묘로 사용 권장
+W147.q09	page 3, section 2, measures	5월 중순까지 발생한 가는 런너 또는 화방은 수시로 제거하여 모주 생육 촉진, 액아는 모주당 1개 정도 남기고 제거
+W147.q10	page 3, section 2, measures	자묘받기가 완료되면 모주 잎을 적절히 제거하여 통풍 향상
+W147.q11	page 3, section 2, measures	엽수는 3매 정도를 남기고 정기적으로 적엽하여 웃자람 방지와 화아분화 유도
+W147.q12	page 3, section 2, measures	정식일 기준 1개월 전부터(8월 상순) 모주와 자묘의 영양 공급을 중단하여 화아분화 유도
+W147.q13	page 3, section 2, measures	자묘 절단을 8월 하순경 순차적으로 실시하여 독립시킴
+W147.q14	page 4, section 3, situation	이미 감염된 포기나 잔해물이 1차 전염원이며 빗물이나 관수에 의해 포자가 이동하여 2차 전염원이 됨
+W147.q15	page 4, section 3, situation	육묘포장에 질소 성분 등 비료분이 지나치게 많을 때 쉽게 발병
+W147.q16	page 4, section 3, measures	스프링클러를 이용한 두상 관수를 피하고 점적 관수를 실시
+W147.q17	page 4, section 3, measures	여름철 스프링클러 관수시에도 온도가 가장 낮은 일출 직전에 하는 것이 병원균 전파 억제에 효과적
+W147.q18	page 4, section 3, measures	런너 절단 작업과 하엽 제거 작업 직후에는 반드시 탄저병 약제를 살포
+W147.q19	page 4, section 3, measures	탄저병 약제는 고온다습한 시기에 주기적(월 2~3회)으로 살포
+W147.q20	page 4, section 3, measures	약제는 치료적 살포보다는 예방적으로 살포시 효과가 큼
+W147.q21	page 16, check points of February and March	모주의 저온경과 시간은 충분한가(700시간 이상)?
+W147.q22	page 16, check points of February and March	육묘 포장은 확보되었는가(재배면적의 1/5)?
+W147.q23	page 16, table, row preparation of the mother plant	모주는 저온경과가 충분한 것이 중요(비가림하우스 월동)
+W147.q24	page 16, table, row planting of the mother plant	베드육묘는 20cm간격 모주 배치, 토경은 30-40cm간격
+W147.q25	page 16, table, row planting of the mother plant	정식시기 : 3월 중순-하순
+W147.q26	page 16, table, row planting of the mother plant	정식 후 활착되면 지베렐린 20-30ppm 살포
+W147.q27	page 16, table, row planting of the mother plant	생육초기 질소질 비료 추비 또는 요소 500배액 엽면살포 2-3회
+W147.q28	page 17, table, row management after planting	고사주는 탄저병 감염주일 가능성이 높으므로 완전격리하거나 소각
+W147.q29	page 17, table, row training of daughter plants	모주에서 발생하는 런너는 여러 개가 한꺼번에 출현하기 때문에 가지런히 유인(4월 중순이후 발생 런너 이용)
+W147.q30	page 17, table, row training of daughter plants	런너끝이 마르고, 신엽이 오그라드는 칼슘결핍 방제를 위해 칼슘제 관주 및 엽면살포
+W147.q31	page 18, check points of May to July	정식을 위한 자묘확보는 충분한가(6,000~7,000주/동당, 200평)?
+W147.q32	page 18, table, row pot receiving	포트받기 시기는 6월 중순부터 7월 초순경이고, 포트받기 이후 60일이 경과된 묘를 정식묘로 사용
+W147.q33	page 18, table, row pot receiving	모주 1주당 20개의 자묘를 목표로 이후 발생 자묘 제거
+W147.q34	page 18, table, row pot receiving	모주당 6~7개의 런너를 발생시키면 3번 묘까지 포트받기가 되며 뿌리내림 이후는 모주 및 1번 묘 하엽제거 실시.
+W147.q35	page 18, table, row pot receiving	7월은 탄저병, 시들음병 발생이 심한 시기로 작업후에는 반드시 약제방제
+W147.q36	page 19, check points of August	모주 절단 후 수분관리(일 1-2회), 차광(30-50%) 등이 적절한가?
+W147.q37	page 19, check points of August	자묘의 묘령이 50-60일 되고 관부직경이 8-10mm 정도 유지되는가?
+W147.q38	page 19, check points of August	화아분화 촉진노력(야간 온도 낮추는 시도, 24℃이하)
+W147.q39	page 19, table, row promotion of flower bud differentiation	화아분화에 관여하는 요인은 온도, 일장, 엽수, 체내질소 수준 등으로 촉성재배를 위해 화아분화 촉진을 유도
+W147.q40	page 19, table, row promotion of flower bud differentiation	체내 질소 수준을 낮추고, 30-50%의 차광을 실시
+W147.q41	page 19, table of the conditions that affect flower bud differentiation	단일 | 주간 8시간, 야간 16시간
+W147.q42	page 19, table of the conditions that affect flower bud differentiation	저온 | 야간 10-24℃ 범위
+W147.q43	page 19, table of the conditions that affect flower bud differentiation	체내질소 | 적을수록(C/N율 높게)
+W147.q44	page 20, table, row preparation of transplanting	건전묘로 4-5매 전개엽, 관부직경 1cm 전후
+W147.q45	page 20, table, row preparation of transplanting	묘령이 50-60일 묘
+W147.q46	page 20, table, row transplanting	화아분화가 완료되거나 감응기에 접어든 시점 기준 정식
+W147.q47	page 20, table, row transplanting	포트묘, 차근묘 9.5~10일, 노지묘 9.15-20일
+W147.q48	page 20, table, row transplanting	정식간격은 18-20cm, 두둑높이는 30-40cm
+W147.q49	page 20, table, row transplanting	차근이나 노지묘 정식은 비오는 날이나 흐린 날 실시
+W147.q50	page 20, table, row management after transplanting	활착 촉진을 위해 자주 살수나 점적으로 세밀히 관수
+W147.q51	page 20, table, row management after transplanting	정식 후 활착을 위해 2주간 적엽하지 않는다.
+W147.q52	page 20, table, row management after transplanting	보온개시기까지 엽수를 4매정도 유지하여 2화방 분화 촉진
+W147.q53	page 18, table, row pot receiving	포트받기는 런너에서 2번 자묘가 출현되는 시점부터 일시에 포트받기를 실시
+W147.q54	page 17, table, row training of daughter plants	포트육묘에서는 런너 발생이 많아지기 전에 상토를 채운 포트를 미리 배치
+W147.q55	page 17, table, row management after planting	생육초기 모주 이병된 진딧물, 응애 등을 방제
+W147.q56	page 18, table, row pot receiving	포트받기 이후에도 런너 절단은 하지 않고 모주의 엽제거를 통해 통기성을 유지
+W147.q57	page 20, table, row management after transplanting	정식 후 하우스내 고온회피, 활착촉진, 화아분화 촉진 목적으로 2주간 차광.
+W147.q58	page 4, section 3, situation	탄저병은 육묘기 가장 큰 피해를 주고 있는 병으로 고온다습한 여름철 주로 발생
+W147.q59	page 19, check points of August	엽수는 3매 정도로 적엽하여 화아분화 촉진 유도

@@ -1,96 +1,121 @@
 ---
 type: rule
-title: "진단 decision tree (diagnosis decision tree)"
+title: "Diagnosis decision tree"
 status: draft
 relations:
   triggers: [DX_COLD, DX_VEG_OVER, DX_VEG_UNDER, DX_ROOT_POOR, DX_CA_DEF, DX_DEFORM, DX_ANTHRAX, DX_POWDERY, DX_GRAY_MOLD, DX_NORMAL]
   consumes: [features]
 ---
+# Diagnosis decision tree
 
-# rules/decision-tree (draft)
+A feature is referenced by its entity id; its definition stands in the registry [`../entities/features.md`](../entities/features.md).
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
-> 표기: 정규화 표현 + 한글(영어) 병기 (CLAUDE.md)
-> feature 참조는 entity id로 — 정의는 `../entities/features.md`(SSOT).
+The rule consumes the features `FT_RT`, `FT_DAYTEMP`, `FT_NIGHTTEMP`, `FT_DH`, `FT_LASTH`, `FT_REC`, `FT_REC_MAX`, `FT_RH`,
+`FT_RWC` and `FT_PH`; `FT_PH` is read by the knowledge branches of section 1B. The head names the registry under `consumes`,
+because a single feature is not a node of the graph; the features are therefore listed here.
 
+## 1. Crisp tree: from features to a diagnosis
 
-> **소비 feature(consumed)**: `FT_RT`·`FT_DAYTEMP`·`FT_NIGHTTEMP`·`FT_DH`·`FT_LASTH`·`FT_REC`·`FT_REC_MAX`·`FT_RH`·`FT_RWC`·`FT_PH`(§1B). (frontmatter `consumes: [features]`는 registry 참조 — 개별 feature는 노드 아님이라 여기 명시.)
+The order matters. The tree is evaluated from top to bottom and the first match decides (early exit). The tree can be improved and
+extended by cultivation knowledge; a change of the order changes the result of the classification. For example,
+`FT_REC > 0.9 dS/m` stands in R3 and in R4, and R3 is evaluated first.
 
-## 1. 진단 decision tree (feature → diagnosis)
+A feature is a value per farm (the mean of its zones). The substrate EC is used both as the mean of the zones (`FT_REC`) and as
+the maximum of the zones (`FT_REC_MAX`).
 
-**순서 민감**: 위에서 아래로 **첫 매칭에서 확정**(early-exit). 현재 트리는 ANALYSIS §4 역설계에서
-출발했고 재배 지식으로 개선·확장될 수 있다 — 이 구현에서 순서를 바꾸면 분류 결과가 달라진다
-(예: `FT_REC > 0.9 dS/m`가 R3와 R4에 모두 등장, R3가 선평가).
+The thresholds of R1 to R6 were tuned on the answers of the benchmark and are read in no source: each has the origin `assumed`.
+The tree is kept as a regression benchmark on synthetic data, which `python3 tools/classifier_check.py` runs; a match with the
+benchmark shows that the tree is unchanged and is no evidence about a real farm. No term and no row of a diagnosis takes a number
+from this table.
 
-feature는 farm 단위(zone 평균), 배지 EC(substrate EC)는 zone 평균(`FT_REC`)과 zone 최대(`FT_REC_MAX`)
-둘 다 사용.
-
-| 순위 | 조건 | 진단 | 근거 신호 |
+| rank | condition | diagnosis | signal |
 |---|---|---|---|
-| R1 | `FT_RT < 9 ℃` **또는** `FT_DAYTEMP < 13 ℃` | `DX_COLD` | 근권·기온 저온 |
-| R2 | `FT_DH > 5.5 cm` **그리고** `FT_LASTH > 33 cm` | `DX_VEG_OVER` | 초장 급증·초장 큼 |
-| R3 | `FT_DH < 0 cm` **그리고** `FT_LASTH < 14 cm` (생육 정체) | ↓ 분기 | |
-| R3a | └ `FT_REC > 0.9 dS/m` | `DX_ROOT_POOR` | EC 상승 동반 |
-| R3b | └ else | `DX_VEG_UNDER` | EC 정상·저온/저CO2 |
-| R4 | `FT_REC > 0.9 dS/m` **또는** `FT_REC_MAX > 1.8 dS/m` (고EC 장해) | ↓ 분기 | |
-| R4a | └ `FT_DAYTEMP > 20 ℃` | `DX_DEFORM` | 고온·저함수율 |
-| R4b | └ else | `DX_CA_DEF` | (비고온 고EC) |
-| R5 | 고습·기온 병해 (아래 순서로 평가) | ↓ 분기 | |
-| R5a | └ `FT_RH > 85 %` **&** `FT_DAYTEMP > 23.5 ℃` | `DX_ANTHRAX` | 고온다습 |
-| R5b | └ `FT_RH > 79 %` **&** `FT_DAYTEMP > 19 ℃` | `DX_POWDERY` | 중온다습 |
-| R5c | └ `FT_RH > 76 %` **&** `FT_DAYTEMP < 18 ℃` | `DX_GRAY_MOLD` | 저온다습 |
-| R6 | else | `DX_NORMAL` | 정상 운영 |
+| R1 | `FT_RT < 9 °C` or `FT_DAYTEMP < 13 °C` | `DX_COLD` | low temperature of the root zone or of the air |
+| R2 | `FT_DH > 5.5 cm` and `FT_LASTH > 33 cm` | `DX_VEG_OVER` | rapid increase of the plant height, tall plants |
+| R3 | `FT_DH < 0 cm` and `FT_LASTH < 14 cm` (stagnation of growth) | branches R3a and R3b | n/a |
+| R3a | under R3: `FT_REC > 0.9 dS/m` | `DX_ROOT_POOR` | accompanied by a rise of the EC |
+| R3b | under R3: otherwise | `DX_VEG_UNDER` | normal EC; low temperature or low CO2 |
+| R4 | `FT_REC > 0.9 dS/m` or `FT_REC_MAX > 1.8 dS/m` (disorder by high EC) | branches R4a and R4b | n/a |
+| R4a | under R4: `FT_DAYTEMP > 20 °C` | `DX_DEFORM` | high temperature, low water content |
+| R4b | under R4: otherwise | `DX_CA_DEF` | high EC without high temperature |
+| R5 | disease by high humidity and air temperature (evaluated in the order below) | branches R5a, R5b and R5c | n/a |
+| R5a | under R5: `FT_RH > 85 %` and `FT_DAYTEMP > 23.5 °C` | `DX_ANTHRAX` | hot and humid |
+| R5b | under R5: `FT_RH > 79 %` and `FT_DAYTEMP > 19 °C` | `DX_POWDERY` | moderate temperature and humid |
+| R5c | under R5: `FT_RH > 76 %` and `FT_DAYTEMP < 18 °C` | `DX_GRAY_MOLD` | cool and humid |
+| R6 | otherwise | `DX_NORMAL` | normal operation |
 
-**주의**:
-- R3와 R4의 `FT_REC > 0.9 dS/m`는 동일 임계지만 진입 조건(생육 정체 여부)이 달라 결과가 갈린다.
-  R3(생육 정체)에서 고EC(high EC)면 `DX_ROOT_POOR`, R4(정체 아님)에서 고EC면 `DX_CA_DEF`/`DX_DEFORM`.
-- R5a→R5b→R5c는 순서대로 평가하며 첫 매칭 확정. 임계 구간이 겹치지 않도록 주간 온도(daytime
-  temperature, `FT_DAYTEMP`) 대역이 분리돼 있으나(>23.5 / >19 / <18 ℃), `18 ≤ FT_DAYTEMP ≤ 19 ℃`
-  & 고습 구간은 어느 병해에도 안 걸려 R6로 떨어질 수 있음 → **OPEN-1**(정답셋에 해당 케이스 존재
-  여부 vnv 확인).
+Notes on the tree:
 
-## 1B. 지식 기반 확장 분기 (knowledge feature branches)
+- **R3 and R4**: `FT_REC > 0.9 dS/m` is the same threshold in both, but the condition of entry (stagnation of growth or not)
+  differs, and so does the result. Under R3 (stagnation of growth) a high EC gives `DX_ROOT_POOR`; under R4 (no stagnation) a high
+  EC gives `DX_CA_DEF` or `DX_DEFORM`.
+- **R5a, R5b, R5c**: the three are evaluated in this order and the first match decides. The bands of the daytime temperature
+  `FT_DAYTEMP` are separated (`> 23.5 °C`, `> 19 °C`, `< 18 °C`) so that the threshold intervals do not overlap. The interval
+  `18 °C ≤ FT_DAYTEMP ≤ 19 °C` with high humidity therefore matches no disease and falls to R6.
 
-R1~R6(정답셋 역설계)이 크리스프하게 확정하는 10종 외에, **knowledge에 정량 임계가 있는 진단**을
-farm feature로 추가 매핑한다. 이 분기는 **early-exit 아님**(R1~R6의 순서·확정을 바꾸지 않는다) —
-분류 후 병렬로 feature-derivable 진단의 위험을 함께 낸다. 정량 임계는 모두 knowledge PDF 인용으로 소급하며,
-관측이 필요한 정성 조건은 `extended-diagnosis-branches.md`로 넘긴다. **soft 경계는 `fuzzy-decision.md`가
-등급 위험도로 보완**한다(크리스프 임계의 사각지대 OPEN-1 등).
+## 1B. Knowledge branches over features
 
-### 1B-1. 병해 온도·습도·지온 분기 (PDF1 p110 병해온도표 · p21 온·습도→병해)
+Besides the ten diagnoses that R1 to R6 decide crisply, the diagnoses for which the knowledge holds a quantitative threshold are
+mapped onto the farm features. These branches are not early exit: they change neither the order nor the decisions of R1 to R6.
+After the classification they name, in parallel, the diagnoses whose condition is derivable from features. Each threshold of
+this section carries a page reference to a source PDF. A qualitative condition that needs an observation is handed over to
+[`extended-diagnosis-branches.md`](extended-diagnosis-branches.md).
 
-| 조건(feature) | 진단 | 근거 |
+The crisp branches are not the graded layer. [`graded-evidence.md`](graded-evidence.md) reads the rows of the diagnoses, whose
+terms hold the numbers of the ground records with their origins, and gives belief, disbelief and ignorance for each diagnosis in
+place of one decision. A case in a blind zone of the crisp thresholds, such as the one of R5, therefore still receives a ranked
+list, with a notice for each value inside a transition and with the mass that no listed diagnosis holds.
+
+### 1B-1. Disease branches by temperature, humidity and root-zone temperature
+
+The grounds are the table of disease temperatures (PDF1 p110) and the relation of temperature and humidity to disease (PDF1 p21).
+
+| condition (feature) | diagnosis | ground |
 |---|---|---|
-| `FT_DAYTEMP` 28~32 ℃ **&** `FT_RH` 다습(>85) | 탄저병(`DX_ANTHRAX`) | PDF1 p89/p110 |
-| `FT_DAYTEMP` ≈20 ℃(20~28) **&** `FT_RH` 다습 **&** 과습(`FT_RWC` 高) | 역병(`DX_PHYTOPHTHORA`) | PDF1 p90/p110 |
-| `FT_DAYTEMP` ≈20 ℃ **&** `FT_RH` 다습(저온다습) | 균핵병(`DX_SCLEROTINIA`)·잿빛곰팡이(`DX_GRAY_MOLD`) | PDF1 p88/p86/p110 |
-| `FT_DAYTEMP` >28 ℃ **&** `FT_RH` 다습 **&** `FT_RT` >16 ℃ | 시들음병(`DX_WILT`) | PDF1 p84/p51 |
-| `FT_DAYTEMP` <25 ℃ **&** `FT_RH` 다습(새순 결로) | 아고병(`DX_CROWN_ROT`) | PDF1 p85 |
-| `FT_DAYTEMP` 28~30 ℃(포자 발육적온) | 겹무늬병(`DX_DOUBLE_SPOT`) | PDF1 p92 |
-| `FT_DAYTEMP` 15~25 ℃ **&** `FT_RH` 저(<60)·주야편차 大 | 흰가루병(`DX_POWDERY`, diurnal) | PDF1 p87 · `diurnal-conditions.md` |
+| `FT_DAYTEMP` 28 to 32 °C and `FT_RH` humid (> 85) | anthracnose (`DX_ANTHRAX`) | (PDF1 p89) (PDF1 p110) |
+| `FT_DAYTEMP` about 20 °C (20 to 28) and `FT_RH` humid and excess moisture (`FT_RWC` high) | phytophthora (`DX_PHYTOPHTHORA`) | (PDF1 p90) (PDF1 p110) |
+| `FT_DAYTEMP` about 20 °C and `FT_RH` humid (cool and humid) | sclerotinia (`DX_SCLEROTINIA`), gray mold (`DX_GRAY_MOLD`) | (PDF1 p88) (PDF1 p86) (PDF1 p110) |
+| `FT_DAYTEMP` > 28 °C and `FT_RH` humid and `FT_RT` > 16 °C | wilt (`DX_WILT`) | (PDF1 p84) (PDF1 p51) |
+| `FT_DAYTEMP` < 25 °C and `FT_RH` humid (condensation on the new shoots) | crown rot (`DX_CROWN_ROT`) | (PDF1 p85) |
+| `FT_DAYTEMP` 28 to 30 °C (the optimum temperature for the development of spores) | double spot (`DX_DOUBLE_SPOT`) | (PDF1 p92) |
+| `FT_DAYTEMP` 15 to 25 °C and `FT_RH` low (< 60), with a large difference between day and night | powdery mildew (`DX_POWDERY`, diurnal) | (PDF1 p87); [`diurnal-conditions.md`](diurnal-conditions.md) |
 
-### 1B-2. 영양 pH·EC 분기 (배지 pH 대리지표 `FT_PH` · 배지 EC `FT_REC`; design §3F/§3E)
+### 1B-2. Nutrient branches by pH and EC
 
-| 조건(feature) | 진단 | 근거 |
+The branches read `FT_PH`, a proxy of the substrate pH, and the substrate EC `FT_REC`.
+
+| condition (feature) | diagnosis | ground |
 |---|---|---|
-| `FT_PH` > 6.6 | 철 결핍(`DX_FE_DEF`) | PDF1 p62 · PDF2 p4 |
-| `FT_PH` ≥ 7.0 | 망간·아연·구리·붕소 결핍(`DX_MN_DEF`·`DX_ZN_DEF`·`DX_CU_DEF`·`DX_B_DEF`) | PDF3 p37/p40/p43/p48 |
-| `FT_PH` < 5.5 | 칼슘·마그네슘 결핍(`DX_CA_DEF`·`DX_MG_DEF`)·축엽(`DX_LEAF_CURL`) | PDF2 p32 · PDF1 p68 |
-| `FT_PH` ≤ 5.4 | 몰리브덴 결핍(`DX_MO_DEF`, 산성서 결핍—반대 거동) | PDF2 p54 |
-| `FT_REC` ≤ 0.30 dS/m | 결핍역(`DX_NUTRIENT_IMBALANCE` 결핍측) | PDF3 p3 |
-| `FT_REC` >1.5(일반토)·>1.0(사질토) 또는 `FT_REC_MAX` 高 | 염류장해(`DX_SALT_INJURY`) | PDF1 p27/p39 |
+| `FT_PH` > 6.6 | iron deficiency (`DX_FE_DEF`) | (PDF1 p62) (PDF2 p4) |
+| `FT_PH` ≥ 7.0 | manganese, zinc, copper and boron deficiency (`DX_MN_DEF`, `DX_ZN_DEF`, `DX_CU_DEF`, `DX_B_DEF`) | (PDF3 p37) (PDF3 p40) (PDF3 p43) (PDF3 p48) |
+| `FT_PH` < 5.5 | calcium and magnesium deficiency (`DX_CA_DEF`, `DX_MG_DEF`), leaf curl (`DX_LEAF_CURL`) | (PDF2 p32) (PDF1 p68) |
+| `FT_PH` ≤ 5.4 | molybdenum deficiency (`DX_MO_DEF`; deficient under acid conditions, the opposite behaviour) | (PDF2 p54) |
+| `FT_REC` ≤ 0.30 dS/m | the deficiency range (`DX_NUTRIENT_IMBALANCE`, deficiency side) | (PDF3 p3) |
+| `FT_REC` > 1.5 (ordinary soil) or > 1.0 (sandy soil), or `FT_REC_MAX` high | salt injury (`DX_SALT_INJURY`) | (PDF1 p27) (PDF1 p39) |
 
-> `FT_PH`는 급액(공급) pH 대리지표다(배지 실측 pH 아님, `entities/features.md` §2.6). 조직 함량 임계는
-> raw로 판정 불가라 `OBS_TISSUE` "관측 필요". 정량 근거 없는 원소(N·P·K·S 결핍의 pH 특이임계 등)는 이 분기에
-> 넣지 않고 증상 부위·이동성(`nutrient-localization.md`)으로 평가한다.
+`FT_PH` is a proxy: it is the pH of the supplied nutrient solution, not a measured pH of the substrate
+([`../entities/features.md`](../entities/features.md), section 2.6, fertigation sensors). A threshold of the tissue content cannot be judged
+from the raw data, so it is marked "requires observation" with `OBS_TISSUE`. An element without a quantitative ground, such as a
+pH-specific threshold of the deficiency of N, P, K or S, is not put into these branches; it is evaluated by the part that shows the
+symptom and by mobility ([`nutrient-localization.md`](nutrient-localization.md)).
 
-## 2. 지식 조건 기반 평가와의 관계 (integration)
+## 2. Relation to the evaluation by knowledge conditions
 
-R1~R6은 이 **feature 기반 결정론 분류기가 다루는 진단**을 매핑하는 경로다. 이 트리는 ANALYSIS 역설계
-+ 재배 지식에서 파생된 규칙 계층이며 — reference answer는 참고자료일 뿐 필수 보존 대상이 아니고 지식
-근거로 개선될 수 있다. 병해·해충·생리장해 등 지식 조건으로 평가되는 진단은 이 분류기와 상하 관계 없이,
-분류 후 `extended-diagnosis-branches.md`가 지식 조건 기반으로 non-exclusive 평가한다(균일한 진단).
+R1 to R6 are the path that maps the diagnoses which this deterministic feature classifier handles. The diagnoses that are evaluated
+by knowledge conditions, such as diseases, pests and physiological disorders, stand neither above nor below this classifier:
+after the classification, [`extended-diagnosis-branches.md`](extended-diagnosis-branches.md) evaluates them non-exclusively by
+their knowledge conditions, so that every diagnosis is treated uniformly.
 
-### OPEN 항목 (rule)
-- **OPEN-1**: R5의 `FT_DAYTEMP` 경계 사각지대(18~19 ℃ 고습) 케이스가 정답셋에 있는지, 있다면 어디로
-  분류되는지 vnv 확인 필요. 현재 트리는 R6(정상)로 보냄.
+## Limits
+
+- The tree R1 to R6 was derived by reverse engineering from a synthetic benchmark of 35 farms, together with cultivation knowledge.
+  The benchmark is reference material and not something to be preserved; the tree can be improved on the ground of knowledge.
+- Every threshold of R1 to R6 is a value tuned on the answers of the benchmark, with the origin `assumed`: the bounds of
+  `FT_RT`, `FT_DAYTEMP`, `FT_DH`, `FT_LASTH`, `FT_REC`, `FT_REC_MAX` and `FT_RH` in the table of section 1 stand in no ground
+  record. A wide interval of values reproduces the same benchmark, and the stated value is one choice inside it
+  ([`../../docs/research/legacy-record.md`](../../docs/research/legacy-record.md)).
+- The interval `18 °C ≤ FT_DAYTEMP ≤ 19 °C` with high humidity is a blind zone of R5: the tree sends it to R6 (`DX_NORMAL`).
+  Whether the benchmark holds a farm in this interval, and which diagnosis it carries there, is not verified.
+- The grounds of section 1B are page references; no ground id is recorded for them.
+- The thresholds of `FT_REC` for salt injury (> 1.5 and > 1.0) are written without a unit, and the levels "humid" and "high" of
+  `FT_RH`, `FT_RWC` and `FT_REC_MAX` in section 1B carry a number only where the table states one.

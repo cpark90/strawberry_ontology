@@ -1,22 +1,18 @@
 ---
 type: index
-title: "시설·제어 (facilities)"
+title: "Facilities"
 ---
+# Facilities
 
-# environment/facilities — 시설·제어(actuator) (draft)
+Status: draft. This directory holds the knowledge of the facilities and their control (actuators) in strawberry cultivation,
+divided by device: insulation, heating, ventilation and shading. Each unit keeps its citations by page, its numbers and its
+related features. This layer corresponds directly to the actuator features.
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Units
 
-딸기 재배 **시설·제어(actuator)** 지식을 장치별로 나눈 대항목이다. 하위 항목(보온·난방·
-환기·차광)이 여럿이라 서브디렉토리로 재귀 분해했다. 각 문서는 원본 `(원본 environment/, 분할 후 제거)`의
-`## 시설·제어: <장치>` 섹션을 근거·수치·feature 연관까지 **그대로** 옮긴 것이다. 이 층은
-core 온톨로지의 actuator feature와 직접 대응한다.
-
-## 하위 목록
-
-| 문서 | entity | 한 줄 설명 | feature 매핑 |
+| Unit | Entity id | Description | Feature mapping |
 |---|---|---|---|
-| [insulation.md](insulation.md) | ENV_FAC_INSULATION | 보온(커튼·수막·다중부직포)·과습 부작용 | `FT_CURTAIN` (→`FT_NIGHTTEMP`↑·`FT_RH`↑) |
-| [heating.md](heating.md) | ENV_FAC_HEATING | 난방·가온(온풍기·엑셀호스·온수순환·지중가온) | `FT_FCU_FAN`·`FT_FCU_PUMP` (→`FT_NIGHTTEMP`·`FT_RT`, `FT_RH`↓) |
-| [ventilation.md](ventilation.md) | ENV_FAC_VENTILATION | 환기·순환팬(습도·온도·CO2 균일화)·과다환기 장해 | `FT_CIRC_FAN` (→`FT_RH`↓·`FT_DAYTEMP`·`FT_CO2`) |
-| [shade.md](shade.md) | ENV_FAC_SHADE | 차광(활착 촉진·고온 방지)·광부족 상충 | `FT_SHADE` (→`FT_DAYTEMP`·`FT_RT`↓) |
+| [insulation.md](insulation.md) | ENV_FAC_INSULATION | Insulation (curtain, water curtain, multi-layer nonwoven fabric), side effect of excess humidity | `FT_CURTAIN` (raises `FT_NIGHTTEMP` and `FT_RH`) |
+| [heating.md](heating.md) | ENV_FAC_HEATING | Heating (warm-air heater, cross-linked polyethylene hose, hot-water circulation, heating in the ground) | `FT_FCU_FAN`, `FT_FCU_PUMP` (act on `FT_NIGHTTEMP` and `FT_RT`, lower `FT_RH`) |
+| [ventilation.md](ventilation.md) | ENV_FAC_VENTILATION | Ventilation and circulation fans (uniform humidity, temperature and CO2), disorders of excess ventilation | `FT_CIRC_FAN` (lowers `FT_RH`, acts on `FT_DAYTEMP` and `FT_CO2`) |
+| [shade.md](shade.md) | ENV_FAC_SHADE | Shading (promotion of establishment, prevention of high temperature), conflict with shortage of light | `FT_SHADE` (lowers `FT_DAYTEMP` and `FT_RT`) |

@@ -1,15 +1,24 @@
 ---
 type: term
-title: "근권 (root zone)"
-category: "근권·상토(root zone)"
-summary: "작물 뿌리가 분포하며 수분·양분을 흡수하는 배지 영역"
+title: "Root zone"
+category: "root zone"
+summary: "The region of the substrate in which the roots of the crop are distributed and take up water and nutrients"
 order: 1
 ---
+# Root zone
 
-# 근권 (root zone)
+## Definition
 
-근권(root zone)은 작물 뿌리가 분포하며 수분·양분(water and nutrients)을 흡수하는 배지 영역이다.
-온도·EC·함수율이 뿌리활력(root vigor)과 지상부 생육을 좌우한다.
+The root zone is the region of the substrate in which the roots of the crop are distributed and take up water and nutrients. Its
+temperature, EC and water content govern root vigor and shoot growth.
 
-- 관련 feature: `FT_RT`(배지온)·`FT_REC`(배지 EC)·`FT_RWC`(배지 함수율).
-- 사용처: `entities/features.md` §2.2, `knowledge/substrate/`, `grounding/DX_ROOT_POOR.md`.
+## Use
+
+- **Related features**: `FT_RT` (substrate temperature), `FT_REC` (substrate EC) and `FT_RWC` (substrate water content).
+- **Used in**: section 2.2 of [`../entities/features.md`](../entities/features.md),
+  [`../knowledge/substrate/`](../knowledge/substrate/) and
+  [`../diagnoses/root-development-failure.md`](../diagnoses/root-development-failure.md).
+
+## Sources
+
+none

@@ -1,0 +1,78 @@
+---
+id: CROP_CROPPING_TYPES
+type: knowledge
+title: "Cropping types of strawberry in Korea"
+status: draft
+domain: cropping-systems
+sources: [W160, W161, W164, W165, W170]
+confidence: moderate
+applies_to:
+  system: [all]
+  practice: [undetermined]
+  cropping_type: [all]
+  stage: [all]
+  cultivar: [undetermined]
+  region: [kr]
+relations:
+  related_to: [CROP_FORCING_CALENDAR, CROP_SEMI_FORCING, CROP_HIGHLAND_SUMMER, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_PLANTING_DENSITY]
+---
+# Cropping types of strawberry in Korea
+
+## Summary
+
+Korean official sources divide strawberry production into cropping types by the season of harvest: open-field culture, semi-forcing, forcing, ultra-forcing, retarding and early-maturing culture, and summer culture in the highlands. Forcing culture holds about 90 % or more of the crop. This unit states the types, the months each supplies, their share and the cultivars the sources assign to them; the calendar of each type stands in its own unit.
+
+## The types and the months they supply
+
+The strawberry is by origin an early-summer crop harvested in the open field in May and June [W160.q01].
+
+| cropping type | facet value | months of harvest the source states | ground |
+|---|---|---|---|
+| open-field culture | `open-field-season` | shipment concentrated in May and June | [W160.q03] |
+| open-field or rain-shelter culture for processing | `open-field-season` | May and June; the fruit goes to jam, juice and frozen product | [W160.q08] |
+| forcing | `forcing` | November to June; no production from July to October | [W160.q04] |
+| ultra-forcing, with transplants raised under night cooling and short days in a cold facility | `forcing` | practised by some farms; months not stated | [W160.q03] |
+| forcing after low-temperature short-day treatment or nitrogen control in the nursery | `forcing` | harvest from October, earlier than ordinary forcing | [W160.q06] |
+| semi-forcing | `semi-forcing` | winter production; months not stated | [W160.q03] |
+| retarding culture and early-maturing culture | undetermined | named, not described | [W160.q03] |
+| highland culture, open field or protected | `summer-autumn` | June and July | [W160.q05] |
+| culture with cold-stored plants | `summer-autumn` | July and August | [W160.q05] |
+| culture with night-cooling short-day treatment | `summer-autumn` | August to October | [W160.q05] |
+
+1. The three techniques of the off-season, highland culture, cold-stored plants and night-cooling short-day treatment, close the gap of July to October and make production through the year possible [W160.q05].
+2. From early summer to autumn, open-field culture or retarding culture in a house takes place mainly in cold highlands, and the fruit is used fresh and as a material of confectionery [W160.q07].
+3. The period from flowering to harvest is 60 to 70 days in winter and 30 to 45 days in spring [W160.q02].
+
+## Harvest period of forcing culture as three sources state it
+
+| statement | ground |
+|---|---|
+| Forcing culture produces from November to June | [W160.q04] |
+| Forcing culture is harvested from late November to May or June of the next year | [W164.q01] |
+| The main shipment runs from November to March or May of the next year | [W161.q05] |
+
+## Share of the types and of the ways of growing
+
+1. Korean strawberry culture began mainly in the open field and moved to protected culture as the plastic house spread in the 1980s [W161.q01].
+2. The cropping types are ultra-forcing, forcing, semi-forcing, open-field and summer culture, and about 90 % or more of the crop is grown around the forcing type, harvested mainly in winter [W161.q03].
+3. Growers moved rapidly from the semi-forcing type to the forcing type, which permits a long harvest and a high yield (stated in 2011) [W170.q04].
+4. The area of strawberry in Korea is about 6,000 ha and the production about 200,000 t a year (stated in 2020) [W161.q02].
+5. Culture in a plastic house is of two kinds, soil culture and elevated hydroponic culture [W161.q06].
+6. About 10 % of the strawberry area, 664 ha, is in elevated hydroponic culture (stated in 2020) [W161.q08].
+7. Elevated hydroponic culture lets the grower work standing or seated, and its harvest period is more than a month longer than that of soil culture [W161.q07].
+
+## Cultivars and the division of labour
+
+1. A farm of large scale separates its cropping types to spread the labour [W170.q12]; it divides its area between the forcing type and the semi-forcing type to spread the labour of planting and of harvest [W170.q01].
+2. The manual of 2011 assigns Seolhyang, Maehyang and Janghui (Akihime) to the forcing type [W170.q02].
+3. The manual of 2011 assigns Yukbo (Red Pearl) to the semi-forcing type [W170.q03].
+4. Summer strawberry forms flowers also under high temperature and long days and is named ever-bearing [W165.q04]; its cultivars stand in `CROP_HIGHLAND_SUMMER`.
+
+## Limits
+
+- The sources give the months of harvest per type and no date of planting, no region by name and no yield per type; the calendars of forcing, semi-forcing and highland summer culture stand in their own units.
+- The three statements on the harvest period of forcing culture differ at both ends: the start is November or late November, the end is March or May, May or June, or June. They stand side by side above.
+- Retarding culture and early-maturing culture are named by one source and described by none that was read.
+- The share of forcing culture, the area, the production and the share of elevated hydroponic culture are round figures of about 2020 from a magazine article of the agency; they change by year and carry no statistical source.
+- The assignment of cultivars to types is of 2011; the units on cultivars hold the present cultivars.
+- No source read describes open-field culture in Korea beyond its months of harvest; the units on open-field culture rest on sources of the United States.

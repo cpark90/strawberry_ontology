@@ -1,26 +1,109 @@
 ---
 id: PEST_APHID
 type: knowledge
-title: "진딧물류 (aphid)"
+title: "Aphid"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Aphid
 
-# pests/aphid (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 진딧물류  [PEST_APHID]
-- **발생조건/발생특성**: 고온기 번식 왕성, 목화진딧물 다발, 1세대 수명 29일. PDF1 p94: "온도가 상승하는 시기에 새순을 흡즙 가해한다", "고온기에 번식력이 왕성하다", "목화진딧물이 다발생한다", "1세대 수명은 29일 정도임". PDF1 p31: "중고온시기에 잎뒤에서 흡즙피해를 입힌다", "검은색 목화진딧물이 주로 발생하여 피해준다".
-- **증상/피해**: PDF1 p94: "흡즙으로 잎이 위축된다", "줄기 신장이 억제된다", "어린과실이 제대로 자라지 못함", "2차 병해감염을 일으킨다", "그을음 피해를 유발한다".
-- **전염/전파(매개)**: PDF1 p94: "바이러스 매개충임", "여러 바이러스를 매개로 한다". (바이러스병 매개 → DIS_VIRUS)
-- **방제/관리**: PDF1 p94: "육묘시 기본방제를 2회한다", "약제는 바꿔가며 살포한다", "무당벌레, 풀잠자리, 꽃등애, 기생봉이 천적 해충임", "힘센, 모카스, 모스피란, 세티스 사용함". 약제(PDF1 p114): "등록약제: 모카스,팬텀,오신,천하무적,모스피란,신엑스,세티스 / 미등록약제: 힘센,트랜스폼아리이미다,코니도 / 친환경약제: 참진,콜레마니진디벌,진디혹파리,무당벌레,진삼이,충잡,타루수스,아가니골드,플라즈마님".
+Aphids reproduce vigorously in the high-temperature season, the cotton aphid occurs in quantity, and the lifespan of one
+generation is about 29 days [PDF1.p094.q02] [PDF1.p094.q03] [PDF1.p094.q04]. Sucking shrivels the leaves and suppresses stem
+elongation [PDF1.p094.q05] [PDF1.p094.q06]. Aphids are virus vectors [PDF1.p094.q10]; the virus disease they vector is the unit
+`DIS_VIRUS`.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Season**: aphids suck on and damage the new shoots in the period when the temperature rises [PDF1.p094.q01].
+- **Reproduction**: the reproductive capacity is vigorous in the high-temperature season [PDF1.p094.q02].
+- **Species**: the cotton aphid occurs in quantity [PDF1.p094.q03]. The black cotton aphid is the one that mainly occurs and
+  causes damage [PDF1.p031.q02].
+- **Generation**: the lifespan of one generation is about 29 days [PDF1.p094.q04].
+- **Position on the plant**: in the period of medium to high temperature, aphids cause sucking damage on the underside of the
+  leaves [PDF1.p031.q01].
 
-- `PDF1-p031-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg) — **관찰**: 딸기 새순 위쪽 잎을 근접 촬영. 엽면·잎 가장자리에 갈색의 작은 흡즙 자국·반점이 흩어져 있다. **근거**: p31의 "중고온시기에 잎뒤에서 흡즙피해를 입힌다"에 대응하는 잎 흡즙 증상 (PDF1 p31). **진단 활용**: 새순 잎의 미세 흡즙 반점 → 진딧물(aphid) 흡즙 가해 정황.
-- `PDF1-p031-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg) — **관찰**: 포기 위에서 본 딸기 새순 무리. 잎이 진녹색이며 다소 오그라들고 위축된 모습. **근거**: p94의 "흡즙으로 잎이 위축된다", "줄기 신장이 억제된다" 서술을 예시 (PDF1 p31). **진단 활용**: 신엽 위축·전개 억제 → 흡즙성 해충(진딧물) 가해 신호.
-- `PDF1-p031-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg) — **관찰**: 흰 배경 위 딸기 3출엽 1장. 엽면에 작고 검은 점들이 산재. **근거**: p31의 "검은색 목화진딧물이 주로 발생하여 피해준다" 및 그을음 정황과 부합 (PDF1 p31). **진단 활용**: 잎 위 검은 점 = 검은색 목화진딧물 성충/약충 또는 배설·그을음 → 진딧물 동정 보조.
-- `PDF1-p031-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg) — **관찰**: 딸기 관부(crown) 종단면 2쪽. 내부에 갈색 괴사 반점과 물러진 조직이 보인다. **근거**: 진딧물 흡즙 서술과는 직접 대응하지 않는 이미지 — 동일 p31에 실린 관부 가해(근권 해충) 사례로 보임 (PDF1 p31). **진단 활용**: 관부 내부 괴사는 진딧물(잎 흡즙)의 신호가 아니며, 근권 해충(예: 작은뿌리파리) 감별로 넘긴다.
-- `PDF1-p094-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p094-01.jpg) — **관찰**: 연노랑~황록색 진딧물 성충·약충 여러 마리가 잎 조직 위에 무리지어 있는 근접 사진. 다리·더듬이가 보인다. **근거**: p94의 "고온기에 번식력이 왕성하다", "목화진딧물이 다발생한다" — 진딧물 군집을 직접 예시 (PDF1 p94). **진단 활용**: 잎 위 진딧물 군집 = 진딧물(aphid) 직접 동정 신호.
-- `PDF1-p094-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p094-02.jpg) — **관찰**: 흰 배경 위 딸기 3출엽. 엽면 전반에 검은 점들이 다수 분포. **근거**: p94의 "흡즙으로 잎이 위축된다", "그을음 피해를 유발한다" — 배설물·그을음 흔적 (PDF1 p94). **진단 활용**: 잎면 검은 점·그을음 → 진딧물 흡즙·감로 배설의 2차 신호.
+## Symptoms
+
+- **Leaves**: the leaves shrivel from the sucking [PDF1.p094.q05].
+- **Stems**: stem elongation is suppressed [PDF1.p094.q06].
+- **Fruit**: young fruit does not grow properly [PDF1.p094.q07].
+- **Secondary infection**: aphids cause secondary disease infection [PDF1.p094.q08].
+- **Sooty mold**: aphids induce sooty mold damage [PDF1.p094.q09].
+
+## Spread
+
+- **Vector**: the aphid is a virus vector [PDF1.p094.q10]. It transmits several viruses [PDF1.p094.q11]. The virus disease it
+  vectors is the unit `DIS_VIRUS`.
+
+## Management
+
+- **Nursery**: the basic control is done twice during seedling raising [PDF1.p094.q12].
+- **Rotation of products**: the products are alternated from one spray to the next [PDF1.p094.q13].
+- **Natural enemies**: ladybird beetles, lacewings, hoverflies and parasitoid wasps are the natural enemies [PDF1.p094.q14].
+- **Products named on the pest page**: the source names four products that are used [PDF1.p094.q15]; the names are not
+  reproduced here.
+- **Products of the summary table**: the source lists registered products, unregistered products and environment-friendly
+  products for aphids [PDF1.p114.q02]; the environment-friendly list includes natural enemies (the colemani aphid parasitoid
+  wasp, the aphid gall midge and the ladybird beetle) next to product names, which are not reproduced here.
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p031-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg), PDF1 p31)
+  - **Observation**: close-up of the upper leaves of a new strawberry shoot. Small brown sucking marks and spots are scattered
+    over the leaf surface and the leaf margin.
+  - **Ground**: a leaf sucking symptom that corresponds to the statement of p31 that in the period of medium to high temperature
+    aphids cause sucking damage on the underside of the leaves [PDF1.p031.q01].
+  - **Use for diagnosis**: fine sucking spots on the leaves of a new shoot indicate sucking damage by aphids.
+- `PDF1-p031-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg), PDF1 p31)
+  - **Observation**: a group of new strawberry shoots seen from above the plant. The leaves are dark green, somewhat curled and
+    shriveled.
+  - **Ground**: the image illustrates the statements of p94 that the leaves shrivel from the sucking and that stem elongation is
+    suppressed (PDF1 p94).
+  - **Use for diagnosis**: shriveled new leaves and suppressed leaf expansion are a sign of damage by a sucking pest (aphids).
+- `PDF1-p031-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg), PDF1 p31)
+  - **Observation**: one trifoliate strawberry leaf on a white background. Small black dots are scattered over the leaf surface.
+  - **Ground**: the image agrees with the statement of p31 that the black cotton aphid is the one that mainly occurs and causes
+    damage [PDF1.p031.q02], and with the circumstances of sooty mold.
+  - **Use for diagnosis**: the black dots on the leaf are adults or nymphs of the black cotton aphid, or excreta and sooty mold;
+    the image supports the identification of aphids.
+- `PDF1-p031-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg), PDF1 p31)
+  - **Observation**: two halves of a longitudinal section of a strawberry crown. Brown necrotic spots and softened tissue are
+    visible inside.
+  - **Ground**: the image does not correspond directly to the statements on aphid sucking; it appears to be a case of crown
+    damage by a root-zone pest printed on the same page p31.
+  - **Use for diagnosis**: necrosis inside the crown is not a sign of aphids, which suck on leaves; the case is passed on to the
+    differentiation of root-zone pests (for example the fungus gnat).
+- `PDF1-p094-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p094-01.jpg), PDF1 p94)
+  - **Observation**: close-up of several pale yellow to yellow-green aphid adults and nymphs grouped on leaf tissue. Legs and
+    antennae are visible.
+  - **Ground**: the image illustrates an aphid colony directly, in line with the statements of p94 that the reproductive capacity
+    is vigorous in the high-temperature season [PDF1.p094.q02] and that the cotton aphid occurs in quantity [PDF1.p094.q03].
+  - **Use for diagnosis**: an aphid colony on a leaf is a direct sign for the identification of aphids.
+- `PDF1-p094-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p094-02.jpg), PDF1 p94)
+  - **Observation**: a trifoliate strawberry leaf on a white background. Many black dots are distributed over the whole leaf
+    surface.
+  - **Ground**: traces of excreta and sooty mold, in line with the statements of p94 that the leaves shrivel from the sucking
+    [PDF1.p094.q05] and that aphids induce sooty mold damage [PDF1.p094.q09].
+  - **Use for diagnosis**: black dots and sooty mold on the leaf surface are a secondary sign of aphid sucking and honeydew
+    excretion.
+
+## Limits
+
+- The image `PDF1-p031-04` does not correspond to the aphid statements of the source; it shows crown damage.
+- The product names of PDF1 p94 and p114 are not reproduced in this unit; the ground records hold the original wording.
+- The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
+  scientific names.

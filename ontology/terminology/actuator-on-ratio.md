@@ -1,15 +1,25 @@
 ---
 type: term
-title: "actuator 가동률 (actuator on-ratio)"
-category: "feature(관측 지표)"
-summary: "제어기 on/off 로그를 0~100%로 환산한 가동 비율"
+title: "Actuator on-ratio"
+category: "feature"
+summary: "The ratio of operation of an actuator, converted from its on/off log to a value of 0 to 100%"
 order: 11
 ---
+# Actuator on-ratio
 
-# actuator 가동률 (actuator on-ratio)
+## Definition
 
-actuator 가동률(actuator on-ratio)은 제어기(actuator)의 on/off 로그(원값 0 또는 201)를
-`on-ratio% = mean/201*100`으로 환산한 가동 비율(%)이다.
+The actuator on-ratio is the ratio of operation of an actuator, in %. It is converted from the on/off log of the actuator, whose
+raw value is 0 or 201, by `on-ratio% = mean/201*100`.
 
-- 정규 id: `FT_CIRC_FAN`(순환팬)·`FT_CO2_SUPPLY`(CO2공급)·`FT_FCU_FAN`(FCU)·`FT_SHADE`(차광)·`FT_CURTAIN`(보온 커튼) 등 — `entities/features.md` §2.3.
-- 사용처: 라벨 `LB_CTRL_CO2_LOW`·`LB_CTRL_FCU_LONG`·`LB_CTRL_CIRC_LOW`, ctrl 축 zone 인용.
+## Use
+
+- **Canonical ids**: `FT_CIRC_FAN` (circulation fan), `FT_CO2_SUPPLY` (CO2 supply), `FT_FCU_FAN` (FCU), `FT_SHADE` (shading),
+  `FT_CURTAIN` (thermal curtain) and the other actuator features, in section 2.3 of
+  [the feature registry](../entities/features.md).
+- **Conditions read on it**: a low CO2 supply (`FT_CO2_SUPPLY`), a long operation of the FCU (`FT_FCU_FAN`) and a low operation
+  of the circulation fan (`FT_CIRC_FAN`).
+
+## Sources
+
+none

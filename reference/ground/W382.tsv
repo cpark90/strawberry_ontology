@@ -1,0 +1,24 @@
+id	locator	quote
+W382.q01	foreword, request on the use	次世代施設園芸北海道拠点の経営規模や設備、所在する苫小牧市の気象条件下において栽培を行うに当たって必要なポイントをまとめたものであり、すべてのいちご栽培に活用できるものではありません
+W382.q02	I-1 (3) cropping type	２～３月に定植すると６～12 月まで収穫が可能である。
+W382.q03	I-1 (3) cropping type	高温による株疲れを防ぐために８月頃に５～10 日間、花房を除去して株を休ませる場合がある。
+W382.q04	I-1 (3) cropping type	生育適温は 18～25℃のため、30℃以上の高温時には、寒冷しゃ等で昇温対策を講じる。
+W382.q05	II-1 (3) heated forcing culture	夏季（高温長日）の育苗期間に短日処理または短日夜冷処理や窒素低下コントロールにより花芽分化を促す
+W382.q06	II-2, short-day treatment for super-forcing	処理時間：８時間日長（8：30～16：30）
+W382.q07	II-2, short-day treatment for super-forcing	短日処理期間：25～27 日間
+W382.q08	II-1 (3) heated forcing culture	低温短日条件の気象条件で加温（最低：気温１２℃、培地温度１５℃）する。
+W382.q09	II-1 (3) heated forcing culture	電照（早朝または日没延長、１６時間日長）により草勢を維持する。
+W382.q10	II-1 (3) heated forcing culture	晩秋期から翌年初夏まで果実を生産する。
+W382.q11	II-1 (3) super-forcing culture	促成栽培より早く収穫を開始し、年内収量を高める方法である。
+W382.q12	II-1 (3) super-forcing culture	採苗は、６月下旬に行い、花芽分化処理を７月下旬までに済ませ、８月上旬に定植し、１０月上旬から収穫を開始する。
+W382.q13	II-1 (3) super-forcing culture	年内に、第２果房までを収穫する。
+W382.q14	II-2 (1) early planting of a large transplant	葉数：４～５枚、クラウン径 8.0～10.0mm で花芽分化した苗を８月下旬までに定植を終える。
+W382.q15	II-3 (1) flower bud differentiation	一季成り性いちごは、花芽が未分化な苗を定植すると、栄養成長になり、花芽分化が遅れて減収する。
+W382.q16	II-3 (1) flower bud differentiation	北海道では、９月中旬頃自然に花芽が分化する。
+W382.q17	II-3 (2) check of the flower bud	①実体顕微鏡、②カッター、③剥離針、④ピンセット、⑤染色液（万年筆用インクカートリッジ（ブルー）を２倍希釈）
+W382.q18	II-6 (1) day length treatment	１０月中旬頃から電照を開始する。
+W382.q19	II-6 (1) day length treatment	電照終了は、翌春３月中旬を目安とする。
+W382.q20	II-6 (1) day length treatment	照度は５０lx 必要である。
+W382.q21	II-6 (2) plant height and leaf number	8 月下旬からの定植では、花房が連続的に発生し、府県のような中休み現象は見られないのじゃ。
+W382.q22	II-6 (3) continuous emergence	定植後は培地内の残存窒素を利用するとし、かん水のみで管理し、第 2 果房検鏡確認後から施肥を開始する。
+W382.q23	II-6 (3) continuous emergence	第１果房発生から 5 葉展開で第 2 果房が発生すると年内収量は高まる。

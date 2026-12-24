@@ -1,0 +1,24 @@
+id	locator	quote
+W419.q01	abstract	四季成り性イチゴを用いた周年栽培体系の確立を図るため
+W419.q02	abstract	定植時期を4月下旬としクラウン部冷却を行い14か月間収穫すると，収量は10ａ当たり13.7ｔ得られた．
+W419.q03	experiment 2, methods	栃木県方式の閉鎖型養液栽培システムを用いて
+W419.q04	experiment 2, methods	電照は白熱灯を用い，定植直後から試験終了まで 16 時間日長(明期が 4 時から 20 時まで)となるように行った．
+W419.q05	experiment 2, methods	水温 20 ℃程度の地下水を 2013 年 7 月 18 日から 9 月21 日まで終日通水し
+W419.q06	experiment 2, methods	2013 年 7 月 18 日から 9 月 21 日まで毎日 9 時から 16 時まで遮光率 40 ％のワリフ資材を温室内に展張した．
+W419.q07	experiment 2, methods	午前 27 ℃，午後 23 ℃，夜温 8 ℃とした．
+W419.q08	experiment 2, results	無区に比べ最大で 5.0 ℃，平均で 3.4 ℃低かった
+W419.q09	table 9, last months, yield g per plant and t per 10 a, late April, cooled	266 149 91 1958 13.7
+W419.q10	table 9, the same columns, late April, not cooled	138 92 81 1525 10.6
+W419.q11	table 9, the same columns, late June, cooled	138 131 88 1104 7.7
+W419.q12	table 9, the same columns, late June, not cooled	29 68 66 1019 7.1
+W419.q13	table 9, the same columns, late July, cooled	190 279 103 1577 11.0
+W419.q14	table 9, the same columns, late July, not cooled	160 102 72 1117 7.8
+W419.q15	table 9, the same columns, late August, cooled	190 154 78 1418 9.9
+W419.q16	table 9, the same columns, late August, not cooled	144 92 113 1186 8.3
+W419.q17	table 9, note 2	10a 当たりの換算収量は，栽植本数 7000 株で試算した．
+W419.q18	general discussion	昼温 35 ℃/夜温 30 ℃のような著しい高温条件下においては，24 時間日長下においても著しく抑制される
+W419.q19	abstract	供試した四季成り性品種の収量はいずれも一季成り性品種のとちおとめより多収となった．果実品質は，食味，果実硬度で，いずれの品種もとちおとめより劣ることが認められた．
+W419.q20	general discussion	可販果率がクラウン部冷却処理を行った場合であっても 67 ％程度であった
+W419.q21	general discussion	処理時の最適温を明らかにするには至っていない．
+W419.q22	general discussion	作業性や栽培管理を考慮すると，栽培方式を高設栽培とすることが望ましいと考えられ
+W419.q23	discussion of experiment 2	定植後 1 年経過時点での収量は 7，8 月定植が 4 月定植より高かった

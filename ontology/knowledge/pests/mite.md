@@ -1,31 +1,129 @@
 ---
 id: PEST_MITE
 type: knowledge
-title: "응애류 (mite)"
+title: "Mite"
 status: draft
+domain: pests
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Mite
 
-# pests/mite (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 응애류  [PEST_MITE]
-- **발생조건/발생특성**: 고온건조시 다발, 연간 8세대 이상, 0.3~0.5mm. 점박이·차먼지·시크라멘응애. PDF1 p96: "고온건조한 시설내 다발생함", "저온과 다습시기는 발생적음", "연간 8세대 이상 번식하며 0.3~0.5mm로 작아 관찰이 어려움", "점박이 응애가 주로 발생함", "최근 새순에 차먼지응애가 발생하여 잎이 심하게 오그라드는 피해줌". PDF1 p31: "점박이응애,시크라멘응애,차먼지응애 피해임", "6-9월 고온이 지속되면서 피해가 많아졌다".
-- **증상/피해**: PDF1 p96: "밀도가 높아지면 성충과 약충이 무리지어 가해하므로 잎이 퇴색", "잎의 표면에 백색의 작은 반점이 무수히 나타난다", "잎이 작아지고 기형이 된다", "곡과, 곤봉과 발생이 많아진다". PDF1 p52: "시크라멘응애 피해시 신엽이 위축되고 기형된다".
-- **전염/전파**: PDF1 p31: "한번 발생하면 근절되기 어려우므로 초기방제", "약제저항성이 크므로 계통다른약제를 사용함".
-- **방제/관리**: PDF1 p96: "초기에 증식을 막는 것이 좋음", "잎 뒷면에 약이 충분히 묻도록 함", "다발생시는 5일 간격으로 2~3회 연속 살포해야한다", "선캡, 쇼크, 밀베노크, 올스타 살포". 약제(PDF1 p114): "등록약제: 밀베노크,쇼크,파워샷,지존,올스타,가네마이트,주움,렘페이지,스트라이크,살비왕,카스케이트,램제트,볼리암타고 / 미등록약제: 태클,선캡 / 친환경약제: 세레모니,코드원,피리처,완봉,참응,칠레이리응애,응삼이,타이타닉,브레이크".
+Mites occur in quantity under hot, dry conditions [PDF1.p096.q02], reproduce in 8 or more generations a year and measure 0.3 to
+0.5 mm [PDF1.p096.q04]. The damage is that of the two-spotted spider mite, the cyclamen mite and the broad mite [PDF1.p031.q06].
+When the density rises, the leaves fade [PDF1.p096.q07].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Hot and dry**: mites occur in quantity inside a hot, dry facility [PDF1.p096.q02].
+- **Cool and humid**: the occurrence is low in periods of low temperature and high humidity [PDF1.p096.q03].
+- **Generations and size**: mites reproduce in 8 or more generations a year and, at 0.3 to 0.5 mm, are small and hard to observe
+  [PDF1.p096.q04].
+- **Main species**: the two-spotted spider mite is the one that mainly occurs [PDF1.p096.q05].
+- **Broad mite**: recently the broad mite occurs on new shoots and causes damage in which the leaves curl severely
+  [PDF1.p096.q06].
+- **Species that cause the damage**: the damage is that of the two-spotted spider mite, the cyclamen mite and the broad mite
+  [PDF1.p031.q06].
+- **Season**: the damage has increased as high temperature persists from June to September [PDF1.p031.q07].
 
-- `PDF1-p031-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg) — **관찰**: 딸기 새순 잎에 갈색의 미세 흡즙 반점이 흩어져 있음. **근거**: p31의 "점박이응애,시크라멘응애,차먼지응애 피해임" — 흡즙 반점 (PDF1 p31). **진단 활용**: 잎 미세 흡즙 반점 → 응애 흡즙 가해 정황.
-- `PDF1-p031-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg) — **관찰**: 딸기 새순이 진녹색으로 오그라들고 심하게 위축. **근거**: p96의 "새순에 차먼지응애가 발생하여 잎이 심하게 오그라드는 피해줌" (PDF1 p31). **진단 활용**: 신엽 오그라듦·위축 = 차먼지·시크라멘응애의 특징 신호.
-- `PDF1-p031-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg) — **관찰**: 흰 배경 3출엽 엽면에 검은 점 산재. **근거**: 잎면 반점·흡즙 흔적 — 다만 진딧물과 감별 필요 (PDF1 p31). **진단 활용**: 모호 — 응애·진딧물 흡즙 흔적 감별.
-- `PDF1-p031-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg) — **관찰**: 딸기 관부 종단면 2쪽, 내부 갈색 괴사. **근거**: 관부 내부 가해로 응애(잎·신엽 흡즙) 서술과 무관 — 동일 p31의 근권 해충 사례 (PDF1 p31). **진단 활용**: 응애 신호 아님 — 근권 해충 감별.
-- `PDF1-p052-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg) — **관찰**: 토양 배경의 흰~연노랑 구더기형 유충 1마리. **근거**: 유충형 해충으로 응애와 무관 — 동일 p52의 작은뿌리파리 사례 (PDF1 p52). **진단 활용**: 응애 신호 아님.
-- `PDF1-p052-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg) — **관찰**: 딸기 잎이 갈색으로 퇴색하고 미세 반점 다수. **근거**: p96의 "밀도가 높아지면 성충과 약충이 무리지어 가해하므로 잎이 퇴색", "잎의 표면에 백색의 작은 반점이 무수히 나타난다" (PDF1 p52). **진단 활용**: 잎 퇴색·미세 반점 = 응애 흡즙 피해 신호.
-- `PDF1-p052-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg) — **관찰**: 딸기 꽃/화방이 갈변·기형으로 변형됨. **근거**: p96의 "곡과, 곤봉과 발생이 많아진다" 기형 정황과 통하나, 화기 식해는 나방·총채 감별 필요 (PDF1 p52). **진단 활용**: 모호 — 기형과 정황 보조.
-- `PDF1-p052-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg) — **관찰**: 딸기 포기 잎에 식해 구멍 다수. **근거**: 잎 식해 구멍은 식엽성 해충(나방)으로 응애와 무관 (PDF1 p52). **진단 활용**: 응애 신호 아님.
-- `PDF1-p096-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p096-01.jpg) — **관찰**: 잎 털 사이에 주황·적갈색 응애 여러 마리가 무리져 있는 근접 사진. **근거**: p96의 "점박이 응애가 주로 발생함", "성충과 약충이 무리지어 가해" (PDF1 p96). **진단 활용**: 잎 위 적갈색 응애 군집 = 응애(mite) 직접 동정 신호.
-- `PDF1-p096-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p096-02.jpg) — **관찰**: 적갈색 응애 성충 1마리(다리 보임)와 엽면에 백색 미세 반점 다수. **근거**: p96의 "잎의 표면에 백색의 작은 반점이 무수히 나타난다" (PDF1 p96). **진단 활용**: 응애 성충 + 백색 흡즙 반점 = 동정·피해 동시 확인.
-- `PDF1-p096-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p096-03.jpg) — **관찰**: 딸기 잎면이 백색으로 넓게 퇴색·백화. **근거**: p96의 "잎이 퇴색", "잎이 작아지고 기형이 된다" (PDF1 p96). **진단 활용**: 잎 백화·퇴색 = 응애 밀도 상승 시 피해 신호.
+## Symptoms
+
+- **Fading**: when the density rises, adults and nymphs feed in groups, so the leaves fade [PDF1.p096.q07].
+- **White spots**: countless small white spots appear on the leaf surface [PDF1.p096.q08].
+- **Leaf form**: the leaves become small and deformed [PDF1.p096.q09].
+- **Fruit**: curved fruit and club-shaped fruit occur more often [PDF1.p096.q10].
+- **Cyclamen mite**: under cyclamen mite damage, the new leaves shrivel and become deformed [PDF1.p052.q05].
+
+## Spread
+
+- **Persistence**: once mites occur they are hard to eradicate, so control is done early [PDF1.p031.q08].
+- **Resistance**: resistance to pesticides is high, so products of different chemical groups are used [PDF1.p031.q09].
+
+## Management
+
+- **Early control**: it is good to stop the multiplication early [PDF1.p096.q11].
+- **Coverage**: the spray is applied so that the underside of the leaves is covered sufficiently [PDF1.p096.q12].
+- **Heavy occurrence**: under heavy occurrence, the spray has to be applied 2 to 3 times in succession at intervals of 5 days
+  [PDF1.p096.q13].
+- **Products named on the pest page**: the source names four products that are sprayed [PDF1.p096.q14]; the names are not
+  reproduced here.
+- **Products of the summary table**: the source lists registered products, unregistered products and environment-friendly
+  products for mites [PDF1.p114.q05]; the environment-friendly list includes a natural enemy (the Chilean predatory mite) next
+  to product names, which are not reproduced here.
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p031-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg), PDF1 p31)
+  - **Observation**: fine brown sucking spots are scattered over the leaves of a new strawberry shoot.
+  - **Ground**: sucking spots, in line with the statement of p31 that the damage is that of the two-spotted spider mite, the
+    cyclamen mite and the broad mite [PDF1.p031.q06].
+  - **Use for diagnosis**: fine sucking spots on the leaves indicate circumstances of sucking damage by mites.
+- `PDF1-p031-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg), PDF1 p31)
+  - **Observation**: a new strawberry shoot that is dark green, curled and severely shriveled.
+  - **Ground**: the statement of p96 that the broad mite occurs on new shoots and causes damage in which the leaves curl severely
+    (PDF1 p96).
+  - **Use for diagnosis**: curling and shriveling of new leaves are the characteristic sign of the broad mite and the cyclamen
+    mite.
+- `PDF1-p031-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg), PDF1 p31)
+  - **Observation**: black dots scattered over the surface of a trifoliate leaf on a white background.
+  - **Ground**: spots and sucking traces on the leaf surface; differentiation from aphids is needed.
+  - **Use for diagnosis**: ambiguous; the sucking traces of mites and of aphids are differentiated.
+- `PDF1-p031-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg), PDF1 p31)
+  - **Observation**: two halves of a longitudinal section of a strawberry crown, with brown necrosis inside.
+  - **Ground**: damage inside the crown, unrelated to the statements on mites, which suck on leaves and new leaves; it is a case of
+    a root-zone pest on the same page p31.
+  - **Use for diagnosis**: not a sign of mites; the case is differentiated as a root-zone pest.
+- `PDF1-p052-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg), PDF1 p52)
+  - **Observation**: one white to pale yellow maggot-like larva against a soil background.
+  - **Ground**: a larva-type pest, unrelated to mites; it is a case of the fungus gnat on the same page p52.
+  - **Use for diagnosis**: not a sign of mites.
+- `PDF1-p052-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg), PDF1 p52)
+  - **Observation**: strawberry leaves faded to brown, with many fine spots.
+  - **Ground**: the statements of p96 that, when the density rises, adults and nymphs feed in groups, so the leaves fade, and that
+    countless small white spots appear on the leaf surface (PDF1 p96).
+  - **Use for diagnosis**: leaf fading and fine spots are a sign of sucking damage by mites.
+- `PDF1-p052-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg), PDF1 p52)
+  - **Observation**: a strawberry flower or flower cluster that is browned and deformed.
+  - **Ground**: the image agrees with the circumstances of deformation in the statement of p96 that curved fruit and club-shaped
+    fruit occur more often (PDF1 p96), but feeding damage on flower organs needs differentiation from moths and thrips.
+  - **Use for diagnosis**: ambiguous; the image supports the circumstances of deformed fruit.
+- `PDF1-p052-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg), PDF1 p52)
+  - **Observation**: many feeding holes in the leaves of a strawberry plant.
+  - **Ground**: feeding holes in leaves belong to a leaf-feeding pest (moths) and are unrelated to mites.
+  - **Use for diagnosis**: not a sign of mites.
+- `PDF1-p096-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p096-01.jpg), PDF1 p96)
+  - **Observation**: close-up of several orange to reddish-brown mites grouped between the leaf hairs.
+  - **Ground**: the statements of p96 that the two-spotted spider mite is the one that mainly occurs [PDF1.p096.q05] and that
+    adults and nymphs feed in groups [PDF1.p096.q15].
+  - **Use for diagnosis**: a colony of reddish-brown mites on a leaf is a direct sign for the identification of mites.
+- `PDF1-p096-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p096-02.jpg), PDF1 p96)
+  - **Observation**: one reddish-brown adult mite with visible legs, and many fine white spots on the leaf surface.
+  - **Ground**: the statement of p96 that countless small white spots appear on the leaf surface [PDF1.p096.q08].
+  - **Use for diagnosis**: an adult mite together with white sucking spots confirms the identification and the damage at once.
+- `PDF1-p096-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p096-03.jpg), PDF1 p96)
+  - **Observation**: a strawberry leaf surface that is faded and bleached white over a wide area.
+  - **Ground**: the statements of p96 that the leaves fade [PDF1.p096.q16] and that the leaves become small and deformed
+    [PDF1.p096.q09].
+  - **Use for diagnosis**: bleaching and fading of leaves are a sign of damage when the mite density rises.
+
+## Limits
+
+- The two statements under Spread concern persistence [PDF1.p031.q08] and pesticide resistance [PDF1.p031.q09]; this unit
+  holds no statement on how mites spread.
+- The images `PDF1-p031-04`, `PDF1-p052-01` and `PDF1-p052-04` do not correspond to the mite statements; the images
+  `PDF1-p031-03` and `PDF1-p052-03` are ambiguous.
+- The product names of PDF1 p96 and p114 are not reproduced in this unit; the ground records hold the original wording.
+- The natural enemy of the summary table is named by its Korean common name in the source; the species is not resolved to a
+  scientific name.

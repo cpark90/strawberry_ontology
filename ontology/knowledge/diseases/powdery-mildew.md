@@ -1,30 +1,129 @@
 ---
 id: DIS_POWDERY
 type: knowledge
-title: "흰가루병 (powdery mildew)"
+title: "Powdery mildew"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Powdery mildew
 
-# diseases/powdery-mildew (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 흰가루병  [DIS_POWDERY]
-- **발병조건/발생특성**: 고온건조·초세저하·주야 온도편차 심할 때, 20~25℃. 생육온도 15~25℃(요약표). PDF1 p87: "20-25℃ 기온에서 다발생함", "밤낮의 온도편차가 심할때", "실내습도가 60%이하로 낮을때", "과다환기시 측면부터 발생"; PDF1 p110: "흰가루병 | 곰팡이 | 15~25 | 이병잔재 | 공기(바람) | ++". PDF1 p87: "고온건조로 초세저하시 일시에 다발생한다". PDF1 p21: "고온+건조시 흰가루병 피해가 확산됨". PDF1 p51: "고온건조기에는 흰가루병 피해가 발생한다".
-- **증상/피해**: PDF1 p87: "딸기잎에 백색분상이 계속생김", "하엽에 적갈색반점이 형성된다", "발병후기에 암회색으로 변한다", "심하면 잎과 과실이 말라죽는다". PDF1 p51: "과실이 미성숙상태가 되고 흰가루로 덮인다".
-- **전염/전파**: PDF1 p87: "분생포자로 낮에 공기전염함"; PDF1 p110: "1차 이병잔재 / 2차 공기(바람)".
-- **방제/관리**: PDF1 p87: "설향은 비교적 발생이 적은편이다", "천정환기창을 설치로 고온 방지", "노엽, 병든엽은 깨끗이 제거함", "추비 관주로 초세회복시킨다", "원투원, 트리후민, 스트로비 사용함", "난황유, 마실, 바이봉, 큐펙트, 황뚝 사용". PDF1 p30: "설향품종은 흰가루병에 저항성이라 피해 적다", "트리후민,원투원,영일바이오,힌트,매카니 살포함". PDF1 p51: "한번 발생하면 근절이 어려우므로 초기 방제한다". 약제(PDF1 p114): "등록약제: 원투원,트리후민,캐스팅,산요루,보가드,비반도,힌트,칸투스,벨리스플러스,피리오,실버스타,디펜더,해비치,에머넌트,사프롤,크린캡,더마니,스포르곤,카자테,미토스 / 미등록약제: 스트로비,영일바이오 / 친환경약제: 트리로그,마실,테라스,세레나데,닥터플란트,황뚝".
+Powdery mildew occurs in quantity at air temperatures of 20 to 25 °C [PDF1.p087.q05], when the difference between day and night
+temperature is large [PDF1.p087.q02], and all at once when hot, dry conditions lower the vigor of the plant [PDF1.p087.q08].
+The summary table of the source gives a growth temperature of 15 to 25 °C [PDF1.p110.q11]. The unit holds the conditions,
+symptoms, spread and management that the source gives, with the source images of PDF1 p30, p51 and p87.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Temperature**: the disease occurs in quantity at air temperatures of 20 to 25 °C [PDF1.p087.q05].
+- **Temperature difference**: it occurs when the difference between day and night temperature is large [PDF1.p087.q02].
+- **Humidity**: it occurs when the indoor humidity is low, at 60% or below [PDF1.p087.q06].
+- **Ventilation**: with excessive ventilation it starts from the sides [PDF1.p087.q07].
+- **Summary table**: the row for powdery mildew gives a fungus as pathogen, a growth temperature of 15 to 25 °C, primary
+  transmission by diseased residue, secondary transmission by air (wind), and a degree of damage of ++ [PDF1.p110.q11].
+- **Loss of vigor**: when hot, dry conditions lower the vigor, the disease occurs in quantity all at once [PDF1.p087.q08].
+- **High temperature with dryness**: damage by powdery mildew spreads under high temperature with dryness [PDF1.p021.q05].
+- **Hot, dry period**: damage by powdery mildew occurs in the hot, dry period [PDF1.p051.q16].
 
-- `PDF1-p030-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg) — **관찰**: 고설 베드에서 한 포기가 관부째 갈색으로 무너져 고사한 상태(흰가루 분상 없음). **근거**: p30 "설향품종은 흰가루병에 저항성이라 피해 적다"의 페이지 정황 (PDF1 p30). **진단 활용**: 흰가루병 병징 아님 — 다른 병(관부 고사)과 감별용 대조.
-- `PDF1-p030-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg) — **관찰**: 휜 엽병/런너에 자갈색 선상 변색, 잎에 흰 반점 얼룩(백색분상 코팅과는 다름). **근거**: p30 흰가루 저항성 서술 페이지 (PDF1 p30). **진단 활용**: 흰가루 특이 병징 아님 — 감별 대조.
-- `PDF1-p030-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg) — **관찰**: 관부 둘레 하엽이 적갈색으로 말라 늘어짐. **근거**: p30 페이지 정황 (PDF1 p30). **진단 활용**: 흰가루 병징 아님 — 관부 고사 대조.
-- `PDF1-p030-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg) — **관찰**: 떼어낸 잎에 자주빛~갈색 변색이 확산(백색분상 아님, 모호). **근거**: p87 "하엽에 적갈색반점이 형성된다" 계열의 잎 변색 참고 (PDF1 p30). **진단 활용**: 잎 적갈색 변색 참고이나 흰가루 확진 근거 아님.
-- `PDF1-p051-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg) — **관찰**: 갈흑색으로 물러진 뿌리 뭉치(근부 부패). **근거**: p51 고온건조기 흰가루 피해 서술 페이지의 근권 정황 (PDF1 p51). **진단 활용**: 흰가루 병징 아님 — 근부 부패 대조.
-- `PDF1-p051-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg) — **관찰**: 상토째 부패한 뿌리 덩이. **근거**: p51 페이지 정황 (PDF1 p51). **진단 활용**: 흰가루 병징 아님 — 근권 부패 대조.
-- `PDF1-p051-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg) — **관찰**: 화방이 쳐져 늘어짐. **근거**: p51 페이지 정황 (PDF1 p51). **진단 활용**: 흰가루 병징 아님 — 시들음 계열 대조.
-- `PDF1-p051-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg) — **관찰**: 잎 뒷면에 미세한 적갈색 반점과 회색 기운. **근거**: "하엽에 적갈색반점이 형성된다", "발병후기에 암회색으로 변한다" (PDF1 p87; 정황 p51). **진단 활용**: 하엽 적갈색반점·암회색 → 흰가루병 후기 잎 병징 참고(응애와 감별 필요).
-- `PDF1-p087-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p087-01.jpg) — **관찰**: 짙은 녹색 잎 표면에 흰 가루 같은 분상 얼룩이 뚜렷하게 번져 있음. **근거**: "딸기잎에 백색분상이 계속생김" (PDF1 p87). **진단 활용**: 잎 표면 백색분상 → 흰가루병 대표 확진 병징.
-- `PDF1-p087-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p087-02.jpg) — **관찰**: 덜 익은 흰분홍 과실 여러 개가 흰 가루로 덮여 성숙하지 못한 모습. **근거**: "과실이 미성숙상태가 되고 흰가루로 덮인다" (PDF1 p51; 잎 백색분상 p87). **진단 활용**: 과실 흰가루 피복 + 미성숙 → 흰가루병 과실 병징.
+## Symptoms
+
+- **Leaves**: a white powder keeps forming on the strawberry leaves [PDF1.p087.q09].
+- **Lower leaves**: reddish-brown spots form on the lower leaves [PDF1.p087.q10].
+- **Late stage**: in the late stage of the disease the color turns dark gray [PDF1.p087.q11].
+- **Severe cases**: in severe cases leaves and fruit dry up and die [PDF1.p087.q12].
+- **Fruit**: the fruit stays immature and is covered with white powder [PDF1.p051.q17].
+
+## Spread
+
+- **Conidia**: the disease is transmitted through the air by conidia in the daytime [PDF1.p087.q13].
+- **Summary table**: primary transmission is by diseased residue and secondary transmission is by air (wind) (PDF1 p110).
+
+## Management
+
+- **Cultivar**: the incidence in Seolhyang is comparatively low [PDF1.p087.q14]. The cultivar Seolhyang is resistant to powdery
+  mildew, so its damage is small [PDF1.p030.q13].
+- **Roof vents**: roof ventilation windows are installed to prevent high temperature [PDF1.p087.q15].
+- **Leaf removal**: old leaves and diseased leaves are removed cleanly [PDF1.p087.q16].
+- **Vigor**: a drench of top-dressing fertilizer restores the vigor [PDF1.p087.q17].
+- **Early control**: once the disease has occurred, eradication is difficult, so it is controlled at the initial stage
+  [PDF1.p051.q18].
+- **Products named in the text**: the source names three products for use [PDF1.p087.q18]; it names egg-yolk oil and four
+  further products for use [PDF1.p087.q19]; and it names five products for spraying [PDF1.p030.q14].
+- **Product lists**: the source lists 20 registered products, 2 unregistered products and 6 eco-friendly products for powdery
+  mildew [PDF1.p114.q01]. A product name is a regulated fact and is checked against the pesticide register of the country before
+  use.
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p030-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg))
+  - **Observation**: on an elevated bed one plant has collapsed brown from the crown and died; there is no white powder.
+  - **Ground**: the circumstance of the page that states that the cultivar Seolhyang is resistant to powdery mildew, so its
+    damage is small [PDF1.p030.q13] (PDF1 p30).
+  - **Use for diagnosis**: not a symptom of powdery mildew; a contrast for differentiation from another disease (death of the
+    crown).
+- `PDF1-p030-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg))
+  - **Observation**: a purplish-brown linear discoloration on a bent petiole or runner; white spot-like stains on the leaf,
+    which differ from a coating of white powder.
+  - **Ground**: the page with the statement on resistance to powdery mildew (PDF1 p30).
+  - **Use for diagnosis**: not a symptom specific to powdery mildew; a contrast for differentiation.
+- `PDF1-p030-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg))
+  - **Observation**: the lower leaves around the crown have dried reddish brown and droop.
+  - **Ground**: the circumstance of the page (PDF1 p30).
+  - **Use for diagnosis**: not a symptom of powdery mildew; a contrast with death of the crown.
+- `PDF1-p030-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg))
+  - **Observation**: a detached leaf shows a spreading purplish to brown discoloration; it is not a white powder, and the image
+    is ambiguous.
+  - **Ground**: a reference for leaf discoloration of the kind stated on PDF1 p87, that reddish-brown spots form on the lower
+    leaves; the image stands on PDF1 p30.
+  - **Use for diagnosis**: a reference for reddish-brown discoloration of the leaf; it is not evidence for confirming powdery
+    mildew.
+- `PDF1-p051-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg))
+  - **Observation**: a mass of roots softened and turned brownish black (root rot).
+  - **Ground**: the circumstance of the root zone on the page that states the damage by powdery mildew in the hot, dry period
+    (PDF1 p51).
+  - **Use for diagnosis**: not a symptom of powdery mildew; a contrast with root rot.
+- `PDF1-p051-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg))
+  - **Observation**: a root ball rotted together with the potting medium.
+  - **Ground**: the circumstance of the page (PDF1 p51).
+  - **Use for diagnosis**: not a symptom of powdery mildew; a contrast with rot of the root zone.
+- `PDF1-p051-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg))
+  - **Observation**: the flower trusses droop and hang.
+  - **Ground**: the circumstance of the page (PDF1 p51).
+  - **Use for diagnosis**: not a symptom of powdery mildew; a contrast with the group of wilting.
+- `PDF1-p051-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg))
+  - **Observation**: fine reddish-brown spots and a gray tinge on the underside of a leaf.
+  - **Ground**: reddish-brown spots form on the lower leaves [PDF1.p087.q10]; in the late stage of the disease the color turns
+    dark gray [PDF1.p087.q11] (PDF1 p87; the circumstance is on PDF1 p51).
+  - **Use for diagnosis**: reddish-brown spots and a dark gray color on the lower leaves are a reference for the late leaf
+    symptom of powdery mildew; differentiation from mites is required.
+- `PDF1-p087-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p087-01.jpg))
+  - **Observation**: powdery white stains spread distinctly on the surface of dark green leaves.
+  - **Ground**: a white powder keeps forming on the strawberry leaves [PDF1.p087.q09] (PDF1 p87).
+  - **Use for diagnosis**: white powder on the leaf surface is the representative confirming symptom of powdery mildew.
+- `PDF1-p087-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p087-02.jpg))
+  - **Observation**: several unripe whitish-pink fruits are covered with white powder and have not matured.
+  - **Ground**: the fruit stays immature and is covered with white powder [PDF1.p051.q17] (PDF1 p51; the white powder on leaves
+    is on PDF1 p87).
+  - **Use for diagnosis**: a cover of white powder on the fruit together with immaturity is the fruit symptom of powdery
+    mildew.
+
+## Limits
+
+- **Transmission**: the statement of primary and secondary transmission is cited by page only (PDF1 p110).
+- **Image PDF1-p030-04**: the ground statement of this image is cited by page only (PDF1 p87).
+- **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
+  under their ground ids.
+- **Images that are contrasts**: the images PDF1-p030-01, PDF1-p030-02, PDF1-p030-03, PDF1-p030-04, PDF1-p051-01, PDF1-p051-02
+  and PDF1-p051-03 do not show symptoms of powdery mildew.

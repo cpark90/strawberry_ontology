@@ -1,15 +1,37 @@
 ---
+id: METHOD_RECORDING
 type: knowledge
-title: "기록·촬영 (recording)"
+title: "Recording"
 status: draft
+domain: diagnosis-method
+sources: [PDF3]
+confidence: very-low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Recording
 
-# 기록·촬영 (recording)
+## Summary
 
-점검 중 관찰한 특이사항을 기록·촬영하는 단계. 출처: `reference/about_strawberry3.pdf` p6.
+This unit holds the step of the systematic inspection in which the notable findings observed during the inspection are
+recorded and photographed (PDF3 p6). The record serves consulting at a distance (PDF3 p6).
 
-- PDF3 p6: 특이사항을 **요약 기록**하고 **디지털 카메라로 촬영**한다. 원격(e-mail) 컨설팅에 활용 가능.
+## Record
 
-## 온톨로지 연관
+- **Summary record and photograph**: the notable findings are recorded in summary and photographed with a digital camera
+  (PDF3 p6).
+- **Remote consulting**: the record can be used for consulting at a distance by e-mail (PDF3 p6).
 
-- 같은 방법 단계: [whole-plant-inspection.md](whole-plant-inspection.md), [extent-trend-progression.md](extent-trend-progression.md).
+## Related units
+
+- **Steps of the same method**: [whole-plant-inspection.md](whole-plant-inspection.md),
+  [extent-trend-progression.md](extent-trend-progression.md).
+
+## Limits
+
+none

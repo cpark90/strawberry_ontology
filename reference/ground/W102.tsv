@@ -1,0 +1,29 @@
+id	locator	quote
+W102.q01	Origin and organization of the octoploid strawberry genome	The earliest cultivars of allo-octoploid (2n = 8× = 56) garden strawberry (Fragaria × ananassa Duchesne ex Rozier) originated approximately 300 years ago from spontaneous hybrids between ecotypes of non-sympatric wild octoploid species
+W102.q02	Origin and organization of the octoploid strawberry genome	Fragaria chiloensis subsp. chiloensis from South America and Fragaria virginiana subsp. virginiana from North America
+W102.q03	Origin and organization of the octoploid strawberry genome	the putative subgenome donors found in the octoploid were identified as F. vesca subsp. bracteata, Fragaria iinumae, Fragaria viridis, and Fragaria nipponica.
+W102.q04	Origin and organization of the octoploid strawberry genome	successive stages of polyploidization involving four progenitor species: diploid × diploid (F. nipponica × F. innumae) → tetraploid × diploid (tetraploid ancestor × F. viridis) → hexaploid × diploid (hexaploid ancestor × F. vesca subsp. bracteata) → octoploid ancestor.
+W102.q05	Origin and organization of the octoploid strawberry genome	Remaining disagreements might only be settled when chromosome-scale assemblies of the other hypothesized diploid progenitors (F. nipponica and F. viridis) are assembled and analyzed.
+W102.q06	Origin and organization of the octoploid strawberry genome	a single dominant subgenome was uncovered in Fragaria × ananassa that controls many important traits including fruit quality
+W102.q07	Genome-assisted breeding in strawberry	By early 2019, data on 12 of the 14 active strawberry breeding programs in the U.S. indicated that all but one of these 12 programs (92%) had used DNA information for at least one of four purposes.
+W102.q08	Genome-assisted breeding in strawberry	While locus-specific DNA tests are highly useful in parent and seedling selection for traits with simple genetics, genome-wide prediction has become the strategy of choice for improving genetically complex traits in crop species.
+W102.q09	Genome-assisted breeding in strawberry, Fig. 1	Genome-wide prediction (GWP) can reduce the strawberry breeding cycle from a minimum of 3 to 2 years.
+W102.q10	Genome-assisted breeding in strawberry	pedigree breeding and maintenance of clones across generations are common in strawberry
+W102.q11	Genome-assisted breeding in strawberry	the vast majority of octoploid strawberry cultivars are asexually propagated
+W102.q12	Flowering and runnering	Seasonal flowering (SF) strawberries produce flower initials under day lengths below a critical limit (variable but often defined as <12 h), whereas perpetual flowering (PF) strawberries produce new inflorescences continuously once induced to flower.
+W102.q13	Fruit development	In contrast to most fruits, the fleshy tissue of Fragaria is a modified stem tip called the receptacle. The true fruits of Fragaria are dried ovaries called achenes, each of which contains a single seed.
+W102.q14	Fruit development	Fruit set requires a sufficient percentage of fertilized achenes due to their production of auxin.
+W102.q15	Fruit development	IAA levels in intact F. × ananassa fruit rise rapidly following fertilization and peak at the small green fruit stage, thereafter decreasing to low levels at the white stage
+W102.q16	Fruit development	experiments with F. × ananassa have shown that ABA is clearly a promoter of ripening in strawberry
+W102.q17	Fruit development	ethylene appears to be required for the normal development of the strawberry fruit, where it acts differently in the achenes and the receptacle
+W102.q18	Fruit quality	Strawberry flavor is imparted by sugars (primarily glucose, fructose, and sucrose), acids (citric and malic acids), and an unknown number of over 360 reported volatiles.
+W102.q19	Fruit quality	overall liking was most greatly influenced by sweetness and strawberry flavor intensity, which are affected by environmental pressures that reduce sucrose and total volatile content
+W102.q20	Fruit quality	Fruit texture affects not only sensory perception, but also the ability of strawberry to withstand packing and long distance shipping without bruising.
+W102.q21	Plant–pathogen interactions	Many resistances appear to be primarily conferred by one or two major loci or large-effect QTL, including to Phytophthora fragariae, Xanthomonas fragariae, Phytophthora cactorum, Fusarium oxysporum f.sp fragariae, Colletotrichum gloeosporoides, and Colletotrichum acutatum
+W102.q22	Plant–pathogen interactions	resistances to Verticillium dahaliae and Podosphaera aphanis appear to be quite complex, with no major loci identified to date
+W102.q23	Plant–pathogen interactions	no resistance genes have been reported against gray mold caused by Botrytis cinerea
+W102.q24	Fruit quality	about half of cultivars tested were nonproducers of this volatile and had a deletion of this gene
+W102.q25	Fruit quality	External quality characteristics of ripe strawberry fruit including size, color, and absence of surface defects have always been a focus of research and genetic improvement.
+W102.q26	Genome-assisted breeding in strawberry, Table 1	Published strawberry DNA tests included in the Strawberry DNA Testing Handbook, and the loci targeted
+W102.q27	Fruit development	It has been suggested that low receptacle IAA levels are required for ABA biosynthesis to start and ripening to commence.
+W102.q28	Table 1, columns Trait and Gene/QTL	Perpetual flowering FaPFRU; γ-decalactone FaFAD1; Mesifurane FaOMT; Phytophthora fragariae var. fragariae Rpf1; Phytophthora cactorum FaRPc2-H3; Xanthomonas fragariae FaRXf1; Colletotrichum acutatum FaRCa1; C. acutatum PG 2 Rca2; C. gloeosporioides FaRCg1

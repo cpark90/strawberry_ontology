@@ -1,18 +1,45 @@
 ---
+id: METHOD_LOWER_LEAF_MOBILE
 type: knowledge
-title: "노엽·전이성 원소 증상 (lower-leaf mobile-element symptoms)"
+title: "Lower-leaf symptoms of the mobile elements"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Lower-leaf symptoms of the mobile elements
 
-# 노엽·전이성 원소 증상 (lower-leaf mobile-element symptoms)
+## Summary
 
-출처: `reference/about_strawberry2.pdf` p21~22 `<표 4-1>`.
+This unit holds the rows of table 4-1 of the source on wilting of the leaves and on the symptoms of the old (lower) leaves,
+where the mobile elements show (PDF2 p21 to p22). Each row lists the candidate causes of one symptom; the candidates are
+narrowed by exclusion ([README.md](README.md)).
 
-| 증상 (symptom) | 원인 후보 (cause) |
+## Symptoms and candidate causes
+
+The rows are from PDF2 p21 to p22, table 4-1. The candidate causes of a row are separated by semicolons.
+
+| Symptom | Candidate causes |
 |---|---|
-| 잎이 시드는 현상 | 뿌리 또는 관부의 손상; 상토 EC 과도하게 높음; 병원균에 의한 유관속 조직 시듦; 상토 통기성 불량; 해충 밀도 과다 증가; 물 증산량 > 뿌리 물 흡수량(저온·약광→고온·강광 급변 시 일시적); 상토 pH 너무 낮음; 식재 간격 너무 좁음 |
-| 노엽(하위엽) 백화·황화·적변 | Fe 또는 Mn 독성; N·K·P 또는 Mg 결핍; 낮은 광도(약광); 에틸렌 피해; 제초제 피해 |
-| 노엽이 붉게 변할 때(적변) | 생육온도 과도 저온 관리; P 또는 Zn 결핍; 뿌리 부패; 상토 과습 관리 |
-| 노엽 가장자리 괴사 | 상토 EC 과도하게 높음; Fe·Mg 또는 Mn 독성; … 결핍; 상토 건조 스트레스 |
-| 노엽 상편생장(위로 꼬임) 또는 아래로 꼬임 | 상토 EC 과도하게 높음; P·Mg·K·S·Cu 결핍; K·Ca·S 또는 Zn 결핍; (특히 암모늄) 또는 K 시비농도 너무 높음 |
-| 노엽이 과도하게 클 경우 발현하는 반점형 괴사 | 수분 부족 건조 스트레스; 생육온도 너무 높게 관리; 농약 고농도 살포 독성; 과도한 관수로 과습 관리; 제초제 피해 |
+| Wilting of the leaves | Damage to the roots or the crown; substrate EC excessively high; wilting of the vascular tissue by a pathogen; poor aeration of the substrate; excessive increase of the density of pests; transpiration of water larger than the uptake of water by the roots (temporary, at a sudden change from low temperature and weak light to high temperature and strong light); substrate pH too low; planting distance too narrow |
+| Whitening, yellowing or reddening of the old (lower) leaves | Fe or Mn toxicity; N, K, P or Mg deficiency; low light intensity (weak light); ethylene injury; herbicide injury |
+| Old leaves that turn red (reddening) | Growing temperature managed excessively low; P or Zn deficiency; rot of the roots; substrate kept over-wet |
+| Necrosis of the margins of the old leaves | Substrate EC excessively high; Fe, Mg or Mn toxicity; deficiency of an element that is not legible in the source; drought stress of the substrate |
+| Epinasty (curling upward) or curling downward of the old leaves | Substrate EC excessively high; P, Mg, K, S or Cu deficiency; K, Ca, S or Zn deficiency; concentration of fertilization too high for a nutrient that is not legible in the source (ammonium above all) or for K |
+| Spot necrosis that appears when the old leaves are excessively large | Drought stress from a shortage of water; growing temperature managed too high; toxicity from a pesticide sprayed at high concentration; substrate kept over-wet by excessive irrigation; herbicide injury |
+
+## Limits
+
+- Table 4-1 of the source is heavily damaged by OCR; the unit holds only the legible items.
+- In the row on necrosis of the margins of the old leaves, the element of one deficiency is not legible in the source.
+- In the row on epinasty, the nutrient named before the words on ammonium is not legible in the source; the cell renders the
+  passage literally. The source glosses epinasty as curling upward; the gloss stands as the source gives it.
+- In the last row, the name of the symptom is damaged in the source between the old leaves and the words on excessive size;
+  the cell renders the legible words literally, and the meaning of the symptom is not established.

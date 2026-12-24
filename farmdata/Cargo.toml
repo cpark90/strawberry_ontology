@@ -1,0 +1,23 @@
+[package]
+name = "farmdata"
+version = "0.1.0"
+edition = "2021"
+description = "Accumulate strawberry-farm sensor, actuator, growth and event data in SQLite and view it in a local dashboard"
+publish = false
+
+[dependencies]
+anyhow = "1"
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
+chrono = { version = "0.4", default-features = false, features = ["std", "now"] }
+clap = { version = "4", features = ["derive", "env"] }
+csv = "1"
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+tokio = { version = "1", features = ["rt-multi-thread", "net"] }
+toml = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

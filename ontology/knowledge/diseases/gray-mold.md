@@ -1,26 +1,120 @@
 ---
 id: DIS_GRAY_MOLD
 type: knowledge
-title: "잿빛곰팡이병 (gray mold)"
+title: "Gray mold"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [flowering, fruiting]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Gray mold
 
-# diseases/gray-mold (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 잿빛곰팡이병  [DIS_GRAY_MOLD]
-- **발병조건/발생특성**: 저온다습·환기부족시 다발, 사물기생균, 15~20℃. 생육온도 20 전후(요약표). PDF1 p86: "15-20℃의 저온다습시 주로 발생", "저온다습 시기에 피해가 많다", "병원균은 불완전균류에 속함"; PDF1 p110: "잿빛곰팡이병 | 곰팡이 | 20 전후 | 이병잔재 | 바람 | +". PDF1 p2: "야간과습시 잿빛곰팡이병 발생이 급격히 많아짐". PDF1 p21: "저온+다습시 잿빛곰팡이병 많아짐". PDF1 p51: "결실기 과습조건에서 다발생되어 피해가 많다", "사물기생균으로 면역력 떨어진 고사조직에 침입".
-- **증상/피해**: PDF1 p86: "잎, 꽃, 과실의 장해부위에 발생", "과실 꽃자리부터 물러 썩으며 회색곰팡이가 생긴다", "수정후 어린과실에 꽃잎이 붙어있으면 탁엽이 갈변, 흑변하며 썩음". PDF1 p51: "영양이 떨어지고 퇴색된 꽃받침부터 발생한다", "밀폐조건에서 다습하면 열매로 급속 이병된다".
-- **전염/전파**: PDF1 p86: "다습시 다량의 포자를 방출한다", "분생포자와 균핵을 형성함"; PDF1 p110: "1차 이병잔재 / 2차 바람".
-- **방제/관리**: PDF1 p86: "채광과 보온력 좋은 비닐피복", "유박이나 질소비료 과다시용 금물", "이병과 제거후 칼슘제 혼용살포함", "예방약제로 텔도 수화제 살포함", "트리후민, 로브랄, 사파이어 살포함". PDF1 p51: "질소질이 과다하고 칼슘 흡수가 덜되면 다발생함". PDF1 p22: "잿빛곰팡이병 약제를 예방위주로 살포한다". 약제(PDF1 p113): "등록약제: 로브랄,텔도,스포르곤,사파이어,금모리,미토스,가벤다,팡파르,칸투스,코리스,부티나,깨끄탄,균모리 / 친환경약제: 마실,과산화수소,마리넷스,초롱찬,팡이제로".
+Gray mold occurs mainly under cool, humid conditions at 15 to 20 °C [PDF1.p086.q06] and spreads rapidly to the fruit under
+closed, humid conditions [PDF1.p051.q13]. Its pathogen is a saprophytic fungus [PDF1.p051.q11]. The summary table
+of the source gives a growth temperature of around 20 °C [PDF1.p110.q01]. The unit holds the conditions, symptoms, spread and
+management that the source gives, with the source images of PDF1 p51 and p86.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Temperature and humidity**: the disease occurs mainly under cool, humid conditions at 15 to 20 °C [PDF1.p086.q06]. Damage is
+  heavy in the cool, humid season [PDF1.p086.q07].
+- **Pathogen**: the pathogen belongs to the imperfect fungi [PDF1.p086.q08].
+- **Summary table**: the row for gray mold gives a fungus as pathogen, a growth temperature of around 20 °C, primary
+  transmission by diseased residue, secondary transmission by wind, and a degree of damage of + [PDF1.p110.q01].
+- **Night humidity**: when the night is over-humid, the incidence of gray mold rises sharply [PDF1.p002.q02].
+- **Low temperature with humidity**: gray mold increases under low temperature with humidity [PDF1.p021.q03].
+- **Fruiting period**: it occurs in quantity under over-wet conditions in the fruiting period and causes heavy damage
+  [PDF1.p051.q10].
+- **Dead tissue**: as a saprophytic fungus, it invades dead tissue whose immunity has dropped [PDF1.p051.q11].
 
-- `PDF1-p051-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg) — **관찰**: 흰 배지 위 딸기 뿌리 뭉치 — 상당수 뿌리가 갈흑색으로 변색·물러진 근부 부패상(잿빛곰팡이 균사·포자는 보이지 않음). **근거**: p51 "결실기 과습조건에서 다발생되어 피해가 많다"의 근권 과습 정황과 연결되나, 이미지는 근부 부패로 잿빛곰팡이 특이 병징은 아님 (PDF1 p51). **진단 활용**: 결실기 과습 정황 참고 — 잿빛곰팡이 단독 확진 근거로는 약함.
-- `PDF1-p051-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg) — **관찰**: 화분에서 뽑은 뿌리 덩이가 상토째 부패·매트화되어 건전한 흰 뿌리가 적음. **근거**: p51 과습 결실기 피해 정황 (PDF1 p51). **진단 활용**: 과습 근권 정황 — 잿빛곰팡이 특이 시각 신호 아님(정직히 근권 부패상).
-- `PDF1-p051-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg) — **관찰**: 딸기 화방(flower truss) 여러 개가 쳐져 늘어지고 꽃받침·꽃대가 다소 퇴색·연약해 보임. **근거**: "영양이 떨어지고 퇴색된 꽃받침부터 발생한다" (PDF1 p51). **진단 활용**: 퇴색·연약해진 꽃받침 → 잿빛곰팡이 발병 시작 부위 참고(단, 회색곰팡이 자체는 미관찰).
-- `PDF1-p051-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg) — **관찰**: 손으로 든 잎 뒷면에 미세한 적갈색 반점과 회색 기운(흰가루/응애 계열에 더 가까움). **근거**: p51 고온건조/과습 혼재 페이지의 잎 병징 정황 (PDF1 p51). **진단 활용**: 잿빛곰팡이 특이성 낮음 — 감별 필요, 잿빛 확진 근거 아님.
-- `PDF1-p086-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p086-01.jpg) — **관찰**: 흰 꽃과 녹색 꽃받침의 화방 — 일부 꽃받침(calyx)이 갈변·퇴색되고 꽃잎이 바래 있음. **근거**: "잎, 꽃, 과실의 장해부위에 발생" (PDF1 p86); "퇴색된 꽃받침부터 발생" (p51). **진단 활용**: 꽃·꽃받침의 초기 발병 부위 → 잿빛곰팡이 개화기 침입 신호.
-- `PDF1-p086-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p086-02.jpg) — **관찰**: 부풀어 물러진 딸기 과실 두 개가 회갈색 솜털 곰팡이로 뒤덮여 미라화, 옆에 건전한 붉은 과실. **근거**: "과실 꽃자리부터 물러 썩으며 회색곰팡이가 생긴다" (PDF1 p86). **진단 활용**: 과실 물러짐 + 회색 포자층 → 잿빛곰팡이병 대표 확진 병징.
+## Symptoms
+
+- **Site**: it occurs on injured parts of leaves, flowers and fruit [PDF1.p086.q09].
+- **Fruit**: the fruit softens and rots from the flower site, and gray mold forms [PDF1.p086.q10].
+- **Young fruit**: when petals stay attached to the young fruit after fertilization, the stipules turn brown, turn black and
+  rot [PDF1.p086.q11].
+- **Calyx**: it starts from a calyx that is short of nutrition and faded [PDF1.p051.q12].
+- **Closed conditions**: under closed, humid conditions the disease passes rapidly to the fruit [PDF1.p051.q13].
+
+## Spread
+
+- **Spores**: under humid conditions the fungus releases spores in quantity [PDF1.p086.q12].
+- **Structures**: it forms conidia and sclerotia [PDF1.p086.q13].
+- **Summary table**: primary transmission is by diseased residue and secondary transmission is by wind (PDF1 p110).
+
+## Management
+
+- **Covering film**: the house is covered with a plastic film of good light transmission and good heat retention
+  [PDF1.p086.q14].
+- **Fertilization**: excessive application of oil cake or nitrogen fertilizer is forbidden [PDF1.p086.q15]. The disease occurs
+  in quantity when nitrogen is excessive and calcium uptake is insufficient [PDF1.p051.q14].
+- **Diseased fruit**: after diseased fruit is removed, a calcium agent is mixed in and sprayed [PDF1.p086.q16].
+- **Preventive spraying**: agents against gray mold are sprayed with the emphasis on prevention [PDF1.p022.q02].
+- **Products named in the text**: the source names one wettable powder product for spraying as preventive agent
+  [PDF1.p086.q17] and three further products for spraying [PDF1.p086.q18].
+- **Product lists**: the source lists 13 registered products and 5 eco-friendly products for gray mold; the eco-friendly list
+  includes hydrogen peroxide [PDF1.p113.q03]. A product name is a regulated fact and is checked against the pesticide register
+  of the country before use.
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p051-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg))
+  - **Observation**: a mass of strawberry roots on a white substrate; a large share of the roots is discolored brownish black
+    and softened, a picture of root rot. Neither mycelium nor spores of gray mold are visible.
+  - **Ground**: the image connects to the circumstance of an over-wet root zone in the statement that the disease occurs in
+    quantity under over-wet conditions in the fruiting period and causes heavy damage [PDF1.p051.q10]; the image shows root rot
+    and is not a symptom specific to gray mold (PDF1 p51).
+  - **Use for diagnosis**: a reference for the circumstance of over-wetting in the fruiting period; it is weak as sole evidence
+    for confirming gray mold.
+- `PDF1-p051-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg))
+  - **Observation**: a root ball pulled from a pot is rotted and matted together with the potting medium; healthy white roots
+    are few.
+  - **Ground**: the circumstance of damage in an over-wet fruiting period (PDF1 p51).
+  - **Use for diagnosis**: a circumstance of an over-wet root zone; it is not a visual sign specific to gray mold and shows
+    root zone rot.
+- `PDF1-p051-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg))
+  - **Observation**: several strawberry flower trusses droop and hang; the calyces and peduncles look somewhat faded and weak.
+  - **Ground**: the disease starts from a calyx that is short of nutrition and faded [PDF1.p051.q12] (PDF1 p51).
+  - **Use for diagnosis**: a faded, weakened calyx is a reference for the site where gray mold starts; the gray mold itself is
+    not observed in the image.
+- `PDF1-p051-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg))
+  - **Observation**: the underside of a leaf held in a hand shows fine reddish-brown spots and a gray tinge; it is closer to
+    the group of powdery mildew or mites.
+  - **Ground**: the circumstance of leaf symptoms on a page that mixes hot, dry conditions and over-wet conditions (PDF1 p51).
+  - **Use for diagnosis**: low specificity for gray mold; differentiation is required, and the image is not evidence for
+    confirming gray mold.
+- `PDF1-p086-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p086-01.jpg))
+  - **Observation**: a flower truss with white flowers and green calyces; some calyces are browned and faded and the petals are
+    bleached.
+  - **Ground**: the disease occurs on injured parts of leaves, flowers and fruit [PDF1.p086.q09] (PDF1 p86); it starts from a
+    faded calyx [PDF1.p051.q15] (PDF1 p51).
+  - **Use for diagnosis**: the early site of disease on flower and calyx is a sign of invasion by gray mold in the flowering
+    period.
+- `PDF1-p086-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p086-02.jpg))
+  - **Observation**: two swollen, softened strawberry fruits are covered with grayish-brown downy mold and mummified; a healthy
+    red fruit is beside them.
+  - **Ground**: the fruit softens and rots from the flower site, and gray mold forms [PDF1.p086.q10] (PDF1 p86).
+  - **Use for diagnosis**: softening of the fruit together with a gray layer of spores is the representative confirming
+    symptom of gray mold.
+
+## Limits
+
+- **Poor ventilation**: the lead of the Korean unit names poor ventilation as a condition; the quoted source statement closest
+  to it speaks of closed conditions [PDF1.p051.q13].
+- **Transmission**: the statement of primary and secondary transmission is cited by page only (PDF1 p110).
+- **Flower site and stipules**: the statements [PDF1.p086.q10] and [PDF1.p086.q11] are translated literally; the source says
+  "flower site" of the fruit and "stipules", and does not specify them further.
+- **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
+  under their ground ids.
+- **Images of PDF1 p51**: the images PDF1-p051-01, PDF1-p051-02 and PDF1-p051-04 do not show symptoms specific to gray mold.

@@ -1,29 +1,123 @@
 ---
 id: SUB_SALT_INJURY
 type: knowledge
-title: "염류장해 (salt injury)"
+title: "Salt injury"
 status: draft
+domain: substrate
+sources: [PDF1, PDF3]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# substrate/salt-injury (draft)
+# Salt injury
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 염류장해 / 농도장해  [SUB_SALT_INJURY]
-- **증상 (PDF1 p27 염류장해)**: `대부분 염류가 높아져 뿌리장해를 유발한다` · `정식포장에서 활착이 안되고 시든다` · `세근발생이 안되고 갈변되어 포기가 고사한다` · `엽색이 진녹색으로 변하며 축엽이 된다` · `착과가 불량해지고 기형과가 많아진다` · `생장점이 위축되고 생육이 나빠진다`. (PDF3 p18) `잎이 진한 녹색을 띄면서 잎 가장자리가 괴사함` · `상토가 건조하여 토양 용액이 농축되면 뿌리가 고사한다`. (PDF3 p4) `초기에 하위엽의 가장자리가 갈변, 심하면 괴사하면서 엽전체가 탈락한다`.
-- **발생원인 (PDF1 p27)**: `양분의 과다시비와 편중흡수가 진행된다` · `부숙이 덜된 퇴비는 질소질 많고 가스발생함` · `포장퇴비와 유박비료 과다시용시 장해다발생`. (PDF1 p49) `토경에선 토양에 축적된 고농도 염류로 삼투압에 의해 뿌리속 수분을 계속 뺏기게 된다` · `1회 관주용 비료의 농도가 과다할때 다발생함`. (PDF3 p18) `시비량이 너무 많다` · `염분의 축적` · `관수량 부족으로 염분이 배수공을 통하여 용탈되지 못하고 상토에 집적될 때`.
-- **관리/대책 (PDF3 p18)**: `시비 농도를 낮춘다` · `시비 횟수를 줄인다` · `관개수의 양을 증가시켜 배수공을 통해 용탈시킨다`. (PDF1 p28 제염작업) `토양검정으로 염류농도를 체크한다` · (제염작물) `특히 수단그라스는 뿌리가 깊게뻗어 토양개량과 심경효과가 크다`.
-- **관리/대책 — 제염 방법 상세 (PDF1 p27~28 제염작업 방법)**:
-  - **답전윤환 (paddy-upland rotation)**: `미리 벼 육묘작업을 해둔다` · `비닐을 벗기고 로타리 작업후 이앙한다` · `벼 생육을 봐가며 추비위주로 시용한다` · `가급적 조생종 벼를 재배한다` · `벼 수확후 배수관리와 경운을 신속히 한다`.
-  - **제염작물 (desalting crops)**: `주로 연동하우스에서 여름에 실시한다` · `옥수수, 수단그라스 등을 심고 예취한다` · `특히 수단그라스는 뿌리가 깊게뻗어 토양개량과 심경효과가 크다`.
-  - **미생물제 (microbial agent)**: `토양내 질산염을 분해하여 발효시킨다` · `토양속의 양분이 균형흡수되도록 한다` · `액제형으로 정식전후에 토양에 관주한다` · `입제형으로 살포후 토양경운한다`.
-  - **관수처리 (water-flushing)**: `분수호스를 이용하여 충분히 물을 댄다` · `수시로 물을대고 빼고를 반복한다` · `배수작업을 충분히하고 경운작업을 한다` · `토양개량제, 미생물제 위주로 시비한다`. (제염 전 공통) `토양검정으로 염류농도를 체크한다`.
-- **관련 수치 (PDF1 p27)**: `극단적 사질토에선 EC1.0부터 장해가 발생` · `일반토양에서 EC1.5부터 급격히 고사한다`. (PDF1 p2) `사질토에서 염류장해 많이 발생하므로 EC1.2 이하로 관리함`. (PDF1 p39) `EC가 1.2이상되면서 서서히 뿌리가 갈변` · `비료염농도의 최대한계는 EC 1.5 정도임`(p38). (PDF3 p16) 포화추출법 `0.90 – 1.10`에서 `위조현상 발현 · 잎 가장자리의 황화현상`, `> 1.00`(1:5법)에서 `증상이 심해짐 · 위조 및 수확 불가`. (PDF3 p3) `상토의 EC가 0.30dS/m 이하일 때(포화추출법) 결핍증상 발현`.
+Salt injury, also named concentration injury, is the disorder of the roots that follows when the salts rise (PDF1 p27). In soil
+culture the salts accumulated in the soil at high concentration keep drawing the water out of the roots by osmotic pressure
+(PDF1 p49). The unit holds the symptoms, the causes, the measures with the methods of desalting (PDF1 p27, p28), and the EC
+values at which the sources place the injury (PDF1 p2, p27, p38, p39; PDF3 p3, p16).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Root disorder**: in most cases the salts rise and cause a disorder of the roots (PDF1 p27).
+- **Establishment**: in the field after transplanting the plants do not establish and they wilt (PDF1 p27).
+- **Fine roots**: fine roots do not emerge, the roots brown and the plant dies (PDF1 p27).
+- **Leaves**: the leaf color turns dark green and leaf curl appears (PDF1 p27).
+- **Fruit**: fruit set becomes poor and deformed fruit becomes frequent (PDF1 p27).
+- **Growing point**: the growing point shrinks and growth deteriorates (PDF1 p27).
+- **Leaf margins**: the leaves take a dark green color and the leaf margins become necrotic (PDF3 p18).
+- **Dry substrate**: when the substrate dries and the soil solution is concentrated, the roots die (PDF3 p18).
+- **Lower leaves**: at first the margins of the lower leaves brown; in a severe case they become necrotic and the whole leaf
+  drops (PDF3 p4).
 
-- `PDF1-p027-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p027-01.jpg) — **관찰**: 뿌리 뭉치 대부분이 갈변·고사하고 세근(fine root)이 거의 없다. **근거**: `세근발생이 안되고 갈변되어 포기가 고사한다` (PDF1 p27). **진단 활용**: 염류/농도장해(salt injury, `SUB_SALT_INJURY`)의 근권 갈변·세근 소실.
-- `PDF1-p049-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p049-01.jpg) — **관찰**: 갈색 잔뿌리 뭉치가 압축된 채 전반적으로 갈변. **근거**: `고농도 염류로 삼투압에 의해 뿌리속 수분을 계속 뺏기게 된다` (PDF1 p49). **진단 활용**: 염류 삼투(osmotic) 스트레스 뿌리 장해.
-- `PDF1-p049-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p049-02.jpg) — **관찰**: 손으로 뽑아든 포기, 뿌리가 성기고 짧으며 붉은 과실 1개가 달려 있다. **근거**: 염류에 의한 뿌리 수분 수탈·발달 저해 `1회 관주용 비료의 농도가 과다할때 다발생함` (PDF1 p49). **진단 활용**: 뿌리 발달 저조.
-- `PDF1-p049-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p049-03.jpg) — **관찰**: 갈변된 뿌리 다발이 밀집하고 일부만 흰 신근 끝이 남아 있다. **근거**: 고농도 염류 삼투에 의한 뿌리 갈변 (PDF1 p49). **진단 활용**: 염류 과농도 뿌리 갈변.
+## Causes
+
+- **Over-application**: the over-application of nutrients and an unbalanced uptake proceed (PDF1 p27).
+- **Immature compost**: compost that is not fully matured holds much nitrogen and releases gas (PDF1 p27).
+- **Compost and oil cake**: the disorder occurs in number when packaged compost and oil cake fertilizer are applied in excess
+  (PDF1 p27).
+- **Osmotic pressure in soil culture**: in soil culture the salts accumulated in the soil at high concentration keep drawing the
+  water out of the roots by osmotic pressure (PDF1 p49).
+- **Concentration of one drench**: the disorder occurs in number when the concentration of the fertilizer of one drench is
+  excessive (PDF1 p49).
+- **Amount of fertilizer**: the amount of fertilizer is too large (PDF3 p18).
+- **Accumulation of salts**: salts accumulate (PDF3 p18).
+- **Insufficient irrigation**: because the amount of irrigation is insufficient, the salts are not leached through the drainage
+  holes and accumulate in the substrate (PDF3 p18).
+
+## Management
+
+- **Fertilizer concentration**: the fertilizer concentration is lowered (PDF3 p18).
+- **Number of applications**: the number of fertilizer applications is reduced (PDF3 p18).
+- **Leaching**: the amount of irrigation water is increased so that the salts are leached through the drainage holes (PDF3 p18).
+- **Soil test**: before every method of desalting, the salt concentration is checked with a soil test (PDF1 p28).
+
+### Methods of desalting
+
+The methods are those of PDF1 p27 and p28.
+
+- **Paddy-upland rotation**: rice seedlings are raised in advance; the plastic film is removed and the rice is transplanted
+  after rotary tillage; fertilizer is applied mainly as top dressing according to the growth of the rice; an early-maturing rice
+  cultivar is grown where possible; after the rice harvest, drainage and tillage are carried out promptly.
+- **Desalting crops**: the method is carried out mainly in multi-span greenhouses in summer; maize, sudangrass and similar crops
+  are planted and mown; sudangrass in particular roots deeply and has a large effect of soil improvement and of deep tillage.
+- **Microbial agents**: they decompose and ferment the nitrate in the soil; they bring about a balanced uptake of the nutrients
+  in the soil; the liquid form is drenched into the soil before and after transplanting; the granular form is spread and the soil
+  is then tilled.
+- **Flushing with water**: the field is flooded sufficiently with a perforated spray hose; flooding and draining are repeated from
+  time to time; drainage is carried out sufficiently and the soil is tilled; fertilization relies mainly on soil conditioners and
+  microbial agents.
+
+## Related values
+
+- **Extremely sandy soil**: in extremely sandy soil the disorder occurs from EC 1.0 (PDF1 p27).
+- **Ordinary soil**: in ordinary soil the plants die rapidly from EC 1.5 (PDF1 p27).
+- **Sandy soil**: salt injury is frequent in sandy soil, so the EC is managed at 1.2 or below (PDF1 p2).
+- **Root browning**: as the EC reaches 1.2 or above, the roots brown gradually (PDF1 p39).
+- **Maximum limit**: the maximum limit of the concentration of fertilizer salts is about EC 1.5 (PDF1 p38).
+- **Wilting**: at 0.90 to 1.10 by the 1:5 method, wilting and yellowing of the leaf margins appear (PDF3 p16).
+- **Severe symptoms**: above 1.00 by the 1:5 method the symptoms become severe, with wilting, and harvest is impossible
+  (PDF3 p16).
+- **Lower limit**: deficiency symptoms appear when the EC of the substrate is 0.30 dS/m or below by the saturated extract method
+  (PDF3 p3).
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p027-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p027-01.jpg))
+  - **Observation**: most of the root mass is browned and dead, and there are almost no fine roots.
+  - **Ground**: fine roots do not emerge, the roots brown and the plant dies (PDF1 p27).
+  - **Use for diagnosis**: the browning of the root zone and the loss of fine roots of salt injury or concentration injury
+    (`SUB_SALT_INJURY`).
+- `PDF1-p049-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p049-01.jpg))
+  - **Observation**: a mass of brown fine roots, compressed and browned throughout.
+  - **Ground**: the salts at high concentration keep drawing the water out of the roots by osmotic pressure (PDF1 p49).
+  - **Use for diagnosis**: a root disorder of osmotic stress caused by salts.
+- `PDF1-p049-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p049-02.jpg))
+  - **Observation**: a plant pulled up and held in the hand; the roots are sparse and short, and one red fruit hangs on the
+    plant.
+  - **Ground**: the salts draw the water out of the roots and hinder their development; the disorder occurs in number when the
+    concentration of the fertilizer of one drench is excessive (PDF1 p49).
+  - **Use for diagnosis**: poor root development.
+- `PDF1-p049-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p049-03.jpg))
+  - **Observation**: browned bundles of roots stand densely, and only a few white tips of new roots remain.
+  - **Ground**: browning of the roots through the osmotic effect of salts at high concentration (PDF1 p49).
+  - **Use for diagnosis**: browning of the roots under an excessive salt concentration.
+
+## Limits
+
+- **No ground ids**: every statement of this unit is cited by page only; none has a ground record.
+- **Units of the EC values**: PDF1 gives the values EC 1.0, 1.2 and 1.5 without a unit.
+- **Method of the range 0.90 to 1.10**: the stored text of PDF3 p16 lists the ranges 0.90–1.10 and > 1.00 under the 1:5
+  method; in the same rows the saturated extract method has 5.00–6.00 and > 6.00 (interpretation table in [ec.md](ec.md)). The
+  two ranges of the 1:5 method overlap in the source. The assignment of the columns rests on the stored text and is not yet
+  compared with the original PDF.
+- **Packaged compost**: the word of PDF1 p27 read as packaged compost is a literal reading; whether it means compost sold in
+  bags or compost applied in the field is undetermined.

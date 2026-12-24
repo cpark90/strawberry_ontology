@@ -1,0 +1,17 @@
+id	locator	quote
+W267.q01	Body, paragraph 4	시에이(CA) 컨테이너는 온도와 습도, 산소와 이산화탄소 등 대기환경을 조절하는 시에이(CA) 저장기술*을 농산물 수송 컨테이너에 적용한 것을 말한다.
+W267.q02	Body, note to paragraph 4	우리나라는 수출을 할 때 단일 품목으로 컨테이너를 채우지 않고 여러 품목을 섞어 실어 수출하는 경우가 많아 작물 간 부정적인 영향으로 품질이 빠르게 나빠지는 문제가 있었음
+W267.q03	Body, paragraph 6	▲딸기는 10일간의 모의 수송 후에도 부패율*이 기존(일반) 컨테이너보다 50% 이상 낮고 조직감과 풍미가 유지됨을 확인했다.
+W267.q04	Body, note to paragraph 6	* 부패율: 기존 90% → CA 컨테이너 40%
+W267.q05	Attachment 2, research	* 10일 모의수송 후(대조일반리퍼→CA): 부패율(90% → 40), 경도(2.9N → 3.1)
+W267.q06	Body, paragraph 10	아울러, 단일 품목이 아닌 딸기, 샤인머스켓, 고구마, 새송이, 방울토마토 5종을 홍콩(2주 소요*)으로 함께 실어 수출한 결과, 모든 품목의 품질이 우수하게 유지됨을 확인했다.
+W267.q07	Body, note to paragraph 10	* 선박 지연으로 본래 1주이나 2주 소요
+W267.q08	Body, note to paragraph 11	** 물류비 산정 기준: (수출국)홍콩, 싱가포르 (품목)딸기, 참외 물류비 비교(항공 대비): 리퍼 컨테이너(일반 선박) 10~17% / CA 컨테이너16~30%
+W267.q09	Body, paragraph 12	이 때문에 딸기처럼 쉽게 변질되는 농산물은 비싼 물류비를 감수하고 96%가량을 항공편으로 수출하고 있다.
+W267.q10	Attachment 2, demonstration exports	- (1차홍콩) 수송기간 2주 소요에도 금실 상품성 90% 이상, 아리향 식미 우수 고구마, 샤인머스켓, 새송이, 방울토마토 상품성 최상 유지
+W267.q11	Attachment 2, demonstration exports	- (2차홍콩) 딸기 품종별 CA 효과 차이 有, 경도증진 및 부패억제 효과
+W267.q12	Attachment 2, demonstration exports	- (3차베트남) 딸기 숙도별 CA 효과 차이 有, 금실 상품성 95%
+W267.q13	Body, paragraph 2	하지만 2024년 수출 물류비 지원 중단이 예정돼 있어 농산물 수출 경쟁력을 높이기 위한 기술 개발이 필요한 실정이다.
+W267.q14	Body, note to paragraph 11	* 팔레트: 가로 110cm, 세로 110cm의 플라스틱 팔레트에 농산물 상자를 높이 150~200cm로 쌓아서 한 단위로 만든 것. 농산물에 따라 1팔레트당 약 300~500kg의 무게
+W267.q15	Attachment 3, logistics cost by country and mode, note	* 운임적용기간 : 22.11∼12.
+W267.q16	Attachment 3, economic analysis, strawberry to Hong Kong, 20 pallets (columns: air, conventional reefer ship, CA ship; thousand KRW)	▸물류비(천원) 20,200 3,350 6,000

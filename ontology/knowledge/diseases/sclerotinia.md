@@ -1,22 +1,84 @@
 ---
 id: DIS_SCLEROTINIA
 type: knowledge
-title: "균핵병 (sclerotinia)"
+title: "Sclerotinia"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Sclerotinia
 
-# diseases/sclerotinia (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 균핵병  [DIS_SCLEROTINIA]
-- **발병조건/발생특성**: 토양전염 연작장해성, 저온다습·웃자람시 발생, 20℃ 전후. 생육온도 20 전후(요약표). PDF1 p88: "토양으로 전염하는 연작 장해성 병해이다", "기온 20℃ 전후로 서늘할 때", "연속강우나 자주 비가 내릴 때", "연작, 산성토양, 수막하우스"; PDF1 p110: "균핵병 | 곰팡이 | 20 전후 | 토양 | 바람 | +".
-- **증상/피해**: PDF1 p88: "열매와 줄기에 주로 발생함", "꽃대가 마르고 갈변하며 백색의 균사를 형성한다", "검은쥐똥모양의 균핵을 형성", "보온초기 1-2화방에 많이 생김", "과실표면이 균핵으로 뒤덮인다".
-- **전염/전파**: PDF1 p110: "1차 토양 / 2차 바람". PDF1 p88: "미숙퇴비, 유박과다 시용할 때".
-- **방제/관리**: PDF1 p88: "비수기 밧사미드 살균소독", "지중가온, 지표난방, 온풍가온", "pH 5.2 산성토양은 석회를 시용", "과실 적기 수확, 이병과제거", "친환경 단짝수화제 살포함", "여름철 담수+태양열 소독실시".
+Sclerotinia is a disease of continuous cropping that is transmitted through the soil [PDF1.p088.q04]. It occurs when the weather
+is cool, with an air temperature of around 20 °C [PDF1.p088.q01], and the summary table of the source gives a growth
+temperature of around 20 °C [PDF1.p110.q03]. The unit holds the conditions, symptoms, spread and management that the source
+gives, with the source images of PDF1 p88.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Soil and continuous cropping**: it is a disease of continuous cropping that is transmitted through the soil
+  [PDF1.p088.q04].
+- **Temperature**: it occurs when the weather is cool, with an air temperature of around 20 °C [PDF1.p088.q01].
+- **Rain**: it occurs with continuous rainfall or when it rains often [PDF1.p088.q05].
+- **Site**: the source names continuous cropping, acid soil and the water-curtain greenhouse [PDF1.p088.q06].
+- **Summary table**: the row for sclerotinia gives a fungus as pathogen, a growth temperature of around 20 °C, primary
+  transmission by soil, secondary transmission by wind, and a degree of damage of + [PDF1.p110.q03].
 
-- `PDF1-p088-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p088-01.jpg) — **관찰**: 딸기 관부·줄기 밑동의 꽃대·엽병이 갈흑색으로 말라 죽어 붕괴된 모습(마른 갈변 고사). **근거**: "꽃대가 마르고 갈변하며", "열매와 줄기에 주로 발생함" (PDF1 p88). **진단 활용**: 꽃대·줄기 마름·갈변 → 균핵병 진전 병징.
-- `PDF1-p088-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p088-02.jpg) — **관찰**: 부패한 관부·줄기 조직을 흰 솜털 같은 균사가 뒤덮고 있고 갈변 조직이 섞여 있음. **근거**: "백색의 균사를 형성한다", "검은쥐똥모양의 균핵을 형성" (PDF1 p88). **진단 활용**: 백색 균사(+균핵) → 균핵병 확진 대표 병징.
+## Symptoms
+
+- **Site**: it occurs mainly on fruit and stems [PDF1.p088.q07].
+- **Peduncle**: the peduncle dries and browns, and white mycelium forms [PDF1.p088.q08].
+- **Sclerotia**: black sclerotia shaped like mouse droppings form [PDF1.p088.q09].
+- **Timing**: it forms in number on the first and second flower trusses in the early period of heat retention
+  [PDF1.p088.q10].
+- **Fruit**: the surface of the fruit is covered with sclerotia [PDF1.p088.q11].
+
+## Spread
+
+- **Summary table**: primary transmission is by soil and secondary transmission is by wind (PDF1 p110).
+- **Organic matter**: it occurs when immature compost is applied or oil cake is applied in excess [PDF1.p088.q19].
+
+## Management
+
+- **Off-season disinfection**: in the off-season, sterilizing disinfection with one named product is carried out
+  [PDF1.p088.q12].
+- **Heating**: soil heating, ground-surface heating and warm-air heating are used [PDF1.p088.q13].
+- **Soil acidity**: lime is applied to acid soil of pH 5.2 [PDF1.p088.q14].
+- **Harvest and removal**: fruit is harvested at the proper time and diseased fruit is removed [PDF1.p088.q15].
+- **Eco-friendly product**: one named eco-friendly wettable powder product is sprayed [PDF1.p088.q16].
+- **Summer disinfection**: flooding together with solar heat disinfection is carried out in summer [PDF1.p088.q17].
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before
+  use.
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p088-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p088-01.jpg))
+  - **Observation**: the peduncles and petioles at the crown and the base of the stems of a strawberry plant have dried
+    brownish black, died and collapsed (a dry, brown death).
+  - **Ground**: the peduncle dries and browns [PDF1.p088.q20]; the disease occurs mainly on fruit and stems [PDF1.p088.q07]
+    (PDF1 p88).
+  - **Use for diagnosis**: drying and browning of peduncles and stems is the symptom of advanced sclerotinia.
+- `PDF1-p088-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p088-02.jpg))
+  - **Observation**: white, downy mycelium covers rotted tissue of crown and stem, mixed with browned tissue.
+  - **Ground**: white mycelium forms [PDF1.p088.q21]; black sclerotia shaped like mouse droppings form [PDF1.p088.q09]
+    (PDF1 p88).
+  - **Use for diagnosis**: white mycelium, with sclerotia, is the representative confirming symptom of sclerotinia.
+
+## Limits
+
+- **Spindly growth**: the lead of the Korean unit names cool, humid conditions and spindly growth as conditions of occurrence;
+  spindly growth has no quoted source statement in the unit: no source.
+- **Transmission**: the statement of primary and secondary transmission is cited by page only (PDF1 p110).
+- **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
+  under their ground ids.

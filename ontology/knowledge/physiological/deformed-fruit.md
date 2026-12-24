@@ -1,42 +1,104 @@
 ---
 id: PHY_DEFORM_FRUIT
 type: knowledge
-title: "기형과 (deformed fruit)"
+title: "Deformed fruit"
 status: draft
+domain: physiological
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [flowering, fruiting]
+  cultivar: [undetermined]
+  region: [kr]
 ---
-# physiological/deformed-fruit (draft)
+# Deformed fruit
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 기형과 생리장해 (유형별)  [PHY_DEFORM_FRUIT]
-- **증상 (유형별 발생원인 표, PDF1 p72)**: `기형과의 발생원인 … 수정장해로 착과초기부터 발생하는 경우가 대부분이다`
-  - `종자가 몰린 과실 — 비절, 광 부족, 건조, 영양불량, 과다적엽`
-  - `끝이 뭉툭한 과실 — 추비부족, 저온단일, 뿌리활력 저하`
-  - `몽땅한 과실 — 수정장해, 고온건조, 초세약화`
-  - `미이라과 — 수광조건 불량, 수분공급부족`
-  - `종자돌출 과실 — 동화기능저하, 장해후 2차생장`
-  - `잘록한 과실 — 저온, 영양생장과다, 붕소흡수 부족`
-  - `꽃받침이 들뜨는 과실 — 급격한 양분흡수, 붕소부족`
-  - `백분과(선단 착색불량과) — 고야온, 저지온, 수분부족, 칼슘부족`
-- **개별 유형 보강 (PDF1 p75 이상과)**: `대머리과` — `극단의 저온단일조건시 발생` · `과일선단 불수정과 형태임` · `저온장해로 암꽃 주두선단 수정불량과 고온기에 흑색멀칭비닐장해로 선단부 불수정 증상임`. `난형과` — `육묘 후반기 환경이 나쁠 때` · `고온정식시 멀칭에서 열받음` · `질소질비료 과다시용과 조기관수로 붕소흡수가 방해받을 때` · `고야온으로 양분축적이 안될 때`. `종자돌출과` — `종자의 불충실에 따라 꽃받침 비대가 불균일 할 때 돌출된다` · `기능성 영양제 과다 살포시 발생`.
-- **꽃받침 들린과 보강 (PDF1 p76)**: `3-4화방 비대기에 다발생함` · `급격한 웃자람과 영양생장시` · `뿌리노화로 미량성분 흡수부족시` · `일시에 과도한 질소 추비시` · `붕소의 흡수량이 부족할때`.
-- **발생원인 (수정불량, PDF1 p36)**: `개화기이후 야간고온시 암술,수술 퇴화` · `주간저온시 화분성숙 부진으로 불수정과` · `과습에서 자가수정 능력 저조로 기형됨` · `저온에서 비대부진으로 기형과 다발생` · `종자돌출과 선단무름과,소과등이 발생함`. (PDF1 p6) `꽃가루가 풍부하여 수정이 잘되나 꿀벌 수정으로 기형과 방지함`.
-- **관리/대책**: (PDF1 p37) `정상적인 화아발육에 관련된 기술을 습득하고 실천한다` · `웃자람을 최대한 억제하여 5월말까지 결실관리와 수확한다` · (적과관리) `기형과는 빨리 제거하여 양분손실을 막는다`. (PDF1 p75) `생식과 결실에 관여하는 마그네슘, 붕소, 칼슘을 엽면살포로 보충한다` · `과실이 제대로 크지 못하고 비대가 멈추므로 일찍 따낸다`. (PDF1 p76 꽃받침 들린과) `붕소함유 영양제를 평당 1그람 비율로 관주 처리함` · `붕산, 비토산 붕소제품 엽면살포`.
-- **관련 수치**: (PDF1 p37) `개화부터 성숙까지 600-1000도의 적산온도가 필요하며 개화후 40일경에 수확함`. (PDF1 p76 꽃받침 들린과) `붕소함유 영양제를 평당 1그람 비율로 관주`. (PDF1 p15) `고온건조시는 기형과 많아지고 품질저하함`.
+This unit holds the physiological disorder of deformed fruit, by type. In most cases deformed fruit arises from the early stage of fruit set through impaired fertilization (PDF1 p72). The source gives the causes for eight types of deformed fruit (PDF1 p72) and adds further types under abnormal fruit (PDF1 p75) and fruit with a lifted calyx (PDF1 p76).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Types and their causes
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+In most cases deformed fruit arises from the early stage of fruit set through impaired fertilization (PDF1 p72). The table gives the causes by type (PDF1 p72).
 
-- `PDF1-p037-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p037-01.jpg) — **관찰**: 늘어진 화방에 흰 꽃 1개와 여러 녹색 미숙과가 달린 정상 착과 초기 모습. **근거**: `정상적인 화아발육에 관련된 기술을 습득하고 실천한다` — 정상 결실 관리 (PDF1 p37). **진단 활용**: 정상 착과 기준(기형과 감별의 대조군).
-- `PDF1-p037-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p037-02.jpg) — **관찰**: 포기에 달린 녹색 발달 중 과실 여러 개, 일부 형태가 약간 불균일. **근거**: 화아발육·결실관리 (PDF1 p37). **진단 활용**: 착과 초기 과형 관찰 — 초기 기형 발현 여부 점검.
-- `PDF1-p072-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p072-01.jpg) — **관찰**: 적숙과가 편평하게 부챗살로 퍼지고 상부에 코르크질 담색 띠가 가로지른 기형과. **근거**: 유형별 기형과 표 — `몽땅한 과실`/`끝이 뭉툭한 과실` (PDF1 p72). **진단 활용**: 수정장해·저온단일에 의한 편평 기형과.
-- `PDF1-p072-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p072-02.jpg) — **관찰**: 두 갈래로 갈라진 계관형(cockscomb) 기형과, 종자 배열이 표면을 따라 이어짐. **근거**: 유형별 기형과 — `수정장해`·`영양생장 과다` (PDF1 p72). **진단 활용**: 대(帶)화·수정장해 기형과.
-- `PDF1-p072-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p072-03.jpg) — **관찰**: 위가 넓고 아래가 뭉툭한 버섯형(top-heavy) 적색 과실. **근거**: `끝이 뭉툭한 과실 — 추비부족, 저온단일, 뿌리활력 저하` (PDF1 p72). **진단 활용**: 추비부족·저온단일·근권 활력저하 기형과.
-- `PDF1-p072-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p072-04.jpg) — **관찰**: 선단부가 백록색으로 착색되지 못하고 종자가 녹색인 과실. **근거**: `백분과(선단 착색불량과) — 고야온, 저지온, 수분부족, 칼슘부족` (PDF1 p72). **진단 활용**: 고야온·저지온·칼슘부족에 의한 선단 착색불량.
-- `PDF1-p075-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p075-01.jpg) — **관찰**: 검은 멀칭 포기에 정상 적색과 1개와 주변에 소형·미발달 기형 과실·봉오리 다수. **근거**: 이상과 — `극단의 저온단일조건시 발생`(대머리과) (PDF1 p75). **진단 활용**: 저온단일 수정불량 이상과.
-- `PDF1-p075-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p075-02.jpg) — **관찰**: 어두운 배경에 심하게 편평·계관형으로 기형화되고 선단이 코르크화된 과실 여러 개. **근거**: `대머리과`·`과일선단 불수정과 형태` (PDF1 p75). **진단 활용**: 극단 저온단일·선단 불수정 기형과.
-- `PDF1-p075-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p075-03.jpg) — **관찰**: 원추형 적색 과실 표면에 종자(수과)가 뚜렷이 돌출, 어깨부는 녹색. **근거**: `종자돌출과 — 종자의 불충실에 따라 꽃받침 비대가 불균일 할 때 돌출`·`기능성 영양제 과다 살포시 발생` (PDF1 p75). **진단 활용**: 종자돌출과(동화기능저하·2차생장).
-- `PDF1-p076-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg) — **관찰**: 황갈색으로 둔탁한 소과 2개, 표면에 담색 종자가 돌출하고 비대가 불량. **근거**: `꽃받침이 들뜨는 과실 — 급격한 양분흡수, 붕소부족`·`뿌리노화로 미량성분 흡수부족시` (PDF1 p76). **진단 활용**: 붕소·미량성분 부족에 의한 비대불량 기형과.
-- `PDF1-p076-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg) — **관찰**: 적색 과실 표면에 종자가 하얗게 돌출하여 우툴두툴함. **근거**: `일시에 과도한 질소 추비시`·`붕소의 흡수량이 부족할때` 꽃받침 들린과·종자돌출 (PDF1 p76). **진단 활용**: 붕소부족·급격한 양분흡수 신호.
-- `PDF1-p076-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg) — **관찰**: 과실 어깨에서 꽃받침(calyx)이 들떠 분리되어 틈이 벌어졌고, 꽃받침 부위에 총채벌레로 보이는 작은 벌레가 있음. **근거**: `꽃받침 들린과 … 붕소의 흡수량이 부족할때`·`급격한 웃자람과 영양생장시` (PDF1 p76). **진단 활용**: 붕소부족·급격 양분흡수에 의한 꽃받침 들림.
+| Type of fruit | Causes |
+|---|---|
+| Fruit with crowded seeds | Fertilizer running out, lack of light, dryness, poor nutrition, excessive leaf removal |
+| Fruit with a blunt tip | Insufficient topdressing, low temperature and short days, reduced root vigor |
+| Stubby fruit | Impaired fertilization, high temperature and dryness, weakened plant vigor |
+| Mummified fruit | Poor conditions of light interception, insufficient water supply |
+| Fruit with protruding seeds | Reduced assimilation function, secondary growth after a disorder |
+| Constricted fruit | Low temperature, excessive vegetative growth, insufficient boron uptake |
+| Fruit with a lifted calyx | Rapid nutrient uptake, boron shortage |
+| White-tip fruit (fruit with poor color at the tip) | High night temperature, low soil temperature, water shortage, calcium shortage |
+
+## Abnormal fruit
+
+- **Bald fruit**: it occurs under conditions of extreme low temperature and short days; it has the form of a fruit that is unfertilized at its tip; it is the symptom of poor fertilization at the tips of the stigmas of the pistils through low-temperature injury, and of an unfertilized tip through injury by black mulch film in the hot season (PDF1 p75).
+- **Egg-shaped fruit**: it occurs when the environment of the later nursery period is poor; when the plant receives heat from the mulch at transplanting under high temperature; when the uptake of boron is hindered by an excessive application of nitrogen fertilizer and by early irrigation; and when nutrients do not accumulate because of a high night temperature (PDF1 p75).
+- **Fruit with protruding seeds**: the seeds protrude when the enlargement of the calyx is uneven because the seeds are poorly filled; it occurs when functional nutrient products are sprayed in excess (PDF1 p75).
+
+## Fruit with a lifted calyx
+
+- **Period**: it occurs frequently in the enlargement period of the third and fourth flower clusters (PDF1 p76).
+- **Growth**: it occurs with sudden overgrowth and vegetative growth (PDF1 p76).
+- **Root aging**: it occurs when the uptake of trace components is insufficient through aging of the roots (PDF1 p76).
+- **Nitrogen**: it occurs when the nitrogen topdressing applied at one time is excessive (PDF1 p76).
+- **Boron**: it occurs when the amount of boron absorbed is insufficient (PDF1 p76).
+
+## Causes
+
+- **High night temperature**: at a high night temperature after the flowering period, the pistils and stamens degenerate (PDF1 p36).
+- **Low day temperature**: at a low day temperature, poor maturation of the pollen leads to unpollinated fruit (PDF1 p36).
+- **Excess humidity**: under excess humidity the ability to self-fertilize is low and the fruit is deformed (PDF1 p36).
+- **Low temperature**: at low temperature deformed fruit occurs frequently through poor enlargement (PDF1 p36).
+- **Forms that occur**: fruit with protruding seeds, fruit with a soft tip, small fruit and others occur (PDF1 p36).
+- **Honeybees**: pollen is abundant and fertilization proceeds well, yet pollination by honeybees prevents deformed fruit (PDF1 p6).
+
+## Management
+
+- **Flower bud development**: the techniques related to normal development of the flower buds are learned and practiced (PDF1 p37).
+- **Overgrowth**: overgrowth is suppressed as far as possible, and fruiting is managed and the fruit harvested until the end of May (PDF1 p37).
+- **Fruit thinning**: deformed fruit is removed early to prevent a loss of nutrients (PDF1 p37).
+- **Foliar spray**: magnesium, boron and calcium, which take part in reproduction and fruiting, are supplemented by foliar spray (PDF1 p75).
+- **Early picking**: the fruit does not grow properly and its enlargement stops, so it is picked early (PDF1 p75).
+- **Boron drench against a lifted calyx**: a nutrient product that contains boron is drenched at a rate of 1 g per pyeong (PDF1 p76).
+- **Boron spray against a lifted calyx**: boric acid and a boron product that the source names by trade name are applied as a foliar spray (PDF1 p76); a product name is a regulated fact and is checked against the register of the country before use.
+
+## Quantitative criteria
+
+- **Accumulated temperature**: an accumulated temperature of 600 to 1000 °C is needed from flowering to maturity, and the fruit is harvested about 40 days after flowering (PDF1 p37).
+- **Boron drench**: a nutrient product that contains boron is drenched at a rate of 1 g per pyeong against fruit with a lifted calyx (PDF1 p76).
+- **High temperature and dryness**: under high temperature and dryness deformed fruit increases and quality falls (PDF1 p15).
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p037-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p037-01.jpg)): Observation: the early stage of normal fruit set, with one white flower and several green immature fruits on a drooping flower cluster. Ground: the techniques related to normal development of the flower buds are learned and practiced; normal management of fruiting (PDF1 p37). Use for diagnosis: the baseline of normal fruit set (the control against which deformed fruit is told apart).
+- **`PDF1-p037-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p037-02.jpg)): Observation: several green developing fruits on a plant; the shape of some is slightly uneven. Ground: development of the flower buds and management of fruiting (PDF1 p37). Use for diagnosis: observation of the fruit shape in the early stage of fruit set, to check whether an early deformity appears.
+- **`PDF1-p072-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p072-01.jpg)): Observation: a ripe red deformed fruit that is flat and spread like a fan, with a pale corky band across its upper part. Ground: the table of deformed fruit by type, stubby fruit or fruit with a blunt tip (PDF1 p72). Use for diagnosis: a flat deformed fruit through impaired fertilization or through low temperature and short days.
+- **`PDF1-p072-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p072-02.jpg)): Observation: a cockscomb-shaped deformed fruit split into two lobes; the arrangement of the seeds runs on along the surface. Ground: deformed fruit by type, impaired fertilization and excessive vegetative growth (PDF1 p72). Use for diagnosis: a deformed fruit of fasciation and impaired fertilization.
+- **`PDF1-p072-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p072-03.jpg)): Observation: a red mushroom-shaped (top-heavy) fruit, wide above and blunt below. Ground: fruit with a blunt tip, caused by insufficient topdressing, low temperature and short days, and reduced root vigor (PDF1 p72). Use for diagnosis: a deformed fruit through insufficient topdressing, low temperature and short days, and reduced vigor of the root zone.
+- **`PDF1-p072-04`** ([image](../../../assets/pdf_images/PDF1/PDF1-p072-04.jpg)): Observation: a fruit whose tip stays whitish green without coloring and whose seeds are green. Ground: white-tip fruit (fruit with poor color at the tip), caused by high night temperature, low soil temperature, water shortage and calcium shortage (PDF1 p72). Use for diagnosis: poor color at the tip through high night temperature, low soil temperature and calcium shortage.
+- **`PDF1-p075-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p075-01.jpg)): Observation: on a plant on black mulch, one normal red fruit and around it many small, undeveloped deformed fruits and buds. Ground: abnormal fruit; bald fruit occurs under conditions of extreme low temperature and short days (PDF1 p75). Use for diagnosis: abnormal fruit through poor fertilization under low temperature and short days.
+- **`PDF1-p075-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p075-02.jpg)): Observation: several fruits on a dark background, severely deformed into a flat cockscomb shape, with corky tips. Ground: bald fruit, the form of a fruit that is unfertilized at its tip (PDF1 p75). Use for diagnosis: a deformed fruit through extreme low temperature and short days, with an unfertilized tip.
+- **`PDF1-p075-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p075-03.jpg)): Observation: the seeds (achenes) protrude distinctly on the surface of a conical red fruit; the shoulder is green. Ground: fruit with protruding seeds; the seeds protrude when the enlargement of the calyx is uneven because the seeds are poorly filled, and it occurs when functional nutrient products are sprayed in excess (PDF1 p75). Use for diagnosis: fruit with protruding seeds (reduced assimilation function, secondary growth).
+- **`PDF1-p076-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg)): Observation: two small, dull, yellowish brown fruits; pale seeds protrude on the surface and the enlargement is poor. Ground: fruit with a lifted calyx, caused by rapid nutrient uptake and boron shortage; insufficient uptake of trace components through aging of the roots (PDF1 p76). Use for diagnosis: a deformed fruit of poor enlargement through a shortage of boron and trace components.
+- **`PDF1-p076-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg)): Observation: the surface of a red fruit is bumpy with seeds that protrude white. Ground: fruit with a lifted calyx and protruding seeds when the nitrogen topdressing applied at one time is excessive and when the amount of boron absorbed is insufficient (PDF1 p76). Use for diagnosis: a signal of boron shortage and rapid nutrient uptake.
+- **`PDF1-p076-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg)): Observation: the calyx is lifted and separated from the shoulder of the fruit so that a gap opens, and small insects that look like thrips sit at the calyx. Ground: fruit with a lifted calyx, when the amount of boron absorbed is insufficient and with sudden overgrowth and vegetative growth (PDF1 p76). Use for diagnosis: lifting of the calyx through boron shortage and rapid nutrient uptake.
+
+## Limits
+
+- The name white-tip fruit renders a source term that is romanized baekbungwa and glossed in the source table as fruit with poor color at the tip (PDF1 p72); its established English name is undetermined.
+- The names bald fruit, egg-shaped fruit, stubby fruit and constricted fruit are literal renderings of the source terms (PDF1 p72, PDF1 p75).
+- The statement on fruit with protruding seeds names the enlargement of the calyx as the source text gives it (PDF1 p75); the reading as receptacle is unverified.
+- The causes of mummified fruit and of white-tip fruit name a shortage of water (PDF1 p72); the source word also reads as pollination, and the reading as water is taken from the context of supply.
+- The rate of the boron drench is given per pyeong, the area unit of the source, and the source names the boron product by trade name (PDF1 p76); the trade name is not rendered in this unit.
+- The accumulated temperature is given as 600 to 1000 degrees in the source (PDF1 p37); the base temperature of the sum is not given.
+- The statement on abundant pollen and pollination by honeybees (PDF1 p6) is cited without the cultivar it concerns.
+- The observations of the images `PDF1-p076-01` and `PDF1-p076-02` in this unit differ from the observations of the same images in the unit [soft-fruit.md](soft-fruit.md); which observation matches each image is unverified.
+- The statements carry a page and no ground id.

@@ -1,34 +1,161 @@
 ---
 id: DIS_PHYTOPHTHORA
 type: knowledge
-title: "역병 (phytophthora)"
+title: "Phytophthora"
 status: draft
+domain: diseases
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [mother-plant, runner-propagation]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Phytophthora
 
-# diseases/phytophthora (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 역병  [DIS_PHYTOPHTHORA]
-- **발병조건/발생특성**: 토양전염·수매전염, 중고온성 균, 과습·환기부족에서 발생. 생육온도 28~20℃(요약표). PDF1 p90: "토양전염과 물에 의한 전염으로 과습조건에서 환기부족시 발생함", "중고온성 균으로 한번 발생하면 약제 방제효과가 적다"; PDF1 p110: "역병 | 곰팡이 | 28~20 | 토양 | 토양(관개수) | +++".
-- **증상/피해**: PDF1 p90: "뿌리, 지제부, 줄기, 과실 등 포기 전체에 발생해 시들음 발생함", "과실은 수침상의 회갈색되고 흰곰팡이가 발생하고 악취가 난다", "뿌리털은 물러지면서 분리되고 크라운이 갈변하며 포기가 시든다". PDF1 p51: "처음에 잎이 시들고 화방이 쳐지기 시작한다", "뿌리를 캐보면 조직이 물러지면서 분리된다".
-- **전염/전파**: PDF1 p90: "병원균은 2개의 헤엄털을 갖고 포장 과습시 수매전염한다", "배수불량, 과다관수, 양액재배, 장마기 노지 육묘포장에서 다발생함", "설향품종이 특히 역병에 약하다"; PDF1 p110: "1차 토양 / 2차 토양(관개수)". PDF1 p29: "모주정식시 폿트 흙을 털어 심을 때 전염됨"(역병방제).
-- **방제/관리**: PDF1 p90: "토양과 배지를 소독한다", "저온기 재배시는 높은두둑재배", "치료용 역병약제(커튼)을 살포함", "아인산염을 조제하여 관주처리함". PDF1 p30: "역병 등록약제인 커튼입상수화제 안전 사용함", "미리카트,리도밀동,코사이드,아인산 관주처리함". 약제(PDF1 p113): "등록약제: 커튼 / 미등록약제: 크리너,역노산,이카쵸,외바,인피니트,미리카트 / 친환경약제: 대유아인산,진흥아인산,그린키,엑스갈리버".
+Phytophthora is transmitted through soil and through water and occurs under over-wet conditions with insufficient ventilation
+[PDF1.p090.q01]. Its pathogen is a mid-to-high-temperature fungus, and chemical control has little effect once the disease has
+occurred [PDF1.p090.q02]. The summary table of the source prints its growth temperature as 28 to 20 °C [PDF1.p110.q02]. The unit
+holds the conditions, symptoms, spread and management that the source gives, with the source images of PDF1 p29, p30, p51 and
+p90.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Transmission and water**: the disease is transmitted through soil and through water, and occurs under over-wet conditions
+  when ventilation is insufficient [PDF1.p090.q01].
+- **Pathogen**: the pathogen is a mid-to-high-temperature fungus; once the disease has occurred, the effect of chemical control
+  is small [PDF1.p090.q02].
+- **Summary table**: the row for phytophthora gives a fungus as pathogen, a growth temperature printed as 28 to 20 °C, primary
+  transmission by soil, secondary transmission by soil (irrigation water), and a degree of damage of +++ [PDF1.p110.q02].
 
-- `PDF1-p029-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg) — **관찰**: 흰 배지/화분 위 딸기 한 포기 — 중앙 신엽은 녹색이나 둘레 노엽 가장자리가 적갈색으로 말라 있음. **근거**: p29 "모주정식시 폿트 흙을 털어 심을 때 전염됨"의 육묘·정식 정황(역병방제) (PDF1 p29). **진단 활용**: 정식·육묘 정황 + 잎 가장자리 갈변(시들음 초기 참고), 역병 전염 경로 맥락.
-- `PDF1-p029-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg) — **관찰**: 딸기 자묘·런너가 빽빽하게 우거진 육묘 상면 — 통풍 불량해 보이는 과밀 상태, 붉은 런너 줄기 노출. **근거**: "장마기 노지 육묘포장에서 다발생함" (PDF1 p90 서술); p29 정식 전 육묘 정황 (PDF1 p29). **진단 활용**: 과밀·과습 육묘포장 → 역병 다발 조건 정황.
-- `PDF1-p029-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg) — **관찰**: 녹색 폿트에 심긴 딸기 모주들을 위에서 본 모습, 일부 잎 황화·손상, 흰 꽃. **근거**: "모주정식시 폿트 흙을 털어 심을 때 전염됨" (PDF1 p29). **진단 활용**: 폿트 모주 정식 장면 → 역병 1차 전염 경로(토양 전염) 정황.
-- `PDF1-p030-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg) — **관찰**: 고설 베드에서 한 포기가 관부째 갈색으로 무너져 잎이 바짝 말라죽은 고사 상태. **근거**: "뿌리, 지제부, 줄기, 과실 등 포기 전체에 발생해 시들음 발생함", "크라운이 갈변하며 포기가 시든다" (PDF1 p90). **진단 활용**: 포기 전체 시들음·고사 → 역병 위조 병징.
-- `PDF1-p030-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg) — **관찰**: 휜 엽병/런너에 자갈색~흑갈색 선상 변색, 아래 잎에 흰 반점 얼룩. **근거**: "뿌리, 지제부, 줄기…에 발생" (PDF1 p90); p30 역병방제 페이지. **진단 활용**: 지제부·줄기 변색 참고 — 탄저(런너 흑갈색 점)와 감별 필요.
-- `PDF1-p030-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg) — **관찰**: 관부 둘레 하엽이 적갈색으로 말라 늘어지고 검은 관수 호스가 지나감, 중앙 신엽만 녹색. **근거**: "크라운이 갈변하며 포기가 시든다" (PDF1 p90). **진단 활용**: 관부 갈변·하엽 고사 → 역병 진전 정황.
-- `PDF1-p030-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg) — **관찰**: 떼어낸 잎 한 장에 자주빛~갈색 변색이 넓게 확산(뚜렷한 병반 형태 아님 — 모호). **근거**: p90 포기 전체 시들음 정황 (PDF1 p30). **진단 활용**: 잎 변색 참고이나 역병 특이성 낮음 — 단독 확진 불가.
-- `PDF1-p051-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg) — **관찰**: 딸기 뿌리 뭉치 다수가 갈흑색으로 변색·물러진 근부 부패상. **근거**: "뿌리털은 물러지면서 분리되고" (PDF1 p90); "뿌리를 캐보면 조직이 물러지면서 분리된다" (p51). **진단 활용**: 뿌리 갈변·물러짐 → 역병 근부 병징.
-- `PDF1-p051-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg) — **관찰**: 뽑아낸 뿌리 덩이가 상토째 부패·매트화, 건전한 흰 뿌리 적음. **근거**: "뿌리를 캐보면 조직이 물러지면서 분리된다" (PDF1 p51). **진단 활용**: 근권 조직 물러짐·분리 → 역병 근부 붕괴.
-- `PDF1-p051-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg) — **관찰**: 딸기 화방 여러 개가 쳐져 늘어짐(꽃대 연약). **근거**: "처음에 잎이 시들고 화방이 쳐지기 시작한다" (PDF1 p51). **진단 활용**: 화방 쳐짐 → 역병 지상부 초기 병징(핵심 신호).
-- `PDF1-p051-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg) — **관찰**: 잎 뒷면에 미세 적갈색 반점 + 회색 기운(흰가루/응애 계열에 가까움). **근거**: p51 혼재 병징 페이지 (PDF1 p51). **진단 활용**: 역병 특이성 낮음 — 감별 필요, 역병 근거 아님.
-- `PDF1-p090-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p090-01.jpg) — **관찰**: 베드의 여러 포기가 잎이 늘어지고 적갈색으로 말라 전반적으로 시든 모습. **근거**: "포기 전체에 발생해 시들음 발생함" (PDF1 p90). **진단 활용**: 포기 전체 시들음(위조) → 역병 대표 병징.
-- `PDF1-p090-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p090-02.jpg) — **관찰**: 부패한 뿌리·지제부에 회백색 곰팡이(균사)가 덮이고 뿌리가 물러진 근접 촬영. **근거**: "흰곰팡이가 발생", "뿌리털은 물러지면서 분리되고 크라운이 갈변" (PDF1 p90). **진단 활용**: 근권·크라운의 흰곰팡이 + 물러짐 → 역병 확진 신호.
-- `PDF1-p090-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p090-03.jpg) — **관찰**: 청록 배경의 딸기 과실 3개 — 중앙·좌측 과실이 수침상 회백색으로 물러지고 변색(우측은 부분 붉음). **근거**: "과실은 수침상의 회갈색되고 흰곰팡이가 발생하고 악취가 난다" (PDF1 p90). **진단 활용**: 과실 수침상 회갈색 변색 → 역병 과실 병징.
+## Symptoms
+
+- **Whole plant**: the disease occurs on the whole plant, including roots, stem base, stems and fruit, and causes wilting
+  [PDF1.p090.q05].
+- **Fruit**: the fruit turns water-soaked and grayish brown, white mold forms, and it gives off a foul odor [PDF1.p090.q06].
+- **Roots and crown**: the root hairs soften and separate, the crown browns, and the plant wilts [PDF1.p090.q07].
+- **First signs**: at first the leaves wilt and the flower trusses start to droop [PDF1.p051.q05].
+- **Dug roots**: when the roots are dug up, the tissue softens and separates [PDF1.p051.q06].
+
+## Spread
+
+- **Water-borne spread**: the pathogen has two flagella and is transmitted by water when the field is over-wet
+  [PDF1.p090.q12].
+- **Sites of frequent occurrence**: it occurs in quantity with poor drainage, with over-irrigation, in nutrient-solution
+  culture, and in open-field nursery fields in the rainy season [PDF1.p090.q03].
+- **Cultivar**: the cultivar Seolhyang is especially susceptible to phytophthora [PDF1.p090.q04].
+- **Summary table**: primary transmission is by soil and secondary transmission is by soil (irrigation water) (PDF1 p110).
+- **Transplanting of mother plants**: the disease is transmitted when the pot soil is shaken off as the mother plants are
+  transplanted [PDF1.p029.q03]; the source gives this statement under the control of phytophthora.
+
+## Management
+
+- **Disinfection**: the soil and the substrate are disinfected [PDF1.p090.q08].
+- **Ridges**: in cultivation in the low-temperature season, high ridges are used [PDF1.p090.q09].
+- **Phosphite**: a phosphite is prepared and applied as a drench [PDF1.p090.q11].
+- **Products named in the text**: the source names one curative product against phytophthora for spraying [PDF1.p090.q10]; it
+  states that the same product, a water-dispersible granule registered for phytophthora, is used safely [PDF1.p030.q01]; and it
+  names three products and phosphorous acid for drench treatment [PDF1.p030.q02].
+- **Product lists**: the source lists 1 registered product, 6 unregistered products and 4 eco-friendly products for phytophthora
+  [PDF1.p113.q04]. A product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p029-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg))
+  - **Observation**: one strawberry plant on a white substrate or pot; the central new leaves are green, and the margins of the
+    old leaves around them have dried reddish brown.
+  - **Ground**: the circumstance of nursery and transplanting in the statement that the disease is transmitted when the pot soil
+    is shaken off as the mother plants are transplanted [PDF1.p029.q03], given under the control of phytophthora (PDF1 p29).
+  - **Use for diagnosis**: the circumstance of transplanting and nursery together with browning of the leaf margins, a reference
+    for early wilting; context for the path of transmission of phytophthora.
+- `PDF1-p029-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg))
+  - **Observation**: the surface of a nursery bed densely overgrown with strawberry daughter plants and runners; an overcrowded
+    state that looks poorly ventilated, with red runner stems exposed.
+  - **Ground**: the disease occurs in quantity in open-field nursery fields in the rainy season [PDF1.p090.q13] (statement of
+    PDF1 p90); the circumstance of the nursery before transplanting (PDF1 p29).
+  - **Use for diagnosis**: an overcrowded, over-wet nursery field is a circumstance of the conditions for frequent phytophthora.
+- `PDF1-p029-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg))
+  - **Observation**: strawberry mother plants set in green pots, seen from above; some leaves are yellowed and damaged; white
+    flowers.
+  - **Ground**: the disease is transmitted when the pot soil is shaken off as the mother plants are transplanted
+    [PDF1.p029.q03] (PDF1 p29).
+  - **Use for diagnosis**: the scene of transplanting potted mother plants is a circumstance of the primary path of transmission
+    of phytophthora (transmission through soil).
+- `PDF1-p030-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-01.jpg))
+  - **Observation**: on an elevated bed one plant has collapsed brown from the crown, and its leaves are dried up and dead.
+  - **Ground**: the disease occurs on the whole plant, including roots, stem base, stems and fruit, and causes wilting
+    [PDF1.p090.q05]; the crown browns and the plant wilts [PDF1.p090.q14] (PDF1 p90).
+  - **Use for diagnosis**: wilting and death of the whole plant is the wilt symptom of phytophthora.
+- `PDF1-p030-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-02.jpg))
+  - **Observation**: a purplish-brown to blackish-brown linear discoloration on a bent petiole or runner; white spot-like stains
+    on the leaf below.
+  - **Ground**: the disease occurs on roots, stem base, stems and other parts (PDF1 p90); the image stands on the page on the
+    control of phytophthora (PDF1 p30).
+  - **Use for diagnosis**: a reference for discoloration of the stem base and stems; differentiation from anthracnose
+    (blackish-brown dots on runners) is required.
+- `PDF1-p030-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-03.jpg))
+  - **Observation**: the lower leaves around the crown have dried reddish brown and droop; a black irrigation hose passes by;
+    only the central new leaf is green.
+  - **Ground**: the crown browns and the plant wilts [PDF1.p090.q14] (PDF1 p90).
+  - **Use for diagnosis**: browning of the crown and death of the lower leaves are a circumstance of advancing phytophthora.
+- `PDF1-p030-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p030-04.jpg))
+  - **Observation**: one detached leaf shows a purplish to brown discoloration spread widely; it has no distinct lesion shape
+    and is ambiguous.
+  - **Ground**: the circumstance of wilting of the whole plant of PDF1 p90; the image stands on PDF1 p30.
+  - **Use for diagnosis**: a reference for leaf discoloration; the specificity for phytophthora is low, and confirmation from
+    this image alone is not possible.
+- `PDF1-p051-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-01.jpg))
+  - **Observation**: many roots of a mass of strawberry roots are discolored brownish black and softened, a picture of root
+    rot.
+  - **Ground**: the root hairs soften and separate [PDF1.p090.q15] (PDF1 p90); when the roots are dug up, the tissue softens and
+    separates [PDF1.p051.q06] (PDF1 p51).
+  - **Use for diagnosis**: browning and softening of the roots is the root symptom of phytophthora.
+- `PDF1-p051-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-02.jpg))
+  - **Observation**: a pulled root ball is rotted and matted together with the potting medium; healthy white roots are few.
+  - **Ground**: when the roots are dug up, the tissue softens and separates [PDF1.p051.q06] (PDF1 p51).
+  - **Use for diagnosis**: softening and separation of the tissue in the root zone shows the collapse of the roots by
+    phytophthora.
+- `PDF1-p051-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-03.jpg))
+  - **Observation**: several strawberry flower trusses droop and hang; the peduncles are weak.
+  - **Ground**: at first the leaves wilt and the flower trusses start to droop [PDF1.p051.q05] (PDF1 p51).
+  - **Use for diagnosis**: drooping of the flower trusses is the early above-ground symptom of phytophthora and a key sign.
+- `PDF1-p051-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p051-04.jpg))
+  - **Observation**: fine reddish-brown spots and a gray tinge on the underside of a leaf; it is closer to the group of powdery
+    mildew or mites.
+  - **Ground**: a page of mixed symptoms (PDF1 p51).
+  - **Use for diagnosis**: low specificity for phytophthora; differentiation is required, and the image is not evidence for
+    phytophthora.
+- `PDF1-p090-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p090-01.jpg))
+  - **Observation**: several plants on a bed with drooping leaves, dried reddish brown and wilted overall.
+  - **Ground**: the disease occurs on the whole plant and causes wilting [PDF1.p090.q16] (PDF1 p90).
+  - **Use for diagnosis**: wilting of the whole plant is the representative symptom of phytophthora.
+- `PDF1-p090-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p090-02.jpg))
+  - **Observation**: a close-up of rotted roots and stem base covered with grayish-white mold (mycelium), with softened roots.
+  - **Ground**: white mold forms [PDF1.p090.q17]; the root hairs soften and separate and the crown browns [PDF1.p090.q18]
+    (PDF1 p90).
+  - **Use for diagnosis**: white mold together with softening in the root zone and the crown is a confirming sign of
+    phytophthora.
+- `PDF1-p090-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p090-03.jpg))
+  - **Observation**: three strawberry fruits on a blue-green background; the central and the left fruit are softened and
+    discolored water-soaked grayish white; the right fruit is partly red.
+  - **Ground**: the fruit turns water-soaked and grayish brown, white mold forms, and it gives off a foul odor [PDF1.p090.q06]
+    (PDF1 p90).
+  - **Use for diagnosis**: a water-soaked grayish-brown discoloration of the fruit is the fruit symptom of phytophthora.
+
+## Limits
+
+- **Growth temperature in the summary table**: the source prints the growth temperature as "28~20", a descending range
+  [PDF1.p110.q02]; the notation of the source is kept, and it requires confirmation against the original PDF. The detailed
+  description calls the pathogen a mid-to-high-temperature fungus [PDF1.p090.q02].
+- **Transmission**: the statement of primary and secondary transmission is cited by page only (PDF1 p110).
+- **Image PDF1-p030-02**: the ground statement of this image is cited by page only (PDF1 p90).
+- **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
+  under their ground ids.
+- **Images with low specificity**: the images PDF1-p030-04 and PDF1-p051-04 do not show symptoms specific to phytophthora.
