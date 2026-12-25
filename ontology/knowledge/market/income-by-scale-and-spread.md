@@ -94,3 +94,7 @@ that the statistical significance is low for some crops. [W285.q64]
   survey states no farm total.
 - The lower fifth of the hydroponic farms carries an operating cost above the mean; the survey does not state whether
   those farms are new and carry high depreciation.
+- No source read states a yield by the years of experience of the grower, a yield of a first year or a yield curve over the
+  first three years. The lower fifth of this unit is no figure of a beginner: the survey classes the farms by income and
+  never by the year in which the farm started, and reading the lower fifth as the yield of a new entrant is a reading that
+  no source supports.

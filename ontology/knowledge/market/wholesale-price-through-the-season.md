@@ -4,7 +4,7 @@ type: knowledge
 title: "Course of the wholesale price and of the arrivals of strawberry in Korea through the season"
 status: draft
 domain: market
-sources: [W280, W281, W282, W283, W286, W291, W292, W298]
+sources: [W280, W281, W282, W283, W286, W291, W292, W298, W986, W987]
 confidence: moderate
 applies_to:
   system: [all]
@@ -104,8 +104,48 @@ normal-year price is the mean of three of the five years 2019 to 2023 after the 
 - In winter the flesh is firm and the fruit is picked fully ripe; in spring it softens fast and is picked at 70 to 80 percent
   ripeness, which lowers the taste. [W298.q05]
 
+## Second sources
+
+### The fall of the price inside November and December, measured by thirds of a month
+
+The Ministry of Agriculture, Food and Rural Affairs of Korea published the price of a box of 2 kg of the top grade at the
+Garak market for each third of a month of the season 2024/2025. The fall inside the two months is steeper than the fall
+between the months of the normal-year table.
+
+| third of the month, 2024 | won per 2 kg box, top grade, Garak market | source |
+|---|---|---|
+| early November | 92,622 | [W986.q03] |
+| middle November | 69,452 | [W986.q03] |
+| late November | 52,133 | [W986.q03] |
+| early December | 43,576 | [W986.q03] [W986.q02] |
+| middle December | 42,030 | [W986.q03] [W986.q02] |
+
+- The retail price fell in the same period from 2,894 won per 100 g in early December to 2,680 won in mid-December, 7.4
+  percent lower [W986.q01]. The ministry names the rising shipment as the reason for the fall of the wholesale and the
+  retail price [W986.q06], and states that growth recovered in December 2024 and the crop was good [W986.q05].
+- The intended planting area of the season 2024/2025, as the Korea Rural Economic Institute surveyed it, was 1.4 percent
+  above that of the year before [W986.q04].
+
+### December 2025 against December 2024
+
+| measure | December 2024 | December 2025 | change | source |
+|---|---|---|---|---|
+| wholesale price, 2 kg | 42,875 won | 40,129 won | 6.4 percent lower | [W987.q03] |
+| retail price, 100 g | 2,733 won | 2,644 won | 3.3 percent lower | [W987.q04] |
+
+- The arrivals at the markets rose from a daily mean of 100 t in December 2024 to 108 t in December 2025, 8.6 percent more
+  [W987.q06] [W987.q01], and the ministry forecast a shipment 2.5 percent above the year before for January 2026
+  [W987.q02].
+- Production falls for a time at each change from one flower cluster to the next [W987.q07], and the price settles again
+  after the middle of January, when the shipment of the second flower cluster comes into full flow [W987.q05]. The sequence
+  of the clusters stands in the unit HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD.
+
 ## Limits
 
+- The two releases of the ministry are dated: 2024-12-20 for the series by third of a month and 2026-01-06 for the
+  comparison of the two Decembers. They state the shipment as a daily mean of the arrivals at the markets and no total for
+  the month, and they name no cultivar and no region. Both are explanatory releases that answer a newspaper article, not a
+  price statistic of the ministry.
 - The prices of the outlook editions do not compare with each other: the edition of 2026 states nominal unit prices, the
   edition of 2025 real prices with 2020 as base, and the edition of 2023 real prices with 2015 as base. The same crop year
   2023/24 stands as 11,299 won per kg in one edition and as 9,539 won per kg in the other.

@@ -10,11 +10,13 @@ PDF2 p58, table 8-1; the text of the sources is under `reference/text/`.
 
 ## Units of the matrix
 
-| Unit | Content |
-|---|---|
-| [growth-stage-ranking.md](growth-stage-ranking.md) | Ranking of frequent occurrence by growth stage (PDF1 p54), and the diagnoses that dominate each stage |
-| [seasonal-disorder.md](seasonal-disorder.md) | Main physiological disorders by season of cultivation (PDF2 p58, table 8-1), and the principle of the delayed appearance of symptoms |
-| [micronutrient-deficiency-principle.md](micronutrient-deficiency-principle.md) | Principle of the cause of a micronutrient deficiency: a shortage of fertilization is a less likely cause than an excess of antagonistic elements |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `METHOD_GROWTH_STAGE_RANKING` | [growth-stage-ranking.md](growth-stage-ranking.md) | Growth-stage disorder ranking | draft |
+| `METHOD_MICRONUTRIENT_DEFICIENCY_PRINCIPLE` | [micronutrient-deficiency-principle.md](micronutrient-deficiency-principle.md) | Principle of the cause of micronutrient deficiency | draft |
+| `METHOD_SEASONAL_DISORDER` | [seasonal-disorder.md](seasonal-disorder.md) | Seasonal physiological disorders | draft |
+<!-- /generated -->
 
 ## Role
 

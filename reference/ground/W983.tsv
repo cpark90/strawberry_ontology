@@ -1,0 +1,13 @@
+id	locator	quote
+W983.q01	Abstract	Fruit harvested at 25, 50 and 75 percent color break was stored at 0, 5 and 10 degC for 4 days.
+W983.q02	Table 1, factor 2 storage temperature, weight loss (%)	0 degC 0.52+-0.16b ; 5 degC 0.65+-0.24ab ; 10 degC 0.85+-0.29a
+W983.q03	Table 2, factor 2 storage temperature, storage life (day)	0 degC 15.33+-1.32a ; 5 degC 8.67+-1.32b ; 10 degC 5.33+-1.32c
+W983.q04	Table 2, factor 2 storage temperature, respiration rate (mgCO2/kg/h)	0 degC 6.45+-1.35b ; 5 degC 8.24+-1.99b ; 10 degC 23.45+-1.83a
+W983.q05	Table 1, factor 1 harvesting stage, TSS (%)	25 % Color break 8.42+-0.36c ; 50 % Color break 8.89+-0.20b ; 75 % Color break 9.42+-0.19a
+W983.q06	Table 1, factor 1 harvesting stage, firmness (kg)	25 % Color break 0.94+-0.04a ; 50 % Color break 0.88+-0.04b ; 75 % Color break 0.84+-0.08b
+W983.q07	Table 1, factor 1 harvesting stage, TA (%)	25 % Color break 1.28+-0.07a ; 50 % Color break 1.14+-0.06b ; 75 % Color break 1.14+-0.10b
+W983.q08	Table 2, factor 1 harvesting stage, storage life (day)	25 % Color break 10.66+-1.44 ; 50 % Color break 10.00+-1.66 ; 75 % Color break 8.67+-1.44 ; Factor 1 ns
+W983.q09	Abstract	The results showed no effect of harvesting stage on weight loss and total sugar content.
+W983.q10	Abstract	Fruit stored at higher temperature developed peel and flesh color better, but had shorter storage life than the fruit stored at 0 and 5degC.
+W983.q11	Abstract	Respiration rate was higher at 10degC than at 0 and 5degC, as was weight loss and anthocyanin contents, although firmness was lower.
+W983.q12	Table 1, factor 1 harvesting stage, anthocyanin (mg/100g)	25 % Color break 21.26+-1.42b ; 50 % Color break 24.11+-0.61b ; 75 % Color break 34.18+-1.21a

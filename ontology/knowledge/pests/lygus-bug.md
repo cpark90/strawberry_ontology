@@ -4,7 +4,7 @@ type: knowledge
 title: "Lygus bug (western tarnished plant bug, Lygus hesperus)"
 status: draft
 domain: pests
-sources: [W301]
+sources: [W301, W946]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -66,6 +66,11 @@ identification, the damage, the monitoring and the management by practice, as th
 | chemical | active ingredients of the treatment table of California: fenpropathrin, bifenthrin, flonicamid, flupyradifurone, novaluron, naled, thiamethoxam, acetamiprid, malathion; for organic production azadirachtin, Isaria fumosorosea, Beauveria bassiana | [W301.q53] |
 | organic | biological and cultural controls and insecticidal soap | [W301.q54] |
 
+## Second sources
+
+In Wisconsin the tarnished plant bug is monitored weekly by sweep net, and a treatment begins at 4 adults per 20 sweeps or 1
+nymph in 4 flower clusters [W946.q04], [W946.q06].
+
 ## Limits
 
 - The unit rests on one source of California and holds for Lygus hesperus in open fields that fruit through the summer. The
@@ -75,3 +80,5 @@ identification, the damage, the monitoring and the management by practice, as th
 - The treatment table is a registration of California on the date of the guideline; the guideline carries a note on the
   neonicotinoid regulations of California of 2024-01-01, which was not rendered.
 - The lower threshold of 54 °F equals about 12 °C by conversion, and the degree-day sums are in Fahrenheit degree-days.
+- The Wisconsin article names the tarnished plant bug and not Lygus hesperus; its threshold [W946.q04] stands beside 1 nymph in
+  20 plants of California [W301.q48].

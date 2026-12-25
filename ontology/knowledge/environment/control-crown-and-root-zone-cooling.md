@@ -4,7 +4,7 @@ type: knowledge
 title: "Local cooling of the crown and the root zone in summer production"
 status: draft
 domain: environment
-sources: [W323, W325, W326, W330, W331, W165]
+sources: [W323, W325, W326, W330, W331, W165, W482]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [summer-autumn, forcing]
   stage: [transplanting, establishment, flowering, fruiting, harvest]
   cultivar: [CV_SUMMER_CULTIVARS]
-  region: [kr]
+  region: [kr, jp]
 relations:
   related_to: [CROP_HIGHLAND_SUMMER, CROP_HYDROPONIC_ROOT_ZONE_TEMPERATURE, ENV_TEMP_SOIL, ENV_TARGETS_CROWN_TEMPERATURE, ENV_CONTROL_SUMMER_HOUSE_COOLING]
 ---
@@ -75,6 +75,14 @@ efficient variant when the fall in temperature, the gain in yield and the cost a
 ## Use in forcing culture
 
 A house with a cooling facility, fog cooling or crown cooling, can be planted earlier [W323.q08].
+
+## Second sources
+
+The national table of measures against high temperature of Japan, as of August 2025, names cooling of the crown to 18 to
+20 °C and cooling of the medium to 20 to 25 °C as the techniques against small and soft fruit of the late harvest period and
+against an early stop of the flower bud differentiation [W482.q07] [W482.q16]. The Korean trial cools with water of 15 °C
+[W330.q03], which is the temperature of the water and not of the crown; the Japanese table names the temperature to be held at
+the crown.
 
 ## Limits
 

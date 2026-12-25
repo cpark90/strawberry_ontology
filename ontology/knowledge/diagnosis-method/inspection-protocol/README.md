@@ -11,14 +11,16 @@ sources of the web; the text of PDF3 is under `reference/text/`.
 
 ## Steps
 
-| Unit | Content |
-|---|---|
-| [whole-plant-inspection.md](whole-plant-inspection.md) | Inspection of all parts (upper and lower parts of the leaves, the lower part of the stem, the roots; the part where a symptom appears by mobility) |
-| [recording.md](recording.md) | Recording and photographing (a summary record, a digital camera, remote consulting) |
-| [extent-trend-progression.md](extent-trend-progression.md) | Extent of occurrence, clear trend and form of progression |
-| [diagnosis-sequence.md](diagnosis-sequence.md) | Order of work of a diagnosis in eight steps |
-| [plant-sample-submission.md](plant-sample-submission.md) | Choice, packing and dispatch of a plant sample for a disease diagnosis |
-| [field-tools-and-services.md](field-tools-and-services.md) | Diagnosis services and field tools in Korea |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `METHOD_DIAGNOSIS_SEQUENCE` | [diagnosis-sequence.md](diagnosis-sequence.md) | Order of work of a diagnosis | draft |
+| `METHOD_EXTENT_TREND_PROGRESSION` | [extent-trend-progression.md](extent-trend-progression.md) | Extent, trend and progression | draft |
+| `METHOD_FIELD_TOOLS_AND_SERVICES` | [field-tools-and-services.md](field-tools-and-services.md) | Diagnosis services and field tools in Korea: plant hospital, photo application, soil test, virus kit | draft |
+| `METHOD_PLANT_SAMPLE_SUBMISSION` | [plant-sample-submission.md](plant-sample-submission.md) | Plant sample for a disease diagnosis: choice, packing and dispatch | draft |
+| `METHOD_RECORDING` | [recording.md](recording.md) | Recording | draft |
+| `METHOD_WHOLE_PLANT_INSPECTION` | [whole-plant-inspection.md](whole-plant-inspection.md) | Whole-plant inspection | draft |
+<!-- /generated -->
 
 ## Related units
 

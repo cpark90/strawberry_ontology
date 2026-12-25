@@ -93,5 +93,6 @@ This directory holds the knowledge on how a strawberry crop is laid out and run 
 | `CROP_SOIL_FERTIGATION` | [soil-fertigation.md](soil-fertigation.md) | Drip irrigation and top-dressing by week in soil culture of forcing strawberry | draft |
 | `CROP_WATER_CURTAIN_GROUNDWATER_USE` | [water-curtain-groundwater-use.md](water-curtain-groundwater-use.md) | Groundwater use of the water curtain and its effect on wells | draft |
 | `CROP_WATER_CURTAIN_HEATING` | [water-curtain-heating.md](water-curtain-heating.md) | Plastic house in winter: structure, covering layers, water-curtain insulation and auxiliary heating | draft |
+| `CROP_WATER_REQUIREMENT_AND_SCHEDULING` | [water-requirement-and-scheduling.md](water-requirement-and-scheduling.md) | Water requirement of the crop and the scheduling of irrigation by evapotranspiration | draft |
 | `CROP_WEED_CONTROL_FIELD` | [weed-control-field.md](weed-control-field.md) | Weed control in open-field strawberry | draft |
 <!-- /generated -->

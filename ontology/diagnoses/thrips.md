@@ -4,7 +4,7 @@ type: diagnosis
 title: "Thrips risk"
 status: draft
 aliases: [DGN_THRIPS]
-sources: [PDF1, W220, W229, W234]
+sources: [PDF1, W220, W229, W234, W301, W596]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 relations:
   grounded_in: [PEST_THRIPS, IPM_THRIPS_NATURAL_ENEMIES]
   consumes: [terms]
@@ -86,6 +86,12 @@ The table states for which practice a measure of the further sources stands. A m
 | stage | `fruiting` | higher | elicited | PDF1.p054.q15 | third in the list of pests of mid growth |
 | stage | `harvest` | higher | elicited | PDF1.p054.q19 | fourth in the list of pests of late growth |
 | season | `spring` | higher | elicited | PDF1.p052.q02 | occurs heavily, mainly in spring |
+
+## Differential
+
+- **Shape of the fruit**: the guideline of California states that the western flower thrips does not cause cat-facing
+  [W301.q107]; a sheet of Florida states that feeding on flowers can give malformed fruit [W596.q03]. The signs that part thrips
+  from pollination, cold, boron and lygus bug stand in `METHOD_DEFORMED_FRUIT_DIFFERENTIAL`.
 
 ## Limits
 

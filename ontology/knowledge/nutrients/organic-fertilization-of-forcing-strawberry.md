@@ -4,7 +4,7 @@ type: knowledge
 title: "Organic base and top fertilizer of forcing strawberry in a soil house: amounts, dates and phosphate"
 status: draft
 domain: nutrients
-sources: [W496, W497, W856, W858, W859, W860, W861]
+sources: [W162, W496, W497, W856, W858, W859, W860, W861]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -46,8 +46,9 @@ Amounts per 10 a are converted from the area of the source; 10 a is 1,000 square
 The crop was planted on 25 September and the house was closed on 17 October [W859.q02].
 
 1. The early yield did not differ between the treatments [W859.q09]. The gain of the top-dressing with organic fertilizer came in April, with 130 and 120 g per plant against 90 g [W859.q06].
-2. Nitrogen for January and February comes from a top-dressing in December rather than from the base. Oil cake gives most of its available nitrogen within one month even in November [W856.q03], so a base mixed in before planting in September is largely spent by winter. This is a conclusion of this unit; in the trial the plots without top-dressing lost no early yield [W859.q09].
-3. An abstract on Nyoho in commercial houses concludes that the crop can grow without an organic base when liquid fertilizer is supplied throughout [W861.q03]. The index it proposes is the nitrate of the petiole, in [tissue-and-petiole-sap-test.md](./tissue-and-petiole-sap-test.md).
+2. Nitrogen for January and February comes from a top-dressing in December rather than from the base. Oil cake gives most of its available nitrogen within one month even in November [W856.q03], so a base mixed in before planting in September is largely spent by winter. This is a conclusion of this unit and not a result of the trial: the trial of Tochigi measured no yield of January or February apart, its plots without top-dressing lost no early yield [W859.q09], and the only gain of the top-dressing appeared in April [W859.q06]. No source read tests a December top-dressing against none.
+3. **The course a Korean plan asks for**: the Korean fertigation table supplies 50 g of nitrogen per 10 a and week in weeks 3 to 8 after planting, 90 g in weeks 9 to 16 and 150 to 200 g from week 17 [W162.q30] [W162.q31] [W162.q32] [W162.q33] [W162.q34] [W162.q35]. For a crop planted in the middle of September, weeks 12 to 21 fall on the middle of December to the end of February, so the Korean curve asks for 90 to 150 g of nitrogen per 10 a and week through those months. The conversion of the weeks to months is an arithmetic of this unit; the table is of chemical fertigation and not of an organic house, and whether an organic material can hold that rate through winter is not tested by any source read.
+4. An abstract on Nyoho in commercial houses concludes that the crop can grow without an organic base when liquid fertilizer is supplied throughout [W861.q03]. The index it proposes is the nitrate of the petiole, in [tissue-and-petiole-sap-test.md](./tissue-and-petiole-sap-test.md).
 
 ## Phosphate on soils that are already rich
 
@@ -82,8 +83,8 @@ Okayama gives each pot 1 g of rapeseed cake at potting and 1 g at two and at fou
 
 ## Limits
 
-- **No Korean schedule**: no Korean trial of the dates and amounts of organic top-dressing in forcing strawberry was found. The dates are those of one Japanese trial with 10 plants per plot and two replicates.
+- **No Korean schedule**: no Korean trial of the dates and amounts of organic top-dressing in forcing strawberry was found in the searches of 2026-12-25, which covered the portal Nongsaro, the Rural Development Administration and the journals indexed by koreascience. The dates are those of one Japanese trial with 10 plants per plot and two replicates. The Korean weekly curve above is of chemical fertigation.
 - **One house in Goseong**: the three systems of W858 differ in material, amount and crop protection together. The yield is no effect of the organic fertilizer alone, and the conventional plot received an unusually high amount of nitrogen.
 - **Okayama**: the sheet names no yield in numbers and asks for a proof on farms [W860.q04].
-- **No correction factor**: no source read states by how much the organic fertilizer is lowered on a soil high in phosphate.
+- **No correction factor**: no source read states by how much the organic fertilizer is lowered on a soil high in phosphate. What the sources allow is a change of material and not a factor: for the same nitrogen the oil cake brings about a third of the phosphate of the rice bran [W858.q05] [W858.q06], and the Korean standard gives no phosphate as top fertilizer at all [W497.q02].
 - **Permission**: whether a material is permitted is decided by the organic certification of the country; see [organic-strawberry-practice.md](../certification/organic-strawberry-practice.md). Whether the meat meal of W860 is permitted in Korea was not researched.

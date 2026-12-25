@@ -85,6 +85,10 @@ routes of 1 to 1.5 days [W909.q02].
 ## Limits
 
 - No source read states a measured loss of strawberries on the farm, in domestic truck transport or in the household.
+- No source read splits the loss of the shop between decay and mechanical injury, and no count of rejected fruit by cause at
+  a Korean retailer was read, so a buyer cannot tell from the knowledge base whether to press the packer on cooling or on
+  handling. The signs by which the two are told apart stand in the unit
+  POST_DECAY_AND_MECHANICAL_INJURY and the drop and vibration that cause bruising in POST_BRUISING_BY_DROP_PRESSURE_AND_VIBRATION.
 - The shrinkage rates are rates the survey applies in its cost statement; the survey does not report how they were measured.
 - The loss of 25 to 30 percent and the marketable shares are statements of an agency without the trial data; the decay
   after the simulated transport of ten days is reported without the number of fruit or replicates.

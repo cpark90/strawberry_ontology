@@ -4,7 +4,7 @@ type: knowledge
 title: "Gray mold"
 status: draft
 domain: diseases
-sources: [PDF1, W577, W576, W589, W464, W585, W233]
+sources: [PDF1, W577, W576, W589, W464, W585, W233, W940, W941, W945, W947]
 agreement: [W577, W589]
 confidence: moderate
 applies_to:
@@ -113,6 +113,32 @@ Protected table-top culture:
 - Trials of 2018 and 2019 on everbearers in bags found little benefit of sprays aimed at gray mold alone [W585.q02].
 - The authors rely on cover and cool-chain management against latent infection showing after harvest [W585.q05].
 
+### Programme from flowering to harvest in a forcing house
+
+In Korea the incidence of gray mold on Seolhyang from December to February reaches up to 50% [W941.q01], and in the forcing crop the disease is
+frequent from December to February [W945.q04]. The following points make the programme. For
+the permitted products and numbers of applications the pesticide register of the Rural Development Administration of Korea
+(psis.rda.go.kr) is the authority; it was not read.
+
+| point | statement | source |
+|---|---|---|
+| timing | a fungicide is applied preventively while at most 50% of the flowers are open, or before cold injury occurs, with a material of small effect on pollen germination | [W945.q03] |
+| stage | on cut flower trusses of Seolhyang in boxes, fenhexamid with iminoctadine and cyprodinil with fludioxonil gave more than 90% control when applied at flowering | [W941.q03] |
+| number at flowering | in a cultivation house, from 50% bloom, one spray of fludioxonil gave 73% control and two sprays one week apart 95.9% | [W941.q04], [W941.q09] |
+| before a cold night | in a house, a spray of fludioxonil before the temperature fell to 0 °C gave 100% control | [W941.q08] |
+| after a cold night | 2 to 3 sprays at intervals of one week gave more than 90% control; one spray 8 days after the cold left more than 10% of the fruit diseased | [W941.q05], [W941.q06] |
+| cultivars after cold | Seolhyang and Redpearl are more susceptible to low temperature than Maehyang and Akihime | [W941.q07] |
+| microbial material | Bacillus velezensis, three weekly sprays in environment-friendly farming, gave 50.2% control | [W947.q01] |
+
+### Rotation of activity groups (programme of the United States)
+
+- The backbone is a multi-site protectant; a single-site fungicide is added when the weather is wet [W940.q03], [W940.q04].
+- No activity group (FRAC code) is applied more than twice in a season [W940.q04].
+- At flowering the article recommends group 7 [W940.q05] and keeps the mixtures of groups 9 and 12 or 7 and 12 for the harvest
+  period [W940.q06].
+- Botrytis cinerea of the mid-Atlantic region is often resistant to groups 2, 17, 7 (boscalid) and 9, and groups 11 and 3 are
+  ineffective against it [W940.q07], [W940.q08].
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -168,3 +194,7 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **Images of PDF1 p51**: the images PDF1-p051-01, PDF1-p051-02 and PDF1-p051-04 do not show symptoms specific to gray mold.
 - The statement that protected table-top crops need little fungicide against gray mold [W585.q02] comes from British trials and stands beside the Korean advice of preventive control in the flowering period [PDF1.p022.q02]; no source read tests it in a Korean house.
 - No source read states a humidity in percent or a wetness duration measured in a Korean greenhouse.
+- No source read states a Korean spray calendar with a number of applications per season or a sequence of activity groups. The
+  limit of two applications per group [W940.q04] is advice for field strawberry of the United States.
+- The Korean house trials [W941.q04], [W941.q08] ran at one station in the winter and early spring of 2010 on one cultivar; their intervals and materials are of 2010, and the register in force
+  decides what may be used.

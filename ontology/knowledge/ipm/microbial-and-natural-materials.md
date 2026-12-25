@@ -4,7 +4,7 @@ type: knowledge
 title: "Microbial, mineral and botanical materials: rated efficacy and cautions"
 status: draft
 domain: ipm
-sources: [W220, W747, W822, W871, W834]
+sources: [W220, W747, W822, W871, W834, W942, W943, W947, W314]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -75,6 +75,26 @@ two-spotted spider mite than on untreated plants, at open-field sites and in low
 measured effect of Beauveria bassiana, which the guideline of California names without a rating [W220.q18]. The figures stand
 in [entomopathogens.md](entomopathogens.md).
 
+### Rates and intervals against powdery mildew
+
+| material | rate and interval | result and condition | source |
+|---|---|---|---|
+| potassium bicarbonate with sulfur 80% | 10 g/l (at most 20 g/l) and 2 g/l, every week | the most effective combination of the trial; tunnel crop of Sonata, England | [W942.q01], [W942.q02], [W942.q03], [W942.q04], [W942.q06] |
+| Bacillus velezensis (Korea) | three sprays at 5-day intervals in the field | 88.7% control; dilution not stated | [W947.q02] |
+| sulfur sprays (Florida) | weekly; rate not held | on Florida127, foliar and fruit disease reduced as well as or better than by the standard fungicide | [W943.q03] |
+
+- Potassium bicarbonate eradicates existing mildew [W942.q07]. Products alone are not expected to give a commercial level of
+  control, so they are combined [W942.q08].
+- Repeated sulfur can injure strawberry, and overused potassium bicarbonate can scorch leaves, above all in heat [W942.q05].
+
+### Heat and injury by sulfur sprays
+
+- In controlled environments Florida127 and Florida Beauty showed minor injury at 30 °C for 2 to 8 h, and Florida Radiance was
+  more sensitive [W943.q01], [W943.q02].
+- The authors conclude that the benefit of sulfur greatly exceeds its minimal injury, which they report only at temperatures
+  above 35 °C for at least 2 h [W943.q05]; this stands beside the minor injury at 30 °C in controlled environments
+  [W943.q01]. A high tunnel above 40 °C for 20 h in total showed mild leaf injury only [W943.q04].
+
 ### Egg-yolk and cooking-oil mixture (Rural Development Administration of Korea)
 
 | point | statement | source |
@@ -117,8 +137,13 @@ mycelium it touches [W834.q03]. Silicon by spray or drip line showed promise in 
   source read states the efficacy of Trichoderma in strawberry.
 - The guideline names Beauveria bassiana against mites, thrips and whiteflies and gives no rating of its efficacy.
 - No source read states rates, water volumes or intervals for the materials of the rating table under Korean greenhouse
-  conditions.
+  conditions; the rates under Rates and intervals are of England and the Korean abstract states no dilution.
 - The ratings are stated per active ingredient or strain; a rating of one strain does not carry to another.
 - The dilutions and intervals of the Korean sources cover the egg-yolk mixture and a nursery programme. No source read states
-  them for a fruiting house in winter, and none states a rate for potassium bicarbonate on strawberry in Korea.
+  them for a fruiting house in winter, and none states a Korean rate for potassium bicarbonate on strawberry.
 - The nursery trial used Trichoderma as part of a programme [W871.q04], so its own effect is not measured.
+- Sulfur against powdery mildew is rated 4 of 5 in California [W220.q67] and gave a high effect in Florida [W943.q03], while
+  the Korean nursery programme found a low effect of microbial materials with sulfur from early May [W871.q08]. The nursery
+  result is for a programme in summer and does not separate the materials. All stand.
+- The injury temperature of sulfur differs: above 85 °F, about 29 °C, on a label of Florida [W314.q10] against minor injury at 30 °C
+  [W943.q01] and a statement of minimal injury only above 35 °C [W943.q05] in one study. No value for Korean cultivars and no Korean limit was found.

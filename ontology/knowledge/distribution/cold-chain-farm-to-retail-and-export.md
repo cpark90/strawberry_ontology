@@ -4,7 +4,7 @@ type: knowledge
 title: "Cold chain of strawberries from the farm to the retailer and to the export market"
 status: draft
 domain: distribution
-sources: [W249, W261, W264, W265, W266, W267, W268, W269, W270, W271, W275, W277, W776, W908, W910]
+sources: [W249, W261, W264, W265, W266, W267, W268, W269, W270, W271, W275, W277, W776, W908, W910, W982, W983]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [harvest, postharvest]
   cultivar: [undetermined]
-  region: [kr, gb, us]
+  region: [kr, gb, us, th]
 relations:
   related_to: [POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, DIST_APC_AND_JOINT_SHIPMENT, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_EXPORT_FRESHNESS_TREATMENTS, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE, POST_PACKING_ROOM_HYGIENE]
 ---
@@ -84,10 +84,26 @@ temperatures in order.
 - In British refrigerated vehicles set to 3 °C the measured temperature lay between about 2 and 8 °C [W776.q12], so the setting of a vehicle does not prove the
   temperature of the load.
 
+### Temperature at the shop and the days that remain
+
+- A fact sheet of the extension service of Rutgers University asks that the fruit be held in a refrigerated case or cooler
+  before the sale, as close to 32 °F, 0 °C, as possible [W982.q06], and names 32 °F as the optimal storage temperature
+  [W982.q01]. It states that an unbroken cold chain can add seven or more days of market life [W982.q07] and that fruit
+  without refrigeration can become unsaleable within days of harvest [W982.q08]. These are the only statements of a display
+  temperature that a source read gives, and they are those of the United States.
+- The days of sale that remain follow the temperature of the chain. A Thai study on the cultivar No. 72 measured a storage
+  life of 15.33 days at 0 °C, 8.67 days at 5 °C and 5.33 days at 10 °C [W983.q03]; the table with the weight loss and the
+  respiration of the same study stands in the unit POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE. The 12 °C that the Korean study
+  calls the usual condition of cold distribution [W908.q02] lies above every temperature of that trial; reading the days of
+  sale at 12 °C from its three values is an extrapolation and no statement of a source.
+
 ## Limits
 
-- No source read states a required temperature for domestic transport, for the wholesale market or for the display at a
-  retailer; the unit states none. The 12 °C is the condition of a trial that the authors call common [W908.q02], and no recommendation.
+- No Korean source read states a required temperature for domestic transport, for the wholesale market or for the display
+  at a retailer; the display temperature of this unit is that of an extension service of the United States [W982.q06]. The
+  12 °C is the condition of a trial that the authors call common [W908.q02], and no recommendation.
+- The days of sale by temperature are those of a Thai cultivar in Chiang Mai [W983.q03]; no shelf-life study under display
+  conditions for Seolhyang or Kuemsil was read.
 - The three statements on the temperature of export fruit differ (2 °C, 2 to 4 °C, 3 to 4 °C) and stand side by side; the
   storage temperatures of research stand in the unit on storage temperature and shelf life.
 - The share of the domestic volume that moves under refrigeration is not stated by any source read.

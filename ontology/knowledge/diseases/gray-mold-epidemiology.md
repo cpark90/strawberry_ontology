@@ -4,7 +4,7 @@ type: knowledge
 title: "Gray mold epidemiology: infection by temperature and wetness duration"
 status: draft
 domain: diseases
-sources: [W312, W313, W310, W311, W302, W300, PDF1, W242]
+sources: [W312, W313, W310, W311, W302, W300, PDF1, W242, W940, W941]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [flowering, fruiting, harvest, postharvest]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, kr]
 relations:
-  related_to: [DIS_GRAY_MOLD, DIS_ANTHRAX, DIS_RHIZOPUS_ROT, DIS_LEATHER_ROT, DIS_POWDERY_MILDEW_EPIDEMIOLOGY, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION, IPM_CULTURAL_AND_PHYSICAL_CONTROL]
+  related_to: [DIS_GRAY_MOLD, DIS_ANTHRAX, DIS_RHIZOPUS_ROT, DIS_LEATHER_ROT, DIS_POWDERY_MILDEW_EPIDEMIOLOGY, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION, IPM_CULTURAL_AND_PHYSICAL_CONTROL, CTL_METHOD_CONDENSATION_AT_SUNRISE]
 ---
 # Gray mold epidemiology: infection by temperature and wetness duration
 
@@ -103,6 +103,19 @@ infection from infected flowers [W312.q06].
 Tunnels lower the incidence of gray mold and favor powdery mildew [W311.q10]. Wet, cool weather is necessary for the disease,
 which in California is mostly limited to the coastal regions and the northern nurseries [W300.q56].
 
+## Second sources
+
+### Triggers of preventive action
+
+| trigger | value | source |
+|---|---|---|
+| leaf wetness, mid-Atlantic United States | 14 hours or longer favors infection and spore production | [W940.q01] |
+| humidity at flowering, cited by a Korean study | the disease is favored where a relative humidity of 90% or more persists, with a germination optimum of 15 to 25 °C | [W941.q02] |
+| cold night in a Korean house | a fall to 0 °C is a reason to spray before it, or at once after it | [W941.q05], [W941.q06], [W941.q08] |
+
+The dew criterion of the climate controller, plant temperature against dew point, stands in
+[method-condensation-at-sunrise.md](../control/method-condensation-at-sunrise.md).
+
 ## Limits
 
 - The sources disagree on the favorable temperature: an optimum near 20 °C with a strong reduction above 25 °C [W312.q04], 60
@@ -120,3 +133,7 @@ which in California is mostly limited to the coastal regions and the northern nu
 - The values 60 to 72 °F equal about 16 to 22 °C by conversion; the source states degrees Fahrenheit only.
 - The storage humidity of 85 to 90% against fungal growth [W311.q15] stands beside 90 to 95% for storage quality in the unit on
   storage temperature [W242.q07].
+- The system facet names the open field of the sources of the United States; the Korean house trial [W941.q08] does not state the
+  growing system of its house.
+- The wetness thresholds differ: more than 6 hours [W310.q01], at least 8 hours [W311.q03] and 14 hours [W940.q01]. No source
+  read gives a number of hours of dew or of humidity validated for a Korean house with condensation.

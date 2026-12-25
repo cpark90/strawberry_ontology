@@ -4,7 +4,7 @@ type: knowledge
 title: "Soil temperature"
 status: draft
 domain: environment
-sources: [PDF1, PDF2, W320, W506, W625, W505, W837]
+sources: [PDF1, PDF2, W320, W506, W535, W625, W505, W837, W948]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -88,12 +88,22 @@ temperature in a table of PDF2 that holds data on tomato (PDF2 p19).
   biomass of flower clusters and fruit [W505.q03], and the fruit ripened much later [W505.q04]. This does not agree with the low limit of 12 to
   13 °C [PDF1.p017.q01].
 - **Heated substrate**: Tochigi Prefecture, Japan, names 16 to 18 °C where the substrate can be heated [W837.q03].
+- **Before transplanting**: in summer-autumn culture of Aomori the ridge is warmed to a soil temperature of 15 °C, with 12 °C
+  as the minimum, by closing the house for five days or more of clear weather before planting [W948.q14]; from transplanting
+  to the start of flowering the soil is held at 18 to 23 °C [W948.q02].
 - **Summer**: groundwater of 20 °C through the root zone of an elevated bed in Korea [W625.q05] lowered its daily mean from
   26.9 to 24.9 °C [W625.q01]. The number of fruits of Seolhyang rose from 7.7 to 12.5 per plant [W625.q02] and the sugar by
   0.2 to 0.3 °Brix [W625.q03].
 - **Limit of groundwater**: groundwater alone did not reach the 17 to 20 °C suited to the crop [W625.q06].
 - **Elevated beds**: the root zone of soilless culture swings more over the day than soil in the same house [W320.q07], so
   the values of the soil apply with more frequent checks.
+- **By the function it serves**: the guide of Ibaraki, Japan, separates the soil temperature at 15 cm of depth for the uptake
+  of water, 9 °C or more with an optimum of 18 to 21 °C and a limit below 25 °C, from the uptake of fertilizer, 12 °C or more
+  with the same optimum and the same limit [W535.q51]. The manual of Aomori states the same two functions with 9 to 12 °C and
+  12 to 15 °C as the lowest limits and 18 to 21 °C as the optimum [W948.q16]; the same manual gives the growth of the root a
+  lowest limit of 13 to 15 °C with an optimum of 18 to 23 °C, and states that row for the temperature of the air and not of
+  the soil [W948.q15]. Both guides carry the optimum of the soil one degree higher than the 18 to 20 °C of the first source
+  [PDF1.p017.q06] and set the upper limit at 25 °C, far below the 30 °C of the first source [PDF1.p017.q07].
 
 ## Limits
 

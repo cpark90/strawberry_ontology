@@ -4,7 +4,7 @@ type: knowledge
 title: "Water and oxygen in the root zone of soil: irrigation threshold and waterlogging"
 status: draft
 domain: substrate
-sources: [PDF1, W162, W175, W497, W500, W504, W505, W507, W720, W854, W855, W862]
+sources: [PDF1, W162, W175, W496, W497, W500, W504, W505, W507, W720, W854, W855, W862, W961]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic]
@@ -58,6 +58,36 @@ The pF value is the logarithm of the suction in cm of water. In kPa, pF 1.5 is a
 3. The Korean start of 20 kPa [W162.q38] lies inside pF 2.1 to 2.4, a range in which neither trial lost yield. The fall below -8 to -12 kPa in California [W504.q07] is not confirmed by the two trials; soil, climate and season differ.
 4. **Schedule by timer**: 100 mL per plant and day in October, 78 in November, 50 from December to February, 100 in March and 150 in April [W854.q06] kept the clayey soil at about pF 1.8 to 2.4 without a sensor [W854.q09] [W854.q13]. The liquid fertilizer was diluted 3,000 times in October, 1,500 in November, 1,000 from December to February, 2,000 in March and 3,000 in April [W854.q07]. This gave 11.2 kg of nitrogen per 10 a [W854.q08] and, without base fertilizer, 793 g per plant against 769 g with the usual practice [W854.q10] [W854.q11]. The amount of water is adapted to the dryness and the drainage of the field [W854.q12].
 
+## Supply set from the water uptake, Ibaraki
+
+A report of Ibaraki Prefecture fed 'Nyoho' in a soil bed without tillage by drip irrigation with a liquid fertilizer diluted 1,200
+times [W961.q02] and set the supply from the water uptake, which a parallel culture in a small volume of substrate estimated at
+about 100 mL per plant and day [W961.q01]. The soil of the house is a surface humic volcanic ash soil [W961.q15]. The uptake is the
+supply minus the drainage, and it rose by stage: in the small volume of substrate the middle plot took up 72 mL in fruit swelling,
+88 mL in the harvest of the first cluster and 99 mL in that of the axillary clusters [W961.q03], the three stages running 22
+October to 10 December, 11 December to 25 January and 26 January to 28 February [W961.q04].
+
+| supply in the soil bed, mL per plant and day | pF at 15 cm, second half of December | of January | of February | of March | yield per plant, g | ground |
+|---|---|---|---|---|---|---|
+| 80 to 100 | 1.96 | 1.88 | 1.92 | 1.95 | 415 | [W961.q07] |
+| 60 to 80 | 2.07 | 2.01 | 2.07 | 2.05 | 405 | [W961.q07] |
+| 40 to 60 | 2.11 | 2.12 | 2.20 | 2.17 | 371 | [W961.q07] |
+
+1. A supply of 70 mL per plant and day, about 70 % of the uptake, held the pF a little above 2.0 and gave 405 g per plant at a
+   mean fruit weight of 13.1 g [W961.q05]. The pF at 15 cm varied much with the time of the season [W961.q06]. The report states
+   the 70 % of the uptake as its conclusion for a volcanic ash field [W961.q16].
+2. In the small volume of substrate a larger supply raised the yield [W961.q12]: 306, 270 and 244 g per plant at 120, 100 and 80
+   mL per plant and day, with the sugar content falling from 11.2 to 10.0 Brix as the supply rose [W961.q11] [W961.q13].
+3. The trial was planted in September 2001 and harvested until the end of March [W961.q08].
+4. **Soil after three years of this feeding**: in the third year of continuous cropping the soil of the small volume of substrate,
+   not of the soil bed, stood at EC 0.09 to 0.11 dS/m, pH 5.5 to 6.0, nitrate nitrogen 0.31 to 0.62 mg per 100 g, available
+   phosphate 115 to 135 mg per 100 g and lime 468 to 617 mg per 100 g [W961.q09]. Nitrogen, phosphate and lime all remained in
+   quantity, in the standard plot as well [W961.q10]. In the small volume of substrate a supply of about 20 kg of nitrogen per 10 a
+   left neither a shortage nor an excess [W961.q14].
+5. **Reading**: the Korean start of irrigation at 20 kPa [W162.q38] corresponds to about pF 2.3, drier than every plot of this
+   trial; the Ibaraki plot that matched the usual practice ran at pF 2.0 to 2.1. The conversion is an arithmetic of this unit, and
+   a pF of a volcanic ash soil [W961.q15] is no measure of the water a Korean loam holds at the same tension.
+
 ## Waterlogging
 
 A pot experiment in a greenhouse in Tunja, Colombia, compared waterlogged with normally moist soil.
@@ -101,6 +131,6 @@ A trial with Fortuna in pots of peat in Huelva, Spain, measured the oxygen of th
 - **Hydrogen peroxide**: the result is that of one trial with a low yield per plant. Whether such a use is permitted in Korea was not
   researched.
 - **Korean soil**: no experiment that compares irrigation thresholds of strawberry in Korean soil was found; the -10 kPa of W862 was a fixed method of a trial on fertilizers.
-- **Texture**: no source read gives a threshold for loam and one for sandy loam in protected forcing culture. The soil of the Tochigi trial is not named.
+- **Texture**: no source read gives a threshold for loam and one for sandy loam in protected forcing culture. The soil of the Tochigi trial is not named, and W961 names its soil as a surface humic volcanic ash soil [W961.q15] and no texture class; the nearest statement by texture is the -8 kPa of a sandy loam against -10 to -15 kPa of a clay loam in California [W504.q03] [W504.q04], which is an open field.
 - **Conflict with the manual**: PDF1 calls 30 to 100 kPa adequate [PDF1.p018.q01]. By this value the crop stays drier than the point at which every other source of this unit already irrigates.
-- **EC of the soil solution**: no source read states a target of the soil-solution EC of strawberry under fertigation.
+- **EC of the soil solution**: no source read states a target of the soil-solution EC of strawberry under fertigation. W961 measures the soil EC of its small volume of substrate after the crop, 0.09 to 0.11 dS/m [W961.q09], and names no method of extraction, so the value cannot be read against the Korean optimum below 1.2 dS/m at 1 to 5 [W496.q02] without the method; W496 is cited in [`soil-standards-and-fertilizer-recommendation.md`](./soil-standards-and-fertilizer-recommendation.md).

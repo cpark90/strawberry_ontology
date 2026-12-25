@@ -4,15 +4,15 @@ type: diagnosis
 title: "Cold injury"
 status: draft
 aliases: [DGN_COLD]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W323, W850, W988]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, ca, us]
 relations:
   grounded_in: [ENV_TEMP_NIGHT, ENV_TEMP_LIMIT]
   consumes: [terms]
@@ -65,11 +65,13 @@ at 5 °C or below [PDF1.p002.q01], and at 0 °C the pollen suffers freezing inju
 | `C12` | supports | `obs:OBS_SYMPTOM_PATTERN=leaf-curl` | mean | undetermined | n/a | n/a | none | `C12` |
 | `C13` | supports | `obs:OBS_SYMPTOM_PATTERN=shoot-growth-arrest` | mean | undetermined | n/a | n/a | none | `C13` |
 | `C14` | supports | `obs:OBS_SYMPTOM_PATTERN=plant-stunted` | mean | undetermined | n/a | n/a | none | `C14` |
+| `C15` | supports | `obs:OBS_NONNUTRIENT=frost-of-minus-1-at-the-flower-for-30-minutes & obs:OBS_STAGE=flowering` | mean | 0.9 | source | W850.q01 | expected kill rate of 90 percent | `C15` |
 
 The ground records that state the rows: `C1` [PDF1.p016.q11] [PDF1.p002.q01] [PDF1.p014.q02]; `C2` [PDF1.p036.q02]
 [PDF1.p008.q01]; `C3` [PDF1.p073.q02] [PDF1.p016.q01]; `C4` [PDF1.p017.q01]; `C5` [PDF1.p073.q01]; `C6` [PDF1.p073.q01]; `C7`
 [PDF1.p073.q03]; `C8` [PDF1.p073.q02]; `C9` [PDF1.p073.q02]; `C10` [PDF1.p047.q03]; `C11` [PDF1.p047.q03]; `C12`
-[PDF1.p047.q03]; `C13` [PDF1.p014.q01]; `C14` [PDF1.p041.q01].
+[PDF1.p047.q03]; `C13` [PDF1.p014.q01]; `C14` [PDF1.p041.q01]; `C15` [W850.q01], a page of Canada on the
+open field: flowers in full bloom at -1 °C for 30 minutes.
 
 ## Terms
 
@@ -105,6 +107,20 @@ The ground records that state the rows: `C1` [PDF1.p016.q11] [PDF1.p002.q01] [PD
 |---|---|---|---|---|---|
 | season | `winter` | higher | elicited | PDF1.p073.q01 | occurs when a cold wave strikes from December to February |
 
+## Differential
+
+- **Flower signs**: black or brown pistils in the centre of the blossom are a sign of frost [W988.q02]; a cold that does not
+  kill the flower damages part of the achenes and deforms the fruit [W988.q01] ([`DX_DEFORM`](deformed-fruit.md),
+  `METHOD_DEFORMED_FRUIT_DIFFERENTIAL`).
+
+## A sensor series alone
+
+Nights of 3 °C with a high humidity of the air satisfy rows `C1` and `C2` and not `C3`; row `C15` needs the recorded observation. No row of this
+diagnosis reads the humidity; the high humidity of the night is read by [`DX_GRAY_MOLD`](gray-mold.md) (row `C2`). The
+strength of `C1` and `C2` is undetermined, so their level comes from the default of
+[`../rules/graded-evidence.md`](../rules/graded-evidence.md) and from no source. A person then looks at the open flowers for
+black centres [W988.q02].
+
 ## Limits
 
 - Conditions such as a low temperature of the root zone (soil temperature) and the difference between day and night temperature
@@ -121,3 +137,10 @@ The ground records that state the rows: `C1` [PDF1.p016.q11] [PDF1.p002.q01] [PD
 - Row `C4` renders a growth abnormality at a soil temperature of 12 to 13 °C [PDF1.p017.q01]; the source does not call it cold
   injury, and the row reads the soil temperature on the temperature of the substrate.
 - Rows `C5` to `C14` have no quantitative source and stay with observation.
+- The official Korean table of forcing culture gives a night of 5 to 8 °C at flowering and 5 °C in harvest [W323.q01]. A house
+  run at 5 °C at night satisfies row `C2`, although the same country's handbook names 5 °C or below at night as the loss
+  of fertilization [PDF1.p036.q02]; the two are not reconciled, and no source read states the damage at the set point.
+- Row `C15` takes the number of a page that expects the loss after 30 minutes at the plant. A mean of a phase does not hold
+  such a duration, so the row is an observation. The check of the terms reads no negative breakpoint from a record, so no term
+  at -1 °C is defined. The strength of row `C15` is the one sourced number of this table.
+- The thresholds of the classifier rule `R1` of the decision tree have the origin assumed and enter no row here.

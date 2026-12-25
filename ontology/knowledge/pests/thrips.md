@@ -4,7 +4,7 @@ type: knowledge
 title: "Thrips"
 status: draft
 domain: pests
-sources: [PDF1, W592, W596, W599]
+sources: [PDF1, W592, W596, W599, W274, W945, W946, W301]
 agreement: [PDF1, W596]
 confidence: moderate
 applies_to:
@@ -96,6 +96,27 @@ and is yellow [PDF1.p095.q03]. Thrips inhibit growth and cause deformed fruit [P
 - With a field test kit the most effective of the five ingredients differed by site: chlorfenapyr at Hwaseong and
   cyantraniliprole on the strawberry of Gimpo [W599.q05].
 
+### Species, season and control in Korea
+
+- The species that the first source calls by the Korean name for Taiwan thrips is Frankliniella intonsa, as a Korean
+  quarantine notice pairs name and species; Frankliniella occidentalis is the western flower thrips [W274.q04].
+- Thrips become active as the temperature rises from March; heavy feeding turns flowers black-brown and sterile, and the skin
+  of the fruit turns brown and hard [W945.q06].
+- Where thrips recur, flowers and buds are watched from March to April, since treatment after visible damage is late
+  [W945.q07].
+- The predatory bug Orius is released at 0.75 per square metre in early December [W945.q08].
+
+### Telling thrips damage from mite damage on the fruit
+
+| cause | signs on fruit and flower | source |
+|---|---|---|
+| thrips | stigmas and anthers brown and wither; russet bronzing around the cap; brown, hardened skin; small, hard, seedy berries | [W301.q106], [W301.q108], [W945.q06], [W946.q03] |
+| cyclamen mite | flowers wither; fruit dwarfed, with the seeds standing out on the flesh | [W301.q23] |
+| two-spotted spider mite | curved and club-shaped fruit, with small white spots on the leaves | [PDF1.p096.q10], [PDF1.p096.q08] |
+| sprays such as sulfur, or physiological causes | other types of bronzing | [W301.q109] |
+
+Western flower thrips do not cause cat-faced fruit [W301.q107].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -143,10 +164,11 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The statement on the pupa in [PDF1.p095.q13] is translated literally; the source wording does not make clear whether the larva
   pupates in the soil at the second instar or the pupa emerges from the soil.
 - The species rendered as garden thrips in [PDF1.p052.q01] has a Korean common name that reads literally as Taiwan thrips; the
-  source gives no scientific name.
+  source gives no scientific name. The name Frankliniella intonsa rests on the pairing of another source [W274.q04].
 - The images `PDF1-p052-01` and `PDF1-p052-04` do not correspond to the thrips statements.
 - The product names of PDF1 p95 and p114 are not reproduced in this unit; the ground records hold the original wording.
 - The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
   scientific names.
 - The thresholds cited for Florida [W596.q06] stand beside other thresholds in the unit IPM_MONITORING_AND_ACTION_THRESHOLDS. No source read states a threshold for Korean greenhouse strawberry.
 - The resistance data of Gyeonggi cover one province and one season [W599.q01].
+- No source read sets thrips and mite damage on the fruit side by side from one trial; the table joins separate descriptions.

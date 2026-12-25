@@ -4,7 +4,7 @@ type: knowledge
 title: "Cropping types of strawberry in Korea"
 status: draft
 domain: cropping-systems
-sources: [W160, W161, W164, W165, W170, W715, W891, W893, W894, W131, W124]
+sources: [W160, W161, W164, W165, W170, W715, W891, W893, W894, W131, W124, W973]
 confidence: moderate
 applies_to:
   system: [all]
@@ -85,6 +85,18 @@ Calendar by type:
 | open field, trials of 2002 and 2003 | 20 September | none | May and June | [W893.q14] |
 | summer, Gangwon | late March to late April | n/a | May or late June to November or December | [W894.q16] |
 
+A teaching text of the provincial service of Jeju, 2010, divides the types into ultra-forcing, forcing, quasi-forcing, semi-forcing, open-field and retarding [W973.q21], and sets the three it describes as follows:
+
+| type | planting | start of heat retention | harvest | ground |
+|---|---|---|---|---|
+| forcing | after the first cluster has differentiated, early to mid September | before dormancy begins, mid to late October | from early to mid December | [W973.q03] |
+| semi-forcing | late September to early October | about December | from February | [W973.q02] |
+| open field and early open-field tunnel | undetermined | undetermined | undetermined | [W973.q01] |
+
+1. Open-field culture and early open-field tunnel culture are carried on in parts of Jeju and Gangwon; the yield and the quality are low and the income is small [W973.q01]. This is the one recent Korean statement read on the standing of the type.
+2. The planting of semi-forcing culture, late September to early October [W973.q02], lies a little before the mid October of the text of 2007 [W893.q01].
+3. The start of harvest of forcing culture, early to mid December [W973.q03], lies after the November of the magazine of the agency [W161.q05] and the late November of the work schedule [W891.q05].
+
 ## Limits
 
 - No source read compares the yield or the income of the types in one survey; the calendars of forcing, semi-forcing and highland summer culture stand in their own units.
@@ -92,9 +104,9 @@ Calendar by type:
 - Early-maturing culture is named by one source and described by none that was read; retarding culture is described under Second sources only.
 - The share of forcing culture, the area, the production and the share of elevated hydroponic culture are round figures of about 2020 from a magazine article of the agency; they change by year and carry no statistical source.
 - The assignment of cultivars to types is of 2011; the units on cultivars hold the present cultivars.
-- Open-field culture in Korea stands in `CROP_OPEN_FIELD_KOREA`, on trials of 2002 and 2003; the other units on the open field rest on foreign sources.
+- Open-field culture in Korea stands in `CROP_OPEN_FIELD_KOREA`, on trials of 2002 and 2003; the other units on the open field rest on foreign sources. The text of 2010 names the places of the type and its standing and gives it no calendar of its own [W973.q01].
 - The paper of 2023 is a conference abstract; its shares carry no statistical source.
-- **Harvest of highland culture**: June and July in one source [W160.q05], June to November in two others [W715.q02] [W131.q05]. The later sources describe ever-bearing cultivars.
-- **Cold-stored plants**: named as a technique that makes production in July and August possible [W160.q05], and as one that disappeared for lack of practical use [W715.q04].
+- **Harvest of highland culture**: June and July in one source [W160.q05], June to November in two others [W715.q02] [W131.q05]. The two later sources speak of the summer strawberry, for which Korean ever-bearing cultivars were released from 2007 on [W131.q06]; the first source names the cultivar of highland culture not at all.
+- **Cold-stored plants**: named as a technique that makes production in July and August possible [W160.q05], and in the paper of 2023 as a retarding type that was tried in Korea and disappeared for lack of practical use [W715.q04]. The sources state no date for the first statement.
 - **Use of summer fruit**: fresh and confectionery [W160.q07] against confectionery only [W715.q03].
 - **Days from flowering to harvest**: 60 to 70 days in winter and 30 to 45 in spring [W160.q02], against 26.7 to 29 days measured in late February for Maehyang, Seolhyang and Kuemsil [W124.q13].

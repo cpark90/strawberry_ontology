@@ -4,7 +4,7 @@ type: diagnosis
 title: "Wilt risk"
 status: draft
 aliases: [DGN_WILT]
-sources: [PDF1, W142, W919]
+sources: [PDF1, W142, W919, W991]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -105,6 +105,7 @@ The ground records that state the added rows: `C13` [W142.q09]; `C14` [W919.q03]
 | stage | `harvest` | higher | elicited | PDF1.p054.q18 | third in the list of diseases of late growth |
 | season | `warm-season` | higher | elicited | PDF1.p084.q01 | occurs heavily in the hot season |
 | cultivar | `CV_SEOLHYANG` | higher | elicited | PDF1.p110.q14 | anthracnose, wilt and gray mold occur much |
+| cultivar | `CV_MAEHYANG` | higher | elicited | W991.q03 | occurred much on Maehyang |
 
 ## Limits
 
@@ -134,3 +135,5 @@ The ground records that state the added rows: `C13` [W142.q09]; `C14` [W919.q03]
   row. The damage by the fungus gnat aggravates the symptoms [PDF1.p051.q03] and is no condition of the occurrence.
 - The rows name `OBS_SYMPTOM_PATTERN` for the form of a symptom that the prose assigns to `OBS_IMAGE`; an image is one way
   to observe it.
+- A survey of 2001 to 2003 found Fusarium wilt in 37 of 214 fields, with up to 30 % of the plants diseased [W991.q02] [W991.q05]; the
+  diseased soils had a high electrical conductivity and a low pH [W991.q04]. The survey is of soil culture and gives no row.

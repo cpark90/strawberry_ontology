@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_CHLORINE_DIOXIDE_AND_SANITIZING_TREATMENTS, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_LOSSES_ALONG_THE_CHAIN, DIST_COLD_CHAIN_FARM_TO_RETAIL_AND_EXPORT, CV_KUEMSIL, CV_ARIHYANG]
+  related_to: [POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_CHLORINE_DIOXIDE_AND_SANITIZING_TREATMENTS, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_LOSSES_ALONG_THE_CHAIN, DIST_COLD_CHAIN_FARM_TO_RETAIL_AND_EXPORT, POST_SULFUR_DIOXIDE_AND_1_MCP, CV_KUEMSIL, CV_ARIHYANG]
 ---
 # Freshness-keeping treatments of export strawberries in Korea: combined gas treatment and controlled atmosphere container
 
@@ -90,11 +90,28 @@ The two statements of the same agency differ and stand side by side.
   [W268.q06], and gives the temperature, the gas setting and the loading order for a kind, a season, a country and a time
   of transport [W268.q04]; it tells whether kinds may share a container [W268.q05].
 
+## Treatments a buyer asks for and that this unit does not hold
+
+- The two techniques of this unit are the only freshness-keeping treatments that a source read states for Korean export
+  strawberries. A sulfur dioxide generator pad and a treatment with 1-methylcyclopropene, which a foreign buyer may ask
+  for, are not part of them; what is known of the label and of the research on those two stands in the unit
+  POST_SULFUR_DIOXIDE_AND_1_MCP, and no source read states a registration of either for the strawberry in Korea.
+
 ## Limits
 
 - The effects are statements of an agency in press releases and an interview; the trials behind them are not reported with
   numbers of fruit or replicates. The research on carbon dioxide and chlorine dioxide itself stands in the units of the
   domain postharvest.
+- The ripeness for the ship disagrees between the units that draw on [W266]. The unit DIST_EXPORT_AIR_AND_SEA_SHIPMENT
+  states the practice, fruit picked about half ripe in the green state for fear of softening and mould [W266.q01], while
+  the technical outline of the controlled atmosphere container in this unit sets the ripeness at 80 percent [W266.q07] and
+  the same source warns that fruit shipped half ripe colours late or unevenly and has a very low market value [W266.q10].
+  The 80 percent agrees with the stage that the Rural Development Administration assigns to export fruit in the unit
+  HARV_MATURITY_AND_COLORING_STAGE; the half-ripe picking is reported as what exporters do, not as a recommendation.
+- The freshness of 15 to 20 days stated for the combined treatment stands in a sentence that sets 7 to 10 days against it
+  for untreated fruit [W269.q04]; the 7 days of the unit POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE rest on storage trials at a
+  stated temperature. No source read states the temperature, the package and the share of saleable fruit under which the 15
+  to 20 days were measured, so the two numbers are not comparable.
 - The two statements on the combined treatment differ in measure and in size and are not reconciled.
 - The trial shipments used the cultivars Kuemsil and Arihyang; the source states that the effect differs by cultivar and by
   ripeness and gives no values for other cultivars.

@@ -4,14 +4,14 @@ type: knowledge
 title: "Tissue analysis and petiole sap test: sampling and reading"
 status: draft
 domain: nutrients
-sources: [PDF2, W450, W451, W453, W454, W457, W461, W852, W861]
+sources: [PDF2, W450, W451, W453, W454, W457, W461, W852, W861, W958, W959]
 agreement: [W450, W453]
 confidence: moderate
 applies_to:
-  system: [open-field, soil-greenhouse, elevated-hydroponic]
+  system: [open-field, soil-greenhouse, elevated-hydroponic, nursery]
   practice: [conventional]
   cropping_type: [forcing, open-field-season]
-  stage: [vegetative, flowering, fruiting, harvest]
+  stage: [flower-induction, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
   region: [us, jp, kr, ca]
 relations:
@@ -76,6 +76,33 @@ The state laboratory of North Carolina sets the target of petiole nitrate nitrog
 - **Chlorophyll meter**: the same abstract does not hold the meter to be a reliable measure of the nutritional state [W861.q04].
 - **December on a bench**: of the sources read here only Oita states a value for elevated beds. A reading is judged by its course on the same farm, with the same leaf, hour, dilution and meter; this is a conclusion of this unit.
 
+## Petiole nitrate in the nursery, before flower bud differentiation
+
+The reading of the nursery is a different question from that of a fruiting crop: a low value is wanted, so that the flower bud
+differentiates.
+
+| prefecture, cultivar and nursery | leaf sampled | value | effect | ground |
+|---|---|---|---|---|
+| Saga, 'Saga i9', growth chamber | petiole of the third expanded leaf, from late August | about 50 ppm nitrate ion | differentiation about one week earlier than at 100 to 300 ppm | [W958.q02] [W958.q03] |
+| Ibaraki, 'Ibara Kiss', pot nursery for a harvest from late November | petiole, end of August | about 60 ppm nitrate ion | advances the flowering of the first cluster and the start of the harvest | [W959.q01] |
+| Ibaraki, 'Ibara Kiss', night-cooled nursery at a minimum of 18 degrees Celsius | petiole, late nursery | 434 ppm at 90 mg N per plant and 1,257 ppm at 150 mg | the mean flowering date of the first and of the first axillary cluster did not change | [W959.q03] [W959.q04] |
+
+1. **Nitrogen need not be withheld under night cooling**: under a night-cooled nursery the flower bud differentiates reliably
+   without withholding the nitrogen in the late nursery [W959.q02]. At 150 mg of nitrogen per plant the transplant tended to longer
+   leaves and a thicker crown than at 90 mg and kept longer leaves until the end of November [W959.q05], and the trial reports a
+   tendency to a higher yield within the year and in total, more fruit and a higher share of well formed fruit [W959.q06]. The
+   source states the three findings as tendencies and gives no test of significance for them.
+2. **How the sample is taken**: the petiole of the third leaf is taken from five plants before 11:00 and read at once or after
+   freezing [W959.q07]. The petiole is cut, ground in a mortar, wrapped in gauze and squeezed, and the juice is read with a
+   reflectometer [W959.q08]. Saga reads the third expanded leaf with a reflectometer of the same kind [W958.q04].
+3. **The value is managed, not only measured**: the amount and the date of the fertilizer are adjusted by reading the petiole
+   regularly, since temperature and irrigation change the release and the loss of the fertilizer [W958.q05]. In the trial of Saga
+   the low plot received one tablet of a 10-10-10 fertilizer with 75 mg of nitrogen on 12 July, 23 July and 5 August, and the high
+   plot one more on 23 August [W958.q06].
+4. **Temperature decides beside the nitrogen**: the differentiation of 'Saga i9' is earlier the lower the mean daily temperature,
+   and at an equal mean the lower day temperature differentiates earlier [W958.q01]. The dates of withholding the nitrogen stand in
+   [`flower-bud-induction.md`](../propagation/flower-bud-induction.md).
+
 ## Reading the result
 
 - **Blade against range**: the ranges by element and stage stand in [`tissue-sufficiency-ranges.md`](./tissue-sufficiency-ranges.md). The California ranges are those of fields of high yield and balanced nutrition [W451.q02], and the critical value can lie lower [W453.q26].
@@ -93,5 +120,8 @@ The state laboratory of North Carolina sets the target of petiole nitrate nitrog
 
 - The number of a sap test, of an extract at a fixed dilution and of dried petiole tissue are three measures; none is converted into another here.
 - The sources do not state one common extraction ratio, and the sheet of Tochigi does not state whether its value is corrected for the dilution.
-- No source with target values of a petiole sap test for a Korean cultivar in a commercial crop was found. The three rows of sap values are of Japanese cultivars.
+- No source with target values of a petiole sap test for a Korean cultivar in a commercial crop was found. The three rows of sap values are of Japanese cultivars, and the two nursery thresholds are of Japanese cultivars in Saga and Ibaraki.
+- **Conditions of the nursery trials**: the threshold of Saga comes from a growth chamber of 2019 [W958.q07], and the result of Ibaraki holds for a container of 175 mL per plant with a medium of 30 mg of nitrogen and tablets of 60 mg with an effect of one month [W959.q09], under a dark period from 16:00 to 08:00 set to 18 degrees Celsius [W959.q10]. Neither is a farm.
+- **Conflict in the nursery**: Saga and the pot nursery of Ibaraki put the petiole nitrate at 50 to 60 ppm before differentiation [W958.q02] [W959.q01], while the night-cooled nursery of Ibaraki differentiated at 1,257 ppm without a later flowering [W959.q03] [W959.q04]. The night cooling supplies the low temperature that the withheld nitrogen is meant to replace; this reading is a conclusion of this unit, and no source read tests the two side by side.
+- **Nursery against crop**: the nursery values in ppm of squeezed juice and the crop values in ppm of dry tissue are not converted into one another; the nursery of Saga does not state whether its value is sap or an extract.
 - W861 was read as an abstract; the sampled leaf and the extraction are undetermined.

@@ -4,7 +4,8 @@ type: knowledge
 title: "Treatments of the nursery that induce flower buds"
 status: draft
 domain: propagation
-sources: [W141, W146, W147, W151, W153, W154, W155, W158, W877]
+sources: [W141, W146, W147, W151, W153, W154, W155, W158, W877, W646, W964, W965]
+agreement: [W646, W964]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -14,7 +15,7 @@ applies_to:
   cultivar: [all]
   region: [kr, jp, us]
 relations:
-  related_to: [PROP_FLOWER_BUD_CHECK, PROP_NURSERY_CALENDAR, PROP_TRANSPLANT_QUALITY, ENV_FLOWER_INDUCTION]
+  related_to: [CV_SEOLHYANG, PROP_FLOWER_BUD_CHECK, PROP_NURSERY_CALENDAR, PROP_TRANSPLANT_QUALITY, ENV_FLOWER_INDUCTION]
 ---
 # Treatments of the nursery that induce flower buds
 
@@ -24,6 +25,30 @@ The unit holds the treatments by which a nursery brings the first flower bud of 
 of nitrogen, the thinning of leaves, shading and lower night temperature, night cooling with a short day, storage in cold and
 darkness, and a nursery in the highlands. It states the conditions each source gives and the response the trials measured, by
 cultivar.
+For Seolhyang it holds three treatments with their start dates, temperatures and durations.
+
+## Seolhyang: when to start and with which temperature and day length
+
+Three Korean treatments of Seolhyang with an advance of the crop or of the flower bud are read. They differ in method and are
+not one recipe.
+
+| method | start | day length | temperature | duration | result | ground |
+|---|---|---|---|---|---|---|
+| short day with night cooling in a greenhouse, soilless culture, Wanju | July 4, 14 or 25 | 8 h light, 16 h dark, curtains down and cooling from 17:00 to 09:00 | day not above 35 °C, night not below 18 °C; measured nights of 20.3 to 21.0 °C | about 5 weeks, then transplanting | from July 4 the first harvest was on October 10, 50 days before the untreated control planted on September 15 | [W646.q01] [W646.q02] [W646.q03] [W646.q06] [W646.q07] [W646.q33] [W646.q34] [W646.q35] |
+| growth chamber for runner tips cut on June 10 | August 7 | 13 h day, 11 h night | constant 20 °C, or alternating 20 and 25 °C; 17 °C and 25 °C were also tried | stage 3 of differentiation within 12 to 16 days; transplanting on September 9 | at 20 °C flowering on October 15, 16 days before the control; at 17 and 20 °C first harvest on November 11, 18 days before | [W964.q01] [W964.q02] [W964.q03] [W964.q04] |
+| storage in darkness | September 3 to 7 | dark | 13 plus or minus 2 °C | 7 days in 2013 and 2016, 10 to 12 days in 2015 | flower buds were induced; a start of September 3 in 2013 allowed transplanting on September 10 | [W965.q01] [W965.q03] [W965.q04] [W965.q06] [W965.q07] |
+
+- At 25 °C and in the control of the chamber trial the buds reached only stage 2 after 32 days [W964.q03].
+- The early yield of November and December was highest at 20 °C [W964.q05]; the yield of the whole first cluster did not differ
+  significantly between the treatments [W964.q06].
+- The dark treatment used plants of a crown of 1 cm or more with 3 to 4 leaves, 50 to 60 days after separation from the mother
+  plant [W965.q02]. A start of August 20 needed 16 days to the bud, a start of September 3 needed 7 days [W965.q03]; in 2015
+  a start of September 2 needed 12 days and a start of September 7 needed 10 days [W965.q04]. A longer treatment can weaken
+  the plant [W965.q05].
+- A dark treatment begun before September is more likely to delay than to advance the crop [W965.q08]. In 2015 the plants of
+  every dark treatment took more days from transplanting to flowering than the control [W965.q09], which was transplanted later,
+  on September 22 [W965.q10]; an induced bud is not by itself an earlier crop.
+- Without any treatment, flower buds differentiate in southern Korea about mid September [W153.q02].
 
 ## Factors
 
@@ -105,8 +130,13 @@ A trial on rain-sheltered pot transplants of Seolhyang supplied a solution of EC
 ## Limits
 
 - W155 and W158 disagree on whether temperature or day length leads; W155 cites Japanese and Korean studies, W158 studies of North American short-day cultivars. The two stand side by side.
-- The night cooling trial used the cultivar Yeobong in 1997; no source read gives a night cooling trial for Seolhyang.
-- The response to cold and darkness depends on the cultivar; Seolhyang did not respond at 14 days. W153 states different years
+- The trial of W155 used the cultivar Yeobong in 1997. The Seolhyang treatments of W646, W964 and W965 are single trials; W646
+  cooled the night only to a floor of 18 °C, W964 used a growth chamber with a 13 h day, which is no short day, and W964 and
+  W965 were read as abstracts. W646 gives the first harvest of Seolhyang after the treatment of July 4 as October 10
+  [W646.q06]; the paper also gives October 19, as its source unit records.
+- The response to cold and darkness depends on the cultivar; Seolhyang did not respond at 14 days of 13 °C darkness in W153
+  [W153.q10], while the abstract of W965 concludes that 13 plus or minus 2 °C from early September induces flower
+  buds of Seolhyang within 7 days [W965.q06], although its own trial of 2015 needed 10 to 12 days [W965.q04]. The start date, the age of the plant and the measure of the response differ; both stand. W153 states different years
   and start dates in its methods and in its Korean abstract.
 - The table of conditions in W147 gives a night range of 10 to 24 °C without the number of days.
 - The highland comparison is one season of an open-field nursery.

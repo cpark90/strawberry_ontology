@@ -4,7 +4,7 @@ type: knowledge
 title: "Relative humidity and vapour pressure deficit: targets and the response to humidification by day"
 status: draft
 domain: environment
-sources: [W320, W324, W337, W338, W339, W435, W844, W845]
+sources: [W320, W324, W337, W338, W339, W435, W844, W845, W948, W951, W952]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -25,6 +25,9 @@ cites from work of 2002 [W338.q02] [W339.q08]. In forcing culture in Japan the d
 low humidity by day reduces growth and yield [W338.q03] [W338.q01]; mist controlled by the deficit and by its rate of change
 raised the marketable yield of three of four cultivars [W337.q04]. An extension resource of the United States holds the
 relative humidity of the day at 40 to 60% and asks for 3 hours at 95% in some nights against tipburn [W320.q19] [W320.q18].
+Two Korean measurements stand beside these targets without stating one: a mean of 71.8% relative humidity through four winter
+months in a single-span house [W951.q04] and a mean vapour pressure deficit of 0.4 kPa in a house with a thermal screen
+[W952.q04].
 
 ## Targets
 
@@ -99,6 +102,31 @@ the fully open side vents [W337.q09].
 2. The trial of Arizona saw no more disease, since the leaves were dry by day at a mean of 1.6 kPa [W844.q02]. The page ties this to the
    dry climate of the day [W844.q05], so the result does not carry over to a house that stays humid by day.
 
+### Measured in Korean strawberry houses
+
+No Korean source read states a target; two Korean studies state what a house held.
+
+| source and house | period | humidity | vapour pressure deficit | ground |
+|---|---|---|---|---|
+| W951, single-span plastic house in Jeonju, humidity sensors at the centre, the north and the south near the level of the crop | 2020-11-01 to 2021-02-28 | mean 71.8% inside, range 67.8 to 73.9%, against 88.4% outside | not measured | [W951.q04] [W951.q03] [W951.q14] |
+| W952, gothic house with polyolefin and a thermal screen, Seolhyang, Daegu | one winter | mean 75.8%, standard deviation 6.5%, maximum 92.4%, minimum 62.1% | mean 0.4 kPa, standard deviation 0.1 kPa | [W952.q04] [W952.q11] |
+| W952, the same house with a second polyethylene layer | the same winter | mean 80.0%, standard deviation 5.7%, maximum 94.9%, minimum 67.2% | mean 0.3 kPa, standard deviation 0.1 kPa | [W952.q05] [W952.q11] |
+
+1. The second layer raised the humidity of the house by about 4 percentage points in the mean and by about 3 to 5 points in
+   the maximum and the minimum of the winter, and it lowered the deficit from 0.4 to 0.3 kPa [W952.q04] [W952.q05]
+   [W952.q11].
+2. Of the readings of the two houses, 17.4% and 6.06% lay within the optimum of 0.5 to 1.3 kPa that the article cites from a
+   review of 2018 [W952.q06]; with means of 0.4 and 0.3 kPa [W952.q04] [W952.q05] both houses stood on the humid side of that
+   range.
+3. The humidity of the house in Jeonju was uniform: between the centre, the south and the north it deviated by 0.2 to 7.7%
+   [W951.q05].
+
+### A threshold for gray mold
+
+A manual of Aomori, Japan, for summer-autumn culture states that gray mold breaks out in quantity at a relative humidity of
+93% or more with 8 hours or more of condensation [W948.q05]. This is the only humidity threshold of a disease in the sources
+of this unit; the unit DIS_GRAY_MOLD holds the disease.
+
 ### The day
 
 In five summer trials with Elsanta at 50, 70 and 90% by day [W845.q01], 65 to 75% was the optimum [W845.q02]. Extreme humidity lowered
@@ -120,7 +148,16 @@ the resource of Ohio [W320.q19].
 - The yield trial has one humidified and one control greenhouse [W337.q11] and four Japanese cultivars; no source read
   tests humidification by the deficit on a Korean cultivar.
 - No Korean source read states a target of the vapour pressure deficit for the day or the night, and no source read gives a
-  humidity target by growth stage. The night values come from Arizona and the Netherlands. The daytime humidity of 40 to 60% of the resource of the United States [W320.q19] and the humidity values
-  of the first source in the unit ENV_RH stand side by side; a reviewer compares them.
+  humidity target by growth stage. The night values come from Arizona and the Netherlands. The two Korean studies measure and
+  do not prescribe: W951 reports the humidity of a house that was managed for the crop, and W952 compares two covers. Their
+  means, 71.8 and 75.8 to 80.0%, lie above the 40 to 60% of the resource of the United States [W320.q19] and near the day
+  standard of 70 to 80% of the first source in the unit ENV_RH.
+- The optimum of 0.5 to 1.3 kPa is a citation of a review of 2018 that was not read [W952.q06]; the title of that review in
+  the reference list of the article names the microclimate of greenhouse tomato, not of strawberry [W952.q18]. Its range is
+  wider at both ends than the 0.8 to 1.2 kPa that the Japanese articles cite [W339.q08].
+- The threshold of 93% and 8 hours of condensation stands in a table of a prefectural manual without a trial and without a
+  source [W948.q05], and it holds for summer-autumn culture in a cool region.
+- The daytime humidity of 40 to 60% of the resource of the United States [W320.q19] and the humidity values of the first
+  source in the unit ENV_RH stand side by side; a reviewer compares them.
 - The yield in grams of the mist trial stands in a table of the article that was not read number by number, so no yield
   value is rendered here.

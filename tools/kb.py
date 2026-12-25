@@ -379,6 +379,16 @@ def validate(docs, by_key, by_stem, errors):
         if len(same) > 1 and (len({d["head"].get("family") for d in same}) > 1 or not same[0]["head"].get("family")):
             errors.append((same[-1]["path"], f"the URL stands also in {rel(same[0]['path'])}; source units of one document "
                                              "name one `family`"))
+    for doc in docs:
+        if doc["head"].get("type") != "index":
+            continue
+        folder = os.path.dirname(doc["path"])
+        if not folder.startswith(os.path.join(DOCS, "knowledge")):
+            continue
+        own = [p for p in sorted(os.listdir(folder)) if p.endswith(".md") and p != "README.md"]
+        if own and "<!-- generated:units -->" not in doc["text"]:
+            errors.append((doc["path"], f"the index holds no block `<!-- generated:units -->`, so the {len(own)} documents "
+                                        "beside it stand in no index"))
     labels = os.path.join(DOCS, "ko", "labels.tsv")
     if os.path.exists(labels):
         with open(labels, encoding="utf-8") as handle:

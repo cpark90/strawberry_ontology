@@ -51,3 +51,8 @@ control [W903.q02]. The rules are those read on 2026-12-25.
 - `undetermined` means that the pages read do not state the point, not that no rule exists. The page of Singapore refers to rules of its Control of
   Plants Act, which did not load.
 - Vietnam, Malaysia, Taiwan, Japan and the United States were not covered by a page read, and no tariff was found.
+- No source read states a quarantine pest list or a required postharvest treatment for Hong Kong or Singapore. The lists
+  and the measures that exist hold for Australia, Canada, the Philippines and Brazil and stand in the unit
+  DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS. The combined treatment with carbon dioxide and chlorine dioxide is documented in
+  the unit DIST_EXPORT_FRESHNESS_TREATMENTS as a voluntary measure for freshness of the Korean export complexes; no source
+  read states it as a requirement of either destination.

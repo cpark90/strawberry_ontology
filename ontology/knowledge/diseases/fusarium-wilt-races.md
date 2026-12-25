@@ -76,7 +76,7 @@ as a review of 2024 lists them.
 | cultural | nursery pots washed, then soaked for 20 minutes in a chlorine disinfectant diluted 1,000-fold | [W317.q13] |
 | cultural | nutrient solution kept at pH 6 to 6.5 | [W317.q16] |
 | cultural | after harvest a green manure or a mustard crop, then solarization or a fumigant in July and August | [W317.q12] |
-| cultural | solarization in June and July in three steps: organic matter, ample irrigation, film mulch on the soil | [W317.q18] |
+| cultural | solarization in June and July, after the strawberry crop has ended, in three steps: organic matter, ample irrigation, film mulch on the soil | [W317.q18] |
 | chemical | soil fumigants registered for strawberry in Korea: dazomet, metam sodium, dimethyl disulfide | [W317.q19] |
 | chemical | registered fungicides drenched at the roots, 50 to 100 ml per plant, before or after planting; preventive use works, use after the outbreak works poorly | [W317.q20] |
 | biological | the review lists strains of Bacillus subtilis, B. velezensis, B. amyloliquefaciens, B. licheniformis and B. methylotrophicus as reported to be effective, without a control value | [W317.q27] |
@@ -110,7 +110,8 @@ before transplanting to 2 days before harvesting [W317.q25].
   on Portola [W317.q05]. The list of resistant cultivars does not hold for race 2.
 - The reaction of Korean cultivars to race 2 is not stated in a source read; of the survey of California only the abstract was
   read.
-- The month of solarization differs: June and July [W317.q18] against July and August [W317.q12] in the same review, July and
-  August for 30 days or more in CROP_SOIL_DISINFESTATION [W162.q01].
+- The month of solarization differs: June and July, which the review ties to the end of the strawberry crop [W317.q18], against
+  July and August in the same review, after a green manure or a mustard crop [W317.q12], and July and August for 30 days or more
+  in CROP_SOIL_DISINFESTATION [W162.q01]. Each passage states its own condition, and the review does not name the difference.
 - The pH of 6 to 6.5 against the disease [W317.q16] lies above the range of 5.5 to 6.0 for the nutrient solution in the unit on
   pH and drainage monitoring [W187.q06].

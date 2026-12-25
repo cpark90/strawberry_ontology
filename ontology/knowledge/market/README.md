@@ -28,6 +28,7 @@ itself stands in `cropping-systems/`, and the handling after harvest in `posthar
 | `MKT_INVESTMENT_BREAK_EVEN_AND_START_UP_LOAN` | [investment-break-even-and-start-up-loan.md](investment-break-even-and-start-up-loan.md) | Starting a strawberry farm in Korea: break-even point, return on equipment, rental farm and start-up loan | draft |
 | `MKT_LABOR_HOURS_BY_WORK_STEP` | [labor-hours-by-work-step.md](labor-hours-by-work-step.md) | Labor hours of protected strawberry per 10 a by work step, family and hired labor | draft |
 | `MKT_LAND_AND_REGISTRATION_FOR_A_NEW_FARM` | [land-and-registration-for-a-new-farm.md](land-and-registration-for-a-new-farm.md) | Land and registration before the first planting: steps for a new strawberry farmer in Korea | draft |
+| `MKT_ORGANIC_PRICE_PREMIUM` | [organic-price-premium.md](organic-price-premium.md) | Price premium of certified environment-friendly strawberries in Korea | draft |
 | `MKT_PRICE_INFORMATION_KAMIS` | [price-information-kamis.md](price-information-kamis.md) | Where current strawberry prices of Korea are published: the price information service KAMIS | draft |
 | `MKT_PRODUCTION_BY_PROVINCE` | [production-by-province.md](production-by-province.md) | Strawberry area, yield and production of Korea by province and region | draft |
 | `MKT_PRODUCTION_COST_CALIFORNIA` | [production-cost-california.md](production-cost-california.md) | Cost, returns and break-even price of open-field strawberry in California, 2024 | draft |

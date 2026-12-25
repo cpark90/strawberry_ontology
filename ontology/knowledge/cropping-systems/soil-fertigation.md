@@ -4,7 +4,7 @@ type: knowledge
 title: "Drip irrigation and top-dressing by week in soil culture of forcing strawberry"
 status: draft
 domain: cropping-systems
-sources: [W162, W497, W504, PDF1]
+sources: [W162, W497, W504, PDF1, W973]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr, us]
 relations:
-  related_to: [CROP_SOIL_BED_PLANTING, CROP_SALT_ACCUMULATION, CROP_FORCING_CALENDAR, SUB_FERT, ENV_WATER]
+  related_to: [CROP_SOIL_BED_PLANTING, CROP_SALT_ACCUMULATION, CROP_FORCING_CALENDAR, SUB_FERT, ENV_WATER, CROP_WATER_REQUIREMENT_AND_SCHEDULING]
 ---
 # Drip irrigation and top-dressing by week in soil culture of forcing strawberry
 
@@ -66,6 +66,9 @@ The column gives tonnes of water per 10 a [W162.q27].
 ## Second sources
 
 1. The standard amount of the agency for protected strawberry gives 6.1 kg of nitrogen and 1.8 kg of potash per 10 a as top-dressing and no phosphate [W497.q02].
+2. A teaching text of the provincial service of Jeju, 2010, gives 10 to 15 mm per irrigation through a sprinkler hose or a drip tape, in the morning of a clear day, so that the soil does not cool [W973.q13]. Over 10 a that is 10 to 15 t of water, computed here, which lies above the 7 to 8 t per week of the peak weeks of the table and shows that the two are amounts of different periods [W162.q29].
+3. The same text top-dresses from flowering at intervals of about 20 days, 3 to 5 times, each time about 1 kg of nitrogen per 10 a as a liquid fertilizer given with the water, and warns that irrigation just before harvest lowers the sugar [W973.q14]. Its 3 to 5 kg of nitrogen over the season lies near the 4,010 g of the table of the agency page [W162.q28].
+4. The crop coefficient by growth stage and the amounts per day of other countries stand in `CROP_WATER_REQUIREMENT_AND_SCHEDULING`.
 
 ## Limits
 

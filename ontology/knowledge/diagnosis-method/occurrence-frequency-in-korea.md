@@ -4,7 +4,7 @@ type: knowledge
 title: "Reported occurrence of strawberry pests and diseases in Korea"
 status: draft
 domain: diagnosis-method
-sources: [W238, W296, W569, W605, W606]
+sources: [W157, W238, W296, W569, W605, W606, W990, W991]
 confidence: moderate
 applies_to:
   system: [all]
@@ -50,8 +50,28 @@ The survey rates the occurrence from very rare (+) to very frequent (+++++) and 
 - Crown and root rot by Neopestalotiopsis in Sancheong and Hamyang in 2019 [W569.q01] stayed within 5 % in the fields observed
   [W569.q04].
 
+## Anthracnose
+
+- The requests for diagnosis of anthracnose to the strawberry research institute of Chungnam showed a rising trend year on
+  year from 2010 to 2022 [W157.q20].
+- At planting the requests were high from September to November and highest in October [W157.q21]; in the nursery they were
+  high in June and August [W157.q05].
+- In the field surveys of 2025 the incidence in fields of strawberry ran from 0.6 to 40.6 % in Chungcheongbuk-do, mostly in
+  late August and September [W990.q01]; the highest field was in Jincheon on 2025-09-12 [W990.q02].
+
+## Fusarium wilt
+
+- From 2001 to 2003 the disease was found in 37 of 214 fields of the main areas, with up to 30 % of the plants diseased
+  [W991.q02] [W991.q05].
+- It appeared in nurseries from June to August, after planting in September and October and in the harvest from January to
+  March [W991.q01].
+- It was found much on Samaberry, Maehyang and Dochiodome [W991.q03]; the diseased soils had a higher electrical
+  conductivity, more nitrogen and phosphate and a lower pH [W991.q04].
+
 ## Limits
 
 - The Jeju ratings speak for one province and one cultivar; the main producing provinces can differ.
 - The survey of Jeju lists no rating for diseases.
+- The survey of Fusarium wilt is of 2001 to 2003 and names no field of the cultivar Seolhyang; the requests for diagnosis count cases sent in
+  and are no incidence; the surveys of 2025 record outbreaks found. None gives a base rate of a diagnosis.
 - No source read states the share of each disease among clinic samples or farms of Korea.

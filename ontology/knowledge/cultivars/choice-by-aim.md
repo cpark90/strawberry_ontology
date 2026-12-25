@@ -4,7 +4,7 @@ type: knowledge
 title: "Choice of a strawberry cultivar by the aim of production"
 status: draft
 domain: cultivars
-sources: [PDF1, W122, W124, W125, W131, W217, W646, W647, W648, W649, W654, W655]
+sources: [PDF1, W122, W123, W124, W125, W131, W217, W646, W647, W648, W649, W654, W655]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -36,6 +36,23 @@ into the units of the cultivars and sets no ranking of its own.
 | field with a history of Fusarium wilt | Highberry | resistant [W654.q08] | susceptible to powdery mildew and spider mites [W654.q08] |
 | organic forcing culture | Seolhyang | judged the most suitable of six cultivars, strong against powdery mildew [W217.q06] [W217.q04] | much gray mold [W217.q03] |
 | summer and autumn in the highlands | Yeolha, Jinha, Doha, Miha | ever-bearing cultivars with a yield above their check [W649.q02] [W648.q04] [W647.q07] [W131.q03] | for Yeolha, Jinha and Doha a long cold period for runner plants, about 2,000 h at 5 °C or less [W649.q08] [W648.q09] [W647.q10] |
+
+## By delivery month, Korea
+
+No source read states a harvest window or a monthly share of shipments per cultivar. What the sources give for a buyer:
+
+| delivery | what a source supports | ground |
+|---|---|---|
+| end of September and October | one trial with short days and cooling in the nursery from July 4: first harvest from September 30 (Altaking) to October 19 (Kuemsil, Kingsberry, Vitaberry), Seolhyang October 10 | [W646.q06] |
+| November to February | in the same trial Kuemsil and Jukhyang of six cultivars were the sweetest in February; the release paper gives Kuemsil a smaller total yield than Seolhyang and a tendency to more from November to February | [W646.q15] [W124.q27] |
+| spring | Kuemsil has a firm skin that does not soften in spring; Seolhyang softens at high temperature and in spring; Highberry is firmer than Seolhyang | [W123.q04] [PDF1.p006.q07] [W654.q06] |
+
+## Easiest cultivar for a beginner
+
+No source read names one cultivar as the easiest against diseases. Seolhyang is described as without particular difficulty to
+raise and to grow [PDF1.p004.q03] and strong against powdery mildew but weak against anthracnose and gray mold
+[PDF1.p004.q07]; no source read states that a cultivar is
+strong against powdery mildew, anthracnose and gray mold together.
 
 ## By nursery conditions
 

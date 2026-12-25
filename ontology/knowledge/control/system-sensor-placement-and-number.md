@@ -4,7 +4,7 @@ type: knowledge
 title: "Climate sensors in the house: position, number and shielding"
 status: draft
 domain: control
-sources: [W521, W196, W524, W525, W528, W529, W531]
+sources: [W521, W196, W524, W525, W528, W529, W531, W951, W952]
 agreement: [W524, W528]
 confidence: moderate
 applies_to:
@@ -72,6 +72,24 @@ cultivar `Seolhyang`. [W521.q01] It held 45 sensor modules from 2019-06-08 to 20
 - An earlier Korean study that the paper cites found differences of up to 3.36 °C and 13.27 percent relative humidity between
   points of one house. [W521.q04]
 - More sensors measure more precisely and raise the cost of the house. [W521.q14]
+
+## Second sources: two layouts of a strawberry house
+
+| study | layout | what it found | ground |
+|---|---|---|---|
+| W951, single-span plastic house in Jeonju, four winter months | temperature and humidity at the centre, the north and the south near the level of the crop; radiation and photon flux at five points, 1.35 m above the ground | temperature and humidity were uniform, with a deviation of 0.1 to 1.7 °C and of 0.2 to 7.7%, while the radiation differed from 214.6 W per m2 on the south to 103.8 on the north | [W951.q14] [W951.q10] [W951.q05] [W951.q07] |
+| W952, two gothic houses in Daegu, one winter | three sensors of temperature and humidity per row, at the front, the middle and the end, 1.54 m above the floor | the two covers differed by 3 to 5 percentage points of humidity in the mean, the maximum and the minimum of the winter | [W952.q17] [W952.q04] [W952.q05] [W952.q11] |
+
+1. The winter measurement of W951 agrees with the finding of W521 that one point is enough for the humidity by day
+   [W521.q07] and adds that the north-south difference of the temperature stays small in a closed winter house [W951.q05].
+   W951 measured no carbon dioxide, so it says nothing about the point where W521 found no agreement between places
+   [W521.q11].
+2. The light is the parameter that a single point represents worst in both houses: W951 found a reduction of the radiation
+   from 42.2% on the south to 68.1% on the north of one house [W951.q08], and W521 left out the point 0.2 m above the ground
+   [W521.q12].
+3. Of the two strawberry studies only W952 states a height for its sensors of temperature and humidity, 1.54 m above the
+   floor [W952.q17], which is above the 1.1 m of the trial on the bench [W521.q17]; W951 places them near the level of the
+   crop without a height [W951.q14] and gives 1.35 m for its sensors of radiation and photon flux alone [W951.q10].
 
 ## Limits
 

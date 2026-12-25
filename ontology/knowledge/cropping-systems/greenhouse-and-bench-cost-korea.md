@@ -66,3 +66,4 @@ The guide does not list the content of each item. Land, site work, a well, the p
 - The guide does not say whether the house is single-span or multi-span.
 - The costs of Gangwon are of about 2009 and for summer strawberry; they are not raised to prices of today.
 - The pay-back time is a statement of the agency on its own model, on a page without the conditions of the calculation.
+- No source of tier T1 or T2 read in the search for this unit states a price per span of house, a price paid by a farm, or the cost of the land, the site work, the well, the power connection, the heating, the controller, the cold store and the transplants. A grower who wants a figure for a span asks the county for its guide of the year, as the section on the support program states.

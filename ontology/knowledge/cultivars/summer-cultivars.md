@@ -4,7 +4,7 @@ type: knowledge
 title: "Ever-bearing cultivars for summer and autumn production in Korea"
 status: draft
 domain: cultivars
-sources: [W125, W130, W131, W647, W648, W649, W331]
+sources: [W179, W125, W130, W131, W647, W648, W649, W331]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -132,6 +132,10 @@ Jangha, Miha, Yeolha, Jinha and Doha.
 
 ## Limits
 
+- The limit temperature of about 25 °C stated here for ever-bearing cultivars is not the optimum of photosynthesis. The unit on
+  highland culture gives 15 to 20 °C as the temperature of the highest rate [W179.q03] (`CROP_HIGHLAND_SUMMER`), and the unit on
+  photosynthesis gives a higher range (`ENV_PHOTOSYNTHESIS_BY_LIGHT_TEMPERATURE_AND_CO2`); no source read reconciles them for a
+  highland house.
 - The five release papers are trials of the breeder at highland sites; the check cultivar is Flamenco for Jangha, Yeolha and Jinha
   and Goha for Miha and Doha, so the five cultivars are not compared with each other in one trial.
 - The papers word the yields as 141 percent more than Flamenco [W130.q05] and 156 percent more than Goha [W131.q03]; the

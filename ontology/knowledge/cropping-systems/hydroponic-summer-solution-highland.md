@@ -4,7 +4,7 @@ type: knowledge
 title: "Nutrient solution of ever-bearing strawberry on highland benches: EC by stage and season"
 status: draft
 domain: cropping-systems
-sources: [W894, W895, W331, W892, W382, W698, W166, W165]
+sources: [W894, W895, W331, W892, W382, W698, W166, W165, W180]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -71,6 +71,7 @@ The compound fertilizers were made for soil and hold a part of their nitrogen as
 - The programme of Gangwon is the practice of its trials and no tested optimum. It disagrees with the trial of Pechika: 1.0 to 1.2 from fruit set against an optimum below 0.75. Both stand.
 - The authors of the Pechika trial state an optimum of three fifths of the standard from a fitted curve, while the highest measured yield stands at the standard strength of 0.75 [W895.q01] [W895.q03]. Only the abstract was read; it does not state whether the test of the strengths stood in the highland or in the lowland, and its yield of 2,064 kg lies below the 2,967 kg of the highland [W895.q01] [W895.q04].
 - Flamenco and Pechika are foreign cultivars of that time; the house of Gyeonggi grew Goha in the lowland and did not test the strength.
-- No source read states a drainage rate or a drainage EC for the summer crop in Korea, or a programme by calendar month.
+- No source read states a drainage rate or a drainage EC for the summer crop in Korea, or a programme by calendar month. The only Korean drainage programme read is that of the winter forcing crop on a bench: over 80 % right after planting while the plant establishes, lowered step by step to 20 % by the start of flowering, and raised to about 30 % from late March [W180.q08] [W180.q09]. A summer crop on the highland benches plants in spring and fruits through the heat, so neither its season nor its temperature matches that programme, and this unit does not carry it over.
+- No source read gives the supply volume per plant and day for the summer crop by stage; the one figure read is 200 to 350 mL to June and 400 to 500 mL from July of one trial [W166.q06], against the 120 to 300 mL by stage of the winter forcing crop [W180.q07].
 - The yields are those of trials of 2006 to 2009 and lie below the yields of the present cultivars in `CROP_HIGHLAND_SUMMER`.
 - Costs are of 2009 and serve the comparison only.

@@ -4,7 +4,7 @@ type: knowledge
 title: "EC of the drainage and of the root zone on elevated beds: ranges, the difference to the supply and the correction"
 status: draft
 domain: substrate
-sources: [W181, W182, W183, W187, W188, W189, W691, W717, W852, W853, W863]
+sources: [W181, W182, W183, W186, W187, W188, W189, W691, W717, W852, W853, W863]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -40,6 +40,45 @@ A Japanese manual for elevated beds holds the drainage at EC 0.3 to 0.6 mS/cm an
 | root zone, growers in the United States | above 1.2 | the root zone is flushed | [W187.q11] |
 | root zone, calcium deficiency arises easily | 2.0 or more | warning | [W183.q14] |
 | root zone, Netherlands | 2.0 | target | [W188.q09] [W691.q42] |
+
+## Korean values under the Korean supply
+
+The Korean sources state no target of the drainage EC. They state the supply by stage and they measure what drains.
+
+- **Supply of the standard**: the supply EC of the standard of 'Seolhyang' by stage is 0.68 in early growth, 1.0 at flowering, 1.2
+  in early harvest and 1.0 in late harvest, in dS/m [W183.q19]. The leaflet of the Rural Development Administration gives 1.2 to
+  1.6 in January and February and 1.0 to 1.2 from March [W181.q07]; the two Korean statements differ in the middle of the season.
+- **Drainage on coir under the standard solution**: on coir slabs of chips and dust 6 to 4 [W186.q03] fed with the standard
+  strawberry solution of the National Institute of Horticultural and Herbal Science [W186.q04], the mean drainage EC was 1.06 for a
+  timer and 1.05, 1.09 and 1.17 dS/m for radiation sums of 100, 150 and 250 J/cm2 [W186.q12]. The drainage fraction was 47 to 49 %
+  in every treatment of the combined control [W186.q11], at a daily supply of 249, 230 and 171 mL per plant [W186.q09]. The rows read
+  of that article name an EC of the solution only for the saturation of the coir before planting, 1.0 dS/m over six days
+  [W186.q02].
+- **Reading**: on coir under the standard Korean solution the drainage settles near 1.0 to 1.2 dS/m, and the treatment that
+  received the least water carried the highest drainage EC [W186.q12]. The value is close to the 0.96 to 1.15 of Maehyang on coir
+  [W182.q18] and far above the 0.3 to 0.6 of Oita [W852.q01], which belongs to a weaker feed.
+- **The fall of January**: in a trial with 'Seolhyang', 'Berrystar' and 'Jukhyang' on a horticultural medium [W183.q25], the three
+  supplies were 0.68-0.8-0.85-0.7, 0.68-1.0-1.2-1.0 and 0.68-1.2-1.55-1.3 dS/m over early growth, flowering, early harvest and late
+  harvest [W183.q18]. The drainage EC rose with the supply EC, and between 16 and 25 January the EC fell in every treatment, which
+  the authors read as the nutrient demand of the plant passing the supply [W183.q21]. The drainage was sampled every ten days
+  [W183.q26], from 26 December 2016 to 26 March 2017 [W183.q20]. This is the Korean counterpart of the fall that the manual of Oita
+  names for January [W852.q04].
+- **pH of the drainage**: the drainage pH fell as the supply EC rose [W183.q22]. The adequate root zone of hydroponic strawberry
+  is pH 5.5 to 6.2, and 5.0 to 7.0 is possible [W183.q23]. At the standard supply and at the supply 30 % above it the pH held
+  within 6.0 to 7.0 in all three cultivars; at the supply 30 % below it the pH swung most and left the adequate range [W183.q24],
+  and that treatment showed tip burn [W183.q13].
+
+## What to hold on coir in December and January
+
+1. No Korean source read states a band of the drainage EC to hold. The band of 0.3 to 0.6 mS/cm of Oita [W852.q01] is not
+   transferred, since it belongs to a feed of about EC 0.8 [W852.q11].
+2. What the Korean measurements support is a course, not a band: under the standard solution the drainage stands near 1.0 to 1.2
+   dS/m [W186.q12], and it rises with the supply EC [W183.q21]. The drainage fraction of the Korean trial was 47 to 49 %
+   [W186.q11], more than twice the 10 to 30 % of Oita [W852.q02].
+3. Under little light the drainage EC falls of itself [W852.q04] [W183.q21]. A drainage EC that rises in January therefore points
+   to too little water or too strong a solution rather than to a low demand; this is a conclusion of this unit.
+4. A reading is judged against the course of the same bench, since the raw water, the substrate and its age all move the value
+   [W852.q13] [W863.q01].
 
 ## Drainage against supply
 
@@ -87,7 +126,8 @@ Strawberry roots tolerate little salt [W853.q06]. In a closed system with Tochio
 
 ## Limits
 
-- **No Korean target**: no Korean source read states a target of the drainage EC by stage. The Korean values are measurements of trials.
+- **No Korean target**: no Korean source read states a target of the drainage EC by stage. The Korean values are measurements of trials, on three substrates: coir [W186.q03], a horticultural medium [W183.q25] and the four substrates of W717.
+- **Two Korean supplies**: the standard of 'Seolhyang' holds 1.2 dS/m in early harvest and 1.0 in late harvest [W183.q19], while the leaflet holds 1.2 to 1.6 in January and February and lowers it only from March [W181.q07]. [`ec.md`](./ec.md) still carries 1.2 or below from the first source. The three statements are not one scale, and no source read compares them in one trial.
 - **Way of feeding**: the range of 0.3 to 0.6 mS/cm belongs to beds with a weak liquid feed of about EC 0.8 or with slow-release fertilizer. A Korean bench supplied at 1.2 cannot drain at 0.3 to 0.6 unless the crop takes up most of the salts, so the range is not transferred as a target; this is a conclusion of this unit.
 - **Cultivar and system**: the trials used Sagahonoka on the system of Oita, and the station asks for a check in each system. The card of Miyazaki repeats the range of Oita [W863.q03] and is no independent proof.
 - **Month of the reduction**: the abstract of W853 keeps 1.2 until the end of February and lowers it from March [W853.q04]; its conclusion lowers it from February [W853.q03]. The table of treatments agrees with the conclusion.

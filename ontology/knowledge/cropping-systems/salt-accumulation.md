@@ -86,5 +86,6 @@ The survey of 2009 took the topsoil of 0 to 15 cm of 56 farms in Nonsan, Gongju,
 - The survey is of 2009 and of one province; its means are not present values.
 - The article prints the amounts of basal nitrogen, phosphate and potash in Mg per ha, a unit too large by a factor of a thousand for a fertilizer element; the amounts are not rendered, only the ratio to the standard that the abstract states.
 - The article states the optimum of exchangeable sodium with a dash; the table above writes `none` for it.
-- No source read gives a rate of leaching water, the effect of flooded rice as a number, or a threshold at which a strawberry soil is replaced or left fallow.
+- The rate of leaching water stands in [`SUB_LEACHING_REQUIREMENT`](../substrate/leaching-requirement.md); no source read
+  gives the effect of flooded rice as a number, or a threshold at which a strawberry soil is replaced or left fallow.
 - The injury of the plant by salts in a substrate stands in `SUB_SALT_INJURY`; this unit holds the soil of a greenhouse.

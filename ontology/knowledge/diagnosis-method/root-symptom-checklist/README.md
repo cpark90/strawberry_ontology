@@ -12,10 +12,12 @@ the temperature of the substrate, its water content and its EC. The source is PD
 
 ## Units of observation
 
-| Unit | Content |
-|---|---|
-| [root-observation-items.md](root-observation-items.md) | Items of observation on the roots, the stem, the leaves and wilting (PDF1 p107) |
-| [root-zone-check.md](root-zone-check.md) | Check of the soil, the supply and the drainage as a step of diagnosis |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `METHOD_ROOT_OBSERVATION_ITEMS` | [root-observation-items.md](root-observation-items.md) | Root and wilt observation items | draft |
+| `METHOD_ROOT_ZONE_CHECK` | [root-zone-check.md](root-zone-check.md) | Check of the root zone as a step of diagnosis: soil, supply and drainage | draft |
+<!-- /generated -->
 
 ## Related units
 

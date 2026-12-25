@@ -4,7 +4,7 @@ type: diagnosis
 title: "Anthracnose risk"
 status: draft
 aliases: [DGN_ANTHRAX]
-sources: [PDF1, W142, W562, W567, W568, W871]
+sources: [PDF1, W142, W157, W562, W567, W568, W871]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -112,6 +112,7 @@ The table states for which practice a measure of the further sources stands. A m
 | stage | `establishment` | higher | elicited | PDF1.p054.q06 | second in the list of diseases of the establishment stage |
 | stage | `harvest` | higher | elicited | PDF1.p054.q18 | fourth in the list of diseases of late growth |
 | season | `summer` | higher | elicited | PDF1.p030.q04 | occurs heavily from July to September |
+| season | `autumn` | higher | elicited | W157.q21 | requests for diagnosis highest in October |
 | cultivar | `CV_SEOLHYANG` | higher | elicited | PDF1.p004.q07 | weak against anthracnose |
 
 ## Limits
@@ -131,3 +132,5 @@ The table states for which practice a measure of the further sources stands. A m
 - Rows `C7` to `C14` have no quantitative source and stay with observation. The registry holds no observation item for
   irrigation, fertilization and field hygiene; rows `C7` to `C10` place them under the unusual treatments of `OBS_NONNUTRIENT`.
 - The prior of the season takes the value `summer` for July to September; September lies outside that value.
+- The prior of the autumn rests on the number of requests for diagnosis to one institute of Chungnam [W157.q21], which is no
+  incidence of fields.

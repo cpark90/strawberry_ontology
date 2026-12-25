@@ -4,7 +4,7 @@ type: knowledge
 title: "Planting density and bed layout by cropping system"
 status: draft
 domain: cropping-systems
-sources: [W162, W163, W165, W166, W174, W175, W176, W709, W710, W711, W180, W887, W891, W892, W893, W894]
+sources: [W162, W163, W165, W166, W174, W175, W176, W709, W710, W711, W180, W887, W891, W892, W893, W894, W973]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic, open-field]
@@ -71,8 +71,18 @@ Korean benches and semi-forcing culture:
 | elevated bench, summer, ever-bearing cultivars | two per bed | not stated | 5,000 per 10 a | [W892.q01] [W894.q06] |
 | soil, semi-forcing, Jeju text of 2007 | two on a ridge of 35 cm or higher | 15 cm, rows 30 cm apart | not stated | [W893.q03] [W893.q04] |
 
-1. On a bench 12 cm between plants gave about 17 % more marketable yield than 18 cm, and 15 cm differed little from the closer spacing [W180.q14].
-2. The step from 18 to 12 cm takes 50 % more transplants for the 17 % of yield, computed here; a grower weighs the price of the transplants against it.
+A teaching text of the provincial service of Jeju, 2010, states the density by cropping type:
+
+| cropping type | plants per 10 a | spacing in the row | ground |
+|---|---|---|---|
+| forcing | 9,000 to 12,000 | 15 to 25 cm, decided by the cultivar | [W973.q05] [W973.q06] |
+| semi-forcing | 8,000 to 10,000 | 15 to 25 cm, decided by the cultivar | [W973.q05] [W973.q06] |
+
+1. A pot plug is set wider than a plug raised in the open field, and a short crop such as an ultra-forcing crop somewhat closer [W973.q06].
+2. The ridge of the same text is 30 to 60 cm high and 90 to 120 cm wide where it is raised, and 10 to 20 cm high and 100 to 300 cm wide where it is flat [W973.q07] [W973.q08]. The raised figures hold the 110 to 120 cm of the agency page within them [W162.q09].
+3. The range of 9,000 to 12,000 plants per 10 a of forcing culture [W973.q05] holds the 9,000 of the work schedule [W891.q01] and the 10,000 of the scenario of 2007 [W163.q07], and lies above the 7,000 that the fertigation table assumes [W162.q26].
+4. On a bench 12 cm between plants gave about 17 % more marketable yield than 18 cm, and 15 cm differed little from the closer spacing [W180.q14].
+5. The step from 18 to 12 cm takes 50 % more transplants for the 17 % of yield, computed here; a grower weighs the price of the transplants against it.
 
 ## Limits
 
@@ -82,3 +92,5 @@ Korean benches and semi-forcing culture:
 - The metric values in parentheses are conversions by the author of this unit, rounded; the sources of the United States print inches, feet and acres. One acre is 0.4047 ha, and 10 a is 0.1 ha.
 - The layouts of the United States stand for comparison of systems, not as Korean recommendations.
 - The two studies of California describe model farms of 2006 and 2010.
+- The text of Jeju gives the density by cropping type and the spacing as one range of 15 to 25 cm for every type, so neither derives from the other; it names no cultivar and no trial [W973.q05] [W973.q06].
+- No Korean source read gives a bed width, a spacing or a density per 10 a for an open field. The nearest Korean figures, with the crop they belong to, stand in `CROP_OPEN_FIELD_KOREA`.

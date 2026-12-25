@@ -4,7 +4,7 @@ type: knowledge
 title: "Monitoring and action thresholds for the main pests"
 status: draft
 domain: ipm
-sources: [W220, W221, W222, W228, W229, W233, W238, W142, W823, W824, W825, W826, W827]
+sources: [W220, W221, W222, W228, W229, W233, W238, W142, W823, W824, W825, W826, W827, W946, W945]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic, nursery]
@@ -84,6 +84,19 @@ the number of immature whiteflies on the leaves [W220.q42].
 At least 20 flowers are tapped to count thrips [W826.q03]. Western flower thrips fly from 20 °C and are active and lay eggs
 in flowers below it [W826.q04].
 
+### Thresholds of Wisconsin, open field
+
+The thrips of these counts are particularly the eastern flower thrips, Frankliniella tritici [W946.q05].
+
+| pest | count at which a measure begins | source |
+|---|---|---|
+| thrips at bloom | more than 5 per flower | [W946.q01] |
+| thrips on young fruit of 1/4 inch and larger | 0.5 per fruit | [W946.q02] |
+| tarnished plant bug | 4 adults per 20 sweeps, or 1 nymph in 4 flower clusters | [W946.q04] |
+
+In Korea, where thrips recur, flowers and buds are watched from March to April and treated at the first adults or larvae found
+[W945.q07].
+
 ## Limits
 
 - The treatment thresholds of the first table are those of open-field strawberry in California, counted per leaflet or per
@@ -101,3 +114,4 @@ in flowers below it [W826.q04].
   stand, and neither was made for a Korean greenhouse.
 - No source read states a trap count at which a measure begins, or a threshold for whiteflies or fungus gnats in protected
   strawberry.
+- The Wisconsin thrips threshold of more than 5 per flower [W946.q01] stands beside 10 per blossom in California [W220.q34].

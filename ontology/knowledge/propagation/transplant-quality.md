@@ -66,6 +66,10 @@ the link between the nursery and the first flower cluster.
 - The age of the transplant is 50 to 60 days in the manual of 2011 and 70 days or more in the leaflet of 2024; both come from
   the Rural Development Administration. The crown diameter is about 1 cm in both, and 8 to 10 mm in the check points of
   August of the manual.
+- The leaf number differs within this unit: 4 to 5 expanded leaves as the standard [W143.q07] [W147.q44], about three by
+  thinning in August [W147.q59] and about three true leaves at transplanting against powdery mildew [W144.q09]. The first
+  describes the plant judged, the other two a thinning step; no source read states how the two are combined, and the manual of
+  2011 removes no leaf for two weeks after planting [W147.q51] (`PROP_TRANSPLANTING`).
 - The sources state no official grading standard with classes for transplants in Korea, and no source read states a standard
   of root mass, of root number or of dry weight.
 - The crown classes of plug, tray, waiting-bed and A+ plants are those of a review of 2002 for North America and western

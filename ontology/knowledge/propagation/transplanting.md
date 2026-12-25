@@ -4,7 +4,7 @@ type: knowledge
 title: "Transplanting: time, spacing, depth, direction of the crown and establishment"
 status: draft
 domain: propagation
-sources: [W142, W143, W147, W158, W686, W876]
+sources: [W142, W143, W144, W147, W157, W158, W686, W876]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -66,6 +66,10 @@ established. It adds what a review states on the planting of plug plants and of 
 - In hydroponic culture the solution is supplied at a low concentration of EC 0.6 to 0.8 dS/m for the month in which the
   second cluster differentiates fully, and the amount rises little by little after the first cluster has emerged [W143.q18].
 
+- One page asks to keep about three true leaves at transplanting and to remove the lower leaves, against powdery mildew
+  [W144.q09]; a review states that excessive removal of lower leaves raises anthracnose [W157.q08]. The two schedules differ,
+  as `## Limits` states.
+
 ## Plug plants and fresh-dug plants in North America
 
 - Fresh-dug bare-root plants need overhead irrigation within one hour of planting [W158.q04] and then daily overhead
@@ -97,6 +101,10 @@ before planting [W876.q01].
 
 ## Limits
 
+- Leaf removal at planting differs between sources. The leaflet of 2024 and the manual of 2011 remove no leaf until the plant
+  has established and keep four or more [W143.q16] [W147.q51] [W147.q52]; a page on diseases removes the lower leaves at
+  transplanting and leaves about three [W144.q09]. No source read compares the two. Where leaves are removed, heavy removal is
+  a risk of anthracnose [W157.q08].
 - The ridge height is 40 to 50 cm in W143 and 30 to 40 cm in W147; the plant spacing is 18 cm and 18 to 20 cm. Both come from
   the Rural Development Administration, of 2024 and of 2011.
 - W143 writes the two-row pattern once with a word that reads as two stems; the unit renders it as two rows.

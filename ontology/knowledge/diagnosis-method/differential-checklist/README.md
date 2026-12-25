@@ -12,16 +12,18 @@ under `reference/text/`.
 
 The items are those of PDF3 p7.
 
-| Unit | Content |
-|---|---|
-| [pest-disease.md](pest-disease.md) | Presence of pests or diseases |
-| [pesticide-history.md](pesticide-history.md) | Recent history of pesticide spraying (chemical injury, drift damage) |
-| [cultivation-environment.md](cultivation-environment.md) | Conditions of the growing environment (temperature, humidity, light) |
-| [sudden-weather.md](sudden-weather.md) | Recent sudden change of weather |
-| [air-pollutants.md](air-pollutants.md) | Air pollutants in the surroundings (O3, SO2) |
-| [heating-failure.md](heating-failure.md) | History of failure of the heating equipment of the facility (low temperature, cold injury) |
-| [ethylene-equipment.md](ethylene-equipment.md) | Equipment or machinery that emits ethylene |
-| [unusual-treatment.md](unusual-treatment.md) | Special treatment outside the routine |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `METHOD_AIR_POLLUTANTS` | [air-pollutants.md](air-pollutants.md) | Air pollutants | draft |
+| `METHOD_CULTIVATION_ENVIRONMENT` | [cultivation-environment.md](cultivation-environment.md) | Cultivation environment | draft |
+| `METHOD_ETHYLENE_EQUIPMENT` | [ethylene-equipment.md](ethylene-equipment.md) | Ethylene-emitting equipment | draft |
+| `METHOD_HEATING_FAILURE` | [heating-failure.md](heating-failure.md) | Heating equipment failure | draft |
+| `METHOD_PEST_DISEASE` | [pest-disease.md](pest-disease.md) | Pest or disease presence | draft |
+| `METHOD_PESTICIDE_HISTORY` | [pesticide-history.md](pesticide-history.md) | Recent pesticide history | draft |
+| `METHOD_SUDDEN_WEATHER` | [sudden-weather.md](sudden-weather.md) | Sudden weather change | draft |
+| `METHOD_UNUSUAL_TREATMENT` | [unusual-treatment.md](unusual-treatment.md) | Unusual treatment | draft |
+<!-- /generated -->
 
 ## Role
 

@@ -4,7 +4,7 @@ type: knowledge
 title: "Salt injury"
 status: draft
 domain: substrate
-sources: [PDF1, PDF3, W169, W490, W491, W492, W494, W496, W497, W500, W502, W509]
+sources: [PDF1, PDF3, W169, W490, W491, W492, W494, W496, W497, W500, W502, W509, W956, W957]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr, us, all]
 relations:
-  related_to: [SUB_SALT_TOLERANCE, SUB_EC, SUB_EC_METHODS_AND_CONVERSION, CROP_SALT_ACCUMULATION, DIS_BLACK_ROOT_ROT]
+  related_to: [SUB_SALT_TOLERANCE, SUB_EC, SUB_EC_METHODS_AND_CONVERSION, CROP_SALT_ACCUMULATION, DIS_BLACK_ROOT_ROT, SUB_LEACHING_REQUIREMENT]
 ---
 # Salt injury
 
@@ -112,6 +112,14 @@ The methods are those of PDF1 p27 and p28.
 - **Desalting by water**: sodium and chloride are easily leached from around the roots [W494.q04]; chloride is not held back by
   the soil [W502.q03]. Rain and irrigation water leach excess salts [W500.q20], which supports
   the leaching among the methods of PDF1 p27 and p28.
+- **Amount of water for the leaching**: a depth of applied water equal to the depth of soil to be reclaimed removes 70 to 80 % of
+  the soluble salts under ponding [W957.q02] and about 80 to 90 % under sprinklers or intermittent ponding [W957.q04]. For a bed
+  of 30 cm this is 300 mm of percolating water, or 300 L per square metre; the arithmetic is of this unit. The flushing with
+  water of PDF1 p27 and p28 thus has a size, which the first sources do not state. The equation of the leaching requirement, the
+  threshold of 1.0 dS/m of the strawberry and the water to apply during the crop stand in
+  [`leaching-requirement.md`](./leaching-requirement.md).
+- **When the leaching is needed**: leaching is not needed until the salinity is expected to pass the tolerance of the crop
+  [W957.q06]; a leaching right after a fertilizer application, or on a soil high in nitrate, loses the nutrients [W956.q12].
 - **Following disease**: a high salt level raises the incidence of Pythium root rot in container plants [W509.q07].
 
 ## Source images
@@ -151,3 +159,6 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **EC values after the second sources**: the values 1.0 and 1.2 of PDF1 have a counterpart in W490 and W496, but the two use
   different methods, so the method of PDF1 is still undetermined.
 - **Conflict on 1.5**: the rapid death at EC 1.5 of PDF1 p27 is not confirmed by the field experiment of W491.
+- **Amount of leaching water**: the depths of W957 are a guide for irrigated fields and depend strongly on the soil type
+  [W957.q05]. No Korean source read states a depth of leaching water for a strawberry house, and no source read states an
+  EC at which the plant starts to wilt in a soil bed other than the 0.90 to 1.10 of PDF3 p16 by the 1:5 method.

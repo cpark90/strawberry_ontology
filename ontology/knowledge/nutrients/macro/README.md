@@ -31,3 +31,18 @@ The units of this directory draw on three sources: PDF2 (`reference/text/pdf2_cl
 ## Combined diagnosis of deficiencies by plant part and symptom
 
 - **Deficiencies side by side**: nitrogen deficiency shows as yellowing of the old leaves; phosphate deficiency shows as a purple color and yellowing that start from the old leaves; potassium deficiency shows as margins of old leaves that become necrotic in spots, after which the necrosis spreads gradually inward; calcium deficiency shows as browning or necrosis of the plant apex; magnesium deficiency shows as interveinal yellowing of the old leaves [PDF3.p017.q08].
+
+## Units
+
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `NUT_CHO` | [C-H-O.md](C-H-O.md) | Carbon, hydrogen and oxygen (C, H, O) | draft |
+| `NUT_CA` | [Ca.md](Ca.md) | Calcium (Ca) | draft |
+| `NUT_K` | [K.md](K.md) | Potassium (K) | draft |
+| `NUT_MG` | [Mg.md](Mg.md) | Magnesium (Mg) | draft |
+| `NUT_N` | [N.md](N.md) | Nitrogen (N) | draft |
+| `NUT_P` | [P.md](P.md) | Phosphorus (P) | draft |
+| `NUT_S` | [S.md](S.md) | Sulfur (S) | draft |
+<!-- /generated -->
+

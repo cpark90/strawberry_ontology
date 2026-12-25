@@ -279,6 +279,7 @@ CROP_SOIL_DISINFESTATION	knowledge/cropping-systems/soil-disinfestation.md	knowl
 CROP_SOIL_FERTIGATION	knowledge/cropping-systems/soil-fertigation.md	knowledge	토경재배 웃거름 및 관수량(관비재배)	Drip irrigation and top-dressing by week in soil culture of forcing strawberry
 CROP_WATER_CURTAIN_GROUNDWATER_USE	knowledge/cropping-systems/water-curtain-groundwater-use.md	knowledge	undetermined	Groundwater use of the water curtain and its effect on wells
 CROP_WATER_CURTAIN_HEATING	knowledge/cropping-systems/water-curtain-heating.md	knowledge	수막재배(수막보온)와 보조난방, 겨울철 시설하우스 관리	Plastic house in winter: structure, covering layers, water-curtain insulation and auxiliary heating
+CROP_WATER_REQUIREMENT_AND_SCHEDULING	knowledge/cropping-systems/water-requirement-and-scheduling.md	knowledge	관수량	Water requirement of the crop and the scheduling of irrigation by evapotranspiration
 CROP_WEED_CONTROL_FIELD	knowledge/cropping-systems/weed-control-field.md	knowledge	잡초 방제	Weed control in open-field strawberry
 CV_AKIHIME_AND_RED_PEARL	knowledge/cultivars/akihime-and-red-pearl.md	knowledge	아키히메(장희), 레드펄(육보)	Akihime and Red Pearl, the Japanese cultivars formerly dominant in Korea
 CV_ALBION	knowledge/cultivars/albion.md	knowledge	알비온	Albion (day-neutral strawberry cultivar)
@@ -325,6 +326,7 @@ METHOD_PLANT_SAMPLE_SUBMISSION	knowledge/diagnosis-method/inspection-protocol/pl
 METHOD_RECORDING	knowledge/diagnosis-method/inspection-protocol/recording.md	knowledge	기록·촬영	Recording
 METHOD_WHOLE_PLANT_INSPECTION	knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md	knowledge	전 부위 점검	Whole-plant inspection
 METHOD_BACTERIAL_VS_FUNGAL_TEST	knowledge/diagnosis-method/nutrient-vs-disease/bacterial-vs-fungal-test.md	knowledge	세균 vs 사상균 간이 판별 실험	Bacterial versus fungal test
+METHOD_DEFORMED_FRUIT_DIFFERENTIAL	knowledge/diagnosis-method/nutrient-vs-disease/deformed-fruit-differential.md	knowledge	기형과 감별	Deformed fruit: pollination, cold, boron, thrips or lygus bug
 METHOD_LEAF_MARGIN_BURN_DIFFERENTIAL	knowledge/diagnosis-method/nutrient-vs-disease/leaf-margin-burn-differential.md	knowledge	undetermined	Burnt leaf margins: salt, drought, deficiency, boron toxicity, cold or disease
 METHOD_LEAF_SYMPTOM_DIFFERENTIAL	knowledge/diagnosis-method/nutrient-vs-disease/leaf-symptom-differential.md	knowledge	딸기 잎 증상 통합 감별	Strawberry leaf symptom differential
 METHOD_NITROGEN_EXCESS_VS_VASCULAR_DISEASE	knowledge/diagnosis-method/nutrient-vs-disease/nitrogen-excess-vs-vascular-disease.md	knowledge	질소 과잉 vs 뿌리·도관 병해	Nitrogen excess versus vascular disease
@@ -410,6 +412,7 @@ ENV_STAGE	knowledge/environment/growth-stages.md	knowledge	생육단계별 관�
 ENV_HEATING_ENERGY_BY_SYSTEM	knowledge/environment/heating-energy-by-system.md	knowledge	난방에너지 절감	Heating energy and heat retention by system
 ENV_RH	knowledge/environment/humidity.md	knowledge	공중습도	Humidity
 ENV_LIGHT	knowledge/environment/light.md	knowledge	광	Light
+ENV_NURSERY_MEDIUM_TEMPERATURE	knowledge/environment/nursery-medium-temperature.md	knowledge	undetermined	Temperature of the medium in the nursery and the differentiation of the flower bud
 ENV_NURSERY	knowledge/environment/nursery-schedule.md	knowledge	육묘 일정	Nursery schedule
 ENV_NURSERY_SHADING_AND_SUMMER_CLIMATE	knowledge/environment/nursery-shading-and-summer-climate.md	knowledge	육묘기 차광	Nursery shading and the summer climate of the nursery house
 ENV_PHOTOSYNTHESIS_BY_LIGHT_TEMPERATURE_AND_CO2	knowledge/environment/photosynthesis-by-light-temperature-and-co2.md	knowledge	광합성	Photosynthesis by light, temperature and carbon dioxide
@@ -467,6 +470,7 @@ MKT_INCOME_BY_SCALE_AND_SPREAD	knowledge/market/income-by-scale-and-spread.md	kn
 MKT_INVESTMENT_BREAK_EVEN_AND_START_UP_LOAN	knowledge/market/investment-break-even-and-start-up-loan.md	knowledge	딸기 스마트팜 경제성·손익분기점	Starting a strawberry farm in Korea: break-even point, return on equipment, rental farm and start-up loan
 MKT_LABOR_HOURS_BY_WORK_STEP	knowledge/market/labor-hours-by-work-step.md	knowledge	작업단계별 노동시간	Labor hours of protected strawberry per 10 a by work step, family and hired labor
 MKT_LAND_AND_REGISTRATION_FOR_A_NEW_FARM	knowledge/market/land-and-registration-for-a-new-farm.md	knowledge	농지취득자격증명·농업경영체 등록	Land and registration before the first planting: steps for a new strawberry farmer in Korea
+MKT_ORGANIC_PRICE_PREMIUM	knowledge/market/organic-price-premium.md	knowledge	친환경농산물 가격 프리미엄	Price premium of certified environment-friendly strawberries in Korea
 MKT_PRICE_INFORMATION_KAMIS	knowledge/market/price-information-kamis.md	knowledge	농산물유통정보(KAMIS) 가격정보	Where current strawberry prices of Korea are published: the price information service KAMIS
 MKT_PRODUCTION_BY_PROVINCE	knowledge/market/production-by-province.md	knowledge	시도별·지역별 딸기 재배면적과 생산량	Strawberry area, yield and production of Korea by province and region
 MKT_PRODUCTION_COST_CALIFORNIA	knowledge/market/production-cost-california.md	knowledge	undetermined	Cost, returns and break-even price of open-field strawberry in California, 2024
@@ -573,6 +577,7 @@ POST_PRECOOLING	knowledge/postharvest/precooling.md	knowledge	예냉	Precooling 
 POST_QUALITY_MEASUREMENT	knowledge/postharvest/quality-measurement.md	knowledge	품위 계측(당도·경도·색도)	Measurement of strawberry fruit quality: soluble solids, firmness, acidity and color
 POST_SORTING_BY_IMAGE_AND_NEAR_INFRARED	knowledge/postharvest/sorting-by-image-and-near-infrared.md	knowledge	비파괴 선별	Sorting by camera image and near-infrared light: weight and sugar without damage
 POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE	knowledge/postharvest/storage-temperature-and-shelf-life.md	knowledge	저장온도와 저장기간	Storage temperature, relative humidity and shelf life of strawberries
+POST_SULFUR_DIOXIDE_AND_1_MCP	knowledge/postharvest/sulfur-dioxide-and-1-mcp.md	knowledge	undetermined	Sulfur dioxide pads and 1-methylcyclopropene for strawberries: state of the label and of the research
 POST_USDA_AND_UNECE_STANDARDS	knowledge/postharvest/usda-and-unece-standards.md	knowledge	undetermined	Strawberry standards of other markets: United States grades and the UNECE standard
 PROP_CERTIFIED_PLANTS	knowledge/propagation/certified-plants.md	knowledge	조직 배양묘(바이러스 무병묘)	Virus-free plants from meristem culture and the multiplication scheme of certified plants
 PROP_COLD_STORAGE	knowledge/propagation/cold-storage.md	knowledge	딸기묘 저온 저장(냉장)	Cold storage of plants: frigo plants, waiting-bed plants, tray plants and cuttings
@@ -615,6 +620,7 @@ SUB_DRAINAGE_EC_TARGETS_AND_CORRECTION	knowledge/substrate/drainage-ec-targets-a
 SUB_EC_METHODS_AND_CONVERSION	knowledge/substrate/ec-methods-and-conversion.md	knowledge	토양 전기전도도 측정법과 환산	Electrical conductivity of soil: extraction methods, units and conversion
 SUB_EC	knowledge/substrate/ec.md	knowledge	배지 EC	Substrate EC
 SUB_FERT	knowledge/substrate/fertilization.md	knowledge	시비관리	Fertilization
+SUB_LEACHING_REQUIREMENT	knowledge/substrate/leaching-requirement.md	knowledge	염류 용탈 소요 수량	Leaching requirement: how much water removes the salts of a soil bed
 SUB_LIMING_SULFUR_AND_ORGANIC_MATTER	knowledge/substrate/liming-sulfur-and-organic-matter.md	knowledge	석회·유황·유기물 시용	Liming, sulfur and organic matter of strawberry soil
 SUB_MEASURE	knowledge/substrate/measurement.md	knowledge	측정법	Measurement
 SUB_NUTRIENT_AVAIL	knowledge/substrate/nutrient-availability.md	knowledge	양분 유효성	Nutrient availability
@@ -1412,6 +1418,50 @@ W916	sources/w916.md	source	오이 응애류 피해 예방 위한 발생 초기 
 W917	sources/w917.md	source	undetermined	Two-spotted spider mites and cyclamen mites found in strawberries
 W918	sources/w918.md	source	undetermined	Drip irrigation inspection checklist for agriculture
 W919	sources/w919.md	source	딸기 수경재배에서 베드 피복유무에 따른 시들음병과 점박이응애 발생 양상	Occurrence of Fusarium wilt and twospotted spider mite under plastic mulched and non-plastic mulched bed in hydroponic culture of strawberry
+W940	sources/w940.md	source	undetermined	Strategies for effective management of Botrytis and anthracnose fruit rot in strawberries
+W941	sources/w941.md	source	딸기 잿빛곰팡이병 약제 처리시기	Control efficacy of gray mold on strawberry fruits by timing of chemical and microbial fungicide applications
+W942	sources/w942.md	source	undetermined	Strawberry: comparison of five non-pesticide mildew control products on strawberry (project SF 113, final report 2011)
+W943	sources/w943.md	source	undetermined	High efficacy and low risk of phytotoxicity of sulfur in the suppression of strawberry powdery mildew (abstract)
+W944	sources/w944.md	source	점박이응애	Two-spotted spider mite (pest information of Nongsaro, crop strawberry)
+W945	sources/w945.md	source	딸기 주요 병해충 방제	Control of the main diseases and pests of strawberry (video text of Nongsaro)
+W946	sources/w946.md	source	undetermined	Managing thrips, tarnished plant bugs, and mites in strawberry fields
+W947	sources/w947.md	source	undetermined	Environment-friendly control of major diseases at strawberry cultivation regions in Korea (abstract)
+W948	sources/w948.md	source	undetermined	Cultivation management of summer-autumn strawberry
+W949	sources/w949.md	source	undetermined	Measures against high temperature in the period of raising strawberry plants
+W950	sources/w950.md	source	농업부문 에너지 이용 실태	The state of energy use in the agricultural sector
+W951	sources/w951.md	source	undetermined	Analysis and monitoring of environmental parameters in a single-span greenhouse during strawberry cultivation
+W952	sources/w952.md	source	undetermined	Effect of glazing configuration as an energy-saving strategy in naturally ventilated greenhouses for strawberry cultivation
+W953	sources/w953.md	source	undetermined	Flower bud differentiation of strawberry considered from the temperature of the medium
+W956	sources/w956.md	source	undetermined	Drought Tip: Managing Salts by Leaching (ANR Publication 8550)
+W957	sources/w957.md	source	undetermined	Water quality for agriculture, chapter 2: salinity problems (Irrigation and Drainage Paper 29, revision 1)
+W958	sources/w958.md	source	undetermined	Effect of the day and night temperature and the amount of fertilizer in the nursery on the flower bud differentiation of the strawberry 'Saga i9'
+W959	sources/w959.md	source	undetermined	Amount of fertilizer nitrogen in the night-cooled nursery of the strawberry 'Ibara Kiss'
+W960	sources/w960.md	source	undetermined	Conditions of occurrence and measures for the poorly colored fruit of the strawberry 'Yubeni'
+W961	sources/w961.md	source	undetermined	Effects of drip irrigation with fertilizer and of hot water soil sterilization on strawberry under no-tillage
+W964	sources/w964.md	source	undetermined	Effects of low-temperature treatment at the nursery stage on flower bud differentiation and fruit yield of the strawberry Seolhyang
+W965	sources/w965.md	source	설향 딸기의 화아분화 유도 및 촉진 기술에 관한 연구	A study on the induction and acceleration of flower bud differentiation of the strawberry Seolhyang
+W966	sources/w966.md	source	설향 딸기 토경 육묘에서 칼슘 시비가 모주의 생장, 생리장해 발현 및 자묘 발생에 미치는 영향	Influence of calcium fertilization on the growth and physiological disorders of mother plants and on the occurrence of daughter plants in the propagation of the strawberry Seolhyang through soil cultivation
+W967	sources/w967.md	source	금실 딸기 품종보호와 통상실시 보도	Kuemsil strawberry, the success story of Gyeongsangnam-do with 40 billion won of exports a year
+W972	sources/w972.md	source	수종 딸기 품종의 지역별 화아분화기 및 화아발육 특성	Characteristics of flower-bud differentiation and its development of various strawberry cultivars in the cultivation regions
+W973	sources/w973.md	source	새해농업인 실용교육 교재(채소·밭작물) 딸기	Strawberry, chapter 1 of the practical education text for new-year farmers (vegetables and field crops)
+W974	sources/w974.md	source	undetermined	AgriMet crop coefficients: strawberries
+W975	sources/w975.md	source	undetermined	Living mulches, rolled cover crops, and plastic mulch: effects on soil properties, weed suppression, and yield in organic strawberry systems
+W976	sources/w976.md	source	undetermined	CIR1141, Fertilization of strawberries in Florida
+W977	sources/w977.md	source	135 주요작물 핵심재배기술지도요강 과채류 분야 II, 딸기	Strawberry, in Guidance on the core cultivation techniques of 135 main crops, fruit vegetables part II
+W978	sources/w978.md	source	딸기재배 (제주 노지딸기 상담 답변)	Answer of the provincial extension service to a question on growing strawberry in the open field of Jeju
+W979	sources/w979.md	source	undetermined	Hydromulches offer yield protection comparable to plastic mulch in organic strawberry production
+W980	sources/w980.md	source	친환경농산물의 소비 성향과 마케팅 전략	Consumption behaviour and marketing strategy for environment-friendly agricultural products
+W981	sources/w981.md	source	undetermined	Postharvest lab research targets strawberry and blueberry fruit quality and shelf life
+W982	sources/w982.md	source	undetermined	Ultra-niche crop series: plasticulture strawberries postharvest handling and food safety, fact sheet FS1258
+W983	sources/w983.md	source	undetermined	Postharvest physico-chemical quality of strawberry fruit cultivar No. 72
+W984	sources/w984.md	source	undetermined	Forced-air cooling systems for post-harvest fresh fruits and vegetables, factsheet 24-031
+W985	sources/w985.md	source	undetermined	Combined effects of 1-MCP and modified atmosphere packaging on flavor quality and volatile profile of cold-stored strawberries
+W986	sources/w986.md	source	딸기 작황은 양호하며 가격 내림세 지속	The strawberry crop is good and the price keeps falling
+W987	sources/w987.md	source	딸기, 감귤 생육 상황 양호, 출하량 증가로 가격 안정세 전망	The crop of strawberry and citrus is good, and rising shipment points to a stable price
+W988	sources/w988.md	source	undetermined	Misshapen strawberry fruits, cold damage and frost injury
+W989	sources/w989.md	source	undetermined	Strawberries: fruit is deformed, very small, or nubby at the tips
+W990	sources/w990.md	source	undetermined	Field observation report on emerging and recurrent plant diseases in Korea, 2025
+W991	sources/w991.md	source	딸기 시들음병 발생실태와 품종별 저항성 분석	Resistance analysis of cultivars and occurrence survey of Fusarium wilt on strawberry
 none	terminology/actuator-on-ratio.md	term	actuator 가동률	Actuator on-ratio
 none	terminology/antagonism.md	term	길항작용	Antagonism
 none	terminology/anthracnose-risk.md	term	탄저병 발생 위험	Anthracnose risk

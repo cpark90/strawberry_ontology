@@ -4,7 +4,7 @@ type: knowledge
 title: "Substrate EC"
 status: draft
 domain: substrate
-sources: [PDF1, PDF2, PDF3, W180, W181, W188, W490, W492, W493, W494, W496, W500, W501, W509]
+sources: [PDF1, PDF2, PDF3, W180, W181, W183, W188, W490, W492, W493, W494, W496, W500, W501, W509]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -212,7 +212,10 @@ The statements stand in the section on the soluble salt concentration of the sub
   [drainage-ec-targets-and-correction.md](drainage-ec-targets-and-correction.md).
 - **Supply EC in winter**: PDF1 holds 1.2 or below at flowering and fruit enlargement and 0.9 or below under fatigue in winter
   [PDF1.p039.q02], and sees the roots brown from 1.2 upward [PDF1.p039.q01]. The Korean leaflet of 2024 gives 1.2 to 1.6 dS/m in
-  January and February [W181.q07]. The two contradict each other for the same way of growing.
+  January and February [W181.q07]. The two contradict each other for the same way of growing. A third Korean value stands beside
+  them: the standard supply of 'Seolhyang' by stage is 0.68, 1.0, 1.2 and 1.0 dS/m [W183.q19], which agrees with PDF1 and not with
+  the leaflet. The three are set side by side with the measured drainage in
+  [`drainage-ec-targets-and-correction.md`](./drainage-ec-targets-and-correction.md); no source read decides between them.
 - **Drainage rate**: by the general rule for substrates salts accumulate at a drainage of 20 % or below [PDF2.p033.q03]; the Korean
   scenario for the strawberry holds 20 % for most of the season [W180.q09]. A bench held at 20 % needs its drainage EC watched; this
   is a conclusion of this unit.

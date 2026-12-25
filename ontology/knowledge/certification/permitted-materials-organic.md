@@ -73,6 +73,8 @@ Livestock manure compost is bound by the rule on its origin that stands in `CERT
   traps [W200.q40]; these three conditions narrow the use on a strawberry crop directly.
 - The copper materials carry the condition of the least amount needed [W200.q35]; a spray plan for a strawberry crop under
   organic certification counts copper applications against the build-up in the soil.
+- The list states no concentration and no temperature limit for sulfur. Rates and injury temperatures from trials stand in
+  [microbial-and-natural-materials.md](../ipm/microbial-and-natural-materials.md).
 - A grower who buys a commercial product checks that it is a publicly listed organic farming material, since the criteria
   accept a listed substance or a publicly listed material and nothing else [W201.q19].
 

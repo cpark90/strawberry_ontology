@@ -18,20 +18,35 @@ Some pests are linked to diseases in their statements: the aphid and the whitefl
 
 ## Units
 
-| Unit | Pest | Entity id |
-|---|---|---|
-| [aphid.md](aphid.md) | Aphids: reproduction in the high-temperature season, cotton aphid, virus vector | PEST_APHID |
-| [thrips.md](thrips.md) | Thrips: rapid multiplication with 20 generations a year, deformed fruit | PEST_THRIPS |
-| [mite.md](mite.md) | Mites: heavy occurrence under hot, dry conditions; two-spotted spider mite, broad mite, cyclamen mite | PEST_MITE |
-| [fungus-gnat.md](fungus-gnat.md) | Fungus gnat: damage to crown and roots, resemblance to root anthracnose | PEST_FUNGUS_GNAT |
-| [whitefly.md](whitefly.md) | Tobacco whitefly: rapid multiplication under hot, dry conditions, virus vector | PEST_WHITEFLY |
-| [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md) | Strawberry leaf beetle: damage to roots and leaves, maximum in July to August | PEST_LEAF_BEETLE |
-| [flower-weevil.md](flower-weevil.md) | Strawberry flower weevil: same source text as p99, OCR caution | PEST_FLOWER_WEEVIL |
-| [moth.md](moth.md) | Moths (tobacco cutworm, beet armyworm): voracious, damage to flower clusters and fruit | PEST_MOTH |
-| [root-mite.md](root-mite.md) | Root mite: heavy occurrence on Allium crops and bulb crops, sucking on roots | PEST_ROOT_MITE |
-| [slug.md](slug.md) | Slugs: activity at night, feeding marks, vector of gray mold | PEST_SLUG |
-| [leaf-nematode.md](leaf-nematode.md) | Leaf nematode: infection from the nursery bed, root galls, leaf yellowing | PEST_LEAF_NEMATODE |
-| [root-lesion-nematode.md](root-lesion-nematode.md) | Root-lesion nematode: rapid multiplication in continuously cropped fields, root galls | PEST_ROOT_LESION_NEMATODE |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `PEST_APHID` | [aphid.md](aphid.md) | Aphid | draft |
+| `PEST_BIRDS` | [birds.md](birds.md) | Birds on ripening strawberry fruit | draft |
+| `PEST_BROAD_MITE` | [broad-mite.md](broad-mite.md) | Broad mite (Polyphagotarsonemus latus) | draft |
+| `PEST_CYCLAMEN_MITE` | [cyclamen-mite.md](cyclamen-mite.md) | Cyclamen mite (Phytonemus pallidus) | draft |
+| `PEST_EARWIG` | [earwig.md](earwig.md) | European earwig | draft |
+| `PEST_EXPORT_QUARANTINE_PESTS` | [export-quarantine-pests.md](export-quarantine-pests.md) | Quarantine pests and field measures for the export of Korean strawberry fruit | draft |
+| `PEST_FLOWER_WEEVIL` | [flower-weevil.md](flower-weevil.md) | Flower weevil | draft |
+| `PEST_FUNGUS_GNAT` | [fungus-gnat.md](fungus-gnat.md) | Fungus gnat | draft |
+| `PEST_GARDEN_SYMPHYLAN` | [garden-symphylan.md](garden-symphylan.md) | Garden symphylan | draft |
+| `PEST_LEAF_NEMATODE` | [leaf-nematode.md](leaf-nematode.md) | Leaf nematode | draft |
+| `PEST_LESSER_STRAWBERRY_APHID` | [lesser-strawberry-aphid.md](lesser-strawberry-aphid.md) | Lesser strawberry aphid (Chaetosiphon minus) | draft |
+| `PEST_LYGUS_BUG` | [lygus-bug.md](lygus-bug.md) | Lygus bug (western tarnished plant bug, Lygus hesperus) | draft |
+| `PEST_MITE` | [mite.md](mite.md) | Mite | draft |
+| `PEST_MOTH` | [moth.md](moth.md) | Moth | draft |
+| `PEST_ROOT_KNOT_NEMATODE` | [root-knot-nematode.md](root-knot-nematode.md) | Root-knot nematodes | draft |
+| `PEST_ROOT_LESION_NEMATODE` | [root-lesion-nematode.md](root-lesion-nematode.md) | Root-lesion nematode | draft |
+| `PEST_ROOT_MITE` | [root-mite.md](root-mite.md) | Root mite | draft |
+| `PEST_ROOT_WEEVIL` | [root-weevil.md](root-weevil.md) | Root weevils and other root beetles | draft |
+| `PEST_SAP_BEETLE` | [sap-beetle.md](sap-beetle.md) | Sap beetles (Nitidulidae) | draft |
+| `PEST_SLUG` | [slug.md](slug.md) | Slug | draft |
+| `PEST_SPOTTED_WING_DROSOPHILA` | [spotted-wing-drosophila.md](spotted-wing-drosophila.md) | Spotted wing drosophila (Drosophila suzukii) | draft |
+| `PEST_LEAF_BEETLE` | [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md) | Strawberry leaf beetle | draft |
+| `PEST_THRIPS` | [thrips.md](thrips.md) | Thrips | draft |
+| `PEST_VERTEBRATE_MAMMALS` | [vertebrate-mammals.md](vertebrate-mammals.md) | Mammals in strawberry fields: voles, gophers, squirrels, moles and deer | draft |
+| `PEST_WHITEFLY` | [whitefly.md](whitefly.md) | Whitefly | draft |
+<!-- /generated -->
 
 ## Related units
 

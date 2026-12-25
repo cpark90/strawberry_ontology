@@ -13,13 +13,15 @@ candidates that is narrowed by exclusion.
 
 ## Units by part of the symptom
 
-| Unit | Content |
-|---|---|
-| [lower-leaf-mobile.md](lower-leaf-mobile.md) | Symptoms of the old (lower) leaves and of the mobile elements (PDF2 p21 to p22) |
-| [new-leaf-immobile.md](new-leaf-immobile.md) | Symptoms of the new leaves and of the immobile elements (PDF2 p22) |
-| [whole-shoot.md](whole-shoot.md) | Symptoms of the whole above-ground part (PDF2 p22) |
-| [growth-elongation.md](growth-elongation.md) | Abnormal growth, elongation and lateral branching (PDF2 p22 to p23) |
-| [flowering-reproduction.md](flowering-reproduction.md) | Abnormal flowering, floral organs and propagation (PDF2 p23) |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `METHOD_FLOWERING_REPRODUCTION` | [flowering-reproduction.md](flowering-reproduction.md) | Flowering, floral organs and propagation | draft |
+| `METHOD_GROWTH_ELONGATION` | [growth-elongation.md](growth-elongation.md) | Growth, elongation and branching | draft |
+| `METHOD_LOWER_LEAF_MOBILE` | [lower-leaf-mobile.md](lower-leaf-mobile.md) | Lower-leaf symptoms of the mobile elements | draft |
+| `METHOD_NEW_LEAF_IMMOBILE` | [new-leaf-immobile.md](new-leaf-immobile.md) | New-leaf symptoms of the immobile elements | draft |
+| `METHOD_WHOLE_SHOOT` | [whole-shoot.md](whole-shoot.md) | Whole-shoot symptoms | draft |
+<!-- /generated -->
 
 ## Role
 

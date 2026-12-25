@@ -4,7 +4,7 @@ type: knowledge
 title: "Daily light integral and solar radiation: targets, transmission of the house and the response of yield"
 status: draft
 domain: environment
-sources: [W320, W321, W324, W327, W333]
+sources: [W320, W321, W324, W327, W333, W951]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -68,6 +68,27 @@ The values are those of one extension resource for greenhouse production in the 
 5. A shading study that the article cites found better growth, a higher sugar content and larger fruit without shading than
    under 30% and 50% shading [W333.q02].
 
+## Second sources: what a Korean house lets through in winter
+
+Sensors of total solar radiation and of photosynthetic photon flux stood at five places of a single-span plastic house with a
+strawberry crop in Jeonju, Korea, 1.35 m above the ground, from 2020-11-01 to 2021-02-28 and read every 10 minutes
+[W951.q10] [W951.q11].
+
+| reading | value | ground |
+|---|---|---|
+| mean total solar radiation inside the house | 169.2 W per m2, lower in December and January than in the other two months | [W951.q06] |
+| mean total solar radiation by place | 214.6 W per m2 on the south, 177.4 on the east, 176.6 at the centre, 173.7 on the west, 103.8 on the north | [W951.q07] |
+| share of the total solar radiation that the cover and the structure take away | 54% as the mean, and by place 42.2% on the south, 52.4% on the east, 52.7% at the centre, 53.0% on the west, 68.1% on the north | [W951.q01] [W951.q08] |
+| share of the photosynthetic photon flux that they take away | 61% as the mean, and by place 48.6% on the south, 59.5% at the centre, 60.9% on the west, 65.6% on the east, 68.6% on the north | [W951.q01] [W951.q09] |
+| conclusion of the article | active control of the environment and auxiliary light are needed for the quality and the production of strawberry in winter | [W951.q13] |
+
+1. The mean loss of 54% of the radiation lies just above the 30 to 50% that the resource of the United States names for the
+   structure and the glazing [W321.q01] and above the loss of 50% that follows from its conservative transmission
+   [W320.q12]; the north of the Korean house, which loses 68.1%, lies far above both, and only its south, with 42.2%, falls
+   inside the range of the resource.
+2. More photon flux is lost than total radiation, 61% against 54% [W951.q01], so an estimate of the light for photosynthesis
+   from a pyranometer inside the house is the more optimistic of the two.
+
 ## Low sunshine in Korea: damage and measures
 
 | item | statement of the Rural Development Administration | ground |
@@ -90,6 +111,11 @@ good, the washing of the cover as good, the supplemental light as moderate and c
   [W320.q11].
 - The targets of the daily light integral come from one resource of the United States. No Korean or Japanese source read
   states a target of the daily light integral for strawberry, and the Korean trial states radiation in MJ per m2 without a
-  conversion to moles of photons.
+  conversion to moles of photons. The Korean monitoring states radiation and photon flux in W per m2 as a mean over the four
+  winter months [W951.q06], not as a daily sum, so no reader can tell from these sources whether a Korean winter house reaches
+  the minimum of 10 to 12 mol per m2 and day; no source read states the daily light integral outdoors in Korea either.
+- The reduction shares of the Korean house are computed against the radiation measured outside its own site in the same winter
+  [W951.q01], while the 88% transmittance of the film of the other Korean trial [W333.q04] is a property of the film alone; the
+  two numbers answer different questions and are no contradiction.
 - The Korean trial is two seasons with one cultivar [W333.q10], and its radiation was measured outdoors [W333.q04].
 - The shading result is a citation of a study that was not read [W333.q02].

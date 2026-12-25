@@ -4,7 +4,7 @@ type: diagnosis
 title: "Boron deficiency"
 status: draft
 aliases: [DGN_B_DEF]
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 relations:
   grounded_in: [NUT_B]
   consumes: [terms]
@@ -84,6 +84,10 @@ The ground records that state the rows: `C1` [PDF2.p004.q09] [PDF1.p055.q10]; `C
 - **Boron deficiency and deformed fruit**: a shortage of boron causes poor germination of the pollen and constricted fruit, and
   so shares a causal axis with the diagnosis of deformed fruit ([`DX_DEFORM`](deformed-fruit.md)), whose `grounded_in` holds
   `NUT_B`. The two diagnoses are presented in parallel (PDF2 p4).
+
+- **Boron deficiency among the causes of deformed fruit**: deformed berries come with asymmetrical leaves and stubby roots
+  [W450.q21]; a laboratory of North Carolina names a critical leaf concentration of 22 ppm [W450.q33] beside the 25 ppm of
+  this unit [PDF2.p088.q03]. The signs that part the causes stand in `METHOD_DEFORMED_FRUIT_DIFFERENTIAL`.
 
 ## Measures
 

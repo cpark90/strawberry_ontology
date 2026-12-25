@@ -39,6 +39,24 @@ The id of this overview is `NUT_MICRO_OVERVIEW`.
 
 The harmful elements aluminium (Al) and nickel (Ni) are toxic elements and not nutrients; they are held under [`../harmful/`](../harmful/README.md) as `HARM_AL` and `HARM_NI`.
 
+
+## Units
+
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `NUT_B` | [B.md](B.md) | Boron (B) | draft |
+| `NUT_CL` | [Cl.md](Cl.md) | Chlorine (Cl) | draft |
+| `NUT_CO` | [Co.md](Co.md) | Cobalt (Co) | draft |
+| `NUT_CU` | [Cu.md](Cu.md) | Copper (Cu) | draft |
+| `NUT_FE` | [Fe.md](Fe.md) | Iron (Fe) | draft |
+| `NUT_MN` | [Mn.md](Mn.md) | Manganese (Mn) | draft |
+| `NUT_MO` | [Mo.md](Mo.md) | Molybdenum (Mo) | draft |
+| `NUT_NA` | [Na.md](Na.md) | Sodium (Na) | draft |
+| `NUT_SI` | [Si.md](Si.md) | Silicon (Si) | draft |
+| `NUT_ZN` | [Zn.md](Zn.md) | Zinc (Zn) | draft |
+<!-- /generated -->
+
 ## Limits
 
 - The last item of the list of harmful elements [PDF2.p001.q09] is damaged by OCR; the source text reads `BAF)` and the item is not identified.

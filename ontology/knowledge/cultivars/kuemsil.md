@@ -4,7 +4,8 @@ type: knowledge
 title: "Kuemsil (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W121, W123, W124, W131, W136, W646, W652, W160, W240]
+sources: [W120, W121, W123, W124, W131, W136, W646, W652, W160, W240, W820, W967]
+agreement: [W124, W646]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -79,6 +80,19 @@ minimum of 8 °C and a day maximum of 25 to 28 °C in winter [W124.q26].
 - The flower mold disease that troubles strawberry districts occurs often on Kuemsil too, so the environment of the greenhouse
   needs care [W124.q16].
 
+A survey of farms found flower mold mainly on Seolhyang [W820.q05], and in an inoculation test the severity was higher on
+Kumhyang than on the other cultivars [W820.q09] (`DIS_FLOWER_MOLD`).
+
+## Licences and plant supply
+
+A newspaper report of 2023 on an announcement of the province that bred the cultivar states the following.
+
+- The province hands out disease-free foundation plants of Kuemsil every year and had contracted 8 nursery firms for the right
+  to produce and sell 4.38 million plants [W967.q01].
+- A firm of the United States is licensed for 88 ha from 2020 to 2030 for a down payment of 30 million won and a running
+  royalty of 15 won per plant [W967.q02] [W967.q04]; export from there to Korea or to countries to which Korea exports is prohibited
+  [W967.q03].
+
 ## Points of care
 
 1. Harvest at 80 percent coloration: the taste develops at the ripe stage, unlike Maehyang, which is picked unripe [W124.q12].
@@ -136,5 +150,10 @@ daylight and 16 h of darkness [W646.q02] from July 4, 14 or 25; the control was 
 - The table of the release paper prints November 14 as the budding date of Seolhyang [W124.q31], 17 days before its first harvest,
   while the same paper gives 27.8 days from flowering to harvest [W124.q13]. The date stands as printed and is not relied upon.
 - The figure of 2022 on export items states no unit and no year.
+- Flower mold: the release paper says it occurs often on Kuemsil too [W124.q16]; the survey and the test of W820 name Seolhyang
+  and Kumhyang and not Kuemsil [W820.q05] [W820.q09]. The disease of that note was first seen from January to April 2012
+  [W820.q01], before Kuemsil was named in 2016 [W124.q02], so the two do not contradict each other. No source read ranks
+  Kuemsil against them.
+- The licence terms of W967 are a newspaper report; the fee for a Korean nursery firm is not stated.
 - The release paper gives about 29 days from flowering to harvest in late February [W124.q13]; a general statement gives 60 to 70 days in winter and 30 to 45 days in spring [W160.q02]. The second names no cultivar; both stand.
 - The magazine states that the taste is excellent at the full-ripe stage [W123.q04]; a guide on maturity holds that harvesting fully ripe or overripe fruit is undesirable for every cultivar because the skin is damaged in handling [W240.q07]. One speaks of taste and one of handling; both stand.

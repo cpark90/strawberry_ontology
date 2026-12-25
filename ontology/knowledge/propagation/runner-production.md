@@ -4,7 +4,7 @@ type: knowledge
 title: "Runner production and the number of daughter plants"
 status: draft
 domain: propagation
-sources: [W140, W141, W144, W147, W148, W149, W150, W154, W106]
+sources: [W140, W141, W144, W147, W148, W149, W150, W154, W106, W162, W163, W371, W966]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -31,6 +31,19 @@ number and the quality of the daughter plants.
   number are removed [W147.q33].
 - With six or seven runners per mother plant, daughter plants down to the third of a runner are pinned [W147.q34].
 - The check points of May to July ask for 6,000 to 7,000 daughter plants per house of 200 pyeong for transplanting [W147.q31].
+
+## Which daughter plant to take
+
+- In a soil propagation of Seolhyang, leaf number, fresh weight and crown diameter tended to fall from the first to the fourth
+  daughter plant of a runner [W966.q01].
+- The manual of the pot nursery pins daughter plants down to the third of a runner [W147.q34].
+- A first daughter plant is not thereby free of a pathogen: from a mother plant inoculated with Fusarium wilt, the pathogen was found in
+  60 per cent of the first daughter plants after 90 days [W371.q03] (`PROP_DISEASE_FREE_LATENT_FUNGAL_TESTING`).
+
+## Mother plants for a given forcing area
+
+- At 7,000 to 10,000 transplants per 10 a [W162.q26] [W163.q07] and 20 daughter plants per mother plant [W147.q05], a
+  cropping area of 10 a needs 350 to 500 mother plants. This is a computation of the unit, without spare plants or losses.
 
 ## Number of daughter plants by the crown diameter of the mother plant
 
@@ -93,7 +106,9 @@ A trial with the cultivar Seolhyang held the number of runners per mother plant 
   and cuttings for cutting propagation and states no cultivar for its numbers.
 - W150 shows that more runners give more but thinner daughter plants; it states no number of runners as a recommendation, and
   W147 plans six or seven runners per mother plant. The two stand side by side.
-- The comparison of sites in W154 is one season of an open-field nursery.
+- The comparison of sites in W154 is one season of an open-field nursery. It gives a ratio of daughter plants and no count per
+  mother plant for a highland nursery, and no source read joins organic practice with a highland site.
+- No source read compares the yield after transplanting of the first, second and third daughter plant.
 - No source read states the number of daughter plants per mother plant on an elevated bench with hanging runners.
 - W106 gives its counts only in figures; the unit renders the ranking. No source read states daughter plants per month for the
   newer Korean cultivars.

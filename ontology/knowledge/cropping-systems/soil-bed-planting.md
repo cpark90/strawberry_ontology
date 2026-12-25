@@ -4,7 +4,8 @@ type: knowledge
 title: "Soil culture in a plastic house: soil preparation, ridge, transplanting and establishment"
 status: draft
 domain: cropping-systems
-sources: [W162, W163, W172, W174, W497, W889, W893]
+sources: [W162, W163, W172, W174, W497, W889, W893, W973, W977]
+agreement: [W162, W889]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -68,6 +69,13 @@ A ridge spacing narrower than about 110 cm leaves the top of a ridge of 50 to 60
 2. It forms ridges 110 to 120 cm wide and 40 to 50 cm high [W889.q10] and plants two rows 25 cm apart with 18 cm between plants [W889.q11]. Both agree with the leaflet [W162.q09] [W162.q16].
 3. The standard amount of the agency for protected strawberry is N 9.6, P2O5 4.9 and K2O 7.4 kg per 10 a [W497.q02], with compost at 2,000 kg and lime at 200 kg per 10 a [W497.q01].
 4. Most growers use black film: it warms the soil less than clear film and keeps nearly all weeds down [W893.q11] [W893.q12].
+5. A teaching text of the provincial service of Jeju, 2010, gives as the standard base fertilizer per 10 a ripe compost 3,000 kg worked through the whole layer, nitrogen 10 to 20 kg, phosphate 15 kg, potash 15 kg and dolomitic lime 100 kg for a pH of 6.0 to 6.5 [W973.q09]; nitrogen, phosphate and potash are given by the fertility that remains, and where planting is early the amount is halved [W973.q20]. The elements agree with the scenario of 2007 [W163.q03].
+6. The guidance of the same service, 2007, gives ripe compost 3 to 4 t and dolomitic lime 100 to 150 kg per 10 a [W977.q01].
+7. The text of 2010 raises the amount of natural organic matter, straw, rice hull, sawdust and leaf mould, and applies it a month or more before planting, because a large amount of straw or rice hull causes an early shortage of nitrogen [W973.q17].
+8. Barley straw and rice straw act less as organic matter than through the carbon dioxide they release, the warmth of the soil and the air they let into it [W977.q02].
+9. The ridge of the text of 2010 is 30 to 60 cm high and 90 to 120 cm wide where it is raised, and 10 to 20 cm high and 100 to 300 cm wide where it is flat; the raised ridge roots better, suffers less fertilizer injury and bears waterlogging, drought and cold, and the flat ridge roots shallowly and brings much gray mold [W973.q07] [W973.q08].
+10. The ridge is raised because the roots reach about 30 cm sideways and about 60 cm down [W973.q15].
+11. The mulch of forcing culture goes on at the emergence of the flower cluster, when the lowest temperature stands at 10 °C or above [W973.q12], and by the guidance of 2007 directly after the house is covered; a mulch after November hinders the roots, and so does one laid much too early [W977.q03] [W977.q04].
 
 ## Limits
 
@@ -78,3 +86,6 @@ A ridge spacing narrower than about 110 cm leaves the top of a ridge of 50 to 60
 - The trial house is the setting of a heating study with Seolhyang, not a recommendation.
 - Solarization before planting stands in `CROP_SOIL_DISINFESTATION`, and the shade and temperature after planting in `CROP_FORCING_CALENDAR`.
 - **Base fertilizer**: phosphate 15 kg and potash 15 kg per 10 a in the scenario of 2007 [W163.q03] are about three times and twice the standard amount of 4.9 and 7.4 kg [W497.q02]. The lime differs too, 100 kg [W163.q03] [W889.q08] against 200 kg [W497.q01]. A soil test decides.
+- **Compost**: three sources of the provincial services give 3 t per 10 a [W889.q08] [W973.q09] or 3 to 4 t [W977.q01], the standard amount of the agency gives 2,000 kg [W497.q01], and the scenario of 2007 gives about 2 t of rice-straw compost [W163.q02]. `CROP_SALT_ACCUMULATION` and `SUB_LIMING_SULFUR_AND_ORGANIC_MATTER` cap the compost of a house at 2 t per 1,000 m2 however good it is, so the 3 to 4 t of the teaching texts exceeds the cap by half to double. The cap is stated for a house in which salts accumulate, and the teaching texts state their amount for a field prepared in summer; no source read reconciles the two, and a soil test decides.
+- W977 repeats the chapter of W893 and names it as its family; its compost of 3 to 4 t [W977.q01] is therefore one source with W893 and not a second.
+- **Ridge**: the ranges of the text of 2010, 30 to 60 cm high and 90 to 120 cm wide [W973.q07], hold both earlier values, 40 to 50 cm and 50 to 60 cm, so the three sources do not contradict one another on the height.

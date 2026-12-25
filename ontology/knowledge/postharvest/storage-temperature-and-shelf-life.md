@@ -4,7 +4,7 @@ type: knowledge
 title: "Storage temperature, relative humidity and shelf life of strawberries"
 status: draft
 domain: postharvest
-sources: [W240, W242, W245, W246, W248, W249, W250, W254, W255, W773, W774, W776, W777, W778, W311, W772, W908]
+sources: [W240, W242, W245, W246, W248, W249, W250, W254, W255, W773, W774, W776, W777, W778, W311, W772, W908, W982, W983]
 agreement: [W242, W778]
 confidence: moderate
 applies_to:
@@ -13,7 +13,7 @@ applies_to:
   cropping_type: [forcing, summer-autumn]
   stage: [postharvest]
   cultivar: [all]
-  region: [kr, us, jp, gb]
+  region: [kr, us, jp, gb, th]
 relations:
   related_to: [POST_PRECOOLING, POST_FRUIT_PHYSIOLOGY, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_DECAY_AND_MECHANICAL_INJURY, HARV_MATURITY_AND_COLORING_STAGE, CV_SEOLHYANG, CV_DAEWANG, CV_BENIHOPPE, CV_KIRAPIKA, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE]
 ---
@@ -134,8 +134,50 @@ at 3 °C [W778.q14]. The values were taken after a further day at 20 °C.
 Seolhyang colored on by 10 % of its surface a day at room temperature, 5 % at 10 to 12 °C and 3 % at 5 °C [W908.q01]. The study asks for at least 90 % coloring before cold storage
 [W908.q09], against the lower stages of the trial at 4 °C [W774.q09]; the unit on coloring after harvest sets the two side by side.
 
+### Storage life and weight loss at 0, 5 and 10 °C
+
+A Thai study on the cultivar No. 72 picked fruit at 25, 50 and 75 percent color break, held it at 0, 5 and 10 °C for 4 days
+[W983.q01] and judged the storage life every two days.
+
+| temperature | storage life | weight loss over 4 days | respiration rate | source |
+|---|---|---|---|---|
+| 0 °C | 15.33 days | 0.52 % | 6.45 mg CO2 per kg and hour | [W983.q03] [W983.q02] [W983.q04] |
+| 5 °C | 8.67 days | 0.65 % | 8.24 mg CO2 per kg and hour | [W983.q03] [W983.q02] [W983.q04] |
+| 10 °C | 5.33 days | 0.85 % | 23.45 mg CO2 per kg and hour | [W983.q03] [W983.q02] [W983.q04] |
+
+- Over the 4 days the weight loss ran at about 0.13, 0.16 and 0.21 percent a day, computed here from the losses the study
+  reports; the study itself states no rate per day. At that rate the limit of 3 percent weight loss is far away, and the
+  storage life of the study ends on decay and softening and not on water loss.
+- The storage life of 0 °C against 5 °C is almost twice as long [W983.q03]; the difference between the two temperatures is
+  larger than the difference in weight loss between them, so the choice of 0 against 5 °C is decided by decay and not by
+  shrinkage.
+- The respiration at 10 °C is about 3.6 times that at 0 °C, computed here from the two rates [W983.q04]. The study states that the respiration rate, the
+  weight loss and the anthocyanin were all higher at 10 °C than at 0 and 5 °C, while the firmness was lower [W983.q11].
+- Fruit at the higher temperature colored better in the skin and in the flesh but had the shorter storage life
+  [W983.q10], which is the trade that the coloring stage at picking also sets.
+- The study reports a storage life of 10.66, 10.00 and 8.67 days for fruit picked at 25, 50 and 75 percent color break and
+  marks the difference between the three stages as not significant [W983.q08], and it states no effect of the stage of
+  picking on the weight loss [W983.q09]. The storage temperature, not the stage at picking, carries the storage life in this
+  trial [W983.q03] [W983.q08].
+
+### Temperature at the shop
+
+- A fact sheet of the extension service of Rutgers University states 32 °F, 0 °C, as the optimal storage temperature
+  [W982.q01], a freezing point of 30.6 °F [W982.q02] and 90 to 95 percent relative humidity [W982.q03], and it asks that
+  the fruit be held in a refrigerated case or cooler before the sale, as close to 32 °F as possible [W982.q06].
+- It states that an unbroken cold chain can add seven or more days of market life [W982.q07], and that fruit without
+  refrigeration can become unsaleable within days of harvest [W982.q08].
+- A vented cover on a clamshell container is named as a help against the loss of moisture [W982.q09].
+
 ## Limits
 
+- No Korean or Korean-official source read states a required temperature for a retail display; the 0 °C of the display is
+  the value of an extension service of the United States [W982.q06], and the storage life by temperature is that of a Thai
+  cultivar in Chiang Mai [W983.q03]. No shelf-life study under display conditions for Seolhyang or Kuemsil was read.
+- The storage life of [W983] was judged every two days and holds for the cultivar No. 72 in Thailand, picked at 25 to 75
+  percent color break; it is no shelf life of a Korean cultivar.
+- The weight loss per day stated above is computed from a loss over 4 days and holds for that period only; no source read
+  gives a rate of weight loss per day for the strawberry, and none compares 0 with 5 °C over a longer period.
 - The handbook recommends 0 °C [W242.q07]; the Korean trials did not test a storage temperature below 4 °C, so their
   result that 4 °C is best holds among 4, 8 and 10 °C only [W246.q03] [W245.q03].
 - One Korean study derives the 7 days from a limit of 3 % weight loss [W245.q08]; two other Korean papers state a limit of

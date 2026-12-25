@@ -4,7 +4,7 @@ type: knowledge
 title: "Plant variety protection and the registration of a strawberry cultivar in Korea"
 status: draft
 domain: cultivars
-sources: [W122, W124, W125, W127, W137, W878]
+sources: [W122, W124, W125, W127, W137, W878, W967]
 confidence: moderate
 applies_to:
   system: [all]
@@ -96,6 +96,13 @@ A notice of the Rural Development Administration of 2019 shows how a licence is 
 a non-exclusive licence by private contract [W878.q01], for at most 7 years from the contract within the term of protection
 [W878.q02], limited to the production and sale of seed within Korea [W878.q03].
 
+## Licences on a variety of a province
+
+For Kuemsil, a cultivar of the province of Gyeongsangnam-do, Korea [W124.q02], a newspaper report of 2023 states that 8 nursery firms held
+contracts for 4.38 million plants [W967.q01], and that a licence to a firm of the United States carries a down payment, a
+running royalty of 15 won per plant [W967.q02] [W967.q04] and a ban on export to Korea and to Korea's export markets [W967.q03]
+(`CV_KUEMSIL`). The report states the terms of Kuemsil only.
+
 ## Limits
 
 - The Act does not name the strawberry, and no source read states whether the strawberry counts as a fruit tree for the term of
@@ -108,4 +115,4 @@ a non-exclusive licence by private contract [W878.q01], for at most 7 years from
   Queen, Geumhong, Candy, Misohyang and Bigstar are romanizations of the Korean names of the source. The register of the Korea
   Seed and Variety Service was not read.
 - This is a regulated fact: the statute is read again at the cycle of its source unit.
-- The notice of 2019 covers 6 crops and 11 varieties whose list was not read, so it is not shown to cover strawberry. Seolhyang and other cultivars of provincial breeders follow the licensing of the province; no source read states its procedure, fee or licensees, or a licence for growing abroad.
+- The notice of 2019 covers 6 crops and 11 varieties whose list was not read, so it is not shown to cover strawberry. Seolhyang and other cultivars of provincial breeders follow the licensing of the province; for Seolhyang no source read states the procedure, fee or licensees. For Kuemsil only the report W967 was read, which states no fee for Korean nurseries.

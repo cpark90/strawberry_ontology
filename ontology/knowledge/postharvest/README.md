@@ -31,5 +31,6 @@ id prefix `POST_`.
 | `POST_QUALITY_MEASUREMENT` | [quality-measurement.md](quality-measurement.md) | Measurement of strawberry fruit quality: soluble solids, firmness, acidity and color | draft |
 | `POST_SORTING_BY_IMAGE_AND_NEAR_INFRARED` | [sorting-by-image-and-near-infrared.md](sorting-by-image-and-near-infrared.md) | Sorting by camera image and near-infrared light: weight and sugar without damage | draft |
 | `POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE` | [storage-temperature-and-shelf-life.md](storage-temperature-and-shelf-life.md) | Storage temperature, relative humidity and shelf life of strawberries | draft |
+| `POST_SULFUR_DIOXIDE_AND_1_MCP` | [sulfur-dioxide-and-1-mcp.md](sulfur-dioxide-and-1-mcp.md) | Sulfur dioxide pads and 1-methylcyclopropene for strawberries: state of the label and of the research | draft |
 | `POST_USDA_AND_UNECE_STANDARDS` | [usda-and-unece-standards.md](usda-and-unece-standards.md) | Strawberry standards of other markets: United States grades and the UNECE standard | draft |
 <!-- /generated -->

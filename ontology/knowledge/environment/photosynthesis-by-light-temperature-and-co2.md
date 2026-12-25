@@ -4,7 +4,7 @@ type: knowledge
 title: "Photosynthesis by light, temperature and carbon dioxide"
 status: draft
 domain: environment
-sources: [W320, W333, W335, W618, W623, W631]
+sources: [W320, W333, W335, W535, W618, W623, W631]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -66,6 +66,13 @@ and fruit growth [W618.q03]; in warm places a higher temperature raises photosyn
 5. In a trial in China eight hours of strong light, 1,800 micromoles per m2 and second, at 38 °C [W618.q19] lowered
   assimilation from 10 to 13 down to 5 micromoles per m2 and second [W618.q20].
 
+## Second sources
+
+The guide of smart farming of Ibaraki, Japan, states the optimum temperature of photosynthesis as 22 to 28 °C and adds that
+the optimum is the higher the higher the concentration of carbon dioxide is [W535.q49]. The direction agrees with point 4
+above; the range lies inside the pooled 20 to 30 °C of the review [W618.q03] and above the about 20 °C of the resource of the
+United States [W320.q02].
+
 ## Use on the farm
 
 The consequences are read from the statements above and are no recommendation of a source.
@@ -80,7 +87,10 @@ The consequences are read from the statements above and are no recommendation of
 - The sources differ on the saturation by light: 28,000 lux at 25 °C in Korea [W333.q01], near saturation at 400 micromoles
   per m2 and second in a Japanese cultivar [W335.q04], and a pooled mean of 1,031 [W618.q01]. The units, the leaves and the
   conditions differ, and the two values in micromoles stand side by side.
-- The sources differ on the optimum temperature: about 20 °C [W320.q02] against 20 to 30 °C [W618.q03]. Point 4 above shows
-  that the concentration of carbon dioxide moves the optimum.
+- The sources differ on the optimum temperature: about 20 °C [W320.q02], 22 to 28 °C in the guide of Ibaraki, which adds that
+  the optimum rises with the concentration of carbon dioxide [W535.q49], and 20 to 30 °C [W618.q03]. Point 4 above shows that
+  the concentration of carbon dioxide moves the optimum. The unit CROP_HIGHLAND_SUMMER states 15 to 20 °C as the temperature
+  of the highest photosynthetic rate for summer production in the highlands; that value lies below all three and is not
+  reconciled by any source read here.
 - No source read gives the respiration of the plant by temperature.
 - The rates are those of single leaves unless the text names the canopy; the value of the canopy comes from a model.

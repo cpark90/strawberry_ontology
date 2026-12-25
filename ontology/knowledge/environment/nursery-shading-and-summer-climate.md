@@ -4,7 +4,7 @@ type: knowledge
 title: "Nursery shading and the summer climate of the nursery house"
 status: draft
 domain: environment
-sources: [W142, W147, W325, W621, W622]
+sources: [W142, W147, W325, W621, W622, W949, W482]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [runner-propagation, flower-induction]
   cultivar: [CV_SEOLHYANG]
-  region: [kr]
+  region: [kr, jp]
 relations:
-  related_to: [ENV_NURSERY, ENV_FAC_SHADE, ENV_CONTROL_SUMMER_HOUSE_COOLING, PROP_NURSERY_CALENDAR, PROP_FLOWER_BUD_INDUCTION]
+  related_to: [ENV_NURSERY, ENV_FAC_SHADE, ENV_CONTROL_SUMMER_HOUSE_COOLING, ENV_NURSERY_MEDIUM_TEMPERATURE, PROP_NURSERY_CALENDAR, PROP_FLOWER_BUD_INDUCTION]
 ---
 # Nursery shading and the summer climate of the nursery house
 
@@ -65,6 +65,31 @@ The shade of 55% was closed from 11 to 16 h in June and from 10 to 16 h in the l
 3. The coat wears off: the light let through rose from 76.7 to 89.9% under the coat of 15% and from 66.3 to 81.9% under the
   coat of 35% between the spraying of March 24 [W621.q10] and June 23 [W621.q08] [W621.q07].
 
+## Second sources: the order of the measures in Japan
+
+An advisory sheet of Tochigi Prefecture, Japan, puts ventilation before shading. Ventilation is strengthened first, by a
+shoulder vent, circulation fans and the removal of the gable, so that the warmed air leaves the house; since the house is
+humid, this dries it as well [W949.q09]. Only where the house still exceeds 35 °C is a shade or heat-reflecting net drawn
+[W949.q10].
+
+| measurement or statement of the sheet | value | ground |
+|---|---|---|
+| highest air temperature at the crown in the nursery houses of ten farms on 2021-08-26 | 34.7 to 42.3 °C, a spread of 7.6 °C between houses | [W949.q04] |
+| lowest temperature of the same houses | differs little between houses | [W949.q05] |
+| houses with circulation fans, a shoulder vent or a full-open house | the rise of the temperature was held back | [W949.q06] |
+| mean temperature of June to September at Utsunomiya in 2023 against the 1980s | 3.7 °C higher | [W949.q01] |
+| harm of the heat in the nursery | a higher risk of anthracnose, whose optimum is 28 °C, poor establishment of cuttings and a delay of flower bud differentiation | [W949.q02] |
+| further harm | loss by respiration, so that the plant is not filled out, more irrigation and more leaching of fertilizer, more untimely budding and more arrested crowns | [W949.q03] |
+
+1. Irrigation from the side as a mist lowered the house temperature strongly [W949.q07]; the measurement was taken at the
+   crown of the plants [W949.q11].
+2. A long time of wet leaves raises the risk of anthracnose, so the spraying time of the mist is adjusted [W949.q08]. The
+   measure and the risk stand against each other in one source.
+3. The circulation fan costs electricity, and the number of fans follows the length of the house [W949.q12].
+4. For summer-autumn culture the national table of Japan names shading with cheesecloth, cooling of the medium, fog cooling
+   and a water curtain against a failure of fruit set under heat [W482.q13], and asks that the shading or heat-reflecting
+   material be in place before the radiation and the temperature rise [W482.q03].
+
 ## Calendar of the nursery house
 
 One of the trials describes the usual course in Korea: mother plants in the middle of March, daughter plants complete by the
@@ -81,3 +106,11 @@ middle of August [W622.q07].
   the material from the degree of shade.
 - Neither trial states the yield of fruit after transplanting.
 - Each trial covers one summer. Both used the cultivar Seolhyang [W621.q11]; trial 1 compared no other cultivar.
+- The Japanese sheet measures the air at the crown of ten houses of one district in one summer [W949.q04] [W949.q11] and gives
+  no shade percentage; the Korean guides give the percentage and no house temperature. The threshold of 35 °C for drawing the
+  shade [W949.q10] is the only temperature at which a source read starts shading in the nursery.
+- No source read states a limit for the temperature of the air of the nursery house; the limit of the medium stands in the unit
+  ENV_NURSERY_MEDIUM_TEMPERATURE.
+- Fog or mist for the nursery stands in the Japanese sheet [W949.q07] and in the national table for summer-autumn culture
+  [W482.q13]; no Korean source read advises fog or overhead cooling for raising daughter plants, and the fog values of
+  ENV_CONTROL_SUMMER_HOUSE_COOLING are those of the production house.

@@ -130,3 +130,7 @@ The table states for which practice a measure of the further sources stands. A m
 - The prior of the season reads the hot, dry period of the source [PDF1.p051.q16] as the value `warm-season`; the source names
   no month.
 - The Korean handbook names low humidity by day of 60 % or below [PDF1.p087.q06], and Florida favors 75 to 98 % [W584.q09]; the two stand side by side and the rows are of one group, so the larger holds.
+- The crisp rule `R5b` of [`../rules/decision-tree.md`](../rules/decision-tree.md) calls this diagnosis at a mean humidity
+  above 79 % with a day above 19 °C, while row `C1` reads a dry day of 60 % or below [PDF1.p087.q01] and row `C9` a humidity of
+  75 to 98 % [W584.q09]. The thresholds of the rule have the origin assumed and were tuned on synthetic data; a reader of the
+  graded layer follows the rows.

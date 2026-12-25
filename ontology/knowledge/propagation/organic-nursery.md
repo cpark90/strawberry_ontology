@@ -4,7 +4,7 @@ type: knowledge
 title: "Transplants for organic and pesticide-free strawberry"
 status: draft
 domain: propagation
-sources: [W870, W871, W200]
+sources: [W870, W871, W200, W220]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -74,3 +74,8 @@ calendar.
 - The trial is one site and one cultivar; a material in it is used only as far as the current register of organic farming
   materials and its label permit, and the unit does not check the present registration.
 - The trial states no treatment of Fusarium wilt that was compared alone.
+- Sulfur against powdery mildew: this trial found sulfur and microbial materials weak [W871.q08], while a Californian table
+  rates sulfur 4 on a scale to 5 [W220.q67] (`IPM_MICROBIAL_AND_NATURAL_MATERIALS`). The materials of the trial were applied
+  from early May in a Korean nursery, and the table is of California.
+- No source read gives a measure against spider mites that works in an organic nursery once the mites are established, or a
+  count of runners per mother plant under organic practice.

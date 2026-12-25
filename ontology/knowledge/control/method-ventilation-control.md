@@ -4,7 +4,7 @@ type: knowledge
 title: "Ventilation control: set point, proportional band and limits by wind, rain and cold"
 status: draft
 domain: control
-sources: [W172, W324, W534, W535, W536, W538, W539]
+sources: [W147, W172, W324, W534, W535, W536, W538, W539, W952, W482]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -34,6 +34,13 @@ with the weather [W538.q10], and rain, wind and cold air limit the opening. A pr
    and corrects the opening by the outside temperature and by the direction and the speed of the wind [W534.q08].
 4. The vent on the side away from the wind opens first; the vent on the windward side opens only when the first stands at
    two thirds of its range [W538.q11].
+5. The two vents of a house are set apart from each other: in two Korean research houses with Seolhyang the roof vent opened
+   above 21 °C and the side vent above 23 °C, each value followed in the article by a second value 0.5 °C higher in
+   parentheses that the article does not explain [W952.q01]. The roof vent therefore opens 2 °C below the side vent.
+6. The level of the set point follows the season. The national table of Japan asks to lower the temperature at which
+   ventilation starts in February and March, so that the plant stays as long as possible in the state in which flower buds
+   differentiate [W482.q09], and to lower the day ventilation temperature as far as possible in the late harvest period, when
+   high temperature shortens the ripening and makes the fruit small [W482.q08] [W482.q11].
 
 ## Gap to the heating set point
 
@@ -45,7 +52,10 @@ with the weather [W538.q10], and rain, wind and cold air limit the opening. A pr
 | wider by at least 0.5 °C when the relative humidity falls from 85 to 80% | stops ventilation that nobody needs | [W539.q08] |
 
 In the programs for strawberry the gap is far wider: 9 °C heating and 28 °C ventilation at night in one [W536.q01] [W536.q02], and 15 °C and 22 to
-26 °C by day in the other [W534.q11] [W534.q22].
+26 °C by day in the other [W534.q11] [W534.q22]. In the Korean trial the boiler switched between 7.5 and 8.5 °C while the
+roof vent opened at 21 °C, a gap of about 13 °C [W952.q02] [W952.q01]; the trial names 8 °C as the lowest temperature
+recommended for the growth of strawberry and 18 to 24 °C as the optimum range of the air that it takes from the literature
+[W952.q02] [W952.q14].
 
 ## Limits by weather, Yamaguchi, winter
 
@@ -81,6 +91,12 @@ humidity is used sparingly [W539.q32]; the unit CTL_METHOD_HUMIDITY_CONTROL hold
 
 - The words that explain the proportional band are those of this unit; the check sheet names the band without a definition.
 - No source read states the width of a proportional band in degrees for a strawberry house, nor a wind speed at which a plastic house closes
-  its vents: the program of Yamaguchi names the strong-wind alarm without its value.
+  its vents: the program of Yamaguchi names the strong-wind alarm without its value. The Korean trial prints a second value
+  0.5 °C above each opening temperature in parentheses and says of it neither that it is a band nor that it is a switching
+  difference [W952.q01], so this unit reads no band from it.
+- The Korean values are those of two research houses of 184.8 m2 in Daegu in one winter [W952.q10]; no Korean extension source
+  read states a vent-opening temperature by growth stage. The Korean manual of 2011 gives the day temperature of the harvest
+  season as about 25 °C with the note to watch the ventilation [W147.q71], which is a target of the air and not a set point of
+  the vent.
 - The limits by weather are those of one program for houses with valley vents; a house with side vents only needs its own.
 - The gaps of 0.2 to 1 °C come from glasshouses with hot-water pipes in the United Kingdom, not from strawberry.

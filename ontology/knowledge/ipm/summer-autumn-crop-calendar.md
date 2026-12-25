@@ -4,7 +4,7 @@ type: knowledge
 title: "Pest and disease programme of summer and autumn harvest with everbearing strawberry"
 status: draft
 domain: ipm
-sources: [W830, W827]
+sources: [W830, W827, W892, W945]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [summer-autumn]
   stage: [transplanting, vegetative, flowering, harvest]
   cultivar: [all]
-  region: [jp]
+  region: [jp, kr]
 relations:
   related_to: [IPM_SEASONAL, CROP_HIGHLAND_SUMMER, PEST_MITE, PEST_THRIPS, DIS_GRAY_MOLD, DIS_POWDERY, IPM_UV_LIGHT_POWDERY_MILDEW]
 ---
@@ -49,9 +49,23 @@ Phytoseiulus persimilis works poorly in heat, and the house is kept below 30 °C
 Crops are examined at least every two weeks and better every week during the growing season, as a factsheet of the United Kingdom states
 [W827.q03].
 
+## Second sources
+
+### Summer culture with everbearers in Korea
+
+- The spring planting raises transplants from mid March to late April, plants from mid April to early May and harvests from
+  late June to mid November [W892.q02].
+- The work calendar of Nongsaro lists gray mold, thrips, spider mites and powdery mildew for pest control of the crop
+  [W892.q09].
+- The general seasons in Korea, which are not specific to the highlands, are anthracnose with rain from late June to early
+  September [W945.q01], powdery mildew in March to April and October to November [W945.q05] and thrips from March
+  [W945.q06].
+
 ## Limits
 
 - The months are those of Hokkaido. The harvest months, the rainy season and the pests of the Korean highlands differ, and no
   source read states an occurrence calendar, a monitoring rhythm or a programme for them.
 - The calendar chart was read as text; the exact dates of its spray marks are not rendered.
 - The products and their registrations are Japanese; the Korean register is the authority in Korea.
+- The Korean work calendar gives no month for each pest [W892.q09], and no source read gives a monthly pest calendar of the
+  Korean highlands.

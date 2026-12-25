@@ -4,7 +4,7 @@ type: knowledge
 title: "Nighttime temperature"
 status: draft
 domain: environment
-sources: [PDF1, W320, W323, W324, W333, W626, W837, W839, W846]
+sources: [PDF1, W320, W323, W324, W333, W626, W837, W839, W846, W172]
 agreement: [PDF1, W626]
 confidence: moderate
 applies_to:
@@ -95,3 +95,6 @@ night the pollen loses its ability to fertilize [PDF1.p036.q02].
   the early insulation period); no unified criterion is chosen.
 - The minimum of the night in harvest differs by system in Korea: 5 °C in the table [W323.q01] and 8 °C in hydroponic
   culture [W323.q03].
+- The night value of 5 to 8 °C at flowering in the table for forcing culture [W323.q01] lies below the lowest limit temperature
+  of 10 °C at flowering that a general table of the same administration gives [W172.q07]; the general table names no cropping
+  type. The limits stand in ENV_TEMP_LIMIT.

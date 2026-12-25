@@ -4,7 +4,7 @@ type: knowledge
 title: "Open-field strawberry in Korea: planting, harvest, cultivars, yield and fertilizer"
 status: draft
 domain: cropping-systems
-sources: [W893, W160, W497, W161]
+sources: [W893, W160, W497, W161, W973, W977, W978]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CROP_CROPPING_TYPES, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_MATTED_ROW, CROP_OPEN_FIELD_COLD_PROTECTION, CROP_SEMI_FORCING, CROP_WEED_CONTROL_FIELD, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION]
+  related_to: [CROP_CROPPING_TYPES, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_MATTED_ROW, CROP_OPEN_FIELD_COLD_PROTECTION, CROP_SEMI_FORCING, CROP_WEED_CONTROL_FIELD, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION, CROP_WATER_REQUIREMENT_AND_SCHEDULING, CROP_PLANTING_DENSITY]
 ---
 # Open-field strawberry in Korea: planting, harvest, cultivars, yield and fertilizer
 
@@ -55,6 +55,29 @@ Elements in kg per 10 a, standard amount of the agency.
 
 The base takes all phosphate in both, and the nitrogen of the open field is mostly top-dressed: 12.0 of 19.0 kg [W497.q03]. A soil test replaces the standard amount where one exists.
 
+## Where the open-field crop stands today
+
+1. Open-field culture and early open-field tunnel culture are carried on in parts of Jeju and Gangwon; the yield and the quality are low and the income is small [W973.q01].
+2. The provincial service of Jeju separates the two ways of growing the crop, under a plastic house and in the open field, and calls a small planting on bare land the open-field way [W978.q01]. On Jeju the open-field crop stands around Ara-dong of Jeju City and is possible at Bonggae-dong as well [W978.q02]. The planting month is September, and the plants are bought from farms nearby or from farms of the mainland [W978.q03].
+3. The planting month of 2020 on Jeju agrees with the 20 September of the trial of 2002 [W978.q03] [W893.q14].
+
+## Bed, spacing and fertilizer a Korean source states
+
+No Korean source read gives these values for the open field. The values below are those the same provincial service gives for a soil crop in a house; an open-field grower reads them as the nearest Korean figure and not as a recommendation for the field.
+
+| quantity | value | the crop the source speaks of | ground |
+|---|---|---|---|
+| spacing in the row and between the rows | 15 cm by 30 cm as the standard, decided by the cultivar and the fertilizer | semi-forcing in a house | [W893.q03] |
+| spacing in the row, by cropping type | 15 to 25 cm, wider for a pot plug than for a plug raised in the open field | all types | [W973.q06] |
+| ridge | 35 cm or higher, two rows | semi-forcing in a house | [W893.q04] |
+| ridge, high | 30 to 60 cm high, 90 to 120 cm wide; strong against waterlogging, drought and cold | all types | [W973.q07] |
+| ridge, low or flat | 10 to 20 cm high, 100 to 300 cm wide; shallow rooting and much gray mold | all types | [W973.q08] |
+| compost and lime per 10 a | ripe compost 3 to 4 t and dolomitic lime 100 to 150 kg | semi-forcing in a house | [W977.q01] |
+| plants per 10 a | 8,000 to 10,000 for semi-forcing | semi-forcing in a house | [W973.q05] |
+
+1. Barley straw and rice straw worked into the field act less as organic matter than through the carbon dioxide they release, the warmth of the soil and the air they let into it [W977.q02].
+2. The roots of the strawberry reach about 30 cm sideways and about 60 cm down, which is why the ridge is raised [W973.q15].
+
 ## What a grower takes from other units
 
 - Bed, spacing and mulch of an autumn-planted field: `CROP_OPEN_FIELD_ANNUAL_HILL` (United States).
@@ -65,6 +88,7 @@ The base takes all phosphate in both, and the nitrogen of the open field is most
 
 - The dates and yields are of one season more than 20 years ago, with two cultivars. No source read tests Seolhyang, Kuemsil or another present cultivar in the open field in Korea.
 - The table of growth is of Nonsan and names its planting date and no cropping type; the dates of April and May show a crop without heat retention, and this unit reads it as open field.
-- No Korean source read of tier T1 or T2 states the spacing, the bed, the mulch, the winter cover or the date of its removal for the open field.
-- No source read states the present area of open-field strawberry in Korea.
+- No Korean source read of tier T1 or T2 states the spacing, the bed, the mulch, the winter cover or the date of its removal for the open field itself. The table above holds the values the same service gives for a house and names them as such.
+- No source read states the present area of open-field strawberry in Korea. The one recent Korean statement names the places of Jeju and no area and no yield [W978.q02].
+- Water per day for an open-field crop stands in `CROP_WATER_REQUIREMENT_AND_SCHEDULING`; no Korean source read states it, and that unit holds the crop coefficient and the amounts of the United States.
 - The share of the crop under forcing culture stands in `CROP_CROPPING_TYPES`.

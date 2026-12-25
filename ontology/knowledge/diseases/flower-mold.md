@@ -4,7 +4,7 @@ type: knowledge
 title: "Flower mold (blossom blight by Cladosporium)"
 status: draft
 domain: diseases
-sources: [W820, W821, W108, W324]
+sources: [W820, W821, W108, W324, W124]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [DIS_GRAY_MOLD, DIS_GRAY_MOLD_EPIDEMIOLOGY, ENV_RH, IPM_PESTICIDES_AND_POLLINATOR_BEES]
+  related_to: [DIS_GRAY_MOLD, DIS_GRAY_MOLD_EPIDEMIOLOGY, ENV_RH, IPM_PESTICIDES_AND_POLLINATOR_BEES, CV_KUEMSIL]
 ---
 # Flower mold (blossom blight by Cladosporium)
 
@@ -50,6 +50,9 @@ read state, which are few.
 In an artificial inoculation all isolates caused symptoms on Seolhyang, Maehyang and Kumhyang [W820.q10], most severely on
 Kumhyang [W820.q09]. The disease occurred mainly on Seolhyang on the farms surveyed [W820.q05].
 
+The disease is stated to occur often on Kuemsil too, and the environment of the greenhouse needs care there
+[W124.q16].
+
 ## Measures
 
 | measure | statement | source |
@@ -70,3 +73,5 @@ poor ventilation [W324.q07].
   manganese against this disease and its safe-use limits are regulated facts of Korea; the register of the Rural Development
   Administration (psis.rda.go.kr) is the authority, and it was not read.
 - The effect of the treatments on pollinator bees is not stated by these sources.
+- The cultivar statements differ in kind: mainly Seolhyang on the surveyed farms [W820.q05], most severe on Kumhyang under
+  inoculation [W820.q09] and often on Kuemsil [W124.q16]. No trial compares the three.

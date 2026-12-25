@@ -3,7 +3,7 @@ id: DX_LYGUS_BUG
 type: diagnosis
 title: "Lygus bug risk"
 status: draft
-sources: [W301]
+sources: [W301, W989]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -52,6 +52,7 @@ The ground records that state the rows: `C1` [W301.q38] [W301.q39]; `C2` [W301.q
 ## Differential
 
 - Poor pollination leaves small undeveloped seeds [W301.q39]; see [deformed-fruit.md](deformed-fruit.md).
+- The nubbiness of the tarnished plant bug is almost always at the distal end of the berry [W989.q01].
 
 ## Limits
 

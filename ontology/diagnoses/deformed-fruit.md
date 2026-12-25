@@ -4,15 +4,15 @@ type: diagnosis
 title: "Deformed fruit disorder"
 status: draft
 aliases: [DGN_DEFORM]
-sources: [PDF1, PDF3]
-confidence: low
+sources: [PDF1, PDF3, W176, W301, W323, W977, W988, W989]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 relations:
   grounded_in: [PHY_DEFORM_FRUIT, NUT_B]
   consumes: [terms]
@@ -107,6 +107,16 @@ increases and quality falls [PDF1.p015.q01]. A feature is referenced by its enti
 | stage | fruiting | higher | elicited | PDF1.p054.q13 | second entry of the list of disorders in mid growth |
 | cultivar | CV_SEOLHYANG | lower | elicited | PDF1.p005.q09 | deformed fruit occurs comparatively little |
 
+## Differential
+
+The signs that part the causes stand side by side in `METHOD_DEFORMED_FRUIT_DIFFERENTIAL`
+([`../knowledge/diagnosis-method/nutrient-vs-disease/deformed-fruit-differential.md`](../knowledge/diagnosis-method/nutrient-vs-disease/deformed-fruit-differential.md)).
+
+- Large, hollow, straw-coloured achenes point to the lygus bug ([`DX_LYGUS`](lygus-bug.md)) [W301.q38].
+- Achenes of different size point to poor pollination ([`DX_UNPOLLINATED_FRUIT`](unpollinated-fruit.md)) [W988.q03].
+- Black or brown pistils in the open flowers point to cold ([`DX_COLD`](cold-injury.md)) [W988.q02].
+- A leaf analysis confirms boron ([`DX_B_DEF`](boron-deficiency.md)) [W989.q04].
+
 ## Limits
 
 - The detailed conditions by type of deformed fruit (stubby fruit, mummified fruit, white-tip fruit and others) stand in the
@@ -130,3 +140,9 @@ increases and quality falls [PDF1.p015.q01]. A feature is referenced by its enti
 - The types of deformed fruit, their causes and the state of nutrition have no quantitative source here and stay with observation.
 - The registry of features holds no item for the way of cultivation and of fertilization; the findings on them stand under
   `OBS_NONNUTRIENT`, the item that asks for an unusual treatment and for the growing environment.
+- The official Korean table of forcing culture gives a night of 5 to 8 °C at flowering and 5 °C in harvest [W323.q01], below
+  the night minimum of 8 °C of this diagnosis [PDF1.p043.q02]. A house that follows the table satisfies row `C4`; the two
+  sources are not reconciled.
+- Black mulch film, which row `C14` names as a cause in the hot season [PDF1.p075.q01], is also recommended for soil warmth
+  and weed control [W176.q28] [W977.q05]; no source read weighs that gain against the deformed tip
+  (`CROP_PLASTIC_MULCH_COLOUR`).

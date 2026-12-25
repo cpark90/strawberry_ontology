@@ -112,3 +112,8 @@ Survey of 2025-12-05 to 2025-12-10, 1,000 persons. [W280.q22]
 - The willingness to pay rests on 30 persons and on fruit of one district in March 2021 and is no market price.
 - The analysis of searches counts interest and is no measure of purchases; its data end in 2016.
 - No source read here states the place of purchase, the size of pack that buyers prefer, or the purchase by age or income.
+- No Korean sensory panel and no Korean threshold of consumer acceptance for soluble solids or titratable acidity was read.
+  A buyer who wants to write a clause on sugar content finds in the knowledge base only the minimum of 7 percent soluble
+  solids and the maximum of 0.8 percent acidity of a handbook of the United States, in the unit POST_QUALITY_MEASUREMENT,
+  and the Korean grade standard sets no minimum sugar content, as the unit POST_KOREAN_GRADE_STANDARD states. A clause with
+  a Korean ground is therefore not supported by a source read.

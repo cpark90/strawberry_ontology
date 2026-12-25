@@ -75,3 +75,8 @@ Sulfur mixed with an oil has a stronger effect on the fungus and a risk of plant
   organic or pesticide-free certification is not stated by these sources; the list of permitted substances is held in
   CERT_PERMITTED_MATERIALS and the certification body decides.
 - The label of the product in use is the authority on the amount.
+- The maker states almost no effect on bumblebees and natural enemies, with a possible slight loss of activity at some
+  amounts evaporated [W828.q07], while the British factsheet states that continuous use of
+  burners can disrupt the host finding of Aphidoletes aphidimyza [W827.q07]. The two disagree and both stand.
+- The heat limits in [microbial-and-natural-materials.md](microbial-and-natural-materials.md) are stated for sulfur sprays; no
+  source read states that they hold for a vaporizer.

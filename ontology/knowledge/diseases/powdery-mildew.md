@@ -4,7 +4,7 @@ type: knowledge
 title: "Powdery mildew"
 status: draft
 domain: diseases
-sources: [PDF1, W578, W576, W233, W144, W588, W586]
+sources: [PDF1, W578, W576, W233, W144, W588, W586, W945, W143]
 agreement: [W578, W588]
 confidence: moderate
 applies_to:
@@ -107,6 +107,13 @@ Monitoring with a risk model:
   [W586.q04], in a comparison on a very susceptible everbearer [W586.q06]; eradicant fungicides were used only where early signs were found [W586.q03].
 - The programme depends on recognizing young colonies and on regular scouting [W586.q05].
 
+Season and spray materials:
+
+- Occurrence in Korea is high in March to April and October to November, when day and night temperatures differ widely
+  [W945.q05].
+- Rates and intervals of potassium bicarbonate, sulfur and Bacillus materials stand in
+  [microbial-and-natural-materials.md](../ipm/microbial-and-natural-materials.md).
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -173,3 +180,8 @@ The diagnostic images of the source pages that this unit cites. The store and th
   and PDF1-p051-03 do not show symptoms of powdery mildew.
 - No source read states the thresholds of the British risk model, so it cannot be computed from this unit; no source read reports a validation in Korea.
 - The sources differ on humidity: humid conditions [W578.q02], occurrence also under dryness [W144.q08], dry days with humid nights [W576.q03] and indoor humidity of 60% or below [PDF1.p087.q06].
+- **Humidity target of the house**: the same first source manages the house at about 70% by day and 85% at night
+  [PDF1.p001.q04] and names a low humidity of 60% or below as a condition of powdery mildew [PDF1.p087.q06]. A target of 70% by
+  day lies above that value; no source read ranks mildew against gray mold for a humidity controller.
+- **Leaf removal at planting**: leaving about three true leaves at planting [W144.q09] disagrees with the advice to remove no
+  leaf until establishment [W143.q16].

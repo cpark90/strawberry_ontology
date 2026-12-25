@@ -87,6 +87,20 @@ The source is a technical page of the National Institute of Horticultural and He
 - Firmness at picking fell from 0.32 to 0.25 N per mm² in Daewang and from 0.26 to 0.15 in Seolhyang between 50 and 100 % coloring
   [W774.q05]. The soft cultivar loses more by waiting.
 
+### Sugar that the stage costs
+
+- Fruit that is already picked gains no sugar as it colors on. In the study of 2020 the soluble solids of Seolhyang picked
+  at 70 percent on March 14 stood at 8.1 °Brix and held 8.2, 8.2 and 8.0 °Brix as the fruit colored on to 80, 90 and 100
+  percent, without a significant difference [W908.q20]. The maturity that the same study calls fit for picking is a
+  firmness of about 2.9 to 3.0 N with soluble solids above 8.6 °Brix until March [W908.q18].
+- The same study states that fruit of March and of April picked at 70 percent held, after it had colored on, less soluble
+  solids than fruit picked at 100 percent [W908.q25]: the sugar that the stage on the plant adds is not recovered after
+  picking. The stage at picking is therefore a choice of sugar as well as of shelf life, and the figures by stage stand in
+  the unit POST_QUALITY_MEASUREMENT.
+- The month of picking moves the sugar further than the stage does: the soluble solids fell to 8.1 °Brix in April and 6.8
+  °Brix in May [W908.q12], and fruit of the harvest of May 9 reached only 5.8 °Brix at full color from every stage of
+  picking [W908.q23].
+
 ### Coloring stage by the temperature of the distribution
 
 A study of 2020 on Seolhyang sets the stage by the temperature of the way: 80 % for distribution at room temperature and at least 90 % for cold storage [W908.q09]. Fruit of 80 %

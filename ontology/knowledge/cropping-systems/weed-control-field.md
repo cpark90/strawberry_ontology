@@ -4,7 +4,7 @@ type: knowledge
 title: "Weed control in open-field strawberry"
 status: draft
 domain: cropping-systems
-sources: [W176, W215, W707, W708, W710, W711, W713, W893]
+sources: [W176, W215, W707, W708, W710, W711, W713, W893, W973, W975, W977, W979]
 agreement: [W707, W708]
 confidence: moderate
 applies_to:
@@ -77,11 +77,26 @@ The field is checked at least once every three weeks during the first three to f
 ## Second sources
 
 1. A Korean teaching text of 2007 states that under clear film weeds grow strongly and under black film nearly none, and that most growers choose black film to save weeding, even where clear film suits the roots better [W893.q11] [W893.q12].
+2. The guidance of the same service adds that weeding is troublesome in forcing culture, which is why black film is chosen there although the soil needs less warming than in semi-forcing culture [W977.q05].
+3. A Korean teaching text of 2010 names the cost of a film laid for the weeds: the humidity under the crop falls, which raises powdery mildew and spider mite, and the warmer soil injures the roots, which eases wilt [W973.q18].
+
+## Mulch against weeds, measured
+
+| trial | treatment | weed result | yield cost | ground |
+|---|---|---|---|---|
+| organic strawberry, northeastern United States | white clover as a living mulch | the lowest weed biomass at nearly every sampling date | yield cut by more than half through competition; 0.6 t per ha in 2023 and 0.4 in 2024 against 23.6 and 2.4 for black polyethylene | [W975.q02] [W975.q03] [W975.q06] [W975.q08] |
+| organic strawberry, northeastern United States | roller-crimped buckwheat residue | the most late-season weeds, because the residue decomposed fast | 13.3 t per ha in 2023 and 5.0 in 2024 | [W975.q04] [W975.q05] [W975.q08] |
+| organic strawberry, northeastern United States | roller-crimped sorghum and field pea residue | intermediate, with the black polyethylene | 24.5 and 22.2 t per ha in 2023, comparable with the plastic | [W975.q05] [W975.q07] [W975.q10] |
+| organic strawberry, North Dakota | paper sheet mulch | 1 plant per m2 at the peak of weed emergence at Absaraka, no different from the film at 0 | 134 g per plant against 253 for the polyethylene film at Fargo | [W979.q05] [W979.q02] |
+
+A mulch that holds the weeds best is not the mulch that yields best: the clover held the fewest weeds and cost more than half the yield, the paper held the weeds as well as the film and yielded about half of it, and the sorghum residue stood with the film in both [W975.q03] [W979.q02] [W979.q05] [W975.q05] [W975.q10].
 
 ## Limits
 
 - The sources speak for California, North Carolina, Maine, New York and Manitoba. The Korean source speaks of the mulch in semi-forcing culture only; none was found on weeds in the open field or in the furrows of a plastic house, or on hours of weeding in Korea.
 - The herbicides that the sources name are registrations of the United States. This unit names none; in Korea a herbicide is used on strawberry only when the pesticide register of the Rural Development Administration holds it for this crop.
 - The hours of hand weeding are assumptions of two model farms and not measurements. The two studies are four years apart, and the conventional hours include the removal of runners.
-- No source read states a threshold of weed density or the loss of yield as a number.
+- No source read states a threshold of weed density in a strawberry crop. The loss of yield now has one number, the more than half that the living mulch cost [W975.q03], but it comes from competition by the cover crop and not from the weeds.
+- The Korean sources still give no hours of weeding, no weed species of a Korean field or furrow and no measure for the furrows of a plastic house; they name the colour of the film and its cost in disease [W977.q05] [W973.q18].
+- The two trials of the mulch table stand under organic practice in the northeastern United States and in North Dakota; their yields per hectare and per plant are not comparable with each other, and neither tested straw.
 - The value per hectare is a conversion by the author of this unit (1 acre = 0.4047 ha).

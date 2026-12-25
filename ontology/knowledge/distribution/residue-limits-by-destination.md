@@ -4,7 +4,7 @@ type: knowledge
 title: "Maximum residue limits for strawberries in Hong Kong, Thailand, Taiwan and Singapore"
 status: draft
 domain: distribution
-sources: [W900, W901, W902, W903, W904, W906, W211]
+sources: [W900, W901, W902, W903, W904, W906, W211, W212]
 confidence: moderate
 applies_to:
   system: [all]
@@ -93,6 +93,13 @@ Annex 3 of Thailand sets a default of 0.05 mg/kg for bifenthrin [W902.q22].
    requirements of the domain certification holds that rule.
 4. The Korean agency reports that a product with bifenthrin and flonicamid was not usable for Singapore, Thailand and Hong Kong [W211.q05]. In the
    tables above none of the three has a strawberry row for flonicamid; the link between the two is a reading.
+5. The list of products that may be used, with the limit of the destination, the time of the spray and the number of
+   sprays, is the guideline for the safe use of pesticides per destination of the Rural Development Administration, not
+   this unit. For Vietnam a guideline for the strawberry exists and holds those four points, announced on 2026-11-13
+   [W211.q04]; the guidelines covered 12 countries, 30 crops and 85 pesticides when the agency named them on 2023-06-23, and
+   they are downloaded from the portal Nongsaro under farming technology, export
+   agriculture, safety information, guideline for the safe use of pesticides [W212.q05]. The allowed use differs by country
+   [W212.q06], and export produce is kept apart from produce for the home market [W212.q02].
 
 ## Control at the border of Thailand
 
@@ -107,6 +114,7 @@ Annex 3 of Thailand sets a default of 0.05 mg/kg for bifenthrin [W902.q22].
 - The tables show a choice of active ingredients. The lists of Hong Kong [W906.q28] and Taiwan are longer.
 - The Ninth Schedule of Singapore does not define its group of berry fruits in the file read; that the strawberry belongs to it is a reading.
 - The residue definitions of the four authorities differ for some ingredients and are not compared here.
-- The limits of Vietnam, Malaysia and Japan, the guides of the Rural Development Administration for each destination and their days before
-  harvest were not read.
+- The limits of Vietnam, Malaysia and Japan were not read. The guidelines of the Rural Development Administration for each
+  destination exist and their place is named above [W212.q05]; the guideline files themselves were not opened, so no list of
+  usable products and no day before harvest from them stands in the knowledge base.
 - The Thai text is an unofficial translation, and the Hong Kong database states that the regulation prevails, which is in force since 2014-08-01 [W906.q27].

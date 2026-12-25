@@ -97,7 +97,12 @@ The values are the sum of family and hired labor, in hours per 10 a.
 - The hours of the hydroponic crop rise from 699 over 755 to 824.8 in three survey years. The samples change between the
   years, and the sources state no reason, so the series is no measured trend of one group of farms.
 - The table of work steps holds twelve of the steps of the survey; the sum of its rows is below the total.
-- The survey does not state the hours by month, so the peak of labor demand within the season is not stated.
+- The survey does not state the hours by month, so the peak of labor demand within the season is not stated. No source read
+  states a monthly labor profile of a Korean forcing crop or the picking hours per cluster. What a planner can use instead
+  stands in two other units: the sequence and the interval of the flower clusters in HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD,
+  and the course of the shipment through the season in MKT_WHOLESALE_PRICE_THROUGH_THE_SEASON and
+  HARV_YIELD_PER_PLANT_AND_PER_AREA. Reading the hours of this unit against those curves is a reading and no statement of a
+  source.
 - The hours of the nursery of a farm that raises its own plants are not stated apart.
 - The higher hours of the hydroponic crop stand beside its higher yield of 3,844 against 3,323 kg per 10 a; the survey does not
   state hours per kilogram.

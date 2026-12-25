@@ -4,7 +4,7 @@ type: knowledge
 title: "Release of predatory mites against the two-spotted spider mite"
 status: draft
 domain: ipm
-sources: [W220, W221, W222, W223, W225, W231, W232, W233, W755, W832, W831, W825, W830]
+sources: [W220, W221, W222, W223, W225, W231, W232, W233, W755, W832, W831, W825, W830, W944, W871]
 agreement: [W220, W222]
 confidence: moderate
 applies_to:
@@ -107,6 +107,16 @@ A Florida study found that spot release of Neoseiulus californicus cost 75.3% le
 - In Yamaguchi one release of 5,000 Neoseiulus californicus per 10 a in late February on banker sheets held spider mites low
   [W825.q01]. The mites are reduced by a spray first where they are already present [W825.q03].
 
+### Forcing crop and nursery as the pest page of Nongsaro states them
+
+| crop | release of Phytoseiulus persimilis | source |
+|---|---|---|
+| forcing crop | 0.8 per square metre three times: late October at the first occurrence, early February and late February; extra releases at hot spots at 1 predator per 100 mites | [W944.q01] |
+| nursery | from early May at the first occurrence, 6,000 per 10 a, 3 to 4 times at intervals of 10 to 20 days | [W944.q02] |
+
+A Korean nursery study states that predators are usable in the winter harvest and are difficult in the summer nursery because
+of the heat and the daughter plants that vegetative propagation keeps producing [W871.q10].
+
 ## Limits
 
 - The two press releases of the Rural Development Administration differ. The release of 2023 starts Phytoseiulus persimilis at
@@ -127,3 +137,8 @@ A Florida study found that spot release of Neoseiulus californicus cost 75.3% le
 - The temperatures of activity are product figures in a municipal manual (tier T3) [W832.q01], [W832.q02]; they are no trial of
   the establishment in a Korean house in January, and no source read states whether a release is useless at a night temperature
   below them.
+- The nursery release from May [W944.q02] stands beside the statement that predators are difficult to use in the summer nursery
+  [W871.q10]. No source read states an action threshold for the nursery or an effect of releases on the rooting of plug plants.
+- The number of 0.8 per square metre at each of three releases [W944.q01] is far below the 67 to 118 per square metre that the
+  press release of 2024 states beside 5 to 6 releases [W222.q03], without saying whether it counts one release or the season;
+  both are of the Rural Development Administration and both stand.

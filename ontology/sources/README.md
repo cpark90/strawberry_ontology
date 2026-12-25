@@ -804,4 +804,48 @@ The table below is generated from the heads of the units by `python3 tools/kb.py
 | `W917` | [w917.md](w917.md) | Two-spotted spider mites and cyclamen mites found in strawberries | T2 | 2026-12-25 | current |
 | `W918` | [w918.md](w918.md) | Drip irrigation inspection checklist for agriculture | T2 | 2026-12-25 | current |
 | `W919` | [w919.md](w919.md) | Occurrence of Fusarium wilt and twospotted spider mite under plastic mulched and non-plastic mulched bed in hydroponic culture of strawberry | T2 | 2026-12-25 | current |
+| `W940` | [w940.md](w940.md) | Strategies for effective management of Botrytis and anthracnose fruit rot in strawberries | T2 | 2026-12-25 | current |
+| `W941` | [w941.md](w941.md) | Control efficacy of gray mold on strawberry fruits by timing of chemical and microbial fungicide applications | T2 | 2026-12-25 | current |
+| `W942` | [w942.md](w942.md) | Strawberry: comparison of five non-pesticide mildew control products on strawberry (project SF 113, final report 2011) | T2 | 2026-12-25 | current |
+| `W943` | [w943.md](w943.md) | High efficacy and low risk of phytotoxicity of sulfur in the suppression of strawberry powdery mildew (abstract) | T2 | 2026-12-25 | current |
+| `W944` | [w944.md](w944.md) | Two-spotted spider mite (pest information of Nongsaro, crop strawberry) | T1 | 2026-12-25 | current |
+| `W945` | [w945.md](w945.md) | Control of the main diseases and pests of strawberry (video text of Nongsaro) | T1 | 2026-12-25 | current |
+| `W946` | [w946.md](w946.md) | Managing thrips, tarnished plant bugs, and mites in strawberry fields | T2 | 2026-12-25 | current |
+| `W947` | [w947.md](w947.md) | Environment-friendly control of major diseases at strawberry cultivation regions in Korea (abstract) | T2 | 2026-12-25 | current |
+| `W948` | [w948.md](w948.md) | Cultivation management of summer-autumn strawberry | T2 | 2026-12-25 | current |
+| `W949` | [w949.md](w949.md) | Measures against high temperature in the period of raising strawberry plants | T2 | 2026-12-25 | current |
+| `W950` | [w950.md](w950.md) | The state of energy use in the agricultural sector | T2 | 2026-12-25 | current |
+| `W951` | [w951.md](w951.md) | Analysis and monitoring of environmental parameters in a single-span greenhouse during strawberry cultivation | T2 | 2026-12-25 | current |
+| `W952` | [w952.md](w952.md) | Effect of glazing configuration as an energy-saving strategy in naturally ventilated greenhouses for strawberry cultivation | T2 | 2026-12-25 | current |
+| `W953` | [w953.md](w953.md) | Flower bud differentiation of strawberry considered from the temperature of the medium | T2 | 2026-12-25 | current |
+| `W956` | [w956.md](w956.md) | Drought Tip: Managing Salts by Leaching (ANR Publication 8550) | T2 | 2026-12-25 | current |
+| `W957` | [w957.md](w957.md) | Water quality for agriculture, chapter 2: salinity problems (Irrigation and Drainage Paper 29, revision 1) | T1 | 2026-12-25 | current |
+| `W958` | [w958.md](w958.md) | Effect of the day and night temperature and the amount of fertilizer in the nursery on the flower bud differentiation of the strawberry 'Saga i9' | T2 | 2026-12-25 | current |
+| `W959` | [w959.md](w959.md) | Amount of fertilizer nitrogen in the night-cooled nursery of the strawberry 'Ibara Kiss' | T2 | 2026-12-25 | current |
+| `W960` | [w960.md](w960.md) | Conditions of occurrence and measures for the poorly colored fruit of the strawberry 'Yubeni' | T2 | 2026-12-25 | current |
+| `W961` | [w961.md](w961.md) | Effects of drip irrigation with fertilizer and of hot water soil sterilization on strawberry under no-tillage | T2 | 2026-12-25 | current |
+| `W964` | [w964.md](w964.md) | Effects of low-temperature treatment at the nursery stage on flower bud differentiation and fruit yield of the strawberry Seolhyang | T2 | 2026-12-25 | current |
+| `W965` | [w965.md](w965.md) | A study on the induction and acceleration of flower bud differentiation of the strawberry Seolhyang | T2 | 2026-12-25 | current |
+| `W966` | [w966.md](w966.md) | Influence of calcium fertilization on the growth and physiological disorders of mother plants and on the occurrence of daughter plants in the propagation of the strawberry Seolhyang through soil cultivation | T2 | 2026-12-25 | current |
+| `W967` | [w967.md](w967.md) | Kuemsil strawberry, the success story of Gyeongsangnam-do with 40 billion won of exports a year | T3 | 2026-12-25 | current |
+| `W972` | [w972.md](w972.md) | Characteristics of flower-bud differentiation and its development of various strawberry cultivars in the cultivation regions | T2 | 2026-12-25 | current |
+| `W973` | [w973.md](w973.md) | Strawberry, chapter 1 of the practical education text for new-year farmers (vegetables and field crops) | T2 | 2026-12-25 | current |
+| `W974` | [w974.md](w974.md) | AgriMet crop coefficients: strawberries | T1 | 2026-12-25 | current |
+| `W975` | [w975.md](w975.md) | Living mulches, rolled cover crops, and plastic mulch: effects on soil properties, weed suppression, and yield in organic strawberry systems | T2 | 2026-12-25 | current |
+| `W976` | [w976.md](w976.md) | CIR1141, Fertilization of strawberries in Florida | T2 | 2026-12-25 | current |
+| `W977` | [w977.md](w977.md) | Strawberry, in Guidance on the core cultivation techniques of 135 main crops, fruit vegetables part II | T2 | 2026-12-25 | current |
+| `W978` | [w978.md](w978.md) | Answer of the provincial extension service to a question on growing strawberry in the open field of Jeju | T2 | 2026-12-25 | current |
+| `W979` | [w979.md](w979.md) | Hydromulches offer yield protection comparable to plastic mulch in organic strawberry production | T2 | 2026-12-25 | current |
+| `W980` | [w980.md](w980.md) | Consumption behaviour and marketing strategy for environment-friendly agricultural products | T2 | 2026-12-25 | current |
+| `W981` | [w981.md](w981.md) | Postharvest lab research targets strawberry and blueberry fruit quality and shelf life | T2 | 2026-12-25 | current |
+| `W982` | [w982.md](w982.md) | Ultra-niche crop series: plasticulture strawberries postharvest handling and food safety, fact sheet FS1258 | T2 | 2026-12-25 | current |
+| `W983` | [w983.md](w983.md) | Postharvest physico-chemical quality of strawberry fruit cultivar No. 72 | T2 | 2026-12-25 | current |
+| `W984` | [w984.md](w984.md) | Forced-air cooling systems for post-harvest fresh fruits and vegetables, factsheet 24-031 | T1 | 2026-12-25 | current |
+| `W985` | [w985.md](w985.md) | Combined effects of 1-MCP and modified atmosphere packaging on flavor quality and volatile profile of cold-stored strawberries | T2 | 2026-12-25 | current |
+| `W986` | [w986.md](w986.md) | The strawberry crop is good and the price keeps falling | T1 | 2026-12-25 | current |
+| `W987` | [w987.md](w987.md) | The crop of strawberry and citrus is good, and rising shipment points to a stable price | T1 | 2026-12-25 | current |
+| `W988` | [w988.md](w988.md) | Misshapen strawberry fruits, cold damage and frost injury | T2 | 2026-12-25 | current |
+| `W989` | [w989.md](w989.md) | Strawberries: fruit is deformed, very small, or nubby at the tips | T2 | 2026-12-25 | current |
+| `W990` | [w990.md](w990.md) | Field observation report on emerging and recurrent plant diseases in Korea, 2025 | T2 | 2026-12-25 | current |
+| `W991` | [w991.md](w991.md) | Resistance analysis of cultivars and occurrence survey of Fusarium wilt on strawberry | T2 | 2026-12-25 | current |
 <!-- /generated -->

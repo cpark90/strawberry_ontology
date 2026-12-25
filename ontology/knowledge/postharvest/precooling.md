@@ -4,7 +4,8 @@ type: knowledge
 title: "Precooling of strawberries: methods, target temperatures and cooling time"
 status: draft
 domain: postharvest
-sources: [W240, W242, W245, W246, W249, W250, W254, W255, W908]
+sources: [W240, W242, W245, W246, W249, W250, W254, W255, W908, W982, W984]
+agreement: [W242, W982]
 confidence: moderate
 applies_to:
   system: [all]
@@ -12,9 +13,9 @@ applies_to:
   cropping_type: [forcing, summer-autumn]
   stage: [postharvest]
   cultivar: [all]
-  region: [kr, us]
+  region: [kr, us, ca]
 relations:
-  related_to: [POST_FRUIT_PHYSIOLOGY, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_DECAY_AND_MECHANICAL_INJURY, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CV_MAEHYANG, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE]
+  related_to: [POST_FRUIT_PHYSIOLOGY, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_DECAY_AND_MECHANICAL_INJURY, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CV_MAEHYANG, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE, DIST_SHIPPING_PACKAGES_IN_TRADE]
 ---
 # Precooling of strawberries: methods, target temperatures and cooling time
 
@@ -92,8 +93,42 @@ The unit holds the methods, the targets, the cooling times and the conflicts bet
 
 - A soft cultivar picked at 90 % coloring is at risk of discoloring at injured places during precooling, so the humidity is raised to saturation [W240.q13].
 
+## Second sources
+
+### Design of a forced-air cooler
+
+A factsheet of the Ontario Ministry of Agriculture, Food and Agribusiness of 2024 states the design figures by the
+perishability of the crop and counts berry crops in the group of high perishability.
+
+| point | value for berry crops | source |
+|---|---|---|
+| time to seven-eighths cooling | 1 to 2.5 hours | [W984.q01] [W984.q02] |
+| air flow through the produce | 1.25 to 4 L per second and kg | [W984.q01] [W984.q02] |
+| static pressure of the cooler | 10 to 25 mm water gauge, for most systems | [W984.q13] |
+| air speed in the supply and return space | under 5 m per second | [W984.q12] |
+
+- Seven-eighths cooling time is the time that removes seven eighths, 87.5 percent, of the difference between the first
+  temperature of the produce and the temperature of the cooling air [W984.q10], which is the definition the Florida circular
+  also uses [W250.q09].
+- The air flow of 1.25 to 4 L per second and kg covers the 2.1 L per second and kg that the Florida circular names as the
+  usual design flow [W250.q13], and its cooling time of 1 to 2.5 hours covers the 1.5 to 2.5 hours of that circular.
+- Pulling the air with the fan is more efficient than blowing it, because pulling sucks the sheets or tarps against the
+  containers and stops the air from leaking out [W984.q07].
+- About 10 percent of the air short-circuits in a well designed and well operated cooler and more than 30 percent in a
+  poorly designed one [W984.q06].
+- For the crops of very high perishability, a group that does not hold the berry crops, the factsheet states that the loss
+  of moisture is negligible where the cooling air is above 80 percent relative humidity and the cooling period is brief
+  [W984.q17].
+
+### A second statement on the start of cooling
+
+- Fruit is in a cooled place within one hour of harvest [W982.q04], the same hour that the handbook of the United States
+  states [W242.q05], and forced-air cooling is named an effective rapid method for the strawberry [W982.q05].
+
 ## Limits
 
+- The factsheet [W984] names berry crops as a group and never the strawberry, and it speaks for Ontario; its table 2 is
+  adapted from a source of 2008 that was not read.
 - The handbook [W242] accepts room cooling in some cases and the Florida circular [W250] rejects it [W242.q06]
   [W250.q05]; the two stand side by side.
 - The United States sources set the target near 0 °C [W250.q04]; the Korean trials tested 0 to 8 °C in small on-farm

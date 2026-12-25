@@ -4,7 +4,7 @@ type: knowledge
 title: "Shipping packages of strawberries in the Korean trade"
 status: draft
 domain: distribution
-sources: [W261, W267, W269, W270, W274, W276, W249]
+sources: [W261, W267, W269, W270, W274, W276, W249, W984]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [postharvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, ca]
 relations:
-  related_to: [POST_PACKAGING_TYPES_AND_SIZES, POST_KOREAN_GRADE_STANDARD, DIST_LABELING_OF_ORIGIN_GRADE_AND_SAFETY, DIST_WHOLESALE_MARKET_AND_AUCTION, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, POST_PARCEL_DELIVERY_PACKAGING]
+  related_to: [POST_PACKAGING_TYPES_AND_SIZES, POST_KOREAN_GRADE_STANDARD, DIST_LABELING_OF_ORIGIN_GRADE_AND_SAFETY, DIST_WHOLESALE_MARKET_AND_AUCTION, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, POST_PARCEL_DELIVERY_PACKAGING, POST_PRECOOLING]
 ---
 # Shipping packages of strawberries in the Korean trade
 
@@ -74,8 +74,30 @@ types and sizes of the domain postharvest.
   or the whole pallet is wrapped in such a mesh or in film [W276.q14], and wood packaging complies with ISPM 15
   [W276.q15].
 
+## Second sources
+
+### What a package has to allow so that forced-air cooling works
+
+No Korean source read states the vent area of a shipping box of strawberries. A factsheet of the Ontario Ministry of
+Agriculture, Food and Agribusiness of 2024 states what the package and the stack have to allow in a forced-air cooler.
+
+| point | requirement | source |
+|---|---|---|
+| vent area | the vents occupy 25 percent of the area perpendicular to the direction of the air flow | [W984.q03] |
+| placing of the vents | evenly distributed across the path of the air, lined up along the cooling path, cut as long slots and not as round holes, and not blocked by a liner, a tray or packing material | [W984.q04] |
+| wall of the box | straight walls without taper, so that boxes sit tightly against one another | [W984.q05] |
+| stacking on the pallet | the boxes stack tightly on all sides and fill the whole footprint of the pallet, which holds the air from short-circuiting | [W984.q11] |
+| which box works | a corrugated box whose vent openings line up, or a reusable plastic container on a pallet | [W984.q14] |
+| alignment in a tunnel cooler | the air crosses the boxes horizontally, so the side openings are aligned | [W984.q15] |
+| cover of the stack | every side of the pallet that does not face the cooling wall is covered | [W984.q09] |
+| missing stack | a tarp is set in the place of a missing stack, so that no air passes by the produce | [W984.q16] |
+| distance the air travels | in a tunnel cooler the air crosses the width of one pallet, 1 to 1.2 m | [W984.q08] |
+
 ## Limits
 
+- The figures on vents, stacking and tarps are those of a factsheet of Ontario for fruit and vegetables in general; it
+  names berry crops as a group and never the strawberry, and no Korean source read states a vent area or a stacking rule
+  for a Korean strawberry box.
 - The package standard of the Korean standard of agricultural products was not read in this unit; its trade units stand in
   the unit on packaging types and sizes.
 - The shares of the packages are those of one market in the survey of 2025.

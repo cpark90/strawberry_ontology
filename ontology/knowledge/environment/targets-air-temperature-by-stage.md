@@ -4,7 +4,7 @@ type: knowledge
 title: "Air temperature targets by growth stage: official Korean table and independent sources"
 status: draft
 domain: environment
-sources: [W320, W323, W324, W328, W329, W330, W332, W333, W336, W339, W165]
+sources: [PDF1, W320, W323, W324, W328, W329, W330, W332, W333, W336, W339, W165, W172, W948]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -91,6 +91,24 @@ cost
 7. The resource states that the response of each cultivar has to be examined and that this general information is not simply
    applied [W320.q25].
 
+## Second source: a table by process, Aomori, summer-autumn culture
+
+A manual of Aomori Prefecture, Japan, states for each process a lowest limit, an optimum and a highest limit instead of a
+target by stage [W948.q10] [W948.q11] [W948.q12] [W948.q13].
+
+| process | lowest limit | optimum | highest limit | ground |
+|---|---|---|---|---|
+| fruit enlargement, day temperature | 10 to 15 °C | 20 to 24 °C | 35 °C | [W948.q10] |
+| fruit enlargement, night temperature | 0 °C | 6 to 10 °C | 14 °C | [W948.q11] |
+| ripening of the fruit | 10 °C | 15 to 20 °C | 30 °C | [W948.q12] |
+| germination of the pollen | 6 °C | 20 to 30 °C | 35 °C | [W948.q13] |
+
+Its targets by stage for a planting in spring are 18 to 23 °C by day and 15 to 18 °C at night from transplanting to the start
+of flowering, with a lowest air temperature of 10 °C or more [W948.q02], 20 to 24 °C by day in the hot period from the start of
+flowering to harvest [W948.q03], and 20 to 24 °C by day with 6 to 10 °C at night in the period of falling temperature, where
+insulation starts when the air outside falls below 10 °C [W948.q07]. The manual asks that the target follow the growth stage
+and that the setting of an automatic ventilation system be changed with it [W948.q01].
+
 ## Set points that experiments used
 
 | source | country | cultivar | way of growing | set point | ground |
@@ -120,3 +138,13 @@ cost
   24-hour mean for a Korean cultivar.
 - The units ENV_TEMP_DAY, ENV_TEMP_NIGHT and ENV_TEMP_LIMIT hold the values of the first source; a reviewer compares them with
   the tables above.
+- **The official night target touches the thresholds of two disorders.** The table gives 5 to 8 °C at night in flowering and
+  5 °C in harvest [W323.q01]. The unit ENV_TEMP_NIGHT states that at 5 °C or below at night the pollen loses its ability to
+  fertilize [PDF1.p036.q02], the diagnosis DX_COLD takes 5 °C or below at night as a condition, and the diagnosis DX_DEFORM
+  sets the night minimum at 8 °C against deformed fruit by cold [PDF1.p043.q02]. A house that follows the lower
+  end of the official target therefore stands at the stated threshold of its own diagnoses. No source read resolves this; the
+  Japanese table gives the night of fruit enlargement an optimum of 6 to 10 °C with a lowest limit of 0 °C [W948.q11], which
+  places 5 °C below the optimum and above the limit.
+- The night target of 5 to 8 °C at flowering [W323.q01] lies below the lowest limit temperature of 10 °C at flowering that a
+  general table of the same administration gives for the strawberry [W172.q07]. The table by stage names forcing culture and the
+  general table names no cropping type; the two stand side by side, and ENV_TEMP_LIMIT holds the limit.

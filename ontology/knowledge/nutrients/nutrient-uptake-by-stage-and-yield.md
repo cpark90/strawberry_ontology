@@ -4,17 +4,17 @@ type: knowledge
 title: "Nutrient uptake by stage and per ton of fruit"
 status: draft
 domain: nutrients
-sources: [W453, W468, W469, W717, W858]
+sources: [W162, W453, W468, W469, W717, W858]
 confidence: moderate
 applies_to:
   system: [open-field, elevated-hydroponic, soil-greenhouse]
   practice: [conventional]
-  cropping_type: [open-field-season, undetermined]
+  cropping_type: [forcing, open-field-season, undetermined]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
   region: [us, kr]
 relations:
-  related_to: [NUT_N, NUT_P, NUT_K, NUT_ORGANIC_FERTILIZER_NITROGEN_RELEASE, CROP_SOIL_FERTIGATION, SUB_DRAINAGE_COMPOSITION_BY_SUBSTRATE, NUT_ORGANIC_FERTILIZATION_OF_FORCING_STRAWBERRY]
+  related_to: [NUT_N, NUT_P, NUT_K, CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, NUT_ORGANIC_FERTILIZER_NITROGEN_RELEASE, CROP_SOIL_FERTIGATION, SUB_DRAINAGE_COMPOSITION_BY_SUBSTRATE, NUT_ORGANIC_FERTILIZATION_OF_FORCING_STRAWBERRY]
 ---
 # Nutrient uptake by stage and per ton of fruit
 
@@ -65,6 +65,40 @@ Fruit and plant at the end of the crop, 10 September to 30 April [W858.q04], in 
 - **Per tonne of fruit**: 65 kg for 51 t give 1.3 kg of nitrogen, and 137 kg give 2.7 kg of potassium. This is an arithmetic of this unit. The nitrogen is about half of that of the two crops above, and the sources give no reason.
 - **Share of the fruit**: about half of the nitrogen sat in the fruit, which agrees with California [W453.q12].
 
+## What a Korean plan supplies per 10 a
+
+No Korean source read states the uptake by stage. The Korean recommendation states the supply, which is the number a fertigation
+plan is built from. The table of the Rural Development Administration is set for a yield target of 1 t and 7,000 plants per 10 a
+[W162.q26], it runs by week after planting, and its amounts are those of one week [W162.q40].
+
+| weeks after planting | stage | N per week, g per 10 a | K2O per week, g per 10 a | ground |
+|---|---|---|---|---|
+| 1 to 2 | early growth | none | none | [W162.q29] |
+| 3 to 4 | early growth | 50 | 20 | [W162.q30] |
+| 5 to 8 | early growth | 50 | 50 | [W162.q31] |
+| 9 to 11 | early growth | 90 | 90 | [W162.q32] |
+| 12 to 16 | harvest of the first cluster | 90 | 90 | [W162.q33] |
+| 17 to 21 | harvest of the second and third clusters | 150 | 150 | [W162.q34] |
+| 22 to 27 | harvest of the second and third clusters | 200 | 200 | [W162.q35] |
+| 28 to 30 | harvest of the second and third clusters | 180 | 150 | [W162.q36] |
+| 31 to 35 | harvest of the second and third clusters | 100 | 150 | [W162.q37] |
+| total of the season | n/a | 4,010 | 4,110 | [W162.q28] |
+
+1. **A month from the weeks**: a crop planted in the middle of September reaches week 12 in the middle of December and week 22 in
+   the end of February, so the heaviest weeks, 22 to 30 at 150 to 200 g of nitrogen, fall on February and March. This is an
+   arithmetic of this unit; the table names weeks and not months.
+2. **Share of the base**: of the fertilizer supplied under fertigation, 30 % is base and 70 % top-dressing [W162.q39], so the
+   4,010 g of the table stand for the top-dressing part.
+3. **Against the measured uptake**: the Elsanta crop exported 125 kg of nitrogen and 190 kg of K2O per hectare [W469.q01], which
+   is 12.5 kg of nitrogen and 19.0 kg of K2O per 10 a; the Californian field took up 186 lb per acre, which is 20.8 kg of nitrogen
+   per 10 a [W453.q11]. The Korean organic house took up 65 kg of nitrogen per hectare, which is 6.5 kg per 10 a [W858.q10]. The
+   conversions are an arithmetic of this unit: 1 ha is 10 times 10 a, and 1 lb per acre is 1.12 kg per hectare.
+4. **Reading**: the Korean supply of about 4 kg of nitrogen per 10 a as top-dressing lies below every figure of uptake above,
+   including the 6.5 kg of the Korean organic house, because the base fertilizer, the compost and the soil supply the rest. The
+   comparison is an arithmetic of this unit, and the yield target of the table, 1 t per 10 a, is far below the yields of the crops
+   whose uptake is measured. The full table with phosphate and the irrigation volume stands in
+   [`soil-fertigation.md`](../cropping-systems/soil-fertigation.md).
+
 ## Drainage as a sign of the uptake
 
 - **Seolhyang in rockwool**: the solution held 97.8 ppm K and 90.2 ppm Ca [W717.q09], and the drainage held 45.4 ppm K and 130 ppm Ca on average
@@ -77,7 +111,8 @@ Fruit and plant at the end of the crop, 10 September to 30 April [W858.q04], in 
 
 ## Limits
 
-- No source with the uptake by stage of a Korean cultivar in forcing culture was found; the ratios of nutrient solutions by stage stand in the units on hydroponic recipes.
+- No source with the uptake by stage of a Korean cultivar in forcing culture was found; the ratios of nutrient solutions by stage stand in the units on hydroponic recipes. The Korean table above is a supply and not an uptake, and the two are not the same quantity.
+- The columns of the Korean table are printed as nitrogen as urea, phosphate as the grade 0-52-34 and potash as potassium chloride [W162.q27]; whether the grams are of the material or of the nutrient is not stated; this unit prints them as the source prints them and converts nothing.
 - The abstract on Elsanta does not state whether the export covers the fruit alone or the whole crop.
 - The abstract does not name the country of the trial on Elsanta; it names a spring culture in a plastic tunnel, which no value of the facet of the cropping type renders.
 - The weekly target of W468 and the uptake of W453 trace back to the same study of the University of California and do not confirm each other.

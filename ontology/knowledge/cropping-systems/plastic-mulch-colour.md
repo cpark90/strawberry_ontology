@@ -4,7 +4,7 @@ type: knowledge
 title: "Colour of the plastic mulch: soil temperature, earliness, yield and weeds"
 status: draft
 domain: cropping-systems
-sources: [W165, W176, W707, W712, W893]
+sources: [W165, W176, W707, W712, W893, W973, W975, W977, W979]
 agreement: [W707, W893]
 confidence: moderate
 applies_to:
@@ -57,11 +57,30 @@ The extension service of Purdue University grew 15 cultivars [W712.q01] at two s
 ## Second sources
 
 1. For soil culture in a Korean plastic house a teaching text of 2007 states that clear film warms the soil more and lets many weeds grow, and that black film warms it less and lets nearly none grow [W893.q11]. With planting in mid October clear film favours the roots, yet most growers use black film to save weeding [W893.q12].
+2. The guidance of the same service of 2007 adds the choice by cropping type: forcing culture plants before late September, so the roots develop well and warming the soil matters less than in semi-forcing culture, and because weeding is troublesome black film is the better choice there [W977.q05].
+3. The same guidance sets the time of the film for forcing culture directly after the house is covered; a film laid after November is late and hinders the roots, and a film laid much too early hinders them as well [W977.q03] [W977.q04]. A teaching text of 2010 lays it at the emergence of the flower cluster, when the lowest temperature stands at 10 °C or above, to keep the soil from cooling [W973.q12].
+4. A film laid to control weeds lowers the humidity under the crop, which raises powdery mildew and spider mite, and a soil warmed under it injures the roots, which eases wilt [W973.q18].
+
+## Film against a mulch of plant material
+
+Two trials of the United States set a plastic film against a mulch of plant or cellulose material.
+
+| trial | treatments | soil temperature | weeds | yield | ground |
+|---|---|---|---|---|---|
+| organic strawberry, northeastern United States, 2023 and 2024 | black polyethylene; white clover as a living mulch; a roller-crimped sorghum and field pea mixture at a sorghum rate of 100 and of 200 kg per ha; a roller-crimped buckwheat and field pea mixture | the plastic raised the soil temperature slightly in March and early spring | the clover held the lowest weed biomass at nearly every date, the plastic and the two sorghum treatments were intermediate, and the buckwheat had the most late-season weeds | 2023: sorghum 24.5 and 22.2 t per ha against plastic 23.6, buckwheat 13.3, clover 0.6; 2024: sorghum 11.6 and 11.1, buckwheat 5.0, plastic 2.4, clover 0.4 | [W975.q01] [W975.q02] [W975.q04] [W975.q05] [W975.q06] [W975.q07] [W975.q08] [W975.q10] [W975.q11] |
+| organic strawberry, North Dakota, two sites | white-on-black polyethylene; four cellulose hydromulches; a paper sheet mulch | 1.6 °C lower on average under every hydromulch than under the film | at Absaraka the paper mulch held the weeds at 1 plant per m2 at the peak of emergence, which did not differ from the film at 0 | Absaraka: one hydromulch 272 against 144 g per plant for the film; Fargo: hydromulches 287, 223, 211 and 162 against the film 253; paper 134 against the film 253 | [W979.q01] [W979.q05] [W979.q02] [W979.q03] [W979.q04] |
+
+1. The plastic brought an earlier flush of fruit in April, 4.2 t per ha [W975.q09], as clear and black films bring an early crop in the tables above [W707.q11] [W712.q13].
+2. The clover suppressed weeds well and cut the yield by more than half through competition [W975.q03], so weed control alone does not decide the choice.
+3. The hydromulches did not change the quality of the fruit, though the paper gives no value [W979.q06].
 
 ## Limits
 
 - The two rules on the choice are a summary by the author of this unit; no source compares clear, black and white in one trial.
 - The two sites of the trial disagree: black film yielded more at Lafayette, and at Vincennes black yielded more in 2023 and white more in 2024, with nearly equal yields over two years.
-- No source read gives a soil temperature under each film as a number.
+- No source read gives a soil temperature under each film as a number. The one measured value is a difference: 1.6 °C lower under a cellulose hydromulch than under a white-on-black film, with no temperature under the film itself [W979.q01].
+- No source read compares a plastic film with rice straw in one trial. The two trials above set a film against a living mulch, against roller-crimped cover-crop residue and against cellulose and paper mulches, not against straw; neither reports fruit rot [W975.q01] [W979.q01].
+- **The trade-off of black film.** This unit recommends black film for warmth, earliness and weed control, while `PHY_ALBINISM` reports 72 and 70 per cent more albino fruit on black polyethylene than on paddy straw in two studies, and `PHY_DEFORM_FRUIT` and `DX_DEFORM` name injury by black mulch film in the hot season as a cause of an unfertilized fruit tip. No source read weighs the earliness against the albino fruit, so the choice of black film is made with those units read.
+- The two trials of the United States are of organic practice outside Korea and name no Korean cultivar; their yields per plant and per hectare are not comparable with each other.
 - The Korean statement on film colours is a rule of a teaching text without a measurement [W893.q11].
 - The values in grams are conversions by the author of this unit (1 lb = 453.6 g).

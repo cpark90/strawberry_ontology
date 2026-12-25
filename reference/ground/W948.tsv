@@ -1,0 +1,17 @@
+id	locator	quote
+W948.q01	p. 26, 2, house temperature management	生育段階に応じた適温を意識して管理する（自動換気装置がある場合は、温度設定を変更する）。
+W948.q02	p. 26, 2, spring planting, transplanting to the start of flowering	日中 18～23℃ 夜間 15～18℃ 地温 18～23℃ 最低気温 10℃以上
+W948.q03	p. 26, 2, spring planting, start of flowering to harvest, hot period	日中 20～24℃ 花粉の高温限界 35℃ ミツバチの活動適温 18～25℃
+W948.q04	p. 26, 2, the same row, notes	高温では小果になるので、換気に努める
+W948.q05	p. 26, 2, the same row, notes	灰色かび病は、相対湿度93％以上、結露時間８時間以上で多発。
+W948.q06	p. 26, 2, the same row	晴天日はサイド、妻面全面開放
+W948.q07	p. 26, 2, to harvest, period of falling temperature	外気温が 10℃を下回る頃から保温 日中 20～24℃ 夜間 6～10℃ 果実の着色適温～やや高めを目標とする。
+W948.q08	p. 26, 2, the same row, notes	晴天が見込める日は、気温が低い朝に 30 分程度換気し、ハウス内の結露を乾かす。その後、閉め込んで目標温度まで上昇させ、果実の肥大適温にあてる。
+W948.q09	p. 26, 2, the same row	出入口（妻面内側）にカーテンを張ると、保温性が高まる
+W948.q10	p. 25, 1 (1), response to temperature	果実肥大（昼温） 10～15 20～24 35
+W948.q11	p. 25, 1 (1), response to temperature	果実肥大（夜温） 0 6～10 14
+W948.q12	p. 25, 1 (1), response to temperature	果実の成熟 10 15～20 30
+W948.q13	p. 25, 1 (1), response to temperature	花粉の発芽 6 20～30 35
+W948.q14	p. 26, 2, spring planting, before transplanting	地温 15℃目標（最低 12℃） 全閉め（晴天日 5 日以上）
+W948.q15	p. 25, 1 (1), response to temperature	根の生育（気温） 13～15 18～23 （25）
+W948.q16	p. 25, 1 (1), response to temperature	水分の吸収（地温） 9～12 18～21 （25） 肥料の吸収（地温） 12～15 18～21 （25）

@@ -4,7 +4,7 @@ type: knowledge
 title: "Mite"
 status: draft
 domain: pests
-sources: [PDF1, W590, W598]
+sources: [PDF1, W590, W598, W944]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -95,6 +95,13 @@ The values are those of a trial with the two-spotted spider mite on eggplant lea
   [W590.q07].
 - The strain from a farm that mainly used an egg-yolk and oil mixture kept a high response to five products [W590.q08].
 
+### Nursery
+
+- The pest page of Nongsaro states releases of Phytoseiulus persimilis in the nursery from early May, 3 to 4 times [W944.q02]; the rates
+  stand in [predatory-mites-for-spider-mite.md](../ipm/predatory-mites-for-spider-mite.md).
+- With a heavy occurrence a registered material is applied 2 to 3 times at intervals of 5 to 7 days [W944.q03].
+- Development starts near 9 °C, is best at 20 to 28 °C and 50 to 80% humidity, and takes 10 days from egg to adult at 25 °C [W944.q04].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -167,3 +174,4 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - No source read states a treatment threshold for mites in Korean greenhouse strawberry.
 - The statement that occurrence is low at low temperature and high humidity [PDF1.p096.q03] stands beside a rise of the density
   in winter in heated greenhouses [W590.q04]; the first does not speak of a heated house.
+- The lower development threshold is stated as near 9 °C [W944.q04] and as 12.5 to 12.8 °C on eggplant [W598.q03].

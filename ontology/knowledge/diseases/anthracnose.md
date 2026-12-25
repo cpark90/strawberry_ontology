@@ -4,7 +4,7 @@ type: knowledge
 title: "Anthracnose"
 status: draft
 domain: diseases
-sources: [PDF1, W142, W157, W562, W565, W567, W568]
+sources: [PDF1, W142, W157, W562, W565, W567, W568, W940, W945]
 agreement: [W142, W562]
 confidence: moderate
 applies_to:
@@ -118,6 +118,13 @@ conditions, symptoms, spread and management that the source gives, with the sour
 
 The nursery measures of Korea stand in [nursery-anthracnose.md](../propagation/nursery-anthracnose.md).
 
+### Season, rain and shelter
+
+- Anthracnose is frequent at 25 to 35 °C with high humidity and spreads with rain from late June to early September
+  [W945.q01].
+- A rain shelter is named as the most effective control, since water carries the pathogen [W945.q02].
+- In the mid-Atlantic United States, wetness of 7 hours or longer favors the disease, with an optimum of 75 to 82 °F, about 24 to 28 °C [W940.q02].
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -185,3 +192,5 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **Spread in the field**: Florida reports slow spread within a season [W562.q10], the Korean review reports spread by water from
   latently infected plants to daughter plants in nurseries [W157.q06]; the first speaks of the production field, the second of the
   nursery.
+- No source read states a non-chemical programme or an efficacy figure for a fruiting open-field or rain-shelter crop under
+  Korean rain; the rain shelter [W945.q02] carries no measured control value.

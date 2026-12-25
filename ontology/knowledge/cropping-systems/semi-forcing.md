@@ -4,7 +4,7 @@ type: knowledge
 title: "Semi-forcing culture: dormancy, the start of insulation and the temperature after it"
 status: draft
 domain: cropping-systems
-sources: [W163, W167, W170, W172, W217, W893, W497]
+sources: [W163, W167, W170, W172, W217, W893, W497, W973, W977]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -88,8 +88,19 @@ A Korean trial of two years grew six cultivars organically in the forcing and th
 
 With planting in mid October clear film favours the roots, yet most growers use black film because of the weeds [W893.q12].
 
+## Second sources
+
+A teaching text of the provincial service of Jeju, 2010, and the guidance of the same center, 2007.
+
+1. Semi-forcing culture plants a plug raised in the open field or under a rain shelter in late September to early October, lets it pass the dormancy of its cultivar, starts heat retention around December and harvests from February; the type is easy to grow once the date of the start of heat retention is met [W973.q02]. The planting date agrees with the mid October of the text of 2007 [W893.q01] [W893.q02] and sets its earlier bound; the harvest from February agrees as well [W893.q01].
+2. The date of planting follows the first flower cluster: in semi-forcing culture it is set after differentiation of the cluster is complete and before dormancy begins [W973.q04].
+3. In the week in which only the outer film is on, the target soil temperature is a minimum of 10 °C [W977.q08], as the scenario of 2007 states [W163.q19]. A week of outer cover is enough; longer harms the break of dormancy and brings bud rot [W977.q07].
+4. At the start of heat retention the house is closed to a day maximum of 35 °C and a night of about 10 °C [W977.q06].
+5. The mulch of semi-forcing culture goes on at the covering, when the lowest temperature stands at 10 °C or above [W973.q12], which agrees with the mulch just before insulation of the scenario [W163.q16].
+
 ## Limits
 
+- W977 is the guidance of the same center and the same year as W893 and repeats its chapter, so its day maximum of 35 °C at the start of heat retention [W977.q06] is no third value in the disagreement named below; the head of W977 names W893 as its family.
 - The dates of planting and harvest are of one teaching text of 2007 for Jeju. No source read states the yield of semi-forcing culture in Korea or its dates in the middle region.
 - No source read states the chilling hours of a present Korean cultivar. The measured values are of one cultivar of the 1990s in one city under night lighting, and the hours of Hokowase are of an old cultivar [W893.q08]; the first are read from the abstract alone; they are not values for other cultivars.
 - The rule and the steps come from a video scenario of 2007.

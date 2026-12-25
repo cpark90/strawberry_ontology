@@ -13,20 +13,40 @@ source is marked "no source". Temperatures, numbers and disease names follow the
 
 ## Units
 
-| Unit | Disease | Id |
-|---|---|---|
-| [phytophthora.md](phytophthora.md) | Phytophthora: soil-borne and water-borne, a mid-to-high-temperature fungus, frequent with over-wetting and poor ventilation | DIS_PHYTOPHTHORA |
-| [anthracnose.md](anthracnose.md) | Anthracnose: frequent under hot, humid conditions, optimum 23 °C | DIS_ANTHRAX |
-| [powdery-mildew.md](powdery-mildew.md) | Powdery mildew: hot, dry conditions, loss of vigor, temperature difference | DIS_POWDERY |
-| [gray-mold.md](gray-mold.md) | Gray mold: cool, humid conditions, poor ventilation, a saprophytic fungus | DIS_GRAY_MOLD |
-| [wilt.md](wilt.md) | Wilt: high temperature and acid soil, chlamydospores transmitted through the roots | DIS_WILT |
-| [crown-rot.md](crown-rot.md) | Crown rot (crown browning): early low temperature and over-wetting, water drops on the new shoots | DIS_CROWN_ROT |
-| [sclerotinia.md](sclerotinia.md) | Sclerotinia: a soil-borne disease of continuous cropping, cool, humid conditions | DIS_SCLEROTINIA |
-| [snake-eye.md](snake-eye.md) | Snake eye: heavy clay soil, early nursery period at 18 to 22 °C | DIS_SNAKE_EYE |
-| [double-spot.md](double-spot.md) | Double spot: airborne, frequent with a shortage of fertilizer and poor growth | DIS_DOUBLE_SPOT |
-| [slime-mold.md](slime-mold.md) | Slime mold: Myxomycota, cool, humid conditions and contaminants | DIS_SLIME_MOLD |
-| [virus.md](virus.md) | Virus disease: vectored by aphids, infection of young plants, four viruses | DIS_VIRUS |
-| [misc-summary-only.md](misc-summary-only.md) | Diseases listed only in the summary table (damping-off, bacterial spot and angular leaf spot, root rot, vine blight and vine split disease): no individual detail in the source | DIS_MISC_SUMMARY |
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `DIS_ANGULAR_LEAF_SPOT` | [angular-leaf-spot.md](angular-leaf-spot.md) | Angular leaf spot (Xanthomonas fragariae) | draft |
+| `DIS_ANTHRAX` | [anthracnose.md](anthracnose.md) | Anthracnose | draft |
+| `DIS_BLACK_ROOT_ROT` | [black-root-rot.md](black-root-rot.md) | Black root rot complex | draft |
+| `DIS_CHARCOAL_ROT` | [charcoal-rot.md](charcoal-rot.md) | Charcoal rot (Macrophomina crown rot) | draft |
+| `DIS_CROWN_ROT` | [crown-rot.md](crown-rot.md) | Crown rot | draft |
+| `DIS_DOUBLE_SPOT` | [double-spot.md](double-spot.md) | Double spot | draft |
+| `DIS_FLOWER_MOLD` | [flower-mold.md](flower-mold.md) | Flower mold (blossom blight by Cladosporium) | draft |
+| `DIS_FUSARIUM_WILT_RACES` | [fusarium-wilt-races.md](fusarium-wilt-races.md) | Fusarium wilt: races of the pathogen, routes of infection and management | draft |
+| `DIS_GRAY_MOLD_EPIDEMIOLOGY` | [gray-mold-epidemiology.md](gray-mold-epidemiology.md) | Gray mold epidemiology: infection by temperature and wetness duration | draft |
+| `DIS_GRAY_MOLD` | [gray-mold.md](gray-mold.md) | Gray mold | draft |
+| `DIS_LEAF_SCORCH_LEAF_BLIGHT` | [leaf-scorch-leaf-blight.md](leaf-scorch-leaf-blight.md) | Leaf scorch (Diplocarpon earliana) and Phomopsis leaf blight | draft |
+| `DIS_LEAF_SPOT_DIFFERENTIAL` | [leaf-spot-differential.md](leaf-spot-differential.md) | Telling the leaf spot diseases apart | draft |
+| `DIS_LEATHER_ROT` | [leather-rot.md](leather-rot.md) | Leather rot of fruit (Phytophthora cactorum) | draft |
+| `DIS_MISC_SUMMARY` | [misc-summary-only.md](misc-summary-only.md) | Miscellaneous summary-only diseases | draft |
+| `DIS_NEOPESTALOTIOPSIS` | [neopestalotiopsis.md](neopestalotiopsis.md) | Neopestalotiopsis leaf spot and fruit rot (Pestalotia) | draft |
+| `DIS_PHYTOPHTHORA` | [phytophthora.md](phytophthora.md) | Phytophthora | draft |
+| `DIS_POWDERY_MILDEW_EPIDEMIOLOGY` | [powdery-mildew-epidemiology.md](powdery-mildew-epidemiology.md) | Powdery mildew epidemiology: temperature, humidity and free water | draft |
+| `DIS_POWDERY` | [powdery-mildew.md](powdery-mildew.md) | Powdery mildew | draft |
+| `DIS_RED_STELE` | [red-stele.md](red-stele.md) | Red stele (Phytophthora root rot) | draft |
+| `DIS_BUD_ROT` | [rhizoctonia-bud-rot.md](rhizoctonia-bud-rot.md) | Bud rot (Rhizoctonia) | draft |
+| `DIS_RHIZOPUS_ROT` | [rhizopus-rot.md](rhizopus-rot.md) | Rhizopus rot (leak) and Mucor fruit rot | draft |
+| `DIS_ROOT_CROWN_DIFFERENTIAL` | [root-and-crown-differential.md](root-and-crown-differential.md) | Telling root and crown diseases apart | draft |
+| `DIS_SCLEROTINIA` | [sclerotinia.md](sclerotinia.md) | Sclerotinia | draft |
+| `DIS_SLIME_MOLD` | [slime-mold.md](slime-mold.md) | Slime mold | draft |
+| `DIS_SNAKE_EYE` | [snake-eye.md](snake-eye.md) | Snake eye | draft |
+| `TBL_DISEASE_SUMMARY` | [summary-table.md](summary-table.md) | Disease summary table | draft |
+| `DIS_VERTICILLIUM_WILT` | [verticillium-wilt.md](verticillium-wilt.md) | Verticillium wilt | draft |
+| `DIS_VIRUS_SPECIES_VECTORS` | [virus-species-vectors.md](virus-species-vectors.md) | Named strawberry viruses and their vectors | draft |
+| `DIS_VIRUS` | [virus.md](virus.md) | Virus | draft |
+| `DIS_WILT` | [wilt.md](wilt.md) | Wilt | draft |
+<!-- /generated -->
 
 ## Summary table and related units
 

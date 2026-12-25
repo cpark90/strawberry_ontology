@@ -22,6 +22,36 @@ names are kept as in the source; nothing is estimated or invented. The units are
 
 ## Units
 
-| Unit | Cultivar | Id | Description |
+<!-- generated:units -->
+| id | document | title | status |
 |---|---|---|---|
-| [seolhyang.md](seolhyang.md) | Seolhyang | CV_SEOLHYANG | Semi-spreading habit and round leaves; excellent growth at low temperature, hence early harvest in forcing culture; large-fruited and high-yielding; strong uptake of fertilizer; frequent calcium deficiency; strong against powdery mildew, weak against anthracnose and gray mold |
+| `CV_AKIHIME_AND_RED_PEARL` | [akihime-and-red-pearl.md](akihime-and-red-pearl.md) | Akihime and Red Pearl, the Japanese cultivars formerly dominant in Korea | draft |
+| `CV_ALBION` | [albion.md](albion.md) | Albion (day-neutral strawberry cultivar) | draft |
+| `CV_ALTAKING` | [altaking.md](altaking.md) | Altaking (strawberry cultivar) | draft |
+| `CV_AMAOU` | [amaou.md](amaou.md) | Amaou (strawberry cultivar Fukuoka S6 go) | draft |
+| `CV_ARIHYANG` | [arihyang.md](arihyang.md) | Arihyang (strawberry cultivar) | draft |
+| `CV_BENIHOPPE` | [benihoppe.md](benihoppe.md) | Benihoppe (strawberry cultivar of Shizuoka, Japan) | draft |
+| `CV_CHOICE_BY_AIM` | [choice-by-aim.md](choice-by-aim.md) | Choice of a strawberry cultivar by the aim of production | draft |
+| `CV_CULTIVAR_COMPARISON` | [cultivar-comparison.md](cultivar-comparison.md) | Comparison of the main strawberry cultivars grown in Korea | draft |
+| `CV_CULTIVAR_SHARE_KOREA` | [cultivar-share-korea.md](cultivar-share-korea.md) | Share of cultivars in Korean strawberry production over the years | draft |
+| `CV_CULTIVARS_OTHER_REGIONS` | [cultivars-other-regions.md](cultivars-other-regions.md) | Main strawberry cultivars of California and Japan as context | draft |
+| `CV_DAEWANG` | [daewang.md](daewang.md) | Daewang (strawberry cultivar) | draft |
+| `CV_GOHA` | [goha.md](goha.md) | Goha (ever-bearing strawberry cultivar) | draft |
+| `CV_HIGHBERRY` | [highberry.md](highberry.md) | Highberry (strawberry cultivar) | draft |
+| `CV_HONGSIL` | [hongsil.md](hongsil.md) | Hongsil (strawberry cultivar) | draft |
+| `CV_JUKHYANG` | [jukhyang.md](jukhyang.md) | Jukhyang (strawberry cultivar) | draft |
+| `CV_KINGSBERRY` | [kingsberry.md](kingsberry.md) | Kingsberry (strawberry cultivar) | draft |
+| `CV_KIRAPIKA` | [kirapika.md](kirapika.md) | Kirapika (strawberry cultivar Shizuoka 15 go) | draft |
+| `CV_KUEMSIL` | [kuemsil.md](kuemsil.md) | Kuemsil (strawberry cultivar) | draft |
+| `CV_MAEHYANG` | [maehyang.md](maehyang.md) | Maehyang (strawberry cultivar) | draft |
+| `CV_MONTEREY` | [monterey.md](monterey.md) | Monterey (day-neutral strawberry cultivar) | draft |
+| `CV_SAN_ANDREAS` | [san-andreas.md](san-andreas.md) | San Andreas (day-neutral strawberry cultivar) | draft |
+| `CV_SANTA` | [santa.md](santa.md) | Santa (strawberry cultivar, also written Ssanta) | draft |
+| `CV_SEOLHYANG` | [seolhyang.md](seolhyang.md) | Seolhyang | draft |
+| `CV_SONATA` | [sonata.md](sonata.md) | Sonata (June-bearing strawberry cultivar) | draft |
+| `CV_SUMMER_CULTIVARS` | [summer-cultivars.md](summer-cultivars.md) | Ever-bearing cultivars for summer and autumn production in Korea | draft |
+| `CV_TOCHIAIKA` | [tochiaika.md](tochiaika.md) | Tochiaika (strawberry cultivar Tochigi i37 go) | draft |
+| `CV_TOCHIOTOME` | [tochiotome.md](tochiotome.md) | Tochiotome (strawberry cultivar of Tochigi, Japan) | draft |
+| `CV_VARIETY_PROTECTION_KOREA` | [variety-protection-korea.md](variety-protection-korea.md) | Plant variety protection and the registration of a strawberry cultivar in Korea | draft |
+| `CV_VITABERRY` | [vitaberry.md](vitaberry.md) | Vitaberry (strawberry cultivar) | draft |
+<!-- /generated -->

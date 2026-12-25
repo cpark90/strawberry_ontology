@@ -4,7 +4,7 @@ type: knowledge
 title: "Cooling the air of the house in the hot season: shading, ventilation, fog and night cooling"
 status: draft
 domain: environment
-sources: [W323, W325, W326, W331]
+sources: [W147, W323, W325, W326, W331, W647, W948, W482]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [forcing, summer-autumn]
   stage: [transplanting, establishment, flowering, fruiting, harvest]
   cultivar: [CV_SEOLHYANG, CV_SUMMER_CULTIVARS]
-  region: [kr]
+  region: [kr, jp]
 relations:
   related_to: [ENV_FAC_SHADE, ENV_FAC_VENTILATION, ENV_TEMP_LIMIT, CROP_HIGHLAND_SUMMER, ENV_CONTROL_CROWN_AND_ROOT_ZONE_COOLING, ENV_TARGETS_AIR_TEMPERATURE_BY_STAGE]
 ---
@@ -89,6 +89,25 @@ Seolhyang on September 6 and 15 [W331.q04].
 | Goseul, day-neutral | sugar content 1.8 °Bx higher, share of marketable fruit 10 percentage points higher, flowering 5 days earlier | [W331.q07] |
 | Seolhyang, June-bearing | flowering 6 days earlier; no difference in yield and in the share of marketable fruit between the treatments | [W331.q08] |
 
+## Shading and ventilation of the warm months in Korea
+
+The official manual of 2011 shades the house by about 30% from April against the loss of fruit quality in the warm season
+[W147.q73], asks for the fullest ventilation of the day against a humid house [W147.q74], and holds the day temperature of the
+harvest season at about 25 °C with attention to the ventilation [W147.q71].
+
+## Second sources: the hot season in Japan
+
+| statement | value | scope | ground |
+|---|---|---|---|
+| ventilation against the rise of temperature | side and gable vents fully opened on a clear day | jp, summer-autumn culture | [W482.q12] [W948.q06] |
+| ground of the ventilation | high temperature lowers the total number of fruit and makes the fruit small | jp, summer-autumn culture | [W482.q15] [W948.q04] |
+| day temperature of the hot period, from the start of flowering to harvest | 20 to 24 °C | jp, summer-autumn culture of Aomori, spring planting on mulched ridges | [W948.q03] |
+| upper limit of the pollen and the range in which bees work | 35 °C for the pollen, 18 to 25 °C for the bees | jp, the same manual | [W948.q03] |
+| techniques against a failure of fruit set under heat | shading with cheesecloth, cooling of the medium, fog cooling, a water curtain | jp, summer-autumn culture | [W482.q13] |
+| timing of the shading or heat-reflecting material | in place before the radiation and the temperature rise, which also holds back an abrupt change of the environment | jp, mid and late harvest period | [W482.q03] [W482.q14] |
+| the day ventilation temperature of the late harvest period | lowered as far as possible when the fruit turns small | jp, late harvest period | [W482.q08] |
+| control of the daylength against an early stop of the flower bud differentiation | a material of 100% shading, an insulating quilt material included, from about February | jp, late harvest period | [W482.q10] |
+
 ## Limits
 
 - The values of the pages W325 and W326 on shading, fans and fog are for greenhouses in general; only the shading paint is
@@ -101,3 +120,11 @@ Seolhyang on September 6 and 15 [W331.q04].
 - No source read gives the effect of fog on the diseases of strawberry, and none gives a set point of the relative humidity
   at which the fog stops.
 - The unit ENV_FAC_SHADE holds the statements of the first source on shading.
+- The shade of about 30% from April [W147.q73] stands beside the 40% nets of the table of the agency [W325.q04] and the 30 to
+  50% of the nursery; the manual states the percentage for the production house in spring without a trial.
+- No source read states a shade percentage, an overhead misting rule or any measure against heat for an open-field crop of
+  strawberry. Every value of this unit is measured in a house or a nursery house, and the Japanese rows hold for summer-autumn
+  culture in a cool region.
+- **Marketable share of Goha**: 76.6 to 78.2 % without treatment in this trial [W331.q06], against 45.0 % in the breeding trial
+  of the cultivar [W647.q08]. The two trials differ in site, year and grading, and no source compares them; the effect of the
+  treatment is the difference within this trial alone.

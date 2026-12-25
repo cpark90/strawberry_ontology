@@ -4,7 +4,7 @@ type: knowledge
 title: "Yield per plant and per area of greenhouse strawberries in Korea"
 status: draft
 domain: harvest
-sources: [W251, W252, W253, W286]
+sources: [W251, W252, W253, W286, W987]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -50,8 +50,25 @@ are gross receipts, yield, price, operating cost and income [W253.q02].
 - Elevated hydroponic culture has a harvest period that is more than a month longer than that of soil culture, and a
   higher productivity [W252.q05].
 
+## Second sources
+
+### What is known of the yield by month
+
+- No source read states the yield of a forcing crop by month. The Ministry of Agriculture, Food and Rural Affairs of Korea
+  states the shipment of the whole country as the daily mean of the arrivals at the markets: 100 t a day in December 2024
+  against 108 t a day in December 2025, 8.6 percent more [W987.q06] [W987.q01], and January 2026 was forecast 2.5 percent
+  above January 2025 [W987.q02].
+- The shape of the curve inside the season follows the clusters. The ministry states that production falls for a time at
+  each change from one flower cluster to the next [W987.q07] and that the shipment comes into full flow again after the
+  middle of January, when the second flower cluster is shipped [W987.q05]. The sequence and the interval of the clusters
+  stand in the unit HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD, and the fall of the price that follows the rise of volume
+  stands in the unit MKT_WHOLESALE_PRICE_THROUGH_THE_SEASON.
+
 ## Limits
 
+- The shipment figures of [W987] are the daily mean of the arrivals at the markets of the whole country and no yield per
+  10 a; the value for January is a forecast, and the release names no cultivar and no region. No source read states a
+  monthly shipment curve of a forcing crop in kilograms per plant or per area.
 - The page of [W253] labels its year 2025 and its source the 2025 collection of farm income data; the page does not say
   in which season the surveyed crop was grown, and it names no cultivar and no planting density.
 - The page of [W253] shows no value for the items forcing strawberry and semi-forcing strawberry in 2024 and 2025; a
