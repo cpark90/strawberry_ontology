@@ -23,7 +23,7 @@ source states and where; a grower does not act on it alone. Three facts stand be
 | ground records | the Korean wording of the cited statements stands under `reference/ground/`; `python3 tools/kb.py ground` checks it |
 | graded evidence | the scheme, the rule, the tool `tools/graded.py` and the rows of every diagnosis but normal operation stand, each batch checked against the ground records; from sensor data alone the ranking seldom puts the label of an example farm first (`python3 tools/graded.py benchmark`), so it serves as a list of what to observe |
 | data tool | `farmdata/` stores, exports and shows the data; its tests are gate `farmdata` |
-| commit | committed and pushed on the branch `restructure/harness-kb` (D17-a); not merged into `main` |
+| commit | the restructuring and the extension of the knowledge are merged into `main` by a pull request (D23-a) |
 
 ## Stage S1, the new knowledge
 

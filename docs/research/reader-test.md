@@ -8,13 +8,13 @@ directory of the session and are not kept.
 
 ## Second test
 
-| reader | asked | well | in part | not answered | well after the gaps were closed |
-|---|---|---|---|---|---|
-| A nursery raising plug plants, a packer, an exporter to Southeast Asia | 40 | 28 | 11 | 1 | 57 |
-| An advisor who diagnoses a farm from signs and sensor data, an enginee | 40 | 29 | 11 | 0 | 61 |
-| Growers with an organic farm, a pesticide-free farm, an open field and | 40 | 27 | 13 | 0 | 33 |
-| A grower in Korea running two forcing houses, one elevated hydroponic  | 40 | 23 | 17 | 0 | 29 |
-| Second reader test of the gaps handed to the authors after the first r | 56 | 4 | 52 | 0 | not judged again |
+| reader | asked | well | in part | not answered | after the gaps were closed: well | in part | not answered |
+|---|---|---|---|---|---|---|---|
+| grower, forcing | 40 | 23 | 17 | 0 | 29 | 11 | 0 |
+| grower, organic and open field | 40 | 27 | 13 | 0 | 33 | 7 | 0 |
+| advisor, engineer and agent | 40 | 29 | 11 | 0 | 32 | 8 | 0 |
+| nursery, packer, exporter, buyer and starter | 40 | 28 | 11 | 1 | 29 | 11 | 0 |
+| `first-gaps` | 56 | 4 | 52 | 0 | 4 | 52 | 0 |
 
 The row `first-gaps` is no reader: it puts the 56 gaps of the first test to the knowledge base again, as questions.
 
