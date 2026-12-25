@@ -4,7 +4,7 @@ type: knowledge
 title: "Sodium (Na)"
 status: draft
 domain: nutrients
-sources: [PDF2]
+sources: [PDF2, W180, W188, W196, W198, W444, W491, W502, W717]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, nl, us]
+relations:
+  related_to: [SUB_SALT_TOLERANCE, CROP_HYDROPONIC_WATER_QUALITY, SUB_DRAINAGE_COMPOSITION_BY_SUBSTRATE]
 ---
 # Sodium (Na)
 
@@ -53,6 +55,20 @@ Sodium is a non-essential element that functionally substitutes for potassium: o
 
 - **Potassium**: under potassium deficiency Na replaces and substitutes for potassium; this is a relation of functional synergy and substitution (PDF2 p5 to p6).
 - **Calcium**: applying calcium fertilizer reduces the relative uptake of Na [PDF2.p093.q12]; Ca application suppresses Na uptake.
+
+## Second sources
+
+- **No loss up to 10 mmol/L**: a Dutch greenhouse trial raised sodium from 0.9 to 10 mmol/L without a loss of yield, fruit weight or Brix
+  [W444.q06]. This contradicts [PDF2.p093.q08], which finds damage at low concentrations. The trial lasted 13 weeks, and its authors do not
+  extend the result to a longer crop [W444.q09].
+- **Limit of the water**: Korean sources set the raw water below 30 mg/L [W196.q03] [W198.q02], and one names a potassium deficiency from 80 ppm
+  [W180.q02]. The Dutch guide sets less than 3.0 mmol/L for an open system [W188.q05], about 69 mg/L by an arithmetic of this unit.
+- **Sodium in the plant**: under salty water sodium rose in roots and petioles only, and the injury of the leaf followed chloride
+  [W491.q03]. This differs from [PDF2.p093.q09], which names sodium as the agent of the damage.
+- **Place on the leaf**: sodium burns the outer edge of the leaf [W502.q04], in agreement with [PDF2.p093.q07].
+- **Sodium from coir**: new coir held 113 to 133 ppm of extractable sodium [W717.q11] and 13 to 26 ppm after one crop [W717.q12]; the drainage
+  held 32 to 37 ppm on all substrates [W717.q03] [W717.q04]. That new coir is washed before planting is a
+  conclusion of this unit.
 
 ## Source images
 
@@ -102,3 +118,5 @@ The source diagnostic images of the pages this unit cites. The store and the nam
 - The entry of image `PDF2-p093-04` refers to p93-01 as the image with the same composition of shoot and root comparison, although the shoot and root comparison is described under `PDF2-p093-03`; the reference is kept as written.
 - The root findings of the images `PDF2-p093-03`, `PDF2-p093-04` and `PDF2-p093-05` are circumstantial evidence from the experiment; the text of the source does not describe root symptoms of Na excess.
 - No source for deficiency symptoms of sodium.
+- The damage of sodium at low concentration is a conflict of sources: [PDF2.p093.q08] against [W444.q06]. The cultivars, the duration and the
+  accompanying anions differ, and no source tested both.

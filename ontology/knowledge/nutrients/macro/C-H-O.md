@@ -4,7 +4,8 @@ type: knowledge
 title: "Carbon, hydrogen and oxygen (C, H, O)"
 status: draft
 domain: nutrients
-sources: [PDF2]
+sources: [PDF2, W722, W723]
+agreement: [PDF2, W722, W723]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [ENV_CO2]
 ---
 # Carbon, hydrogen and oxygen (C, H, O)
 
@@ -39,6 +42,14 @@ Carbon, hydrogen and oxygen belong to the group of elements that are constituent
 ## Quantitative criteria
 
 - **Dry weight**: the three elements make up about 90% of the plant on a dry weight basis [PDF2.p002.q05].
+
+## Second sources
+
+- **Supply**: the University of Florida [W723.q11] and the University of Arizona [W722.q20] state that the three elements come from air and
+  water. This agrees with [PDF2.p002.q09].
+- **Carbon dioxide**: in a greenhouse that is not ventilated in winter, growers see a benefit from added carbon dioxide
+  [W723.q12]; the sheet is on the tomato. The
+  first source names no such case. The values for the strawberry stand in [`co2.md`](../../environment/co2.md).
 
 ## Limits
 

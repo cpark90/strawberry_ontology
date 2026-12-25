@@ -1,0 +1,13 @@
+id	locator	quote
+W783.q01	Abstract	a small robotic platform intended to harvest strawberries that are grown on elevated beds in open field conditions.
+W783.q02	Abstract	achieved an overall success rate of 71.7% for five environment scenarios, with a minimum of 37.5% (the most complicated scenario) and a maximum of 94.0% (the easiest scenario).
+W783.q03	Section 3.4	the overall average harvesting time was 7.5 s with a maximum of 11.74 s and a minimum of 5.9 s per strawberry.
+W783.q04	Section 3.4	Out of 34 harvested strawberries, only two were slightly bruised or damaged by the end effector for a 5.9% damage rate.
+W783.q05	Section 3.4	reported harvesting 139 out of 175 strawberries for a 79.43% harvest success rate, and a cycling time of 6.1 s.
+W783.q06	Section 3.4	a harvest success of 67.1% by picking 159 out of 237 strawberries, and a cycling time of 31.5 s.
+W783.q07	Section 3.4	the other robots used in this comparison were tested in greenhouses and not in open fields
+W783.q08	Section 3.5	Out of 177 failed attempts, about 72.9% of them included mechanical reasons
+W783.q09	Section 3.4	Five experiments were conducted throughout March and April 2022, on sunny days from 11 A.M. to 3 P.M.
+W783.q10	Section 3.4	We excluded commercial robots from this comparison as detailed data about their performance is not publicly available
+W783.q11	Section 3.4	harvested a total of 626 strawberries in at most three attempts.
+W783.q12	Table 4	71.7% 7.5 s 449

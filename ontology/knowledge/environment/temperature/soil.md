@@ -4,7 +4,7 @@ type: knowledge
 title: "Soil temperature"
 status: draft
 domain: environment
-sources: [PDF1, PDF2]
+sources: [PDF1, PDF2, W320, W506, W625, W505, W837]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [ENV_CONTROL_CROWN_AND_ROOT_ZONE_COOLING, ENV_TARGETS_CROWN_TEMPERATURE, SUB_ROOT_TEMPERATURE]
 ---
 # Soil temperature
 
@@ -74,8 +76,29 @@ temperature in a table of PDF2 that holds data on tomato (PDF2 p19).
   `FT_NUTRIENT`.
 - **Heating**: `FT_FCU_PUMP` (heating in the ground).
 
+## Second sources
+
+- **Optimum**: in an aeroponic trial with the cultivar Akihime the first roots grew best at 18 °C, and at 8 °C the roots
+  grew slowest with the fewest and shortest side roots [W506.q02]. This agrees with the 18 to 20 °C of the first source
+  [PDF1.p017.q06].
+- **Cold root zone**: a lower temperature of the root zone lowered the fresh weight of root and shoot and the leaf area
+  [W506.q03]. Between 8 and 13 °C the shoot did not differ [W506.q04], which places the harm at and below the low limit of
+  12 to 13 °C [PDF1.p017.q01].
+- **Fruit in a cold root zone**: in deep flow culture of Tochiotome a root zone of 10 °C gave more root biomass than 20 °C [W505.q02] and more
+  biomass of flower clusters and fruit [W505.q03], and the fruit ripened much later [W505.q04]. This does not agree with the low limit of 12 to
+  13 °C [PDF1.p017.q01].
+- **Heated substrate**: Tochigi Prefecture, Japan, names 16 to 18 °C where the substrate can be heated [W837.q03].
+- **Summer**: groundwater of 20 °C through the root zone of an elevated bed in Korea [W625.q05] lowered its daily mean from
+  26.9 to 24.9 °C [W625.q01]. The number of fruits of Seolhyang rose from 7.7 to 12.5 per plant [W625.q02] and the sugar by
+  0.2 to 0.3 °Brix [W625.q03].
+- **Limit of groundwater**: groundwater alone did not reach the 17 to 20 °C suited to the crop [W625.q06].
+- **Elevated beds**: the root zone of soilless culture swings more over the day than soil in the same house [W320.q07], so
+  the values of the soil apply with more frequent checks.
+
 ## Limits
 
+- The harm of a cold root zone is open: growth abnormalities at 12 to 13 °C [PDF1.p017.q01] stand against more biomass of fruit at 10 °C
+  [W505.q03]. The second is a solution culture, and it paid with later ripening [W505.q04].
 - Table 3-1 of PDF2 holds data on tomato, not on the strawberry; whether the values apply directly to the strawberry is
   unverified.
 - The Korean file cited the statements of PDF2 as `PDF2 p9` with no ground id. In `reference/text/pdf2_clean.txt` they stand
@@ -84,3 +107,5 @@ temperature in a table of PDF2 that holds data on tomato (PDF2 p19).
   with the PDF file itself.
 - The source gives the nutrient amounts of Table 3-1 in mg without a reference quantity (per plant or per period) in the quoted
   sentence.
+- The trial W625 cooled a root zone that stayed at 24.9 °C; its gain in number of fruits is stated by the abstract, and the
+  table of the article does not mark it as significant.

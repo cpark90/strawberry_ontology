@@ -4,8 +4,8 @@ type: knowledge
 title: "Sclerotinia"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W576]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [DIS_GRAY_MOLD]
 ---
 # Sclerotinia
 
@@ -21,7 +23,7 @@ applies_to:
 Sclerotinia is a disease of continuous cropping that is transmitted through the soil [PDF1.p088.q04]. It occurs when the weather
 is cool, with an air temperature of around 20 °C [PDF1.p088.q01], and the summary table of the source gives a growth
 temperature of around 20 °C [PDF1.p110.q03]. The unit holds the conditions, symptoms, spread and management that the source
-gives, with the source images of PDF1 p88.
+gives, with the source images of PDF1 p88. The section Second sources adds statements of other publications.
 
 ## Conditions
 
@@ -59,6 +61,14 @@ gives, with the source images of PDF1 p88.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before
   use.
 
+## Second sources
+
+- The Rural Development Administration states that it occurs in an environment like that of gray mold, often at the same time,
+  and much when heavy nitrogen makes the plants soft and when repeated cropping has raised the density of the pathogen
+  [W576.q07].
+- Heat retention and ventilation in the house suppress it, and scouting serves a preventive application of a registered
+  material [W576.q08].
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -82,3 +92,4 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **Transmission**: the statement of primary and secondary transmission is cited by page only (PDF1 p110).
 - **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
   under their ground ids.
+- The statement [W576.q07] covers cucumber, tomato, pepper and strawberry together and names no temperature for strawberry.

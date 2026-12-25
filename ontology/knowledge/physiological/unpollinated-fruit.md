@@ -4,15 +4,16 @@ type: knowledge
 title: "Unpollinated fruit"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W109, W112, W170, W471, W477, W478, W481, W483, W738, W739]
+agreement: [PDF1, W109]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [flowering, fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp, us]
 ---
 # Unpollinated fruit
 
@@ -57,6 +58,17 @@ Unpollinated fruit arises when the flower opens but, on close inspection, the po
 - **Freezing**: at 0 °C the pollen suffers freezing injury and loses its ability to fertilize (PDF1 p16).
 - **Period of occurrence**: low temperature and low sunshine from December to February (PDF1 p50).
 
+## Second sources
+
+- **Temperature optimum of the pollen**: the pollen of Seolhyang germinates best at 30 °C and that of Maehyang at 25 °C [W109.q05]. PDF1 p36 gives the lower end only, a night of 5 °C or below.
+- **Winter house**: low temperature and little sunshine lower the vigor of the pollen and slow the pollinators, so that the fruit set becomes unstable [W109.q06]. A Korean manual states the same for the bees [W170.q35]. Both agree with PDF1 p50 on the winter months.
+- **Low limit in the field**: a temperature below about 60 °F during flowering prevents the pollination of some achenes [W112.q02]. This value concerns the pollination of single achenes of field plants and stands far above the 5 °C of PDF1 p36, which concerns the ability of the pollen.
+- **High limit**: the germination of the pollen of Donner fell after 3 hours a day at 40 °C or above [W477.q01], with sensitive stages at flowering and at the tetrad stage [W477.q02]. At 30 °C by day and 25 °C by night against 23 °C and 18 °C [W481.q01] the pollen of Toyonoka germinated poorly and left unfertilized ovules [W481.q03]; the viability of the pollen of Nyoho fell only slightly [W481.q02]. The first source names no upper limit.
+- **One hot afternoon**: 42 °C for 4 hours harmed the fruit set of Nyoho when it came 12 days before the flower opened or on the day of opening, and that of Toyonoka at 9 days before or on the day of opening [W739.q02]. In long heat of 30/25 °C the share of fruit set fell strongly in Toyonoka and not significantly in Nyoho [W738.q02]. The unit [heat-injury-of-flower-and-fruit.md](heat-injury-of-flower-and-fruit.md) holds the comparison.
+- **Frost**: a blossom with a black center sets no fruit [W471.q06].
+- **Measure**: pollination by brush lowered the malformed fruit from 20 to 40% to 3 to 4% [W478.q07].
+- **Boron and calcium**: too vigorous growth suppresses their movement to the flower bud [W483.q04], and poorly fertilized fruit of Tochiotome is named as a result [W483.q05]. This agrees with PDF1 p74 on calcium and boron.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -75,3 +87,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The images `PDF1-p050-02` and `PDF1-p050-03` are not direct signals of failed fertilization.
 - The statement on rolling up in the period of little sunshine (PDF1 p74) does not name what is rolled up; it is rendered as the covers.
 - The statements carry a page and no ground id.
+- The low limits differ by what they measure: loss of ability of the pollen at a night of 5 °C or below (PDF1 p36) and failed pollination of single achenes below about 60 °F (W112).
+- The high limits of W477 (about 40 °C, dry heat of 3 hours) and of W481 (30 °C by day and 25 °C by night) differ in duration and cultivar.

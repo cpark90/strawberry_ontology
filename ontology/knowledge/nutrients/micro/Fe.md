@@ -4,7 +4,8 @@ type: knowledge
 title: "Iron (Fe)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W454, W455, W458, W462, W463]
+agreement: [PDF2, PDF3, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_P, NUT_MN, NUT_CU, NUT_ZN]
 ---
@@ -75,6 +76,13 @@ Iron forms complex salts with constituents such as proteins, amino acids and nuc
 - **Heavy metals**: an excess of heavy metals (Mn and Cu in particular) in the substrate hinders the uptake and the translocation of iron [PDF2.p004.q19].
 - **Zinc**: zinc excess induces iron deficiency (PDF1 p55).
 - **Substrate (PDF2 p52)**: Fe uptake is inhibited when the P concentration of the substrate is too high; the uptake of Fe is inhibited when the Cu, Mn or Zn concentration of the substrate rises (PDF2 p52).
+
+## Second sources
+
+- **Leaf blade range**: 70 to 140 ppm before harvest [W451.q12] and 85 to 200 ppm in the main harvest [W451.q23] in Albion, 50 to 300 ppm in North Carolina [W450.q12], and 25 to 200 ppm in Ontario [W454.q03]. The deficiency at 40 ppm or less of [PDF2.p075.q01] agrees with the first two and differs from Ontario, whose range begins at 25 ppm.
+- **Symptom and position**: young leaves, interveinal chlorosis, bleaching and at last complete chlorosis, with stunted roots [W455.q07]; this agrees with [PDF2.p004.q16] and [PDF3.p035.q01].
+- **pH**: low iron in the leaf often goes with a high soil pH [W450.q17], in line with [PDF3.p034.q01]. In Seolhyang the acid fertilizer, with a root zone down to pH 4.69 [W463.q04], gave more iron, manganese and zinc in the shoot than the neutral and basic ones [W463.q03].
+- **Antagonism**: iron in the shoot fell as phosphorus rose in the solution [W462.q03] and as boron rose [W458.q03].
 
 ## Source images
 
@@ -241,3 +249,4 @@ The source diagnostic images of the pages this unit cites. The store and the nam
 - The iron salt of the foliar application of PDF3 p36 and of the measure of PDF1 p55 is named in the sources by an older compound name, which is read here as ferrous sulfate; the reading is an interpretation, and the name also admits the reading ferrous lactate. PDF3 p11 and PDF2 p52 name iron sulfate with its formula FeSO4·7H2O.
 - The cultivar name Keumhyang is a romanization; the project holds no cultivar id for it.
 - The statements of PDF1 p62 (causes, improvement measures), PDF2 p52 (root zone, interactions) and PDF3 p35 (photosynthesis) carry page references only.
+- The lower limit of sufficiency of Ontario, 25 ppm [W454.q03], lies below the deficiency limit of 40 ppm [PDF2.p075.q01].

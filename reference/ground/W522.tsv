@@ -1,0 +1,18 @@
+id	locator	quote
+W522.q01	2. Experimental setup	The measurements took place from October 1st until November 1st, 2004.
+W522.q02	1. Introduction	the climate computer tries to follow these set points as good as possible, by adjusting the heating system, the window apertures and the opening of the energy screen.
+W522.q03	1. Introduction	the set points are compared with the realised climate variables and the difference is sent through a controller to the control inputs.
+W522.q04	1. Introduction	the set point for the ventilation temperature (at this temperature the ventilation by means of the ventilation windows starts) depends on the solar radiation.
+W522.q05	1. Introduction	Also the moment to start closing the energy screens is radiation dependent.
+W522.q06	table 5, before maintenance	RHin 2.0% 3.5% 2% 3%
+W522.q07	table 5, before maintenance	CO2 51 ppm 132 ppm 10 ppm 30 ppm
+W522.q08	table 6, after maintenance	RHin -0.1% 2.4% 2% 3%
+W522.q09	table 6, after maintenance	CO2 19 ppm 116 ppm 10 ppm 30 ppm
+W522.q10	4. Accuracy results	none of the growers’ solarimeters satisfies the achievable accuracy.
+W522.q11	4. Accuracy results	maintenance decreases the accuracy considerably with more than a factor 3.
+W522.q12	5. Energy consumption	The energy consumption is 4.9 to 5.2% higher than the energy consumption without errors in the sensor signals
+W522.q13	5. Energy consumption	After maintenance the extra energy consumption is reduced to 1.2 to 1.3% and the extra production to 0.1 to 0.3%.
+W522.q14	5. Energy consumption	Using inaccurate sensors will lead for an average greenhouse of 2 ha to a loss of 6000 €/year.
+W522.q15	5. Energy consumption	The cost of a maintenance service is around € 500.
+W522.q16	6. Conclusion	due to the inaccuracy of the sensors in greenhouse practice, is mainly caused by the sensors for global radiation and relative humidity.
+W522.q17	6. Conclusion	by an exchange schedule, where the sensor is replaced by a reconditioned one at every service.

@@ -4,8 +4,9 @@ type: knowledge
 title: "Virus"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W364]
+agreement: [PDF1, W364]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +14,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [DIS_VIRUS_SPECIES_VECTORS]
 ---
 # Virus
 
@@ -21,7 +24,7 @@ applies_to:
 Virus disease is vectored by aphids: infection takes place when a virus-carrying aphid sucks sap [PDF1.p081.q01], and young
 plants with weak immunity are infected [PDF1.p081.q02]. Four viruses occur [PDF1.p081.q03]. The summary table of the source
 gives a growth temperature of 20 to 30 °C [PDF1.p110.q05]. The unit holds the conditions, symptoms, spread and management that
-the source gives, with the source images of PDF1 p81 and p82.
+the source gives, with the source images of PDF1 p81 and p82. The section Second sources adds statements of other publications.
 
 ## Conditions
 
@@ -60,6 +63,20 @@ the source gives, with the source images of PDF1 p81 and p82.
 - **Mitigating agents**: an appropriate virus-mitigating agent is used [PDF1.p083.q01]. The source lists marketed
   virus-mitigating agents in two groups of five product names each, the second group followed by "and others"
   [PDF1.p115.q01]. A product name is a regulated fact and is checked against the register of the country before use.
+
+## Second sources
+
+A field survey of the National Institute of Horticultural and Herbal Science in 2018 and 2019 concerns the four aphid-borne
+viruses in Korean cultivars, from leaf samples of farms and stock plant nurseries [W364.q11].
+
+- Mild yellow edge virus was detected in 0.7% and mottle virus in 1.3% of the samples; crinkle virus and vein banding virus
+  were not detected [W364.q01].
+- No clear virus symptom was found on the infected samples, and no sample carried two of the viruses [W364.q05].
+- The known strawberry aphid group Chaetosiphon was not found on the sampled farms [W364.q07]; 84% of the aphids collected were
+  cotton aphid [W364.q06], which transmits the mottle virus [W364.q09].
+- The authors presume that spread by vegetative propagation is more likely than spread by aphids [W364.q08].
+- The paper states from earlier work that a single infection gives no symptom or slight damage and that mixed infection lowers
+  the yield sharply [W364.q10].
 
 ## Source images
 
@@ -101,3 +118,7 @@ The diagnostic images of the source pages that this unit cites. The store and th
   the term.
 - **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground record
   under its ground id.
+- The survey figures [W364.q01] are of the sampled farms and nurseries of 2018 and 2019 and are no present national incidence.
+- A leaf without symptoms does not exclude infection [W364.q05].
+- The counts of table 2 of the survey [W364.q03] [W364.q04] give lower shares than the rates that its text states
+  [W364.q01]; the unit holds the rates of the text.

@@ -4,7 +4,7 @@ type: knowledge
 title: "Smart-farm adoption in strawberry in Korea and its reported effect on yield, labor and income"
 status: draft
 domain: market
-sources: [W293, W294]
+sources: [W293, W294, W790, W791, W792]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [MKT_INCOME_AND_COST_PER_AREA, MKT_LABOR_HOURS_BY_WORK_STEP, MKT_BUSINESS_RISKS, ENV_FAC_HEATING, CROP_HYDROPONIC_BENCH_SYSTEMS]
+  related_to: [MKT_INCOME_AND_COST_PER_AREA, MKT_LABOR_HOURS_BY_WORK_STEP, MKT_BUSINESS_RISKS, ENV_FAC_HEATING, CROP_HYDROPONIC_BENCH_SYSTEMS, MKT_INVESTMENT_BREAK_EVEN_AND_START_UP_LOAN]
 ---
 # Smart-farm adoption in strawberry in Korea and its reported effect on yield, labor and income
 
@@ -92,6 +92,13 @@ Nonsan, Yesan, Damyang, Gangjin, Hwasun, Sancheong and Sangju. [W294.q01] [W294.
   [W294.q10]
 - Many small suppliers build systems without a common standard, and a farm receives no service after its supplier goes
   bankrupt. [W294.q11]
+
+## Second sources
+
+- A model study of 2020 takes a rise of income of 11.6 percent by smart equipment in strawberry [W791.q07], far below the 43.9 percent of the report [W293.q18]. The first compares farms before and after adoption, the second two groups of farms.
+- It finds a net present value of 82.6 million won per 10 a over 25 years [W791.q05] [W791.q04] and a critical price of 3,797 won per kg [W791.q06], for equipment of 6.06 million won per 10 a of which half is supported [W791.q01]. The net present value counts the whole yield of the farm as return [W791.q10] and is not the gain by the equipment alone.
+- The mean receipts of 15 smart strawberry farms in Chungnam are 33.5 million won per 10 a [W790.q01].
+- Young farmers on a rental smart farm harvest 4,391 kg per 10 a against 3,564 kg in the income survey of 2022 for Jeonbuk [W792.q02] [W792.q11].
 
 ## Limits
 

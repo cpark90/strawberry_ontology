@@ -4,15 +4,15 @@ type: knowledge
 title: "Chlorosis"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W485, W487, W737, W742]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [establishment]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 ---
 # Chlorosis
 
@@ -49,6 +49,15 @@ This unit holds the chlorosis that is an abnormality of the new leaves induced b
 
 - **Numbers**: no source. PDF1 p67 gives no temperature or numeric criterion specific to this chlorosis; it states only the qualitative conditions hot season and high concentration.
 
+## Second sources
+
+- **Glyphosate**: yellow streaks appear in deformed leaves several weeks after a small exposure [W485.q09]. PDF1 p67 describes the same pair, chlorosis and deformed new leaves, for a fungicide.
+- **Terbacil**: pale green to yellow leaves, with chlorosis of the margins and between the veins [W485.q12].
+- **Fumigant residue**: yellow and stunted plants or death soon after planting [W485.q15].
+- **Stunting by a fungicide**: a triazole spray or a dip in prochloraz-Mn for more than one hour suppresses the growth of seedlings [W737.q03] [W737.q02]. The case stands beside that of PDF1 p67, a penetrating fungicide at high concentration; W737 names no yellowing.
+- **Dicamba**: half the field rate gave only 1% leaf chlorosis [W742.q07] beside a strong deformation of the leaves [W742.q05]. Deformed leaves with little yellowing therefore fit a hormonal herbicide.
+- **Difference from the alkaline chlorosis**: yellowing is also induced by a soil pH above 7.0, salinity and poor soil aeration and depends on the cultivar [W487.q03]. These causes are no chemical injury.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -62,3 +71,4 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The passage on exposure to a pesticide in the hot season (PDF1 p67) reads literally as after receiving the concentration of a pesticide in the hot season; it is rendered as exposure to a concentrated pesticide, and this reading is unverified.
 - The sources give no numeric criterion for this disorder (PDF1 p67).
 - The statements carry a page and no ground id.
+- No second source was found for chlorosis by a penetrating fungicide in the hot season; the second sources concern herbicides, fumigants and the suppression of growth by fungicides.

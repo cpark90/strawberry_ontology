@@ -1,0 +1,15 @@
+id	locator	quote
+W558.q01	Materials and methods 1	경상남도 사천시의 딸기 농가에서 수행하였으며, 총 3곳의 농가를 대상으로 데이터 수집을 진행하였다
+W558.q02	Materials and methods 1	세 곳의 농가에서 총 18개체를 조사하였다
+W558.q03	Materials and methods 2	2019년 09월 23일부터 2020년 01월 07일까지 일주일에 한번씩 16주 동안 한 농가당 6개체의 작물생체 데이터를 수집하였으며
+W558.q04	Materials and methods 3	데이터의 개수가 120개로 부족하여 모델 생성용으로 사용하였다
+W558.q05	Table 1, rule 3	Over 19.5 | Less than 18.85℃ | Over 16.6 cm | Over 7.4 cm | - | 4.14
+W558.q06	Table 1, rule 5	Over 19.5 | Less than 18.9℃ | Less than 16.6 cm | - | - | 1.13
+W558.q07	Results 1	MAPE(Mean Absolute Percentage Error) 검증결과는 0.511, 0.488로 나타났으며, 이는 실측값과 예측값의 오차가 0.511%, 0.488%임을 의미한다
+W558.q08	Table 3, predicted and actual number of fruits	7.621239 7 | 7.600018 8 | 8.258211 9 | 6.413387 7 | 3.966320 3 | 3.007086 3 | 2.254328 2 | 2.879411 3
+W558.q09	Table 2, predicted and actual number of flowers	1.52209485 1 | 1.86954707 2 | 2.14584930 3 | 1.46552462 2 | 0.63602713 0 | 0.16543208 0 | 0.24785719 0 | -0.05233223 0
+W558.q10	Results 2	딸기의 연구 또한 수확량을 예측할 때, 과실의 무게로 측정하고 있다
+W558.q11	Results 2	데이터의 개수가 적은 것에 기본적으로 생산량 예측에 영향을 주며
+W558.q12	Materials and methods 3.2	L1 정규화
+W558.q13	Introduction	각 생육단계가 어떤 상황일 때 딸기의 생산량이 최적에 달하는지 대한 기준이 없으며
+W558.q14	Materials and methods 3	2개 농가만 존재하였으며, 머신러닝 기법을 통해 샘플 데이터를 생성하고 데이터 분석을 수행하였다

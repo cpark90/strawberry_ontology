@@ -4,15 +4,16 @@ type: knowledge
 title: "Low sugar"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W170, W251, W333, W473, W479, W480, W482, W488]
+agreement: [PDF1, W333, W482]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, au, jp]
 ---
 # Low sugar
 
@@ -40,6 +41,17 @@ Low sugar arises because, from March to May, the temperature rises, the maturati
 - **Sugar content of Seolhyang**: the sugar content is 10 to 11 °Brix, and in winter the acidity is low and the juice is abundant, so the taste is good (PDF1 p6).
 - **Harvest stage**: harvesting fruit that is 80% colored is advantageous (PDF1 p44).
 
+## Second sources
+
+- **Temperature before harvest**: in five cultivars in pots in Queensland [W479.q02] the soluble solids fell from 8.6 to 6.8% as the daily mean of the eight days before harvest rose from 14.5 to 19.5 °C [W479.q01]. Seolhyang in a Korean greenhouse shows the same direction with the growing degree days [W333.q09].
+- **Temperature by stage**: in day-neutral strawberry 16 to 23 °C early in the development of the fruit went with more sugar [W480.q02], 7 to 15 °C in the last 15 days raised it further, and above 24 °C at any stage lowered it [W480.q01].
+- **Constant temperature**: Seolhyang held 7.4 °Brix at 20 °C [W488.q02], 6.5 °Brix at 22.5 °C [W488.q03] and 7.2 °Brix at 25 °C [W488.q04]; Maehyang showed no significant difference [W488.q05]. The values are below the 10 to 11 °Brix of PDF1 p6 for Seolhyang; the plants stood in pots.
+- **Mechanism in spring**: the fruit colors and ripens before the sugar has risen [W333.q13]. This agrees with PDF1 p50. The Japanese ministry gives the same cause, a short ripening period in heat, for light fruit with little sugar [W482.q06].
+- **Light**: under low temperature and little sunshine the sugar falls by 2 to 3 °Bx through weak photosynthesis [W170.q34]. Shading of 30 and 50% lowered sugar and fruit size [W333.q02].
+- **Leaf area**: in Seolhyang with half of the leaves removed, 4 leaves left [W473.q04], the fruit held 5.7 °Brix, 2.1 °Brix less than without removal [W473.q03], and the number of fruits per plant was 8.2 against 13.8 [W473.q01].
+- **Fruit load**: in elevated hydroponics in January the first cluster of Seolhyang held 11.56 °Brix at 20 fruits per plant and 10.96 °Brix without thinning [W251.q13]. PDF1 p50 names the fruit load without a number.
+- **Measure**: evaporative cooling, reflective covers of low tunnels or shade cloth shorten the time above 24 °C [W480.q03]. Shade against heat and the loss of sugar through shade stand against each other; no source gives the point of balance.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -56,3 +68,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The sugar content of 10 to 11 °Brix concerns the cultivar Seolhyang (PDF1 p6); the unit gives no sugar content for other cultivars.
 - The use for diagnosis of the image `PDF1-p044-03` is marked ambiguous.
 - The statements carry a page and no ground id.
+- The effect of temperature on Seolhyang is not uniform: W333 found a fall with the degree days, and W488 found the lowest value at 22.5 °C and not at 25 °C.
+- W479 gives soluble solids in per cent and the Korean sources in °Brix.

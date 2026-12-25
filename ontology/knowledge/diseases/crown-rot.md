@@ -4,15 +4,17 @@ type: knowledge
 title: "Crown rot"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W563, W569, W570, W571, W573]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [DIS_ROOT_CROWN_DIFFERENTIAL, DIS_NEOPESTALOTIOPSIS, DIS_PHYTOPHTHORA, DIS_FUSARIUM_WILT_RACES]
 ---
 # Crown rot
 
@@ -52,6 +54,26 @@ of PDF1 p85.
 - **Product lists**: the source lists 7 registered products, 2 unregistered products and 2 eco-friendly products for crown rot
   [PDF1.p113.q02]. A product name is a regulated fact and is checked against the pesticide register of the country before use.
 
+## Second sources
+
+### Pathogens found in Korean outbreaks
+
+A browning of the crown is a sign shared by several pathogens, and Korean studies report different ones for outbreaks.
+
+| place and time | finding | source |
+|---|---|---|
+| Sancheong and Hamyang, nursery greenhouses, June 2019 | crown and root rot with browning of the inner crown, delayed growth and poor rooting | [W569.q01] [W569.q02] |
+| the same outbreak | caused by Neopestalotiopsis clavispora | [W569.q03] |
+| Sangju, greenhouse, August 2020 | severe crown and root rot | [W571.q01] |
+| the same outbreak | Fusarium oxysporum f. sp. fragariae, F. solani and Plectosphaerella cucumerina | [W571.q02] |
+| Gyeongbuk, vinyl houses, from October 1997 | wilt and death by Phytophthora cactorum | [W570.q01] [W570.q02] |
+
+- The incidence in the fields of the 2019 outbreak was small, within 5 per cent [W569.q04].
+- A source of Wisconsin states that plants from cold storage are very susceptible to crown rot and can decline within a month of
+  planting [W573.q10], and that spores infect through wounds, so wounding at transplanting is kept low [W573.q11].
+- The management of crown rots differs with the pathogen, so a sample goes to a diagnostic clinic [W563.q03]; the signs that separate the
+  diseases stand in [root-and-crown-differential.md](root-and-crown-differential.md).
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -82,3 +104,5 @@ The diagnostic images of the source pages that this unit cites. The store and th
   under their ground ids.
 - **Count of products**: the statement of preventive spraying [PDF1.p085.q12] runs its product names together without full
   punctuation, so the count of products in it is undetermined.
+- **Name**: the crown browning of PDF1, under cold water drops at 25 °C or below, is not identified with a named pathogen by that
+  source, and the studies of outbreaks do not describe it.

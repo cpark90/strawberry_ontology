@@ -1,0 +1,14 @@
+id	locator	quote
+W531.q01	introduction	Each heating system component should be inspected annually before the heating season.
+W531.q02	standby generator	Start and run weekly.
+W531.q03	standby generator	Drain and refill generator fuel tanks.
+W531.q04	standby generator	Check the operation of the alarm system.
+W531.q05	vent system	Check vents for free operation.
+W531.q06	thermal blankets	Operate through a complete cycle.
+W531.q07	thermal blankets	Check that all seals are closing properly.
+W531.q08	control	Check for accuracy of thermostats with a thermometer.
+W531.q09	control	Insure that heating and cooling cycles or stages do not overlap.
+W531.q10	control	Make sure that thermostats are located near to or at plant level.
+W531.q11	control	Make sure that thermostats are not exposed to nearby heat sources.
+W531.q12	unit heater (forced air)	Check heat exchangers for cracks and carbon and dirt buildup.
+W531.q13	unit heater (forced air)	Insure that adequate outside air is available to burners.

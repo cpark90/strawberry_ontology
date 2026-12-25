@@ -4,7 +4,7 @@ type: knowledge
 title: "Common faults of fertigation in hydroponic strawberry and how each shows"
 status: draft
 domain: cropping-systems
-sources: [W180, W183, W184, W185, W186, W187, W189, W197, W199]
+sources: [W180, W183, W184, W185, W186, W187, W189, W197, W199, W417, W688, W692, W693, W694, W884, W885]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [CV_SEOLHYANG]
-  region: [kr, us]
+  region: [kr, us, jp]
 relations:
-  related_to: [CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_HYDROPONIC_WATER_QUALITY, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, CROP_HYDROPONIC_RECIRCULATION_AND_DRAINAGE_DISINFECTION, SUB_SALT_INJURY, SUB_NUTRIENT_AVAIL, NUT_FE, NUT_CA, NUT_K]
+  related_to: [CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_HYDROPONIC_WATER_QUALITY, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, CROP_HYDROPONIC_RECIRCULATION_AND_DRAINAGE_DISINFECTION, SUB_SALT_INJURY, SUB_NUTRIENT_AVAIL, NUT_FE, NUT_CA, NUT_K, CROP_HYDROPONIC_DRIP_HARDWARE_AND_UNIFORMITY, CROP_HYDROPONIC_STOCK_TANKS_AND_COMPATIBILITY, CROP_HYDROPONIC_ION_CORRECTION_FROM_ANALYSIS]
 ---
 # Common faults of fertigation in hydroponic strawberry and how each shows
 
@@ -64,11 +64,31 @@ This unit gathers, from the sources read, the faults of the solution, of the wat
 | sodium and chloride of the raw water in a closed loop | a gradual accumulation of Na and Cl; lower yield at the high mixing levels | same | [W189.q21] [W189.q22] |
 | drainage EC left to rise | a drainage EC that peaks at about 2.0 | same | [W189.q17] |
 
+## Faults of the hardware
+
+| fault | how it shows | what the source does or advises | ground |
+|---|---|---|---|
+| uneven supply along the bench | uneven growth and no stable yield | uniformity test with at least 16 containers | [W417.q17] [W694.q01] |
+| worn pump, narrow pipe, worn or clogged emitters | less water than planned | pressure gauges at several points | [W694.q07] [W694.q08] |
+| iron and the bacteria that live on it | reddish brown slime near the emitters | aeration of the water before the system | [W693.q12] [W693.q11] |
+| calcium salts | white film around the emitters | acid of pH 4.0 or lower for 30 to 60 minutes | [W693.q13] [W693.q10] |
+| rate of the injector wrong | volume of concentrate does not fit the volume of water | calibration by the two volumes | [W694.q06] |
+| injector mounted against the flow | no injection | mount in the direction of the flow | [W692.q09] |
+| pump stops in a culture without substrate | the roots receive no water and no nutrients | a substrate holds a reserve between two irrigations | [W688.q20] |
+
+The limits of the use of acid in a planted bench stand in the unit on drip hardware.
+
+## Second sources
+
+1. **Compound fertilizer in both tanks**: nearly the same compound in tanks A and B cannot hold the standard solution; single fertilizers are advised [W884.q11].
+2. **Boron from the well**: a raw water of 0.803 mg/L held more boron than the whole target of 0.5 [W885.q05]. The boron of the sheet is cut and the water is diluted [W885.q03] [W885.q06].
+3. **Falling pH**: a supply of pH 7.1 and EC 1.0 left as a drainage of pH 6.0 and EC 1.5 on a farm with overgrowth and tip burn [W885.q09].
+
 ## Limits
 
 - The rows join a fault and a sign as one source states them; no source read gives a complete key from symptom to cause, and one sign has several causes (a low pH follows from a high concentration and from weak roots) [W184.q07] [W187.q09].
 - The bicarbonate rows are measured on mother plants in propagation, not on fruiting plants [W197.q07].
 - The sodium threshold of 80 ppm disagrees with the value of 30 mg/L of a later page of the same authority; the unit on water quality holds both [W180.q02].
-- No source read describes the faults of the hardware (blocked emitters on the bench, a failed injector, uneven pressure along the line) with their signs for strawberry.
+- The faults of the hardware stand on American guides for drip irrigation and container crops in general [W693.q12] [W694.q07]; for strawberry only the uneven growth after uneven supply is stated [W417.q17].
 - No source read states leaf-tissue or sap values by which a fault of the solution is confirmed.
 - The EC of 4.58 dS/m of fresh coir is from an abstract that does not give the method of measurement [W199.q02].

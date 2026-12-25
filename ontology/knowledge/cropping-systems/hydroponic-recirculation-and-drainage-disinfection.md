@@ -4,7 +4,7 @@ type: knowledge
 title: "Recirculating and run-to-waste hydroponics of strawberry: reuse of the drainage, ion correction and disinfection"
 status: draft
 domain: cropping-systems
-sources: [W186, W188, W189, W190, W194]
+sources: [W186, W188, W189, W190, W194, W691, W697]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [CV_SEOLHYANG]
   region: [kr, nl]
 relations:
-  related_to: [CROP_HYDROPONIC_WATER_QUALITY, CROP_HYDROPONIC_NUTRIENT_SOLUTION_RECIPES, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, NUT_NA, NUT_CL, NUT_K]
+  related_to: [CROP_HYDROPONIC_WATER_QUALITY, CROP_HYDROPONIC_NUTRIENT_SOLUTION_RECIPES, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, NUT_NA, NUT_CL, NUT_K, CROP_HYDROPONIC_ION_CORRECTION_FROM_ANALYSIS]
 ---
 # Recirculating and run-to-waste hydroponics of strawberry: reuse of the drainage, ion correction and disinfection
 
@@ -80,10 +80,28 @@ The article concludes that under control by EC alone the accumulation of salt ha
 2. In a closed system the concentrations of the elements in the water are not to exceed the maximum uptake of the crop [W188.q07].
 3. For strawberry in recirculating water the target in the root environment is Na below 4 mmol/L and Cl below 4 mmol/L [W188.q10].
 
+## Second sources
+
+The Rural Development Administration of Korea describes five steps of recirculating culture on the example of tomato:
+
+| step | content | ground |
+|---|---|---|
+| 1 | analysis of the raw water before the crop and when its quality changes | [W697.q01] |
+| 2 | stock solutions in which calcium, iron with phosphate, and sulfate do not meet | [W697.q02] |
+| 3 | analysis of the drainage every two weeks, and a solution made up by the result | [W697.q03] |
+| 4 | a disinfection device of proven effect, checked at regular times | [W697.q04] |
+| 5 | drainage and raw water mixed to a fixed ratio or a fixed EC | [W697.q05] |
+
+1. The mixing EC of 1.0 to 1.5 dS/m is for tomato [W697.q06]. For strawberry the experiment above found less yield at 1.2 than at 0.6 dS/m [W189.q22], so the tomato value is not carried over.
+2. For tomato in winter all drainage can be reused; from April its volume rises and a part is discarded when the mixing EC is low [W697.q07].
+3. Ultraviolet light and ozone break a part of the iron chelate, which is replaced after the disinfection [W691.q41].
+4. A Dutch handbook calls water with more than 1.5 mmol/L of sodium unsuitable for recirculation, since the sodium rises further in the loop [W691.q01].
+5. Strawberry held 3,009 ha, or 53.4 percent, of the hydroponic area of Korea in 2021 [W697.q08].
+
 ## Limits
 
 - Only one method of disinfection was read, sand filtration with hydrogen peroxide, and it is the method of an experiment, not a tested recommendation. No source read states a dose or an effect of disinfection by ultraviolet light, heat, ozone or slow sand filtration for strawberry [W189.q09].
-- The briefing W190 gives no dilution ratio and no reuse standard for strawberry; the manual it names was not read.
+- The briefing W190 gives no dilution ratio and no reuse standard for strawberry, and the dilution of W697 is for tomato [W697.q06]; the manual it names was not read.
 - The savings of W190 and the shares of culture are dated facts of Korea; the planned share is a plan [W190.q07].
 - Experiment 1 and experiment 2 of W189 differ in the solution, in the raw water and in the season, so the two are not one comparison.
 - The Dutch limits are of 2003 and for Dutch glasshouse culture [W188.q10].

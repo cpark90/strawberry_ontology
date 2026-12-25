@@ -1,0 +1,15 @@
+id	locator	quote
+W555.q01	2.1 The GreenLight model	The model considers three attributes of the greenhouse climate: energy balance, carbon balance, and vapour balance.
+W555.q02	2.1.1 Energy balance	The Vanthoor model includes 13 state variables describing the temperatures of greenhouse objects
+W555.q03	2.1.1 Energy balance	4 state variables were added: TLamp, TIntLamp, TGroPipe, and TBlScr, expressing the temperature of the top-lights, the inter-lights, the grow pipes, and the blackout screen
+W555.q04	2.1.1 Energy balance	control inputs are expressions varying from 0 to 1, where 0 indicates no action (a switched off lamp, a closed heating valve, an open screen), and 1 indicates action at full capacity
+W555.q05	2.2 Model evaluation	tomato plants (Solanum lycopersicum cv. Sunstream) were grown in Bleiswijk, the Netherlands
+W555.q06	2.2 Model evaluation	Data from 20 October 2009 to 9 February 2010 (112 days), given in 5-min intervals, was used.
+W555.q07	Table 3, columns HPS and LED	RMSE TAir 2.04 1.74; RMSE RHAir (%) 8.50 5.52; RMSE CO2 (ppm) 347 361; RRMSE CO2 (%) 34.1 34.7
+W555.q08	Table 3, columns HPS and LED	Measured heating (MJ m−2) 435 785; Simulated heating (MJ m−2) 486 778; RE heating (%) 11.6 0.92
+W555.q09	4 Discussion	where an RRMSE of 10% or less is considered a good fit
+W555.q10	4 Discussion	The model also showed a systematic error in simulated relative humidity. Since both the HPS and LED compartments showed an overestimation of humidity
+W555.q11	4 Discussion	the actual injection rate was unfortunately not recorded
+W555.q12	Abstract	The model is freely available as open source MATLAB software
+W555.q13	Abstract	Greenhouse models are important tools for the analysis and design of greenhouse systems and for offering decision support to growers.
+W555.q14	2.2.1 Parameter estimation	several parameters describing the greenhouse structure were modified to describe the compartments used in the current study

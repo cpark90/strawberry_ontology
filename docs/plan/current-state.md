@@ -32,8 +32,11 @@ the system of disease-free plants (D14-a), the growing methods of Japan (D15-a) 
 fetched the sources of each batch again and corrected the units; what stays open is listed in
 [`../research/new-knowledge-review.md`](../research/new-knowledge-review.md). The units stay `draft`.
 
-Known gaps are bacterial wilt, which has no unit, and the domains nutrients, physiological disorders and root zone, which rest on the
-first three sources. Some documents were registered as two or more source units by separate surveys; they share a `family`, so they
+The domains nutrients, physiological disorders and root zone received
+independent second sources (D18-a). Every domain was then audited, deepened and extended
+(D19-a), and the domain `control` was added (D20-a). Bacterial wilt has no unit: two surveys were stopped by a safeguard of the model.
+Four readers put 40 questions each to the knowledge base before the last round of additions; their result stands in
+[`../research/reader-test.md`](../research/reader-test.md). Some documents were registered as two or more source units by separate surveys; they share a `family`, so they
 count as one source.
 
 ## Open

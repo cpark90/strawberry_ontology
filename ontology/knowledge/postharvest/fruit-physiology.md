@@ -4,7 +4,7 @@ type: knowledge
 title: "Physiology of the harvested strawberry: respiration, ethylene, water loss and softening"
 status: draft
 domain: postharvest
-sources: [W242, W245, W246, W247, W248, W249, W250, W254, W255]
+sources: [W242, W245, W246, W247, W248, W249, W250, W254, W255, W772, W774, W778]
 confidence: moderate
 applies_to:
   system: [all]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [all]
   stage: [postharvest]
   cultivar: [all]
-  region: [us, kr]
+  region: [us, kr, jp]
 relations:
-  related_to: [POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, HARV_MATURITY_AND_COLORING_STAGE, BOT_FRUIT_DEVELOPMENT_AND_RIPENING]
+  related_to: [POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, HARV_MATURITY_AND_COLORING_STAGE, BOT_FRUIT_DEVELOPMENT_AND_RIPENING, CV_DAEWANG, CV_SEOLHYANG]
 ---
 # Physiology of the harvested strawberry: respiration, ethylene, water loss and softening
 
@@ -79,6 +79,19 @@ the United States and the limits of water loss that Korean studies use.
   gives this as the ground for precooling and cold storage to keep the texture of the fruit [W245.q11].
 - Fruit picked at 15:00 in May and stored at 10 °C without precooling had the lowest firmness on day 2 [W245.q17].
 
+## Second sources
+
+- Coloring goes on after picking: fruit of Daewang and Seolhyang picked at 50 % coloring held more anthocyanin after 10 days than fully
+  colored fruit at picking, Seolhyang at 4 °C excepted [W774.q11].
+- Less ripe fruit stays firmer through storage. After 10 days at 15 °C fruit picked at 50 % coloring had 0.25 N per mm²
+  in Daewang and 0.22 in Seolhyang, against 0.14 and 0.13 in fruit picked fully colored [W774.q07]. The study judges fruit below
+  0.14 N per mm² hard to trade [W774.q08].
+- At picking Daewang had 0.32 N per mm² at 50 % and 0.25 at 100 % coloring, Seolhyang 0.26 and 0.15 [W774.q05].
+- A Japanese study names a weight loss of 6 % as the accepted limit [W778.q13], as two of the Korean papers do [W248.q12]
+  [W254.q10].
+- In closed film packages of Maehyang the ethylene stood at about 2.0 µL per litre after 21 days, the same under every film
+  [W772.q13].
+
 ## Limits
 
 - The Florida circular takes its respiration rates from the edition of 1986 of the handbook whose edition of 2016 is
@@ -88,4 +101,6 @@ the United States and the limits of water loss that Korean studies use.
 - The limit of weight loss is 3 % in one Korean study [W245.q08] and about 6 % in two others [W248.q12] [W254.q10].
 - The limit of 3 to 10 % water loss is stated for fruit vegetables in general and is cited by the Korean studies from
   older literature; no source read states a measured limit for a Korean cultivar.
+- The paper on ripeness states the firmness of Daewang as 46 and 61 % above that of Seolhyang [W774.q06]; the values it gives
+  [W774.q05] lead to about 23 and 67 %. The values are stored, and the percentages are not used.
 - No source read states a respiration rate measured on Seolhyang or on another Korean cultivar.

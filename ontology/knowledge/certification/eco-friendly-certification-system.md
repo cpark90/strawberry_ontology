@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [CERT_ORGANIC_CRITERIA, CERT_PESTICIDE_FREE_CRITERIA, CERT_ECO_FRIENDLY_LABEL, CERT_FARM_RECORDS]
+  related_to: [CERT_ORGANIC_CRITERIA, CERT_PESTICIDE_FREE_CRITERIA, CERT_ECO_FRIENDLY_LABEL, CERT_FARM_RECORDS, CERT_COSTS_AND_SUPPORT, CERT_INSPECTION_AND_SANCTIONS]
 ---
 # The Korean certification of environment-friendly produce: organic and pesticide-free
 
@@ -89,6 +89,13 @@ inspection runs and how long a certification lasts. The criteria of each kind st
   body confirmed as managed by the organic method [W201.q02]. A grower who plans organic strawberries therefore enters the
   yearly inspection of a certification body at the start of the conversion and not at its end.
 
+## Cost and consequences in short
+
+- An application or a renewal costs a fee of 50,000 won [W200.q71], [W200.q73], and travel, inspection and analyses come on top
+  [W200.q70], [W200.q75]. `CERT_COSTS_AND_SUPPORT` holds the items and the public support.
+- The use of a synthetic pesticide cancels either certification at the first case [W200.q86], [W200.q83]; a residue from drift leads
+  first to an order to correct [W200.q82], [W200.q84]. `CERT_INSPECTION_AND_SANCTIONS` holds the measures.
+
 ## Limits
 
 - The unit reports statutes of one country at the dates named in the summary. Each is amended often; the version in force is
@@ -98,5 +105,5 @@ inspection runs and how long a certification lasts. The criteria of each kind st
   is a reading of the wording on produce not based on soil [W200.q17]; no source read states it for strawberry by name.
 - The growing period is defined from sowing [W201.q46]. No source read states how it is counted for a strawberry crop set with
   transplants, nor in which of the two classes of crop strawberry is placed.
-- The fees of certification, the list of certification bodies and the sanctions for a breach were not read.
+- The list of certification bodies was not read.
 - The number of certified strawberry farms and the share of each kind were not read; no source read states them.

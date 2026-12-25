@@ -1,0 +1,14 @@
+id	locator	quote
+W770.q01	Table of kinds, film	멀칭비닐(로덴, 하이덴), 하우스용 비닐 등
+W770.q02	Table of kinds, not recyclable	반사필름, 차광망, 일본 수입비닐(pvc혼합재질), 보온덮개 폐부직포, 거름포대
+W770.q03	Way of delivery, film	이물질(수분, 자갈, 흙 등)을 최대한 제거하여 재질 및 색깔별로 구분 하여 묶거나 말아서 배출
+W770.q04	Way of delivery, pesticide containers	농약을 완전히 사용한 후, 종류별(유리병, 플라스틱병, 봉지류)로 구분하여 그물망 또는 포대에 담아서 배출
+W770.q05	Way of delivery, pesticide containers	농약이 남아 있는 경우, 통 채로 유해폐기물수거함에 배출
+W770.q06	Way of delivery, not recyclable	종량제봉투 또는 대형폐기물로 수수료 지불 후 처리
+W770.q07	Note on dumping and burning	불법투기 및 불법 소각 시 100만원 이하의 과태료 부과
+W770.q08	Table of the collection payment, film	A등급 : 140원/kg B등급 : 100원/kg
+W770.q09	Table of the collection payment, containers	농약플라스틱 : 1,600원/kg 농약봉지류 : 3,680원/kg
+W770.q10	Table of the collection payment, budget	당해연도 예산 범위 내 지급
+W770.q11	Place of delivery	공동집하장 또는 마을별 보관 및 수거가능 장소
+W770.q12	Way of delivery, fertilizer bags	비료포대의 경우 이물질을 완전히 제거한 후 재활용품 분리배출 가능
+W770.q13	Containers resembling pesticide bottles	착색제, 영양제, 친환경유기농자재 등

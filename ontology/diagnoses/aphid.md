@@ -4,8 +4,8 @@ type: diagnosis
 title: "Aphid risk"
 status: draft
 aliases: [DGN_APHID]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W220, W222]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  grounded_in: [PEST_APHID]
+  grounded_in: [PEST_APHID, IPM_APHID_PARASITOIDS]
   consumes: [terms]
 ---
 # Aphid risk
@@ -73,6 +73,16 @@ The ground records that state the rows: `C1` [PDF1.p094.q01]; `C2` [PDF1.p031.q0
 - **Natural enemies**: ladybird beetles, lacewings, hoverflies and parasitoid wasps are the natural enemies [PDF1.p094.q14].
 - **Products**: the source names four products that are used [PDF1.p094.q15]; a product name is a regulated fact and is checked
   against the pesticide register of the country before use.
+
+## Measures by practice
+
+The table states for which practice a measure of the further sources stands. A measure of the section above that names a product is used under a practice only where the register or the certifier permits it.
+
+| practice | measure | source |
+|---|---|---|
+| pesticide-free | Aphidius colemani with a barley banker plant, 1 to 3 releases | [W222.q05] [W222.q06] |
+| organic | insecticidal soap, azadirachtin, neem oil or pyrethrin | [W220.q30] |
+| all | no excess nitrogen | [W220.q25] |
 
 ## Priors
 

@@ -4,7 +4,7 @@ type: knowledge
 title: "Relative humidity and vapour pressure deficit: targets and the response to humidification by day"
 status: draft
 domain: environment
-sources: [W320, W324, W337, W338, W339]
+sources: [W320, W324, W337, W338, W339, W435, W844, W845]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [jp, us, kr]
+  region: [jp, us, kr, nl]
 relations:
-  related_to: [ENV_RH, PHY_TIP_BURN, DIS_GRAY_MOLD, ENV_TARGETS_CO2_ENRICHMENT, ENV_CONTROL_VENTILATION_AND_DEHUMIDIFICATION, ENV_CONTROL_CLIMATE_STRATEGY_BY_STAGE]
+  related_to: [ENV_RH, PHY_TIP_BURN, DIS_GRAY_MOLD, ENV_TARGETS_CO2_ENRICHMENT, ENV_CONTROL_VENTILATION_AND_DEHUMIDIFICATION, ENV_CONTROL_CLIMATE_STRATEGY_BY_STAGE, ENV_CONTROL_HEAT_PUMP_HEATING_AND_DEHUMIDIFICATION]
 ---
 # Relative humidity and vapour pressure deficit: targets and the response to humidification by day
 
@@ -83,6 +83,30 @@ the fully open side vents [W337.q09].
    [W338.q04].
 4. Continuous high humidity reduced transpiration and caused tipburn in strawberry [W338.q10].
 
+## Second sources
+
+### The night
+
+| source and place | deficit or humidity at night | result | ground |
+|---|---|---|---|
+| W844, Arizona, floating cover from sunset to sunrise for 40 days | mean 0.09 kPa under the cover against 0.88 kPa in the house | calyx burn 16.7 against 48.6%, tipburn 9.0 against 47.2% | [W844.q01] [W844.q02] [W844.q06] |
+| W844, the same house, mist below the troughs | 95%, which is 0.09 kPa at 15 °C, for 3 hours | reached by 5 minutes of mist every 20 minutes for 3 to 4 hours after sunset | [W844.q04] |
+| W435, Netherlands, house with active dehumidification, 8 January to 1 April | most readings at a humidity deficit of 2 to 3 g per m3 | a higher deficit raised the transpiration and the water to be removed | [W435.q26] [W435.q27] [W435.q28] |
+
+1. Drops at the leaf margin in the morning mark a night that was humid enough: they appear at a deficit below 0.1 kPa, above about 95% at
+   15 °C [W844.q03]. The 3 hours at 95% are the rule of the resource of Ohio as well [W320.q18]; both come from the same research
+   group, so the second does not confirm the first.
+2. The trial of Arizona saw no more disease, since the leaves were dry by day at a mean of 1.6 kPa [W844.q02]. The page ties this to the
+   dry climate of the day [W844.q05], so the result does not carry over to a house that stays humid by day.
+
+### The day
+
+In five summer trials with Elsanta at 50, 70 and 90% by day [W845.q01], 65 to 75% was the optimum [W845.q02]. Extreme humidity lowered
+the firmness and the shelf life [W845.q04]; in some trials it lowered the yield through a poorer fruit set [W845.q05], and in some trials high
+humidity brought more tipburn [W845.q03]. The Japanese article states the same harm and cites this work for the tipburn [W338.q10], so it is no
+independent confirmation. The optimum lies above the 40 to 60% of
+the resource of Ohio [W320.q19].
+
 ## Limits
 
 - The range of 8 to 12 hPa is a citation of work of 2002 that was not read in this task [W338.q02] [W339.q08]. The two mist
@@ -95,8 +119,8 @@ the fully open side vents [W337.q09].
   [W338.q10].
 - The yield trial has one humidified and one control greenhouse [W337.q11] and four Japanese cultivars; no source read
   tests humidification by the deficit on a Korean cultivar.
-- No Korean official source read states a target of the vapour pressure deficit, and no source read gives a humidity target
-  by growth stage. The daytime humidity of 40 to 60% of the resource of the United States [W320.q19] and the humidity values
+- No Korean source read states a target of the vapour pressure deficit for the day or the night, and no source read gives a
+  humidity target by growth stage. The night values come from Arizona and the Netherlands. The daytime humidity of 40 to 60% of the resource of the United States [W320.q19] and the humidity values
   of the first source in the unit ENV_RH stand side by side; a reviewer compares them.
 - The yield in grams of the mist trial stands in a table of the article that was not read number by number, so no yield
   value is rendered here.

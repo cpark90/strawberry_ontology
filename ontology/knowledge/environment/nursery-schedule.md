@@ -4,8 +4,8 @@ type: knowledge
 title: "Nursery schedule"
 status: draft
 domain: environment
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W140, W142, W143, W147, W622]
+confidence: moderate
 applies_to:
   system: [nursery]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [mother-plant, runner-propagation, flower-induction, transplanting]
   cultivar: [CV_SEOLHYANG]
   region: [kr]
+relations:
+  related_to: [PROP_NURSERY_CALENDAR, PROP_MOTHER_PLANT_MANAGEMENT, ENV_NURSERY_SHADING_AND_SUMMER_CLIMATE, ENV_FLOWER_CALENDAR]
 ---
 # Nursery schedule
 
@@ -84,6 +86,22 @@ differentiates, is very important [PDF1.p006.q22].
 - **Shading and soil temperature**: the management of shading and of the soil temperature is cross-linked with
   [temperature/](temperature/) and [facilities/](facilities/).
 
+## Second sources
+
+| work | first source | other Korean sources | comparison |
+|---|---|---|---|
+| mother plants in the nursery | April 1 [PDF1.p006.q13] | March [W140.q14]; by late March [W142.q01] [W147.q04]; middle of March [W622.q07] | the others are earlier |
+| mother plants in pots before that | March 1 [PDF1.p006.q12] | one month before planting [W147.q03] | same lead |
+| daughter plants taken | end of April to early July [PDF1.p005.q18] [PDF1.p005.q19] | those emerging from late April, complete by middle of June to middle of July [W147.q07]; complete by the end of June [W622.q07] | about the same |
+| nutrition for flower buds | phosphate from August 1 [PDF1.p006.q17] | supply of nutrients stopped from early August [W147.q12] | same season, different measure |
+| transplanting of pot plants | September 10 on elevated beds [PDF1.p006.q19] | September 5 to 10 [W147.q47] | about the same |
+| transplanting of field plants | about September 20 in soil [PDF1.p006.q19] | September 15 to 20 [W147.q47] | about the same |
+
+- **Age of the plant**: the national manual of 2011 uses plants of 50 to 60 days [W147.q45] with a crown of 8 to 10 mm in August
+  [W147.q37]. A later page of the same agency asks for 70 days or more and a crown of about 1 cm [W143.q07].
+- **Cutting from the mother plant**: the daughter plants are cut free in turn from late August [W147.q13].
+- **Shade**: a shade of 30 to 50% stands from June to August [W147.q06].
+
 ## Limits
 
 - The schedule is that of the cultivar Seolhyang in the region of the source; the source wording of [PDF1.p005.q17] names the
@@ -91,3 +109,6 @@ differentiates, is very important [PDF1.p006.q22].
 - The source does not define the maturation work that follows the taking of daughter plants [PDF1.p005.q19]; the term is
   rendered literally.
 - The source does not define the pinning work of [PDF1.p006.q15] and [PDF1.p006.q16]; the term is rendered literally.
+- The planting of the mother plants differs between April 1 [PDF1.p006.q13] and March [W140.q14] [W142.q01] [W622.q07]; the
+  first source speaks for its own region [PDF1.p005.q17].
+- The age of the plant at transplanting differs: 50 to 60 days [W147.q45] against 70 days or more [W143.q07].

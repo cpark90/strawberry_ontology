@@ -1,0 +1,13 @@
+id	locator	quote
+W779.q01	Introduction	기존 딸기의 품질은 선별 전문가가 육안으로 외관을 평가하고, 전자 저울로 무게를 측정하여 크기별로 선별하 고 있다.
+W779.q02	Introduction	육안 선별은 작업자에 따라 주관적인 기준이 적용될 수 있어 선별 작업의 일관성이 저하될 수 있으며
+W779.q03	Materials and methods	매향, 설향, 싼타 품종의 딸기 시료를 각각 240, 240, 240개씩 총 720개를 수집 하였다.
+W779.q04	Materials and methods	딸기 시료를 37.3 cm·s-1 속도의 컨베이어로
+W779.q05	Table 1, Maehyang, both sides, validation	160 0.9531 1.129
+W779.q06	Table 1, Sulhyang, both sides, validation	160 0.9510 1.674
+W779.q07	Table 1, Ssanta, both sides, validation	160 0.9432 1.641
+W779.q08	Abstract	The discriminative accuracy (R2) and measurement error (RMSE) of the integrated weight prediction model of the three cultivars were 0.958 and 1.454 g, respectively.
+W779.q09	Materials and methods	비정상 형상 시료를 제외하였으며
+W779.q10	Results	딸기의 중량이 클 때 오차도 증가하는 경향을 보였다.
+W779.q11	Materials and methods	이 이진화 영상에서 계산된 딸기 과육의 픽셀 수를 설명변수(X, explanatory variable), 실제 딸기 중량을 반응변수(Y, response variable)로 설정하여
+W779.q12	Materials and methods	예측모델 검증하기 위해 동일품종 80개 시료에 대한 영상을 이용하였다.

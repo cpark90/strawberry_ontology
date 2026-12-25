@@ -4,7 +4,7 @@ type: knowledge
 title: "Target EC of the supplied nutrient solution by growth stage and season in hydroponic strawberry"
 status: draft
 domain: cropping-systems
-sources: [W180, W181, W183, W184, W185, W187, W188, W189, W194]
+sources: [W180, W181, W183, W184, W185, W187, W188, W189, W194, W382, W691, W698, W331, W884, W885, W887, W888, W890, PDF1, W472]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [CV_SEOLHYANG, CV_JUKHYANG]
-  region: [kr, us, nl]
+  region: [kr, us, nl, jp]
 relations:
-  related_to: [CROP_HYDROPONIC_NUTRIENT_SOLUTION_RECIPES, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_FORCING_CALENDAR, SUB_EC, SUB_SALT_INJURY]
+  related_to: [CROP_HYDROPONIC_NUTRIENT_SOLUTION_RECIPES, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_FORCING_CALENDAR, SUB_EC, SUB_SALT_INJURY, CROP_HYDROPONIC_ION_CORRECTION_FROM_ANALYSIS, CROP_HYDROPONIC_SEASON_START_AND_END, CROP_HYDROPONIC_SUMMER_SOLUTION_HIGHLAND, CROP_HYDROPONIC_TANK_SHEETS_KOREA]
 ---
 # Target EC of the supplied nutrient solution by growth stage and season in hydroponic strawberry
 
@@ -84,11 +84,41 @@ An experiment of the Protected Horticulture Research Institute supplied three le
 | closed-loop experiments | 1.2 | [W189.q14] |
 | coir slabs on a hanging gutter | 1.0 to 2.0 | [W194.q07] |
 
+## Second sources
+
+| source | country | stage | EC of the supply | ground |
+|---|---|---|---|---|
+| manual of Hokkaido, Tochiotome | jp | growth before flowering | 0.3 | [W382.q30] |
+| same | jp | fruit swelling | 0.3 to 0.5 | [W382.q31] |
+| same | jp | early and middle harvest | 0.3 to 0.6 | [W382.q32] |
+| same | jp | late harvest | 0.2 to 0.3 | [W382.q33] |
+| same manual, Suzuakane, summer-autumn | jp | early harvest | 0.3 to 0.6 | [W382.q34] |
+| Aomori, Suzuakane, summer-autumn | jp | planting to the first harvest truss | 0.3 to 0.6 | [W698.q06] |
+| Dutch handbook, substrate | nl | whole crop | 1.6 | [W691.q42] |
+
+The Japanese supply of 0.3 to 0.6 mS/cm [W382.q32] is about half as strong as the Korean leaflet with 0.6 to 1.6 dS/m [W181.q07], and the Hokkaido manual gives up to 600 mL per plant and day with it [W382.q32]; volume and concentration belong together. The Dutch value of 2016 agrees in size with the standard of 1.5 of 2003 [W188.q09].
+
+Further Korean statements, supply EC in dS/m:
+
+| source | after planting | to flowering | early and middle harvest | late or spring | ground |
+|---|---|---|---|---|---|
+| video of the national institute, 2013 | 0.4 to 0.6 for two weeks | 0.8 to 1.0 | 1.2 to 1.5 | 1.0 to 1.2 | [W888.q01] |
+| farm at Boryeong, 2019 | 0.4, then 0.6 after rooting | not stated | not stated | not stated | [W887.q05] |
+| field support at Paju, 2017 | plain water for 7 to 10 days, then 0.6 and rising in steps | not stated | not stated | not stated | [W890.q04] |
+| field support at Cheongju and Hwaseong, April 2026 | not stated | not stated | not stated | 1.2 to 1.4 | [W884.q10] [W885.q10] |
+| house of Gyeonggi with Goha, Goseul and Seolhyang | 0.7 | 0.9, then 1.0 | 1.2 to 1.4 at fruit swelling | not stated | [W331.q09] |
+
+1. By cultivar the video of 2013 holds a peak of 1.3 to be enough for Daewang, Seolhyang and Akihime, and 1.5 to be of use for Maehyang in the cold [W888.q03].
+2. The strength is changed in steps: a sudden change, or a supply of plain water alone, weakens the roots, and yield and quality fall short [W890.q05].
+
 ## Limits
 
 - The two Korean stage schemes disagree: the leaflet W181 gives ranges that reach 1.6 dS/m in January and February, and the Seolhyang standard that W183 tests peaks at 1.2 dS/m in the early harvest. Neither source states the dates at which a stage ends. Both stand as stated.
 - The Dutch standard solution of 1.5 stands above the Seolhyang standard of W183, the range of W189 and the American value, and inside the range of 1.2 to 1.6 dS/m that the leaflet W181 gives for January and February [W188.q09] [W181.q07]; the brochure is of 2003, names no cultivar and misprints the unit of the EC in this table.
 - The scenario of the Nongsaro video says that the concentration by growth stage follows a table on the screen; the table is not in the text read, so its values are absent here [W180.q03].
-- No source read states a target EC of the supply for the summer-autumn cropping type or for the raising of plants.
+- The Korean values for the summer-autumn cropping type stand in `CROP_HYDROPONIC_SUMMER_SOLUTION_HIGHLAND`; no source read states a target EC of the supply for the raising of plants.
 - The EC of the raw water is part of the EC of the supply; the experiment of W183 used raw water of EC 0.49 dS/m, so its levels are not comparable with a solution made from rainwater [W183.q04].
 - The yields of W183 are of one season in one house.
+- **Spring**: the leaflet lowers the supply to 1.0 to 1.2 from March [W181.q07] and the video to 1.0 to 1.2 late in the harvest [W888.q01]; the field support of April 2026 raises it to 1.2 to 1.4 because the crop is in harvest and the temperature rises [W884.q10]. Both farms of the field support ran at 1.0 to 1.1 [W884.q09] [W885.q09], which the advisers judged too weak, so the advice answers their case.
+- **Upper limit**: a farm record sees the roots brown slowly from 1.2 upward [PDF1.p039.q01] and puts the highest strength at about 1.5 [PDF1.p038.q03]; the leaflet reaches 1.6 in January and February [W181.q07], and the Dutch root zone stands at 2.0 [W188.q09].
+- **Tip burn**: it appeared at the lowest strength in one experiment [W183.q13], while a stronger solution raised it in another [W472.q03]. Both a weak and a strong solution can thus stand behind it.

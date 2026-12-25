@@ -1,0 +1,23 @@
+id	locator	quote
+W704.q01	Article 2	"내재해 설계기준"이란 강풍ㆍ대설 등 자연재해로 인한 원예ㆍ특작시설의 피해를 최소화하기 위하여 설계 시 기준이 되는 지역별 적설심과 풍속을 말한다.
+W704.q02	Article 2	"내재해형 시설규격"이란 내재해 설계기준에 적합하게 설계된 시설규격으로 농촌진흥청장에게 등록한 것을 말한다.
+W704.q03	Article 3	시설에 사용되는 자재의 종류와 규격, 시설의 설치 방법에 따른 서까래 간격, 가로대의 설치방법 등을 포함하여야 한다.
+W704.q04	Article 13	시설규격의 제원과 설계도, 시방서 등을 농촌진흥청 농사로 농업기술포털 홈페이지를 통해 공시한다.
+W704.q05	Addendum	이 고시는 발령한 날부터 시행한다.
+W704.q06	Annex 1, table 1, heading	지역별 설계기준 적설심(30년 빈도)
+W704.q07	Annex 1, table 1, 28 cm, Chungcheong	공주, 논산, 당진, 음성,
+W704.q08	Annex 1, table 1, 34 cm, Chungcheong	보은, 청원, 청주
+W704.q09	Annex 1, table 1, 26 cm, Chungcheong	청양, 충주, 홍성
+W704.q10	Annex 1, table 1, 20 cm, Gyeongsang	밀양, 사천, 양산, 영천,
+W704.q11	Annex 1, table 1, 20 cm, Gyeongsang	진주, 진해, 창녕, 창원,
+W704.q12	Annex 1, table 1, 30 cm, Jeolla	남원, 무주, 신안,
+W704.q13	Annex 1, table 1, 40 cm or more, Gangwon	강릉93, 고성79, 대관령167,
+W704.q14	Annex 1, table 2, heading	지역별 설계기준 풍속(30년 빈도)
+W704.q15	Annex 1, table 2, 28 m/s, Chungcheong	논산, 부여, 세종, 아산,
+W704.q16	Annex 1, table 2, 28 m/s, Chungcheong	영동, 옥천, 천안, 청원, 청주
+W704.q17	Annex 1, table 2, 26 m/s, Chungcheong	진천, 충주
+W704.q18	Annex 1, table 2, 32 m/s, Gyeongsang	밀양, 영주, 울산, 울주,
+W704.q19	Annex 1, table 2, 32 m/s, Gyeongsang	의령, 진주, 추풍령, 하동
+W704.q20	Annex 1, table 2, 26 m/s, Jeolla	곡성, 남원, 무주, 순천,
+W704.q21	Annex 1, table 2, 40 m/s or more, Gangwon	강릉40, 고성43, 대관령43,
+W704.q22	Annex 1, table 1, note	40이상 지역별 적설심 활용 권고

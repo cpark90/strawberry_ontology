@@ -4,7 +4,7 @@ type: knowledge
 title: "Nutrient availability"
 status: draft
 domain: substrate
-sources: [PDF2, PDF3]
+sources: [PDF2, PDF3, W498, W499, W500, W508, W509]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [SUB_PH, SUB_LIMING_SULFUR_AND_ORGANIC_MATTER, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION]
 ---
 # Nutrient availability
 
@@ -87,6 +89,28 @@ with the optimum ratios [PDF3.p005.q04], and the lime requirement and the buffer
 - **`NUT_P`, `NUT_FE`, `NUT_ZN`, `NUT_CU`**: the deficiency of these elements follows from an excess of phosphorus, from the pH
   and from insolubilization (PDF2 p8, PDF2 p18, PDF3 p5).
 
+## Second sources
+
+- **Phosphorus**: clay soils fix more phosphorus than sandy soils [W500.q15]. The mechanism of [PDF2.p008.q01] is the binding to
+  aluminium and iron in acid soil; the second source adds the texture and does not contradict it.
+- **Potassium, calcium and magnesium**: a high soil content of calcium and magnesium can lower the availability of potassium
+  [W500.q14]. This agrees with the antagonism of magnesium and potassium of [PDF2.p010.q07], in the reverse direction.
+- **Ratio of the cations**: the standard of Aichi for strawberry soil sets magnesium to potassium at 2.0 to 4.0 and calcium to
+  magnesium at 3.0 to 6.0 [W498.q01] [W498.q02]. The ratio 4K : 2Ca : 1Mg of [PDF3.p005.q04] places potassium above calcium and
+  magnesium. The standard is for the exchangeable cations of soil; the basis of the ratio of PDF3 is not stated in this unit.
+  The two are not on the same axis.
+- **Iron**: iron becomes more available as the soil pH falls, and too much lime can induce its deficiency [W500.q16]. This
+  agrees with the statements on pH in [ph.md](ph.md).
+- **Low and high pH**: in container media the nutrients dissolve so far below a pH of about 5.0 that they can become toxic to
+  most plants [W509.q05]; phosphorus, iron, manganese, zinc and boron are less available at a high pH [W509.q06].
+- **Leaf content and pH**: a low calcium content of strawberry leaves is often associated with acid soil and a low iron content
+  with a high pH [W499.q07].
+- **Exchange capacity and amendments**: the rate of sulfur for one and the same change of pH doubles from an exchange capacity
+  of 5 to one of 10 meq/100 g and again to one of 20 [W508.q03] [W508.q07]. This agrees with the buffering of [PDF2.p012.q01],
+  for the opposite direction of the pH.
+- **Lime requirement**: table 2-4 of PDF2 is damaged. Oregon and Washington give 1 to 5 tons of lime per acre by the buffer
+  value of the soil [W500.q07]; these numbers are for field soil and do not repair the table for peat.
+
 ## Limits
 
 - **OCR damage in the optimum ratio**: the context of the ratio 46:208:108 of PDF2 p18 is partly damaged by OCR; the elements to
@@ -95,3 +119,5 @@ with the optimum ratios [PDF3.p005.q04], and the lime requirement and the buffer
   two values kept here is undetermined.
 - **Order of adsorption**: the ground record of the order of adsorption (PDF2 p7) omits a passage after NH4+.
 - **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
+- **Lime requirement of peat**: no second source gives the lime requirement of a peat substrate, so the unit of the values of
+  table 2-4 stays undetermined.

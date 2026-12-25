@@ -4,7 +4,7 @@ type: knowledge
 title: "Daewang (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W125, W128, W135]
+sources: [W120, W125, W128, W135, W872]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -72,6 +72,12 @@ mildew the table of the same paper states a stronger resistance than that of Aki
 
 - A paper of 2016 states that Daewang was developed recently and was being distributed to farmers [W135.q06].
 - A figure published in 2022 gives Daewang 0.07 among the export items [W120.q03].
+
+## Second sources
+
+A research report of the Rural Development Administration classes Daewang as needing about 100 hours at or below 5 °C to break
+physiological dormancy [W872.q01] [W872.q02], gives 4 to 5 fruit per cluster as the most effective load for marketable yield
+[W872.q03], and states that high yield needs a transplant raised for 50 days or more [W872.q04].
 
 ## Limits
 

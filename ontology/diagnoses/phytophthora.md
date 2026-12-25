@@ -4,8 +4,8 @@ type: diagnosis
 title: "Phytophthora risk"
 status: draft
 aliases: [DGN_PHYTOPHTHORA]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -47,6 +47,11 @@ diseases prints its growth temperature as 28 to 20 °C [PDF1.p110.q02].
 - **Symptom on the roots and the crown (requires observation)**, `OBS_ROOT`: the root hairs soften and separate, the crown
   browns, and the plant wilts [PDF1.p090.q07]. When the roots are dug up, the tissue softens and separates [PDF1.p051.q06].
 
+Conditions of further sources:
+
+- The Korean agency names a condition of 25 °C [W142.q14].
+- Repeated cropping, over-wetting and poor drainage spread the disease with water [W142.q14]. Requires observation (`OBS_NONNUTRIENT`).
+
 | cond | polarity | terms | stat | strength | origin | basis | wording | group |
 |---|---|---|---|---|---|---|---|---|
 | C1 | supports | `any:rh.excess & obs:OBS_NONNUTRIENT=insufficient-ventilation` | mean | undetermined | n/a | n/a | none | `over-wetting` |
@@ -58,12 +63,17 @@ diseases prints its growth temperature as 28 to 20 °C [PDF1.p110.q02].
 | C7 | supports | `obs:OBS_SYMPTOM_PART=fruit & obs:OBS_SYMPTOM_PATTERN=water-soaked-grayish-brown-with-white-mold` | mean | undetermined | n/a | n/a | none | C7 |
 | C8 | supports | `obs:OBS_ROOT=root-hairs-soft-and-separating` | mean | undetermined | n/a | n/a | none | `root-observation` |
 | C9 | supports | `obs:OBS_ROOT=crown-brown` | mean | undetermined | n/a | n/a | none | `root-observation` |
+| `C10` | supports | `any:air-temp.phytophthora-agency` | mean | undetermined | n/a | n/a | none | `air-temp` |
+| `C11` | supports | `obs:OBS_NONNUTRIENT=repeated-cropping-and-waterlogging` | mean | undetermined | n/a | n/a | none | `over-wetting` |
+
+The ground records that state the added rows: `C10` [W142.q14]; `C11` [W142.q14].
 
 ## Terms
 
 | term | quantity | shape | a | b | c | d | origin | basis | note |
 |---|---|---|---|---|---|---|---|---|---|
 | `air-temp.phytophthora-growth` | `air-temp` | trapezoid | undetermined | 20 | 28 | undetermined | source | PDF1.p110.q02 | the growth temperature of the pathogen, printed as 28 to 20; the column of the table is in °C and names neither the air nor the soil |
+| `air-temp.phytophthora-agency` | `air-temp` | trapezoid | undetermined | 25 | 25 | undetermined | source | W142.q14 | temperature of the condition of the agency |
 
 ## Measures
 

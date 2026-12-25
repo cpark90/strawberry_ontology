@@ -1,0 +1,16 @@
+id	locator	quote
+W660.q01	Strawberry, principal growth stage 0	00 Dormancy: Leaves prostrate and partly dead 03 Main bud swelling
+W660.q02	Strawberry, principal growth stage 1	10 First leaf emerging 11 First leaf unfolded 12 2nd leaf unfolded
+W660.q03	Strawberry, principal growth stage 1	19 9 or more leaves unfolded
+W660.q04	Strawberry, principal growth stage 4	41 Beginning of stolon (runner) formation: stolons visible (about 2 cm long) 42 First daughter plant visible
+W660.q05	Strawberry, principal growth stage 4	43 Beginning of root development in first daughter plant 45 First daughter plant with roots (ready for planting) 49 Several daughter plants with roots (ready for planting)
+W660.q06	Strawberry, principal growth stage 5	55 First set flowers at the bottom of the rosette 56 Inflorescence elongating 57 First flower buds emerged (still closed)
+W660.q07	Strawberry, principal growth stage 5	58 Early balloon stage: first flowers with petals forming a hollow ball 59 Most flowers with petals forming a hollow ball
+W660.q08	Strawberry, principal growth stage 6	60 First flowers open (primary or A-flower) 61 Beginning of flowering: about 10% of flowers open
+W660.q09	Strawberry, principal growth stage 6	65 Full flowering: secondary (B) and tertiary (C) flowers open, first petals falling 67 Flowers fading: majority of petals fallen
+W660.q10	Strawberry, principal growth stage 7	71 Receptacle protruding from sepal whorl 73 Seeds clearly visible on receptacle tissue
+W660.q11	Strawberry, principal growth stage 8	81 Beginning of ripening: most fruits white in colour 85 First fruits have cultivar-specific colour
+W660.q12	Strawberry, principal growth stage 8	87 Main harvest: more fruits coloured 89 Second harvest: more fruits coloured
+W660.q13	Strawberry, principal growth stage 9	91 Beginning of axillary bud formation 92 New leaves with smaller lamina and shortened stalk visible
+W660.q14	Strawberry, principal growth stage 9	93 Old leaves dying, young leaves curling; old leaves of cultivarspecific colour 97 Old leaves dead
+W660.q15	Strawberry, footnote	Normally after the three leaf stage the bud development occurs in principal growth stage 5

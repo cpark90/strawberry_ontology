@@ -4,7 +4,8 @@ type: knowledge
 title: "Boron (B)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W452, W454, W455, W456, W458, W463, W464]
+agreement: [PDF2, W452, W456]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca, jp]
 relations:
   antagonizes: [NUT_CA, NUT_MG]
 ---
@@ -74,6 +75,19 @@ Boron binds with constituents of the cell wall and raises the stability of the c
 - **Calcium and magnesium ratios**: a high Ca/B ratio worsens the boron deficiency symptoms; a high Mg/B ratio worsens the boron deficiency symptoms (PDF3 p46).
 - **Calcium in the substrate**: when the Ca concentration of the substrate is excessively high, B uptake is inhibited and the content in the plant decreases (PDF2 p50).
 - **Differentiation of calcium and boron**: when the symptom appears at the apex under a high soil pH, boron deficiency is likely, and when the symptom appears under acid conditions of low pH, Ca deficiency is suspected [PDF2.p088.q04].
+
+## Second sources
+
+- **Leaf blade range**: 31 to 46 ppm before harvest [W451.q09] and 40 to 70 ppm in the main harvest [W451.q20] in Albion, 25 to 50 ppm in North Carolina [W450.q16], and 20 to 60 ppm in Ontario [W454.q03]. The laboratory of North Carolina names 22 ppm as its critical value [W450.q33]. The deficiency at 25 ppm or less of [PDF2.p088.q03] agrees in order of size; Ontario still holds 20 ppm as sufficient.
+- **Upper limit**: growth fell by 10% at 25.1, 44.2 and 62.5 mg/kg in the shoot of Keumhyang, Maehyang and Seolhyang [W458.q02]. The value of Keumhyang coincides with the deficiency limit of [PDF2.p088.q03]. The figure refers to the whole shoot of young plants, the limit of deficiency to dry weight without a named part.
+- **Toxicity**: symptoms on the lower leaves appeared above 2 mM in Keumhyang and 0.5 mM in Maehyang and Seolhyang [W458.q01]. PDF2, whose family the paper shares, names the 0.5 mM treatment as the first with the symptom in Maehyang and Seolhyang [PDF2.p090.q02]. Independent of it, the key of NC State places the toxicity on the mature leaves with necrosis from the margin [W455.q13], and North Carolina describes a scorching of the leaf edges [W450.q34]. Both agree with [PDF2.p089.q04].
+- **Interaction in excess**: iron in the shoot fell and zinc rose with the boron of the solution [W458.q03], and young leaves of Keumhyang and Seolhyang showed interveinal chlorosis [W458.q04].
+- **Deficiency at flowering and fruit set**: without boron in the solution tip burn began on new leaves and calyx after 2 to 3 months, and seedy or partly developed fruit with undeveloped achenes was frequent [W452.q01]; the symptoms disappeared quickly after boron was supplied [W452.q02]. The authors relate the malformed fruit to the fertility of pollen and pistil and to the growth of the receptacle [W452.q03]. This agrees with the statements on pollen [PDF2.p004.q07] and [PDF2.p004.q09].
+- **Water culture without boron**: Amaotome formed comb-like roots with very short laterals, sterile flowers, unfertilized fruit and browned, necrotic trusses [W456.q02]; boron is needed for the ripening of pollen and the growth of the pollen tube [W456.q09].
+- **Signs in other sources**: deformed berries, asymmetrical leaves and stubby roots [W450.q21]; young leaves with tip burn and distortion, distorted flowers and small hard deformed fruit [W455.q11]. These agree with [PDF1.p055.q10] and [PDF3.p047.q01].
+- **Confusion with calcium**: tipburn is ascribed to a shortage of calcium and of boron [W464.q03], in line with [PDF2.p088.q02].
+- **pH**: the deficiency arises through leaching at a low soil pH and through insolubility at a high one [W456.q10]. In Seolhyang fully expanded new leaves rolled or bent under the basic fertilizer, which the authors judge to be boron deficiency [W463.q08]. This agrees with [PDF2.p088.q02], which ties the boron deficiency to a high pH and does not name the leaching at a low one.
+- **Correction**: 0.125 lb boron per acre when the soil test is low [W450.q21], and no more, since the line between sufficiency and toxicity is very narrow [W450.q22]. The narrow range agrees with [PDF3.p048.q02].
 
 ## Source images
 
@@ -241,3 +255,5 @@ The source diagnostic images of the pages this unit cites. The store and the nam
 - The reddish-purple and purple discoloration of the images `PDF2-p089-08`, `PDF2-p089-10` and `PDF2-p089-12` is a non-specific sign of low temperature that the source does not specify for boron.
 - The subject of the image `PDF2-p090-08` is not identified with certainty.
 - The statements of PDF3 p46 and p48, PDF1 p55 (excess, correction), PDF1 p59, PDF1 p71 and PDF2 p50 (drench, calcium) carry page references only.
+- The upper threshold of Keumhyang, 25.1 mg/kg [W458.q02], meets the deficiency limit of 25 ppm [PDF2.p088.q03]; the two leave no adequate range for this cultivar, and the same paper found 39.3 mg/kg in this cultivar at 0.25 mM, its lowest treatment [W458.q05]. The conflict is not settled.
+- W458 and W463 belong to the family of PDF2 and are no independent confirmation of it.

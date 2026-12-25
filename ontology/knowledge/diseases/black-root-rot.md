@@ -4,7 +4,8 @@ type: knowledge
 title: "Black root rot complex"
 status: draft
 domain: diseases
-sources: [W302]
+sources: [W302, W485, W566, W573]
+agreement: [W302, W566]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -14,7 +15,7 @@ applies_to:
   cultivar: [undetermined]
   region: [us]
 relations:
-  related_to: [PEST_ROOT_LESION_NEMATODE, DIS_VERTICILLIUM_WILT, DIS_CHARCOAL_ROT, CROP_SOIL_DISINFESTATION]
+  related_to: [PEST_ROOT_LESION_NEMATODE, DIS_VERTICILLIUM_WILT, DIS_CHARCOAL_ROT, CROP_SOIL_DISINFESTATION, DIS_RED_STELE, DIS_ROOT_CROWN_DIFFERENTIAL]
 ---
 # Black root rot complex
 
@@ -23,7 +24,8 @@ relations:
 Black root rot is the general name of several root disorders of strawberry with similar symptoms, a complex of soil fungi, a
 lesion nematode and stress of the root zone with no single cause. It shows as declining, stunted plants with blackened roots in
 fields with a long history of strawberry. The unit holds the symptoms, the diagnosis at the root, the factors and the measures
-that reduce it, as a fact sheet of Ohio State University states them.
+that reduce it, as fact sheets and keys of extension services of Ohio, North Carolina and Wisconsin
+state them.
 
 ## Symptoms and diagnosis
 
@@ -58,9 +60,36 @@ that reduce it, as a fact sheet of Ohio State University states them.
 | chemical | preplant fumigation of the soil helps sometimes, not always | [W302.q14] |
 | biological | none stated | n/a |
 
+## Second sources
+
+- The complex can involve Pythium, Fusarium and Rhizoctonia species and several nematodes [W566.q01] [W485.q21].
+- Yield can fall by 20 to 40 per cent [W566.q02], and stunting from early damage shows within 1 to 2 months after planting
+  [W566.q03].
+- The core of woody roots can turn black while the core of fleshy roots stays white, which separates the complex from red stele
+  with its red core [W566.q04]; a source of Wisconsin also reports a white stele [W573.q08].
+- Poor drainage, cold, drought, flooding, compaction and repeated freezing of roots enhance it [W485.q22].
+- Primary roots turn woody and dark with age in a healthy plant, and the feeder roots of an active root system stay white
+  [W485.q23].
+- Diseased plants do not respond to fertilizer or better growing conditions [W485.q24].
+- Pythium irregulare, the most common species of Pythium in the complex in North Carolina, favors cool wet soil below 20 °C
+  [W566.q05]; Rhizoctonia fragariae can enter a field on infected root stock [W566.q06].
+
+| practice | measure | source |
+|---|---|---|
+| all | rotate at least every 3 years to crops that are no hosts of Rhizoctonia, such as crucifers and legumes | [W566.q07] |
+| organic | rotation with cover crop and compost, or anaerobic soil disinfestation | [W566.q08] |
+| all | tolerant cultivars exist and no resistant one, since resistance to one species rarely covers the others | [W566.q09] |
+| conventional | care with herbicides, whose overdose can raise the susceptibility | [W566.q10] |
+| conventional | preplant fumigation is highly effective | [W566.q11] |
+
 ## Limits
 
-- The unit rests on one fact sheet for the perennial open-field plantings of Ohio. It names no fungus of the complex by species
-  and states no threshold of the nematode.
+- The sources speak for the open field of the United States. The fact sheet of Ohio names no fungus of the complex by species;
+  no source read states a threshold of the nematode.
 - No general control measure is totally effective, since several factors appear to act together [W302.q65].
 - No source read states the complex for Korean soil greenhouses or for substrate culture.
+- **Fumigation**: the fact sheet of Ohio states that preplant fumigation helps sometimes [W302.q14]; North Carolina states that it
+  is highly effective [W566.q11]. The first speaks of perennial plantings, the second of annual and matted-row plantings of the
+  southeast.
+- **Rotation**: Ohio states two to three years out of strawberry [W302.q11], North Carolina a rotation at least every three years
+  [W566.q07].

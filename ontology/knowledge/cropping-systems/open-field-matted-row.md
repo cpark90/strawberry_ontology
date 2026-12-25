@@ -4,7 +4,8 @@ type: knowledge
 title: "Open-field perennial matted row: site, planting, care and renovation"
 status: draft
 domain: cropping-systems
-sources: [W175, W176, W177]
+sources: [W175, W176, W177, W713]
+agreement: [W176, W713]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -12,9 +13,9 @@ applies_to:
   cropping_type: [open-field-season]
   stage: [transplanting, establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, ca]
 relations:
-  related_to: [CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_COLD_PROTECTION, CROP_DAY_NEUTRAL_AND_TUNNELS, CROP_ROTATION_AND_COVER_CROPS, CROP_PLANTING_DENSITY]
+  related_to: [CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_COLD_PROTECTION, CROP_DAY_NEUTRAL_AND_TUNNELS, CROP_ROTATION_AND_COVER_CROPS, CROP_PLANTING_DENSITY, CROP_WEED_CONTROL_FIELD]
 ---
 # Open-field perennial matted row: site, planting, care and renovation
 
@@ -55,6 +56,23 @@ The matted row is the perennial open-field system of cold regions: June-bearing 
 2. The leaves are mown about one and a half inches (4 cm) above the crowns, and 20 pounds of 10-10-10 fertilizer or its organic equivalent are broadcast per 1,000 square feet (98 g per square metre) [W176.q24].
 3. The row is narrowed to a strip 10 to 12 inches (25 to 30 cm) wide, and a layer of soil of half an inch to one inch (1.3 to 2.5 cm) is spread over the remaining plants without burying the crowns [W176.q25].
 
+## Second sources: renovation in Manitoba
+
+| step | Manitoba | Maine, first source | ground |
+|---|---|---|---|
+| life of the bed | three, four or more years on some farms | three to five years | [W713.q01] [W176.q01] |
+| time | at once after the last picking, for the regrowth in a short autumn | shortly after harvest, usually late July | [W713.q03] [W176.q23] |
+| fertilizer at renovation | at least 50 lb per acre (56 kg per ha) each of nitrogen, phosphorus and potassium | 20 lb of 10-10-10 per 1,000 square feet | [W713.q04] [W176.q24] |
+| second nitrogen | 25 lb per acre (28 kg per ha) in mid August | not stated | [W713.q05] |
+| height of mowing above the crown | 1 to 2 inches (2.5 to 5 cm) | about one and a half inches (4 cm) | [W713.q06] [W176.q24] |
+| plants left in the row | 6 to 9 inches (15 to 33 cm as printed) apart | thinned when closer than six inches (15 cm) | [W713.q08] [W176.q14] |
+| winter mulch | mid to late October | mid November | [W713.q10] [W176.q16] |
+
+1. Renovation is not used in the year of establishment or on day-neutral cultivars [W713.q02].
+2. Mowing too close to the crowns, above all in very hot weather, can harm the plants [W713.q07].
+
+The two sources agree on the steps. The rate of Maine equals about 87 lb of nitrogen per acre (98 kg per ha), against the 50 lb of Manitoba with 25 lb later; the first figure is a computation of the author of this unit.
+
 ## Limits
 
 - The unit speaks for Maine and the northeastern United States, a climate with a cold winter and snow; no value is a Korean value.
@@ -63,3 +81,4 @@ The matted row is the perennial open-field system of cold regions: June-bearing 
 - The bulletin serves home gardeners and commercial farmers and gives rates per 1,000 square feet; it states no yield.
 - The metric values in parentheses are conversions by the author of this unit (1 inch = 2.54 cm, 1 pound = 0.4536 kg, 1,000 square feet = 92.9 square metres), rounded; the source does not print them.
 - Winter mulch and frost protection of the matted row stand in `CROP_OPEN_FIELD_COLD_PROTECTION`.
+- The page of Manitoba prints 15 to 33 cm beside 6 to 9 in. for the distance between plants; 9 inches equal 23 cm, so one of the two is an error of the page.

@@ -4,15 +4,18 @@ type: knowledge
 title: "Flower induction"
 status: draft
 domain: environment
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W147, W323, W333, W628, W629]
+agreement: [PDF1, W333]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [flower-induction]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp]
+relations:
+  related_to: [BOT_FLOWER_INDUCTION, PROP_FLOWER_BUD_INDUCTION, ENV_FLOWER_CALENDAR, ENV_NURSERY, ENV_RIPENING_TIME_AND_FRUIT_WEIGHT_BY_TEMPERATURE]
 ---
 # Flower induction
 
@@ -62,7 +65,24 @@ days and low nitrogen has to be created [PDF1.p006.q21].
 - **Low nitrogen**: low nitrogen relates to `FT_REC` and `FT_NUTRIENT`.
 - **Growth deltas**: the growth delta features (`FT_DCROWN`, `FT_DLEAF`) are linked to the emergence of the flower clusters.
 
+## Second sources
+
+- **Temperature and day length in numbers**: a Korean research article cites 10 to 20 °C and a day of 8 hours as the optimum
+  of flower bud differentiation [W333.q05]. A national manual names nights of 10 to 24 °C [W147.q42] and a day of 8 hours
+  [W147.q41]. The first source names low temperature and short days without a number [PDF1.p001.q07].
+- **Nitrogen**: the less nitrogen in the plant, the better the differentiation [W147.q43]. This agrees with the first source
+  [PDF1.p035.q14].
+- **Measures in the nursery**: the night is lowered to 24 °C or below [W147.q38], the nitrogen in the plant is lowered and a
+  shade of 30 to 50% is put on [W147.q40].
+- **Insulation**: at its start the day stays below 30 °C and the night below 13 °C, because the next cluster is
+  differentiating [W323.q02]. This agrees with the delay by early insulation [PDF1.p032.q07] and adds the numbers.
+- **Accumulated temperature to ripeness**: Japanese sheets name a base: about 245 °C above 7 °C in Sagahonoka [W628.q01] and
+  419 °C of effective temperature in Ibarakiss [W629.q01]. Summed above 0 °C, Sagahonoka needed 593 °C in December and 438
+  °C in June [W628.q03]. The 600 to 1000 °C of the first source [PDF1.p037.q04] lie above all of these.
+
 ## Limits
 
 - The source gives the accumulated temperature as 600 to 1000 degrees without stating the base temperature or the unit of
   accumulation [PDF1.p037.q04].
+- The upper end of the night temperature for differentiation is 24 °C in the guide W147 [W147.q42] and the optimum ends at
+  20 °C in W333 [W333.q05]; one is a range that still works, the other an optimum.

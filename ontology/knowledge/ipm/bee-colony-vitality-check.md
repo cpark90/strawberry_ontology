@@ -4,7 +4,7 @@ type: knowledge
 title: "Checking the vitality of pollinating bees in winter and adjusting bumblebee density"
 status: draft
 domain: ipm
-sources: [W236]
+sources: [W236, W756, W107]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
 relations:
   related_to: [BOT_POLLINATOR_BEES, BOT_POLLINATION_AND_FRUIT_SET, PHY_DEFORM_FRUIT, IPM_PESTICIDES_AND_POLLINATOR_BEES]
 ---
@@ -57,9 +57,24 @@ November, a cold spell in December and bee pests such as the honeybee mite [W236
   noon and closing it in the afternoon [W236.q07].
 - While the entrance is closed, about one teaspoon of the pollen delivered with the bees is fed [W236.q07].
 
+## Second sources
+
+A page of the Ohio State University on strawberry in greenhouses and high tunnels adds the following.
+
+- It renders a Japanese recommendation of one honeybee hive of 6,000 to 8,000 bees per 1,000 square metres at 8 to 10 plants
+  per square metre [W756.q01]. The Korean guidance sets 10,000 to 12,000 bees per 660 square metres [W107.q05].
+- Bumblebees are introduced in much smaller numbers than honeybees, about 20 per 1,000 square feet by a supplier
+  [W756.q02].
+- Where bumblebees are used, their visits are limited by closing the flight holes for long parts of the day [W756.q03], which
+  agrees with the Korean advice [W236.q07].
+- Glazing that blocks ultraviolet light is avoided for honeybees, which see from 300 to 650 nm [W756.q04]; honeybees work
+  poorly in most American high tunnels for this reason [W756.q05].
+- Before a pesticide is applied, its effect on the bees is checked, and the hives are moved for a time where necessary
+  [W756.q06].
+
 ## Limits
 
-- The unit rests on one press release, which states no method of counting beyond the hours, no cultivar and no data behind
+- The counts of the Korean check rest on one press release, which states no method of counting beyond the hours, no cultivar and no data behind
   the counts.
 - The counts are per plastic greenhouse of 660 square metres; the source does not state how they scale with a larger house or
   with the number of open flowers.

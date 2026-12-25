@@ -4,7 +4,7 @@ type: knowledge
 title: "Shizuoka: forcing culture of Benihoppe and the October harvest of Kirapika by night cooling and crown cooling"
 status: draft
 domain: cropping-systems
-sources: [W403, W404]
+sources: [W403, W404, PDF1, W884]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [forcing]
   stage: [flower-induction, transplanting, flowering, harvest]
   cultivar: [undetermined]
-  region: [jp]
+  region: [jp, kr]
 relations:
   related_to: [CROP_CROPPING_TYPES, CROP_FORCING_CALENDAR, CROP_JAPAN_CROPPING_SUPER_FORCING, PROP_FLOWER_BUD_INDUCTION, PROP_FLOWER_BUD_CHECK, ENV_CONTROL_CROWN_AND_ROOT_ZONE_COOLING, ENV_TARGETS_CROWN_TEMPERATURE, HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD, CV_CULTIVARS_OTHER_REGIONS]
 ---
@@ -119,3 +119,4 @@ The ordinary pot type of the same study was planted on September 27 and first ha
 - The economic table of Kirapika is computed by the source from yields of trials and market prices.
 - The first harvest of the top cluster is 5 days later with crown cooling than without; the gain lies in the second cluster
   and in the share of normal fruit.
+- **Plant height**: the manual aims at about 35 cm at the start of the harvest [W403.q17]. A Korean farm record takes 25 cm as the suited height [PDF1.p042.q01], and a Korean standard for Seolhyang after the third cluster is 34.2 cm [W884.q15]. Cultivar and stage differ.

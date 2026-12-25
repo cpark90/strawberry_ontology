@@ -4,7 +4,7 @@ type: knowledge
 title: "Planting density and bed layout by cropping system"
 status: draft
 domain: cropping-systems
-sources: [W162, W163, W165, W166, W174, W175, W176]
+sources: [W162, W163, W165, W166, W174, W175, W176, W709, W710, W711, W180, W887, W891, W892, W893, W894]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic, open-field]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr, us]
 relations:
-  related_to: [CROP_SOIL_BED_PLANTING, CROP_HIGHLAND_SUMMER, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_MATTED_ROW, CROP_DAY_NEUTRAL_AND_TUNNELS, CROP_CROPPING_TYPES]
+  related_to: [CROP_SOIL_BED_PLANTING, CROP_HIGHLAND_SUMMER, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_MATTED_ROW, CROP_DAY_NEUTRAL_AND_TUNNELS, CROP_CROPPING_TYPES, CROP_OPEN_FIELD_CALIFORNIA, CROP_SEMI_FORCING, CROP_OPEN_FIELD_KOREA]
 ---
 # Planting density and bed layout by cropping system
 
@@ -52,11 +52,33 @@ Each cropping system has its own bed and spacing. Soil culture in a Korean plast
 4. In a matted row, runner plants are removed when the plants stand closer than six inches (15 cm) [W176.q14].
 5. The spacing sets the number of plants per acre, and the guide of the Southeast derives the expected yield from it at a fixed yield per plant [W175.q27] [W175.q29].
 
+## Second sources
+
+| system | bed | rows per bed | spacing in the row | plants per area | ground |
+|---|---|---|---|---|---|
+| open-field annual hill, Florida | beds 48 to 60 inches (122 to 152 cm) apart | two | 12 to 16 inches (30 to 41 cm) | 16,000 to 20,000 per acre (39,500 to 49,400 per ha) | [W709.q04] [W709.q05] [W709.q08] [W709.q09] |
+| open-field annual, Central Coast of California, conventional | 48 inches (122 cm) wide, 12 inches (30 cm) high | two | 12 inches (30 cm) | 21,780 per acre (53,800 per ha) | [W711.q01] [W711.q02] |
+| open-field annual, Central Coast of California, organic | 48 inches (122 cm) wide | two | 12 inches (30 cm) | 21,000 per acre (51,900 per ha) | [W710.q04] |
+
+The 7,000 to 10,000 plants per 10 a of Korean soil culture [W162.q26] [W163.q07] equal 70,000 to 100,000 per ha, above every open-field figure of the tables.
+
+Korean benches and semi-forcing culture:
+
+| system | rows | spacing in the row | plants per area | ground |
+|---|---|---|---|---|
+| elevated bench, forcing, work schedule of the agency | not stated | 15 to 18 cm | 9,000 per 10 a, stated for the crop in general | [W891.q02] [W891.q01] |
+| elevated bench, one farm with Seolhyang at Boryeong | two per bed, six beds in a single-span house | 15 cm | not stated | [W887.q01] |
+| elevated bench, summer, ever-bearing cultivars | two per bed | not stated | 5,000 per 10 a | [W892.q01] [W894.q06] |
+| soil, semi-forcing, Jeju text of 2007 | two on a ridge of 35 cm or higher | 15 cm, rows 30 cm apart | not stated | [W893.q03] [W893.q04] |
+
+1. On a bench 12 cm between plants gave about 17 % more marketable yield than 18 cm, and 15 cm differed little from the closer spacing [W180.q14].
+2. The step from 18 to 12 cm takes 50 % more transplants for the 17 % of yield, computed here; a grower weighs the price of the transplants against it.
+
 ## Limits
 
 - The two Korean sources on soil culture differ on the ridge height, the spacing and the plant number; 10,000 plants per 10 a is the usual figure of 2007 and 7,000 per 10 a the basis of a table of 2018 in a leaflet of 2024. Neither source derives its plant number from its spacing.
 - The Goha trial states its spacing as 110 by 30 cm in two rows in its methods and as 55 by 30 cm in its English abstract [W166.q01]; the table keeps the methods.
-- No source read for this batch states the density of forcing culture on an elevated hydroponic bed in the lowland; the units whose file names begin with `hydroponic-` hold that system.
-- No source read compares densities in one trial; the effect of density above is a set of rules, without a measured response curve.
+- The 17 % for 12 cm on a bench comes from a video scenario that names no cultivar, no trial and no season [W180.q14]. It stands against the rule for soil, where a close spacing lowers the yield over the long season [W162.q17]. No source read gives a density trial for Seolhyang, Kuemsil or another cultivar by name.
 - The metric values in parentheses are conversions by the author of this unit, rounded; the sources of the United States print inches, feet and acres. One acre is 0.4047 ha, and 10 a is 0.1 ha.
 - The layouts of the United States stand for comparison of systems, not as Korean recommendations.
+- The two studies of California describe model farms of 2006 and 2010.

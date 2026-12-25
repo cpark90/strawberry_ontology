@@ -4,7 +4,7 @@ type: knowledge
 title: "World strawberry production by country in FAOSTAT, 2022 to 2024"
 status: draft
 domain: market
-sources: [W288]
+sources: [W288, W794]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [all]
 relations:
-  related_to: [MKT_AREA_PRODUCTION_AND_YIELD_KOREA]
+  related_to: [MKT_AREA_PRODUCTION_AND_YIELD_KOREA, MKT_PRODUCTION_COST_CALIFORNIA, DIST_COMPETITOR_EXPORTS_JAPAN_AND_UNITED_STATES]
 ---
 # World strawberry production by country in FAOSTAT, 2022 to 2024
 
@@ -75,6 +75,11 @@ regional aggregates.
 
 - The yield of Korea of 2023, 28,477.7 kg per ha, equals 2,848 kg per 10 a and stands above the world value and at about half
   of the value of the United States of America. [W288.q16] [W288.q03] [W288.q17]
+
+## The United States in detail
+
+- California supplies about 85 percent and Florida about 13 percent of the fresh production of 2024 [W794.q01].
+- The country is an exporter and a larger importer: 357 million pounds went out and 585 million pounds came in in 2024 [W794.q03] [W794.q02], nearly all from Mexico [W794.q04].
 
 ## Limits
 

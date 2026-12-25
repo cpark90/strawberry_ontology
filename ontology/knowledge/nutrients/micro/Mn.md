@@ -4,7 +4,8 @@ type: knowledge
 title: "Manganese (Mn)"
 status: draft
 domain: nutrients
-sources: [PDF2, PDF3]
+sources: [PDF2, PDF3, W450, W451, W454, W455, W462, W463]
+agreement: [PDF2, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_FE, NUT_CU]
 ---
@@ -64,6 +65,14 @@ Manganese is taken up mainly as the Mn2+ ion and activates several kinds of enzy
 - **Manganese against iron**: excessive application of manganese induces iron deficiency [PDF3.p034.q05]; Mn excess induces Fe deficiency, a mutual antagonism.
 - **Iron and manganese**: the source lists the pair iron and manganese among the antagonisms [PDF3.p005.q09]; only the heading of the item exists.
 - **Substrate (PDF2 p53)**: Mn uptake is promoted when the P concentration of the substrate rises; Mn uptake is inhibited when the Ca concentration is too high, when the Mg concentration is too high, and when the Cu, Fe or Zn concentration rises (PDF2 p53).
+
+## Second sources
+
+- **Leaf blade range**: 75 to 600 ppm before harvest [W451.q11] and 65 to 320 ppm in the main harvest [W451.q22] in Albion, 30 to 300 ppm in North Carolina [W450.q13], and 20 to 200 ppm in Ontario [W454.q03]. PDF2 and PDF3 give no criterion, so these ranges fill the gap that the section Quantitative criteria names.
+- **Symptom and position**: young leaves, pale green, with interveinal chlorosis, white netted spots and later necrosis; fruit and plant stay small [W455.q08]. This agrees with [PDF2.p004.q22] and [PDF3.p041.q01].
+- **pH**: the acid fertilizer gave more manganese in the shoot of Seolhyang than the neutral and basic ones [W463.q03], in line with the shortage on alkaline soil (PDF3 p40).
+- **Phosphorus**: manganese in the shoot of Seolhyang tended to fall as the phosphorus of the solution rose [W462.q03]. PDF2 p53 states the opposite, that a higher phosphorus of the substrate promotes the uptake of manganese.
+- **Correction**: one application of 0.125 lb manganese per acre at a low leaf value [W450.q39].
 
 ## Source images
 
@@ -118,3 +127,6 @@ The source diagnostic images of the pages this unit cites. The store and the nam
 - The basal rate of MnSO4 reads 0.5 kg/300m in the source text; the unit of area is kept as written.
 - The entry on iron and manganese [PDF3.p005.q09] is only the heading of an item.
 - No source for a criterion of tissue content of manganese.
+- The missing criterion of tissue content concerns PDF2 and PDF3; the section Second sources gives ranges from three independent services.
+- The new sources give a range of sufficiency for manganese and no content at which toxicity begins.
+- The effect of phosphorus on manganese is a conflict: promoted in PDF2 p53, falling in the abstract of W462, which comes from the family of PDF2.

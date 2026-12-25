@@ -4,15 +4,18 @@ type: knowledge
 title: "Anthracnose"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142, W157, W562, W565, W567, W568]
+agreement: [W142, W562]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
-  stage: [runner-propagation]
+  stage: [runner-propagation, transplanting, fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [PROP_NURSERY_ANTHRACNOSE, DIS_PHYTOPHTHORA, DIS_CHARCOAL_ROT]
 ---
 # Anthracnose
 
@@ -62,6 +65,58 @@ conditions, symptoms, spread and management that the source gives, with the sour
 - **Product lists**: the source lists 11 registered products, 4 unregistered products and 4 eco-friendly products for
   anthracnose [PDF1.p113.q01]. A product name is a regulated fact and is checked against the pesticide register of the country
   before use.
+
+## Second sources
+
+### Pathogen groups and temperature
+
+- Most anthracnose of Korean strawberry is anthracnose crown rot [W157.q01]; its main pathogen is the Colletotrichum
+  gloeosporioides complex, and anthracnose fruit rot is caused by the C. acutatum complex [W157.q02].
+- In Florida the crown rot of the C. gloeosporioides complex grows and reproduces best above 25 °C [W562.q01]; C. acutatum also
+  makes plants lose vigor and wilt [W562.q02].
+- The official guidance of Korea gives development at 25 to 30 °C [W142.q03].
+
+### Field signs
+
+- In Florida, infected plants show water stress and then collapse, within 2 or 3 days at about 80 °F (27 °C) [W562.q03]; near 68 °F
+  (20 °C) the collapse can take several weeks [W562.q04].
+- A crown cut lengthwise shows a firm, reddish-brown rot [W562.q05]; the Japanese notice describes a brown rot that advances from
+  the outside of the crown inward [W568.q03] and a plant that wilts and dies [W568.q02].
+- Petioles and runners carry black, slightly sunken, spindle-shaped lesions [W568.q04].
+- Infected nursery plants can grow normally for some time before symptoms appear [W562.q06]; production fields typically show no lesion on
+  leaves or stolons [W562.q07].
+- A diagnosis is confirmed by isolating the pathogen from the crown in a laboratory [W562.q08].
+
+### Survival, sources and spread
+
+- C. acutatum survives in soil for at least 9 months without a host [W565.q01]; weeds such as chickweed, fiddleneck and vetch
+  carry it [W565.q02].
+- Spores in soil reach crowns and stems with the splash of rain or irrigation [W565.q03]; after fumigation the disease usually
+  starts from infected nursery plants or from volunteer strawberry plants nearby [W565.q04].
+- In Florida, plants can be infected after transplanting from wild hosts [W562.q09]; the crown rot does not usually spread
+  quickly from diseased to healthy plants [W562.q10] and the fungus does not appear to survive between seasons on residue there when the
+  plants are killed immediately after the production season [W562.q11].
+- Japanese guidance names infected crowns, leaves and runners that overwintered as the first source of spores in summer
+  [W567.q05].
+
+### Measures by practice
+
+| practice | measure | source |
+|---|---|---|
+| all | no cultivar is immune, and cultivars differ in susceptibility | [W562.q12] |
+| pesticide-free | rain cover over the nursery bed | [W567.q04] |
+| pesticide-free | drip irrigation, which limits water on the foliage and can limit the spread | [W562.q15] |
+| pesticide-free | water in the morning so that the canopy is dry by evening | [W568.q05] |
+| pesticide-free | water at the plant base or from below, without showering | [W568.q06] |
+| pesticide-free | remove plants around a diseased plant, since they can be latently infected | [W568.q07] |
+| pesticide-free | inactivate removed residue by anaerobic fermentation outside the field | [W568.q12] |
+| all | lower nitrogen in the nursery, or nitrate in place of ammonium nitrogen, can lower the risk | [W562.q16] |
+| all | clean equipment before it enters and leaves a field | [W565.q05] |
+| all | heat treatment of planting stock lowers disease and can harm some cultivars | [W565.q06] |
+| conventional | weekly protectant sprays such as captan slow the spread to healthy plants (Florida) | [W562.q13] |
+| conventional | protectant sprays do not stop symptoms in a plant that is already infected | [W562.q14] |
+
+The nursery measures of Korea stand in [nursery-anthracnose.md](../propagation/nursery-anthracnose.md).
 
 ## Source images
 
@@ -123,3 +178,10 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
   under their ground ids.
 - **Image PDF1-p030-04**: the image is ambiguous and does not show distinct round spots with concentric rings.
+- **Registrations**: the fungicides named for the United States are those of the sources read on 2026-12-25 and are no statement
+  about Korea.
+- **Temperature**: PDF1 gives an optimum of 23 °C [PDF1.p089.q05] and a growth range of 28 to 32 °C [PDF1.p110.q06]; the Korean
+  guidance gives 25 to 30 °C [W142.q03] and Florida above 25 °C [W562.q01]. The values differ and each stands.
+- **Spread in the field**: Florida reports slow spread within a season [W562.q10], the Korean review reports spread by water from
+  latently infected plants to daughter plants in nurseries [W157.q06]; the first speaks of the production field, the second of the
+  nursery.

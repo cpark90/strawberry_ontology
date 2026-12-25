@@ -4,8 +4,8 @@ type: knowledge
 title: "IPM seasonal"
 status: draft
 domain: ipm
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W147, W142]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [IPM_SPRAY_PRACTICE, IPM_TRANSPLANT_DISINFESTATION, IPM_CULTURAL_AND_PHYSICAL_CONTROL, IPM_MONITORING_AND_ACTION_THRESHOLDS]
 ---
 # IPM seasonal
 
@@ -109,6 +111,24 @@ country before use.
   spraying, the removal of diseased leaves and the storage of pesticides, is in [spray-practice.md](spray-practice.md)
   (`IPM_SPRAY_PRACTICE`, PDF1 p108 and p109).
 
+## Second sources
+
+The work calendar and farm checks of the Rural Development Administration manual of 2011 and its page on summer
+nursery management place the measures as follows.
+
+| time | measure | ground |
+|---|---|---|
+| mother plant bed | soil that carried strawberry is disinfested before use | [W147.q66] |
+| nursery | dead mother plants are removed and anthracnose is controlled | [W147.q67] |
+| pot receiving | a chemical treatment follows the work, in the season of frequent anthracnose and Fusarium wilt | [W147.q35] |
+| after leaf removal or runner cutting | anthracnose is controlled | [W147.q18] |
+| before planting | a field under repeated strawberry is solarized | [W147.q68] |
+| after planting | wilting plants are removed at once, and dead plants are isolated or burnt as likely sources of anthracnose | [W147.q69], [W147.q28] |
+| harvest season in winter | ventilation and temperature are managed against gray mold | [W147.q70] |
+
+The page on summer nursery management states that the crown and the root zone are treated against anthracnose and Fusarium wilt
+on the very day of leaf removal or runner work [W142.q23]. It agrees with the manual on the time of the wound.
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -137,3 +157,5 @@ The diagnostic images of the source pages that this unit cites. The store and th
   conflicts, and a comparison with the original PDF is required.
 - **Growth temperature of phytophthora**: the summary table of the source writes the growth temperature of phytophthora as
   28~20; the notation requires confirmation.
+- **Manual of 2011**: it precedes the positive list system; a named material is checked against the present register. No source
+  read in this unit states a full plan of a pesticide-free or organic farm by month.

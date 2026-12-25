@@ -4,7 +4,7 @@ type: diagnosis
 title: "Calcium deficiency / tip burn"
 status: draft
 aliases: [DGN_CA_DEF]
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W108, W183, W467, W472, W852]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -60,6 +60,14 @@ the antagonism of Mg, K and NH4-N (PDF3 p29), and a pH of the substrate that is 
   Seolhyang is 5.0 mM (PDF2 p71). The quantitative thresholds of the content stand in
   [`Ca.md`](../knowledge/nutrients/macro/Ca.md).
 
+Conditions of further sources:
+
+- Guttation at night, above 95 % relative humidity at 15 °C, goes with little tip burn [W467.q08] [W472.q01].
+- A low night humidity, as in a strongly heated greenhouse, makes tip burn a problem [W467.q07] [W472.q02]. Requires observation (`OBS_NONNUTRIENT`).
+- Plants that rarely show guttation typically show tip burn [W467.q06]. Requires observation (`OBS_NONNUTRIENT`).
+- A drainage EC from 1.0 mS/cm upward carries a higher risk of tip burn (Japan) [W852.q03].
+- An over-wet root zone under low temperature and little sunshine delays the uptake of calcium [W108.q11]. Requires observation (`OBS_NONNUTRIENT`).
+
 | cond | polarity | terms | stat | strength | origin | basis | wording | group |
 |---|---|---|---|---|---|---|---|---|
 | `C1` | supports | `any:rh.calcium-high` | mean | undetermined | n/a | n/a | none | `air-temp-and-humidity` |
@@ -83,6 +91,13 @@ the antagonism of Mg, K and NH4-N (PDF3 p29), and a pH of the substrate that is 
 | `C19` | supports | `obs:OBS_SYMPTOM_PATTERN=pistils-and-stamens-not-formed` | mean | undetermined | n/a | n/a | none | `C19` |
 | `C20` | supports | `obs:OBS_TISSUE=calcium-below-0-7-percent` | mean | undetermined | n/a | n/a | none | `C20` |
 | `C21` | supports | `all:supply-ph.calcium-acid & obs:OBS_SYMPTOM_PART=apex` | mean | undetermined | n/a | n/a | none | `supply-ph` |
+| `C22` | opposes | `night:rh.calcium-guttation` | mean | undetermined | n/a | n/a | none | `night-humidity` |
+| `C23` | supports | `obs:OBS_NONNUTRIENT=low-night-humidity-or-strong-night-heating` | mean | undetermined | n/a | n/a | none | `night-humidity` |
+| `C24` | supports | `obs:OBS_NONNUTRIENT=no-guttation-in-the-morning` | mean | undetermined | n/a | n/a | none | `night-humidity` |
+| `C25` | supports | `all:substrate-ec.calcium-drainage` | mean | undetermined | n/a | n/a | none | `substrate-ec` |
+| `C26` | supports | `obs:OBS_NONNUTRIENT=over-wet-root-zone-with-low-light-and-cold` | mean | undetermined | n/a | n/a | none | `C26` |
+
+The ground records that state the added rows: `C22` [W467.q08] [W472.q01]; `C23` [W467.q07] [W472.q02]; `C24` [W467.q06]; `C25` [W852.q03]; `C26` [W108.q11].
 
 The ground records that state the rows: `C1` [PDF2.p016.q05] [PDF2.p046.q01]; `C2` [PDF2.p046.q01]; `C3` [PDF3.p027.q01]; `C4`
 [PDF3.p027.q01] [PDF2.p046.q02]; `C5` [PDF3.p027.q01]; `C6` [PDF3.p027.q01]; `C7` [PDF2.p032.q02]; `C8`
@@ -102,6 +117,8 @@ The ground records that state the rows: `C1` [PDF2.p016.q05] [PDF2.p046.q01]; `C
 | `substrate-water.calcium-over-wet` | `substrate-water` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | poor aeration through excess moisture [PDF3.p027.q01], a water content of the substrate that is kept high [PDF2.p046.q02]; no number |
 | `substrate-water.calcium-shortage` | `substrate-water` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | a shortage of soil water [PDF3.p027.q01]; no number |
 | `supply-ph.calcium-acid` | `supply-ph` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | symptoms under acid conditions of low pH [PDF2.p088.q04], a strongly acid soil pH [PDF3.p027.q01]; no number |
+| `rh.calcium-guttation` | `rh` | right | undetermined | 95 | n/a | n/a | source | W467.q08 | night humidity at which guttation occurs |
+| `substrate-ec.calcium-drainage` | `substrate-ec` | right | undetermined | 1.0 | n/a | n/a | source | W852.q03 | drainage EC of a bench from which the risk is higher |
 
 ## Mechanism
 
@@ -170,3 +187,5 @@ The ground records that state the rows: `C1` [PDF2.p016.q05] [PDF2.p046.q01]; `C
 - The antagonism of NH4-N, with an allowable range of 30 to 40 ppm in the substrate [PDF2.p046.q04], and the ratio of Ca to Mg
   of 2:1 [PDF2.p046.q05] give no row, because the registry holds no quantity for the ions of the substrate; the light intensity
   [PDF2.p016.q05] has none either.
+- The row of the drainage EC reads the EC of the substrate as a proxy of the drainage.
+- At the lowest supply EC of a Korean trial the leaf tips blackened, which the article ascribes to a high root-zone pH [W183.q13]; a stronger solution raised tip burn elsewhere [W472.q03]. The direction by EC is therefore not single.

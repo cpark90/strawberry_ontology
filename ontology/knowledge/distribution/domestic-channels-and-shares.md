@@ -4,7 +4,7 @@ type: knowledge
 title: "Domestic channels of strawberries in Korea and their shares"
 status: draft
 domain: distribution
-sources: [W249, W260, W261, W262, W263]
+sources: [W249, W260, W261, W262, W263, W798, W799]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [DIST_WHOLESALE_MARKET_AND_AUCTION, DIST_APC_AND_JOINT_SHIPMENT, DIST_DISTRIBUTION_COST_AND_MARGIN, POST_KOREAN_GRADE_STANDARD]
+  related_to: [DIST_WHOLESALE_MARKET_AND_AUCTION, DIST_APC_AND_JOINT_SHIPMENT, DIST_DISTRIBUTION_COST_AND_MARGIN, POST_KOREAN_GRADE_STANDARD, DIST_ONLINE_AND_EARLY_MORNING_CHANNELS]
 ---
 # Domestic channels of strawberries in Korea and their shares
 
@@ -124,6 +124,11 @@ The ministry states the shares of three routes for all surveyed fruit and vegeta
   producing area grows [W262.q17].
 - Direct sale from producer to consumer, over online platforms and offline markets, rose from 3.2 percent the year
   before [W262.q18].
+
+## Second sources
+
+- In the national survey of food consumption of 2025, 16.3 percent of the households buy food mainly online, against 9.7 percent the year before [W798.q01]. This is the main place of purchase of a household for all food; the 3.6 percent of direct sale [W262.q16] is a share of volume from the producer, so the two do not compare.
+- The online wholesale market, open since November 2023, passed its goal of 1.5 trillion won in November 2026 [W799.q01]; strawberry is among the goods of one wholesale corporation on it [W799.q03].
 
 ## Limits
 

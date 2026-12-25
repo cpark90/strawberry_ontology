@@ -4,8 +4,8 @@ type: diagnosis
 title: "Gray mold risk"
 status: draft
 aliases: [DGN_GRAY_MOLD]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W215, W220, W300, W302, W312, W576]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  grounded_in: [DIS_GRAY_MOLD]
+  grounded_in: [DIS_GRAY_MOLD, DIS_GRAY_MOLD_EPIDEMIOLOGY, IPM_MICROBIAL_AND_NATURAL_MATERIALS, CERT_ORGANIC_STRAWBERRY_PRACTICE]
   consumes: [terms]
 ---
 # Gray mold risk
@@ -43,6 +43,14 @@ stands in the registry [`../entities/features.md`](../entities/features.md).
 - **Symptom on the fruit** (requires observation, `OBS_SYMPTOM_PART` and `OBS_SYMPTOM_PATTERN`): the fruit softens and rots
   from the flower site, and gray mold forms [PDF1.p086.q02].
 
+Conditions of further sources:
+
+- Flower infection was optimal at about 20 °C, with full infection after 24 hours of wetness [W312.q02].
+- Flower and fruit infection was greatly reduced above 25 °C [W312.q04].
+- Flower and fruit infection was greatly reduced below 15 °C [W312.q04].
+- A temperature of about 15 °C with saturated air and dew on the film of the house that lasts raises the occurrence sharply [W576.q05].
+- Dew forms on the film of the house and persists [W576.q05]. Requires observation (`OBS_NONNUTRIENT`).
+
 | cond | polarity | terms | stat | strength | origin | basis | wording | group |
 |---|---|---|---|---|---|---|---|---|
 | C1 | supports | `any:air-temp.gray-mold-range & any:rh.excess` | mean | strong | elicited | PDF1.p086.q06 | mainly | humid-period |
@@ -53,6 +61,22 @@ stands in the registry [`../entities/features.md`](../entities/features.md).
 | C6 | supports | `obs:OBS_NONNUTRIENT=nitrogen-biased-fertilization` | mean | strong | elicited | PDF1.p086.q01 | occurs heavily | C6 |
 | C7 | supports | `obs:OBS_NONNUTRIENT=sudden-temperature-drop-without-heating` | mean | undetermined | n/a | n/a | none | C7 |
 | C8 | supports | `obs:OBS_SYMPTOM_PATTERN=fruit-rots-from-flower-site-with-gray-mold` | mean | undetermined | n/a | n/a | none | C8 |
+| `C9` | supports | `any:air-temp.gray-mold-flower & any:rh.excess` | mean | undetermined | n/a | n/a | none | `humid-period` |
+| `C10` | opposes | `any:air-temp.gray-mold-warm` | mean | undetermined | n/a | n/a | none | `infection-limit` |
+| `C11` | opposes | `any:air-temp.gray-mold-cold` | mean | undetermined | n/a | n/a | none | `infection-limit` |
+| `C12` | supports | `night:air-temp.gray-mold-about-15 & night:rh.excess` | mean | strong | elicited | W576.q05 | increases sharply | `humid-period` |
+| `C13` | supports | `obs:OBS_NONNUTRIENT=dew-on-house-film` | mean | undetermined | n/a | n/a | none | `humid-period` |
+
+The ground records that state the added rows: `C9` [W312.q02]; `C10` [W312.q04]; `C11` [W312.q04]; `C12` [W576.q05]; `C13` [W576.q05].
+
+## Terms
+
+| term | quantity | shape | a | b | c | d | origin | basis | note |
+|---|---|---|---|---|---|---|---|---|---|
+| `air-temp.gray-mold-flower` | `air-temp` | trapezoid | undetermined | 20 | 20 | undetermined | source | W312.q02 | optimum of flower infection |
+| `air-temp.gray-mold-warm` | `air-temp` | right | undetermined | 25 | n/a | n/a | source | W312.q04 | infection greatly reduced above 25 °C |
+| `air-temp.gray-mold-cold` | `air-temp` | left | n/a | n/a | 15 | undetermined | source | W312.q04 | infection greatly reduced below 15 °C |
+| `air-temp.gray-mold-about-15` | `air-temp` | trapezoid | undetermined | 15 | 15 | undetermined | source | W576.q05 | about 15 °C with saturated air |
 
 ## Mechanism
 
@@ -68,6 +92,16 @@ stands in the registry [`../entities/features.md`](../entities/features.md).
 - **Preventive control**: when the humidity rises, gray mold is controlled preventively [PDF1.p022.q01].
 - **Ventilation and night temperature**: over-wetting is prevented by various methods of ventilation; ventilation follows
   irrigation; the temperature of night management is raised slightly [PDF1.p085.q13].
+
+## Measures by practice
+
+The table states for which practice a measure of the further sources stands. A measure of the section above that names a product is used under a practice only where the register or the certifier permits it.
+
+| practice | measure | source |
+|---|---|---|
+| pesticide-free | protected structures that keep fruit dry, prompt picking, removal of dead leaves and decayed fruit, ventilation | [W215.q22] [W215.q23] [W300.q78] [W576.q06] |
+| organic | several organic fungicides exist and none has shown consistent efficacy | [W220.q58] |
+| conventional | bloom is the most critical period; resistance to most modes of action exists, so groups are rotated | [W302.q58] [W300.q59] |
 
 ## Priors
 

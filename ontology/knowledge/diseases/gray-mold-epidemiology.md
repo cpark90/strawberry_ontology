@@ -4,7 +4,7 @@ type: knowledge
 title: "Gray mold epidemiology: infection by temperature and wetness duration"
 status: draft
 domain: diseases
-sources: [W312, W313, W310, W311, W302, W300, PDF1]
+sources: [W312, W313, W310, W311, W302, W300, PDF1, W242]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -118,3 +118,5 @@ which in California is mostly limited to the coastal regions and the northern nu
   Florida. No source read validates them for a Korean
   greenhouse, where wetness comes from condensation and not from rain.
 - The values 60 to 72 °F equal about 16 to 22 °C by conversion; the source states degrees Fahrenheit only.
+- The storage humidity of 85 to 90% against fungal growth [W311.q15] stands beside 90 to 95% for storage quality in the unit on
+  storage temperature [W242.q07].

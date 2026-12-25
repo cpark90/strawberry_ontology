@@ -4,7 +4,7 @@ type: knowledge
 title: "Drip irrigation and top-dressing by week in soil culture of forcing strawberry"
 status: draft
 domain: cropping-systems
-sources: [W162]
+sources: [W162, W497, W504, PDF1]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [forcing]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 relations:
   related_to: [CROP_SOIL_BED_PLANTING, CROP_SALT_ACCUMULATION, CROP_FORCING_CALENDAR, SUB_FERT, ENV_WATER]
 ---
@@ -63,6 +63,10 @@ The column gives tonnes of water per 10 a [W162.q27].
 | 31 to 35 | 7 to 8 | [W162.q37] |
 | total of the season | 189 to 224 | [W162.q28] |
 
+## Second sources
+
+1. The standard amount of the agency for protected strawberry gives 6.1 kg of nitrogen and 1.8 kg of potash per 10 a as top-dressing and no phosphate [W497.q02].
+
 ## Limits
 
 - The page states that the top-dressing amounts are per week. It does not state the period of the irrigation amounts. The printed totals equal the sums of the rows taken per week (nitrogen 4,010, phosphate 680, potash 4,110 g; irrigation 189 to 224 t), so the unit reads both as weekly amounts; this reading is an arithmetic check by the author of the unit, not a statement of the page.
@@ -72,3 +76,5 @@ The column gives tonnes of water per 10 a [W162.q27].
 - The table rests on a farming-use note of 2018 of the National Institute of Agricultural Sciences that the page cites; the note itself was not read. The table names no cultivar, no soil texture and no region.
 - The lower total of irrigation, 189 t per 10 a, equals 27 L for each of 7,000 plants; the page does not draw this link, it is a computation of the author of the unit.
 - Top-dressing by a soil test during the season, and the electrical conductivity of the soil solution under fertigation, are not stated by the source; the correction of a salt-affected soil stands in `CROP_SALT_ACCUMULATION`.
+- **Phosphate as top-dressing**: 680 g per 10 a in the table by week [W162.q28], none in the standard amount [W497.q02].
+- **Start of irrigation**: the table starts at 20 kPa [W162.q38]; a farm record gives 30 to 100 kPa as the suited range of the soil [PDF1.p018.q01]; trials in California find a start at 10 kPa adequate for most fields [W504.q05]. The three do not agree; the farm record names no trial and lets the soil dry furthest.

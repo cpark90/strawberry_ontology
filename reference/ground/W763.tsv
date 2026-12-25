@@ -1,0 +1,25 @@
+id	locator	quote
+W763.q01	Section II.4, table of the insured items	시설작물(24) 수박·딸기·오이·토마토
+W763.q02	Section II.3, support	그 외는 50% 보조
+W763.q03	Section II.3, support	가입자별 순보험료 국고지원 금액은 5천만원을 초과할 수 없음(상품별로 적용)
+W763.q04	Section II.3, support	지방자치단체에서 순보험료의 일부를 지원할 수 있음.
+W763.q05	Section II.3, support	농작물재해보험 부가보험료*: 100% 보조
+W763.q06	Section II.4, unit of the insurance	시설작물 반드시 농업용시설이나 버섯재배사와 함께 가입
+W763.q07	Section II.4, unit of the insurance	단, 유리온실에서 재배하는 시설작물의 경우 단독 가입 가능
+W763.q08	Annex 2, item 2	② 농업용시설물 및 시설작물, 버섯재배사 및 버섯작물 단지의 면적이 300m2 이상
+W763.q09	Annex 3, second table, row of the greenhouse crops	장미, 파프리카, 멜론, 부추, 자연재해․조수해 소손해면책금
+W763.q10	Annex 3, second table, row of the greenhouse crops	시금치, 상추, 배추, 가지, 파, 무, (특약)화재, 화재대물배상책임 10만 원
+W763.q11	Annex 3, second table, row of the farm structures	손해액의 10% 시설종합 농업용시설물 자연재해․조수해 (단,최소30,최대100만원)
+W763.q12	Annex 3, note on lack of sunshine	시설작물의 일조량 부족 피해는 연속된 30일 중 누적 일조시수(측정일부터 측정일 직전 2일 전까지 3일간 구간평균) 4시간 이하인 일수가 15일 이상인 경우 재해로 판단
+W763.q13	Annex 4, row of the farm structures and greenhouse crops	농업용시설 및 시설작물 (수박․딸기․오이․토마토․참외․고추․호박․국화 전국 2～11월
+W763.q14	Section II.4, other rules	농지‧과수원의 일부 면적 또는 산물의 일부가 관광, 체험 등을 목적으로 하는 경우 보험 가입 제한(단, 농업용시설, 버섯재배사에 대한 피해를 보장하는 상품은 가입 가능)
+W763.q15	Section II.5, payment	보험사업자는 손해평가를 완료하고 보험금을 확정한 후 계약자가 보험금 청구서를 제출하면 7일 이내에 지급
+W763.q16	Section II.5, payment	추정한 보험금의 50% 상당액을 가지급 보험금으로 지급 가능
+W763.q17	Section II.1, persons	농업경영체* 등록을 한 개인 또는 법인
+W763.q18	Section II.4, range of the damage covered	벼, 복숭아, 감자, 고추, 가을배추, 사과 품목 해당
+W763.q19	Section III.4, loss assessment	손해평가 결과에 이의가 있는 보험 가입자가 재평가를 요청한 경우
+W763.q20	Section II.4, period	보험사업자는 보험사업의 안정적 운영을 위해 태풍 등 기상 상황에 따라 가입기간 중이라도 가입을 중단할 수 있음
+W763.q21	Section II.4, procedure	품목별· 업종별 협동조합·산림조합 등(이하 지역 농축협)에서 가입절차 진행
+W763.q22	Section on the roles, local cooperatives	지역농축협은 농작물재해보험사업 위탁계약에 따라 농가로부터 보험 가입 신청, 사고·보험금 신청 등 접수
+W763.q23	Annex 3, second table, row of the farm structures	(특약)화재, 화재대물배상책임, 수해부보 (단, 피복재단독사고시
+W763.q24	Annex 3, second table, row of the farm structures	최소10, 최대30만원) (화재특약) 없음

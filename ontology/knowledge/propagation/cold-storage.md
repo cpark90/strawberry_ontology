@@ -4,7 +4,7 @@ type: knowledge
 title: "Cold storage of plants: frigo plants, waiting-bed plants, tray plants and cuttings"
 status: draft
 domain: propagation
-sources: [W141, W146, W152, W155, W157, W158, W159]
+sources: [W141, W146, W152, W155, W157, W158, W159, W687, W165, W869]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [us, gb, be, nl, de, jp, kr]
 relations:
-  related_to: [PROP_PLUG_AND_TRAY_PLANTS, PROP_CUTTING_PROPAGATION, PROP_TRANSPLANT_QUALITY, PROP_FLOWER_BUD_INDUCTION, PROP_NURSERY_ANTHRACNOSE, PROP_CERTIFIED_PLANTS]
+  related_to: [PROP_PLUG_AND_TRAY_PLANTS, PROP_CUTTING_PROPAGATION, PROP_TRANSPLANT_QUALITY, PROP_FLOWER_BUD_INDUCTION, PROP_NURSERY_ANTHRACNOSE, PROP_CERTIFIED_PLANTS, PROP_MOTHER_PLANT_MANAGEMENT, PROP_TRANSPLANT_HOLDING_AND_DELIVERY]
 ---
 # Cold storage of plants: frigo plants, waiting-bed plants, tray plants and cuttings
 
@@ -68,6 +68,27 @@ what a Korean review states on cold storage and anthracnose, and what two Korean
 - Dark cold storage in a precooling room was widely used to induce flower buds and harms the quality of the plant
   severely [W155.q03]. The treatments in cold and darkness at 13 °C stand in the unit on flower bud induction.
 
+## Transplants and runner tips of indoor propagation
+
+A study of 2025 held transplants and unrooted runner tips of the day-neutral cultivar Albion, propagated indoors, in cold storage
+for 30 days [W687.q01].
+
+- Transplants propagated under a day of 24 hours were held at -2.6 to -0.8, 0.3 to 3.0 or 3.3 to 8.9 °C [W687.q02]; those of a
+  day of 16 hours at -2.2 to 0.0, 0.2 to 3.0 or 3.1 to 6.6 °C [W687.q08]. Quality fell after 30 days, particularly at the
+  lowest temperatures, and petioles lengthened most at the higher temperatures [W687.q03].
+- Plants propagated under a day of 16 hours kept growth comparable to unstored plants [W687.q04].
+- Runner tips at -1.5, 2.0 or 4.7 °C in darkness lost quality at every temperature, most at -1.5 °C [W687.q05], and showed stress
+  in the later finishing phase [W687.q06].
+- The authors advise temperatures near or slightly above the base temperature of the strawberry, or darkness, for the sake of
+  cost [W687.q07].
+
+## Korean storage of mother plants and summer transplants
+
+- Potted Seolhyang mother plants stored at -2 °C gave the most daughter plants of the temperatures tested [W869.q03]; the trial
+  stands in the unit on the management of the mother plant.
+- For summer culture, transplants lifted in late October or early November and stored for 4 to 5 months until March or April
+  are held at about -2 °C [W165.q08].
+
 ## Limits
 
 - The storage life of a tray plant is up to 8 months in the review of 2002 and 10 to 11 months on the extension page; the two
@@ -75,6 +96,9 @@ what a Korean review states on cold storage and anthracnose, and what two Korean
 - The storage temperature is -1.5 °C in W146 and W158 and -2 °C in the report of W157.
 - The sources speak for North America and western Europe, and W157 reports Japan and Europe at second hand. No source read
   states that frigo plants, waiting-bed plants or tray plants are produced or used in Korea. The 4 °C for Korean cuttings is the method of one trial and no
-  recommendation; no source read gives a storage temperature for Korean transplants.
+  recommendation; the Korean temperatures for mother plants and summer transplants stand in their own
+  section; no source read gives one for the transplants of the forcing crop.
 - No source read states the packing of stored plants, the humidity of a frigo store, the thawing before planting, or the
   chilling hours by cultivar.
+- W687 finds -1.5 °C worst for unrooted runner tips, the temperature that stores frigo plants and tray plants; the material differs,
+  and tips are kept at 0 to 1 °C in W158.

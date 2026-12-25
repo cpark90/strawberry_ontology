@@ -4,7 +4,8 @@ type: knowledge
 title: "Nitrogen deficiency versus similar deficiencies"
 status: draft
 domain: diagnosis-method
-sources: [PDF2]
+sources: [PDF2, W455]
+agreement: [PDF2, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [NUT_N, NUT_S, NUT_FE, NUT_MG]
 ---
 # Nitrogen deficiency versus similar deficiencies
 
@@ -32,6 +35,18 @@ The rows are from PDF2 p60.
 | Iron (Fe) deficiency | Nitrogen deficiency yellows the old (lower) leaves; iron deficiency yellows or whitens the new leaves to an extreme degree |
 | Magnesium (Mg) deficiency | Nitrogen deficiency yellows both the veins and the blade of the old leaves; with Mg the veins of the lower leaves stay green and only the blade yellows |
 
+## Second sources
+
+The strawberry diagnostic key of North Carolina lists the signs by element.
+
+- **Nitrogen**: mature leaves turn pale green, orange red or wholly yellow, with a red calyx, small fruit and short, red
+  petioles [W455.q01]. The red petiole and calyx are not named by PDF2 p60.
+- **Sulfur**: pale green to complete yellowing on the entire leaf and on young leaves [W455.q06]. This agrees with the
+  frequent yellowing of the new leaves in PDF2 p60.
+- **Iron**: bleaching and yellowing between the veins on young leaves [W455.q07], in agreement.
+- **Magnesium**: yellowing between the veins with necrosis on mature leaves [W455.q05], in agreement.
+
 ## Limits
 
-none
+- The key lists signs with a fixed vocabulary and gives no concentration; a tissue analysis confirms the element
+  ([`NUT_TISSUE_AND_PETIOLE_SAP_TEST`](../../nutrients/tissue-and-petiole-sap-test.md)).

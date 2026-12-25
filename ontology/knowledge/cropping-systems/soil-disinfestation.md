@@ -4,7 +4,7 @@ type: knowledge
 title: "Soil disinfestation before planting: solarization, fumigation and the alternatives to a fumigant"
 status: draft
 domain: cropping-systems
-sources: [W162, W163, W170, W171, W175, W178]
+sources: [W162, W163, W170, W171, W175, W178, W889, W317]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, open-field]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr, us]
 relations:
-  related_to: [CROP_SOIL_BED_PLANTING, CROP_SALT_ACCUMULATION, CROP_ROTATION_AND_COVER_CROPS, CROP_OPEN_FIELD_ANNUAL_HILL, DIS_WILT]
+  related_to: [CROP_SOIL_BED_PLANTING, CROP_SALT_ACCUMULATION, CROP_ROTATION_AND_COVER_CROPS, CROP_OPEN_FIELD_ANNUAL_HILL, DIS_WILT, CROP_HYDROPONIC_SEASON_START_AND_END]
 ---
 # Soil disinfestation before planting: solarization, fumigation and the alternatives to a fumigant
 
@@ -79,12 +79,20 @@ The guideline of California combines resistant cultivars, sanitation and site-sp
 5. A raised-bed system with soilless media in the field showed a significantly higher cost of production and no significant gain of yield [W178.q19].
 6. A mustard cover crop as a biofumigant is less effective than a chemical fumigant, and some mustard species harbour Verticillium [W175.q80].
 
+## Second sources
+
+1. A video of the Chungnam service of 2023 wets the soil to about 30 % in July or August, covers it with clear film and closes the house for 20 days or more [W889.q07].
+2. A review of Fusarium wilt states that Korean growers sow a green manure or a crucifer after the harvest and solarize or fumigate in July and August [W317.q12].
+3. The review names as soil fumigants registered for strawberry in Korea dazomet, metam sodium and dimethyl disulfide [W317.q19]. A grower checks the present registration and the label in the register of the authority before use.
+
 ## Limits
 
 - The Korean rule and the Californian guideline differ on the length of solarization: 30 days or more in a closed plastic house in July and August, against 30 to 45 days of soil at 50 °C or more, or 12 to 15 weeks on a cool coast, on an open field. The two speak for different structures and climates and both stand.
 - The measured effect in Korea is of one trial of two summers on plots of 40 square metres at one station, in soil inoculated with the wilt fungus before the treatment; the incidence was observed in the crop that followed.
 - The Korean sources differ on the organic matter: about 1 to 2 t per 10 a of rice bran, wheat bran or rice straw in the manual of 2011, 3 t per 10 a of a compost of pig manure and sawdust in the trial.
-- The fumigants named are those the guide of 2024 calls available for strawberry in the southeastern United States, read on 2026-12-25; a registered product is a dated fact of one country, and no source read states the fumigants registered for strawberry in Korea. Trade names are not rendered.
+- The fumigants named are those the guide of 2024 calls available for strawberry in the southeastern United States, read on 2026-12-25; a registered product is a dated fact of one country. For Korea a review names the active ingredients [W317.q19]; the register itself was not read. Trade names are not rendered.
 - The values in °C, cm and t per ha are conversions by the author of this unit, rounded; the ton of the Californian page is taken as the US short ton of 907 kg, which the page does not state.
 - The page of California gives no data tables; its statements of effect are those of California trials it summarizes.
 - Calcium cyanamide in the Nonsan trial is rendered as a kind of fertilizer and a rate; the trade product of the trial is not named.
+- **Season in Korea**: the review names June and July in one passage [W317.q18] and July and August in another [W317.q12]; the leaflet names July and August [W162.q01].
+- **Length in Korea**: 30 days or more, two weeks at the least [W162.q01], against 20 days or more [W889.q07].

@@ -4,7 +4,7 @@ type: knowledge
 title: "Packaging types and package sizes of fresh strawberries"
 status: draft
 domain: postharvest
-sources: [W241, W242, W244, W247, W248, W249, W250, W254]
+sources: [W241, W242, W244, W247, W248, W249, W250, W254, W261]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [POST_KOREAN_GRADE_STANDARD, POST_USDA_AND_UNECE_STANDARDS, POST_DECAY_AND_MECHANICAL_INJURY, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT]
+  related_to: [POST_KOREAN_GRADE_STANDARD, POST_USDA_AND_UNECE_STANDARDS, POST_DECAY_AND_MECHANICAL_INJURY, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, DIST_SHIPPING_PACKAGES_IN_TRADE, POST_PARCEL_DELIVERY_PACKAGING]
 ---
 # Packaging types and package sizes of fresh strawberries
 
@@ -77,3 +77,5 @@ unit holds the package types, their sizes and weights as the sources state them,
 - The sizes are those of 2014; no source read states the present share of each package size in the Korean market or the
   package dimensions that the Korean notice sets for the strawberry.
 - No source read states a package for 500 g or for 1 kg and 2 kg in dimensions.
+- The clear inner container is PET of 250, 330 or 500 g in the review of 2014 [W249.q21] and PVC of 0.5 or 0.75 kg in the survey of 2025 [W261.q17]; the sources
+  do not explain the difference of material.

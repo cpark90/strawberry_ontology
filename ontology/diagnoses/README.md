@@ -115,61 +115,89 @@ is made in the head of a unit, and the index is run again.
 <!-- generated:diagnoses -->
 | id | document | title | status |
 |---|---|---|---|
+| `DX_ALBINISM` | [albinism.md](albinism.md) | Albinism of fruit | draft |
+| `DX_ANGULAR_LEAF_SPOT` | [angular-leaf-spot.md](angular-leaf-spot.md) | Angular leaf spot risk | draft |
 | `DX_ANTHRAX` | [anthracnose.md](anthracnose.md) | Anthracnose risk | draft |
 | `DX_APHID` | [aphid.md](aphid.md) | Aphid risk | draft |
+| `DX_BLACK_ROOT_ROT` | [black-root-rot.md](black-root-rot.md) | Black root rot risk | draft |
 | `DX_B_DEF` | [boron-deficiency.md](boron-deficiency.md) | Boron deficiency | draft |
 | `DX_B_TOX` | [boron-toxicity.md](boron-toxicity.md) | Boron toxicity | draft |
+| `DX_BROAD_MITE` | [broad-mite.md](broad-mite.md) | Broad mite risk | draft |
+| `DX_BRONZING` | [bronzing.md](bronzing.md) | Bronzing of the fruit surface | draft |
+| `DX_BUD_ROT` | [bud-rot.md](bud-rot.md) | Rhizoctonia bud rot risk | draft |
 | `DX_CA_DEF` | [calcium-deficiency.md](calcium-deficiency.md) | Calcium deficiency / tip burn | draft |
+| `DX_CHARCOAL_ROT` | [charcoal-rot.md](charcoal-rot.md) | Charcoal rot risk | draft |
 | `DX_CHEMICAL_INJURY` | [chemical-injury.md](chemical-injury.md) | Chemical injury | draft |
 | `DX_CHLOROSIS` | [chlorosis.md](chlorosis.md) | Chlorosis | draft |
 | `DX_COLD` | [cold-injury.md](cold-injury.md) | Cold injury | draft |
 | `DX_CU_DEF` | [copper-deficiency.md](copper-deficiency.md) | Copper deficiency | draft |
 | `DX_CU_TOX` | [copper-toxicity.md](copper-toxicity.md) | Copper toxicity | draft |
 | `DX_CROWN_ROT` | [crown-rot.md](crown-rot.md) | Crown rot risk | draft |
+| `DX_CYCLAMEN_MITE` | [cyclamen-mite.md](cyclamen-mite.md) | Cyclamen mite risk | draft |
 | `DX_DEFORM` | [deformed-fruit.md](deformed-fruit.md) | Deformed fruit disorder | draft |
 | `DX_DOUBLE_SPOT` | [double-spot.md](double-spot.md) | Double spot risk | draft |
+| `DX_DRIED_CALYX` | [dried-calyx.md](dried-calyx.md) | Dried calyx | draft |
 | `DX_VEG_OVER` | [excessive-vegetative-growth.md](excessive-vegetative-growth.md) | Excessive vegetative growth | draft |
 | `DX_FLOWER_WEEVIL` | [flower-weevil.md](flower-weevil.md) | Flower weevil risk | draft |
+| `DX_FRUIT_CRACKING` | [fruit-cracking.md](fruit-cracking.md) | Fruit cracking and water soaking | draft |
 | `DX_FUNGUS_GNAT` | [fungus-gnat.md](fungus-gnat.md) | Fungus gnat risk | draft |
+| `DX_GAS_INJURY` | [gas-injury.md](gas-injury.md) | Gas injury in a closed house | draft |
 | `DX_GRAY_MOLD` | [gray-mold.md](gray-mold.md) | Gray mold risk | draft |
 | `DX_GROWTH_ARREST` | [growth-arrest.md](growth-arrest.md) | Growth arrest | draft |
 | `DX_HARD_FRUIT` | [hard-fruit.md](hard-fruit.md) | Hard fruit | draft |
+| `DX_HEAT_INJURY` | [heat-injury-of-flower.md](heat-injury-of-flower.md) | Heat injury of flowering and fruit set | draft |
 | `DX_VEG_UNDER` | [insufficient-vegetative-growth.md](insufficient-vegetative-growth.md) | Insufficient vegetative growth | draft |
 | `DX_FE_DEF` | [iron-deficiency.md](iron-deficiency.md) | Iron deficiency | draft |
 | `DX_FE_TOX` | [iron-toxicity.md](iron-toxicity.md) | Iron toxicity | draft |
 | `DX_LEAF_BEETLE` | [leaf-beetle.md](leaf-beetle.md) | Leaf beetle risk | draft |
+| `DX_LEAF_BLIGHT` | [leaf-blight.md](leaf-blight.md) | Phomopsis leaf blight risk | draft |
 | `DX_LEAF_CURL` | [leaf-curl.md](leaf-curl.md) | Leaf curl | draft |
 | `DX_LEAF_NEMATODE` | [leaf-nematode.md](leaf-nematode.md) | Leaf nematode risk | draft |
+| `DX_LEAF_SCORCH` | [leaf-scorch.md](leaf-scorch.md) | Leaf scorch risk | draft |
+| `DX_LEATHER_ROT` | [leather-rot.md](leather-rot.md) | Leather rot risk | draft |
 | `DX_LOW_SUGAR` | [low-sugar.md](low-sugar.md) | Low sugar | draft |
+| `DX_LYGUS_BUG` | [lygus-bug.md](lygus-bug.md) | Lygus bug risk | draft |
 | `DX_MG_DEF` | [magnesium-deficiency.md](magnesium-deficiency.md) | Magnesium deficiency | draft |
 | `DX_MN_DEF` | [manganese-deficiency.md](manganese-deficiency.md) | Manganese deficiency | draft |
 | `DX_MN_TOX` | [manganese-toxicity.md](manganese-toxicity.md) | Manganese toxicity | draft |
 | `DX_MITE` | [mite.md](mite.md) | Mite risk | draft |
 | `DX_MO_DEF` | [molybdenum-deficiency.md](molybdenum-deficiency.md) | Molybdenum deficiency | draft |
 | `DX_MOTH` | [moth.md](moth.md) | Moth risk | draft |
+| `DX_NEOPESTALOTIOPSIS` | [neopestalotiopsis.md](neopestalotiopsis.md) | Neopestalotiopsis risk | draft |
 | `DX_N_DEF` | [nitrogen-deficiency.md](nitrogen-deficiency.md) | Nitrogen deficiency | draft |
 | `DX_N_EXCESS` | [nitrogen-excess.md](nitrogen-excess.md) | Nitrogen excess | draft |
 | `DX_NORMAL` | [normal-operation.md](normal-operation.md) | Normal operation | draft |
 | `DX_NUTRIENT_IMBALANCE` | [nutrient-imbalance.md](nutrient-imbalance.md) | Nutrient imbalance | draft |
 | `DX_P_DEF` | [phosphorus-deficiency.md](phosphorus-deficiency.md) | Phosphorus deficiency | draft |
 | `DX_PHYTOPHTHORA` | [phytophthora.md](phytophthora.md) | Phytophthora risk | draft |
+| `DX_PLANT_FATIGUE` | [plant-fatigue.md](plant-fatigue.md) | Plant fatigue under heavy load and low light | draft |
 | `DX_POOR_COLOR` | [poor-color.md](poor-color.md) | Poor color | draft |
 | `DX_K_DEF` | [potassium-deficiency.md](potassium-deficiency.md) | Potassium deficiency | draft |
 | `DX_POWDERY` | [powdery-mildew.md](powdery-mildew.md) | Powdery mildew risk | draft |
+| `DX_RED_STELE` | [red-stele.md](red-stele.md) | Red stele risk | draft |
+| `DX_RHIZOPUS_ROT` | [rhizopus-rot.md](rhizopus-rot.md) | Rhizopus rot risk | draft |
 | `DX_ROOT_POOR` | [root-development-failure.md](root-development-failure.md) | Root development failure | draft |
+| `DX_ROOT_KNOT_NEMATODE` | [root-knot-nematode.md](root-knot-nematode.md) | Root-knot nematode risk | draft |
 | `DX_ROOT_LESION_NEMATODE` | [root-lesion-nematode.md](root-lesion-nematode.md) | Root-lesion nematode risk | draft |
 | `DX_ROOT_MITE` | [root-mite.md](root-mite.md) | Root mite risk | draft |
+| `DX_ROOT_WEEVIL` | [root-weevil.md](root-weevil.md) | Root weevil risk | draft |
 | `DX_SALT_INJURY` | [salt-injury.md](salt-injury.md) | Salt injury | draft |
+| `DX_SAP_BEETLE` | [sap-beetle.md](sap-beetle.md) | Sap beetle risk | draft |
 | `DX_SCLEROTINIA` | [sclerotinia.md](sclerotinia.md) | Sclerotinia risk | draft |
+| `DX_SENSOR_FAULT` | [sensor-fault.md](sensor-fault.md) | Fault of a climate or fertigation sensor | draft |
 | `DX_SLIME_MOLD` | [slime-mold.md](slime-mold.md) | Slime mold risk | draft |
 | `DX_SLUG` | [slug.md](slug.md) | Slug risk | draft |
 | `DX_SNAKE_EYE` | [snake-eye.md](snake-eye.md) | Snake eye risk | draft |
 | `DX_NA_CL_TOX` | [sodium-chloride-toxicity.md](sodium-chloride-toxicity.md) | Sodium and chloride toxicity | draft |
 | `DX_SOFT_FRUIT` | [soft-fruit.md](soft-fruit.md) | Soft fruit | draft |
+| `DX_SPOTTED_WING_DROSOPHILA` | [spotted-wing-drosophila.md](spotted-wing-drosophila.md) | Spotted wing drosophila risk | draft |
 | `DX_S_DEF` | [sulfur-deficiency.md](sulfur-deficiency.md) | Sulfur deficiency | draft |
+| `DX_SUNSCALD` | [sunscald.md](sunscald.md) | Sunscald of fruit | draft |
 | `DX_THRIPS` | [thrips.md](thrips.md) | Thrips risk | draft |
 | `DX_UNPOLLINATED_FRUIT` | [unpollinated-fruit.md](unpollinated-fruit.md) | Unpollinated fruit | draft |
+| `DX_VERTICILLIUM_WILT` | [verticillium-wilt.md](verticillium-wilt.md) | Verticillium wilt risk | draft |
 | `DX_VIRUS` | [virus.md](virus.md) | Virus risk | draft |
+| `DX_WHITE_TIP_FRUIT` | [white-tip-fruit.md](white-tip-fruit.md) | White-tip fruit | draft |
 | `DX_WHITEFLY` | [whitefly.md](whitefly.md) | Whitefly risk | draft |
 | `DX_WILT` | [wilt.md](wilt.md) | Wilt risk | draft |
 | `DX_ZN_DEF` | [zinc-deficiency.md](zinc-deficiency.md) | Zinc deficiency | draft |

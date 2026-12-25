@@ -4,7 +4,8 @@ type: knowledge
 title: "Phosphorus (P)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W453, W454, W455, W462]
+agreement: [PDF3, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_FE, NUT_ZN, NUT_CU]
 ---
@@ -73,6 +74,16 @@ Phosphorus is a constituent of sugar phosphates, ATP, nucleic acids, phospholipi
 - **Phosphate and the trace metal elements**: when the phosphorus concentration of the root zone rises, zinc, iron or copper becomes deficient [PDF3.p005.q07].
 - **Iron and manganese**: when iron and manganese are present in the root zone at a ratio of 1:1, the deficiency symptom of one of the two elements can be prevented [PDF2.p018.q05].
 
+## Second sources
+
+- **Leaf blade range**: 0.50 to 0.90% before harvest [W451.q04] and 0.30 to 0.40% in the main harvest [W451.q15] in Albion, 0.2 to 0.4% in North Carolina [W450.q07], and 0.20 to 0.50% in Ontario [W454.q02]. They differ in number from the critical value of about 0.3% of [PDF2.p002.q22]: North Carolina and Ontario hold 0.2% as sufficient. The range of Albion in harvest and the example of 0.3 to 0.6% [PDF2.p007.q05] agree with it.
+- **Seolhyang**: growth was good at 0.5 to 2.0 meq/L phosphorus, with 0.23 to 0.62% in the dry matter and 205 to 305 mg/kg in the petiole sap [W462.q01]; 0 and 6 meq/L restricted growth seriously [W462.q02]. The sap value is no content of dry matter and is not compared with the ranges above.
+- **Petiole**: the California guideline holds a phosphate phosphorus above 1,200 ppm in the dry petiole as sufficient through the season [W453.q15].
+- **Symptom and position**: mature leaves, dark dull green to blackish purple, with a red calyx and light fruit [W455.q02]; slow growth, small dark green leaves, a purple underside and a metallic lustre above [W453.q14]. Both agree with [PDF2.p002.q21] and [PDF3.p022.q02], and in the color with [PDF2.p064.q03], which describes the lower leaves as low in gloss and not as lustrous.
+- **Difference from nitrogen**: other leaves of a plant short of nitrogen are pale green, and those of a plant short of phosphorus tend to stay dark green; leaf analysis confirms the diagnosis [W453.q02].
+- **Iron and manganese**: their content in the shoot fell as the phosphorus of the solution rose [W462.q03], in line with the antagonism of phosphorus with iron in [PDF2.p018.q04] and [PDF3.p005.q07]. No new source measured zinc against phosphorus.
+- **Correction**: North Carolina recommends one application of 10 lb P2O5 per acre at a low leaf value [W450.q36]. In a California trial of two years on soil with 90 ppm Olsen phosphorus fertilized and unfertilized plots did not differ in yield or in the phosphorus of leaf and petiole [W453.q27].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -91,3 +102,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The statement that a low fluorine concentration of the substrate suppresses the uptake of P [PDF2.p042.q03] is rendered literally.
 - The phrase "photographed sideways" in the observation of `PDF2-p064-01` is a literal rendering: the wording does not tell whether the plants were photographed from the side or the image lies on its side.
 - The unit reads the images `PDF2-p064-01` to `PDF2-p064-04` for phosphorus; the unit [`N.md`](./N.md) reads the same four images for nitrogen and ammonium.
+- The critical leaf value of about 0.3% [PDF2.p002.q22] and the lower limits of 0.2% of W450 and W454 differ; the sources do not state the trials behind them.
+- W462 belongs to the family of PDF2, and only its abstract was read.

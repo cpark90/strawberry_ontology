@@ -1,0 +1,35 @@
+id	locator	quote
+W523.q01	preliminary notes	결과이며, 전체 모집단 경영체를 기준으로 모수추정하지 않은 결과이기 때문에 결과 해석에 주의를 요함
+W523.q02	table 1-4	스마트농업 관련 사업에 참여한
+W523.q03	table 3-1	딸기 293 22.4 5,135
+W523.q04	table 3-11	딸기 319 63.0 36.7 0.3
+W523.q05	table 3-11	전체 1,495 50.1 47.5 2.4
+W523.q06	table 3-12	통합제어시스템 756 57.8
+W523.q07	table 3-12, sensors of the inner environment	온도센서 1115 85.2
+W523.q08	table 3-12, sensors of the inner environment	습도센서 953 72.8
+W523.q09	table 3-12, sensors of the inner environment	CO2(이산화탄소)센서 401 30.6
+W523.q10	table 3-12, sensors of the inner environment	내부광센서 394 30.1
+W523.q11	table 3-12, sensors of the outer environment	감우센서 530 40.5
+W523.q12	table 3-12, sensors of the root zone	급액 EC센서 472 36.1
+W523.q13	table 3-12, sensors of the root zone	토양 수분 센서 392 29.9
+W523.q14	table 3-12, sensors of the root zone	배액 EC센서 258 19.7
+W523.q15	table 3-12	모바일시스템 918 70.1
+W523.q16	table 3-12	PC시스템 505 38.6
+W523.q17	table 3-12	양액제어시스템 631 48.2
+W523.q18	table 3-12, actuators	측창개폐기 898 68.6
+W523.q19	table 3-12, actuators	유동팬 864 66.0
+W523.q20	table 3-12, actuators	천창개폐기 836 63.9
+W523.q21	table 3-12, actuators	배기팬 713 54.5
+W523.q22	table 3-12, actuators	다겹보온커튼 542 41.4
+W523.q23	table 3-12, actuators	CO2 공급기 263 20.1
+W523.q24	table 3-12, actuators	보광등 115 8.8
+W523.q25	table 2-15	시설원예 756 26.5 14.9 14.8 7.7 3.2 0.4 32.5
+W523.q26	table 2-17	시설원예 86 24.4 31.4 15.1 8.1 3.5 17.4
+W523.q27	table 2-19	시설원예 1,309 29.0 71.0
+W523.q28	table 2-20	시설원예 379 55.4 13.5 7.4 13.2 6.1 4.5
+W523.q29	3.1.5 use of data	379개소이며, 데이터를 분석하는 경영체는 274개소, 데이터를 활용하는
+W523.q30	3.1.5 use of data	비중(%) : (데이터 필요 없음) 42.2, (전문성·기술 부족) 34.4
+W523.q31	6, problems of standardization	비중(%) : (저장 방식이 달라 데이터 모으기 어려움) 41.2
+W523.q32	6, problems of standardization	불편을 겪고 있는 사업체는 93개임
+W523.q33	table 3-9	딸기 293 26.6 18.4 14.7 12.6 5.5 1.0 - 21.2
+W523.q34	conclusions	상대적으로 낮게 나타났으며, 다수의 경영체가 여전히 기초 자동화 수준에 머물러 있는 것으로 확인됨

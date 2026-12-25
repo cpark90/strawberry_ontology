@@ -18,6 +18,8 @@ alone: the presence of wilting, the vessels of the crown and a simple incubation
 | [nitrogen-excess-vs-vascular-disease.md](nitrogen-excess-vs-vascular-disease.md) | Step 1-3: nitrogen excess against diseases of the roots and the vessels, by cutting the crown |
 | [bacterial-vs-fungal-test.md](bacterial-vs-fungal-test.md) | Step 1-4: simple test that tells a bacterium from a filamentous fungus |
 | [leaf-symptom-differential.md](leaf-symptom-differential.md) | Section 2: combined differentiation of strawberry leaf symptoms |
+| [leaf-margin-burn-differential.md](leaf-margin-burn-differential.md) | Causes of burnt leaf margins by the age of the leaf |
+| [wilting-differential.md](wilting-differential.md) | Causes of wilting by the root zone, the root, the crown and the pattern |
 
 ## Role
 

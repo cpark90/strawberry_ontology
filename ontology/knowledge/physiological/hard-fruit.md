@@ -4,15 +4,15 @@ type: knowledge
 title: "Hard fruit"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W470, W482, W485]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp, us]
 ---
 # Hard fruit
 
@@ -41,6 +41,13 @@ Hard fruit is one of the disorders of poor enlargement in the fruiting period (P
 
 - **Numbers**: no source. PDF1 p76 gives no temperature or numeric criterion specific to hard fruit; it states only the qualitative conditions high temperature inside the facility in spring, weakened plant vigor and poor ventilation.
 
+## Second sources
+
+- **Thrips**: a review names a bronzing by the feeding of arthropods, most often the western flower thrips [W470.q20]. It forms a net-like russet between the achenes in patches on the neck and the body of the fruit [W470.q22]. This agrees with the thrips damage of PDF1 p76.
+- **Share**: this type is the least frequent bronzing, below 1% of the bronzed fruit [W470.q23]. A bronzed fruit is therefore no proof of thrips; see [bronzing.md](bronzing.md).
+- **Season**: in Japan thrips fly into the house from March, when the air in the house warms [W482.q04]. This agrees with the spring heat of PDF1 p76.
+- **Cyclamen mite**: it leaves shrunken fruit with protruding seeds and stunted, crumpled leaves [W485.q25]. The first source does not name it.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -55,3 +62,4 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The use for diagnosis of the image `PDF1-p076-02` is marked somewhat ambiguous.
 - The observations of the images `PDF1-p076-01`, `PDF1-p076-02` and `PDF1-p076-03` in this unit differ from the observations of the same images in the unit [soft-fruit.md](soft-fruit.md); which observation matches each image is unverified.
 - The statements carry a page and no ground id.
+- No second source measures the firmness of a fruit damaged by thrips; the second sources speak of the russet surface and not of hardness.

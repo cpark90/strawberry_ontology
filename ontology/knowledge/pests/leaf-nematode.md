@@ -4,15 +4,18 @@ type: knowledge
 title: "Leaf nematode"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W604, W606, W610]
+agreement: [W604, W610]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [PEST_ROOT_KNOT_NEMATODE, PEST_ROOT_LESION_NEMATODE]
 ---
 # Leaf nematode
 
@@ -56,6 +59,28 @@ Infection tends to start from the nursery bed [PDF1.p105.q03], the nematode mult
   [PDF1.p114.q04]; the names are not reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
+## Second sources
+
+### Symptoms
+
+- Foliar nematode symptoms are stunted growth, reddened leaves, small curled or crinkled leaves (crimp), deformed buds and flowers and fewer flowers and fruit [W604.q04]; no belowground symptom is reported for Aphelenchoides fragariae [W604.q05].
+- Leaves are crimped, twisted or crinkled and darker green than normal [W610.q03]. Mites or thrips cause damage that looks similar [W610.q10].
+- Symptoms alone are not diagnostic, since nutrient deficiency, soil texture or soil moisture give similar ones [W604.q03].
+
+### Conditions and spread
+
+- The nematodes need a film of water on stems and leaves to move, so the problem is mostly one of humid environments [W610.q01].
+- The optimum temperature of development is 21 to 24 °C for A. fragariae and 30 °C for A. besseyi [W610.q02].
+- Splashing rain and irrigation water carry the nematodes from leaf to leaf and plant to plant [W610.q04]; picking crews spread them with their hands [W610.q06].
+- Runners from infested nursery beds carry the nematode over long distances, often without symptoms at transplanting [W610.q05].
+- A survey of Korean nurseries in 2016 examined daughter plants of 29 suspected fields and detected no leaf nematode [W606.q04].
+
+### Measures
+
+- Nematode-free nursery plants are the first and most important measure [W610.q07].
+- Plant debris and infested plants are removed at once, and host weeds are eliminated [W610.q08]. Plants with foliar nematode symptoms are removed [W604.q13].
+- Hot water at 48 °C for 20 minutes or 47 °C for 30 minutes killed the nematodes suspended in water in a study of 1930 [W610.q09].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -84,3 +109,5 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The ground record of [PDF1.p105.q01] has the same wording as the statement of the whitefly page p98, and most statements of
   p105 stand with the same wording on p106 ([root-lesion-nematode.md](root-lesion-nematode.md)). The repetition is unverified
   against the original PDF; the statements are kept as the source text gives them.
+- Conflict: PDF1 p105 states root galls for this pest [PDF1.p105.q10]. The sources of California and Florida place the foliar nematode on stems, leaves and buds, and California reports no belowground symptom [W604.q05]; root galls are stated for root-knot nematodes, held in PEST_ROOT_KNOT_NEMATODE.
+- The hot-water times differ: 48 °C for 10 minutes for mother plants [PDF1.p105.q17], 48 °C for 20 minutes for nematodes in water [W610.q09]. The object of the treatment differs, and both stand.

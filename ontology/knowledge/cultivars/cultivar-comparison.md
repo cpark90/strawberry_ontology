@@ -4,7 +4,7 @@ type: knowledge
 title: "Comparison of the main strawberry cultivars grown in Korea"
 status: draft
 domain: cultivars
-sources: [W122, W123, W124, W125, W126, W127, W128, W129, W132, W133, W134, W135, W136]
+sources: [W122, W123, W124, W125, W126, W127, W128, W129, W132, W133, W134, W135, W136, W290, W646, W652, W654]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [CV_SEOLHYANG, CV_MAEHYANG, CV_KUEMSIL, CV_JUKHYANG, CV_SANTA, CV_ARIHYANG, CV_KINGSBERRY, CV_ALTAKING, CV_HONGSIL, CV_DAEWANG]
   region: [kr]
 relations:
-  related_to: [CV_SEOLHYANG, CV_MAEHYANG, CV_KUEMSIL, CV_JUKHYANG, CV_SANTA, CV_ARIHYANG, CV_KINGSBERRY, CV_ALTAKING, CV_HONGSIL, CV_DAEWANG, CV_CULTIVAR_SHARE_KOREA]
+  related_to: [CV_SEOLHYANG, CV_MAEHYANG, CV_KUEMSIL, CV_JUKHYANG, CV_SANTA, CV_ARIHYANG, CV_KINGSBERRY, CV_ALTAKING, CV_HONGSIL, CV_DAEWANG, CV_CULTIVAR_SHARE_KOREA, CV_VITABERRY, CV_HIGHBERRY, CV_CHOICE_BY_AIM]
 ---
 # Comparison of the main strawberry cultivars grown in Korea
 
@@ -29,7 +29,7 @@ several cultivars together add a direct comparison of hardness, of storability a
 
 | cultivar | breeder | year | parentage | registered for variety protection |
 |---|---|---|---|---|
-| Seolhyang | undetermined | developed 2005 [W123.q01] | Akihime crossed with Red Pearl [W124.q17] | 2014 [W125.q21] |
+| Seolhyang | Chungcheongnam-do Agricultural Research and Extension Services [W290.q05] | developed 2005 [W123.q01] | Akihime crossed with Red Pearl [W124.q17] | 2014 [W125.q21] |
 | Maehyang | undetermined | developed 2001 [W123.q02] | 'Tochidomine' in the spelling of the source, crossed with Akihime [W124.q17] | 2014 [W125.q21] |
 | Santa | undetermined | developed 2009 [W124.q28] | Maehyang crossed with Seolhyang [W125.q19] | 2014 [W125.q21] |
 | Daewang | National Institute of Horticultural and Herbal Science [W128.q01] | developed 2010 [W128.q01] | Maehyang crossed with Wongyo 3111 [W128.q02] | 2014 [W125.q21] |
@@ -91,13 +91,86 @@ The Rural Development Administration gives one value of soluble solids per culti
 - The cultivation techniques of Korea were developed around Seolhyang [W122.q07]; techniques for each new cultivar are not
   established, which holds back their spread on farms [W122.q11].
 
+## Second sources
+
+### Breeder of Seolhyang
+
+The Rural Development Administration states that the Chungcheongnam-do Agricultural Research and Extension Services developed
+Seolhyang [W290.q05].
+
+### Six cultivars after short days and cooling in the nursery
+
+The trial stood at Wanju [W646.q30] in soilless culture in the season 2022 to 2023. The nursery plants received 8 h of
+daylight and 16 h of darkness [W646.q02] from July 4, 14 or 25; the control was planted on September 15 without treatment
+[W646.q01]. During the treatment the day did not exceed 35 °C and the night did not fall below 18 °C [W646.q03]. The table
+gives the plants treated from July 4.
+
+| cultivar | first harvest | days before the control | marketable yield of October (g per plant) |
+|---|---|---|---|
+| Altaking | September 30 [W646.q06] | 60 [W646.q07] | 31.8 [W646.q09] |
+| Seolhyang | October 10 [W646.q06] | 50 [W646.q07] | 68.6 [W646.q08] |
+| Kuemsil | October 19 [W646.q06] | 48 [W646.q07] | 16.2 [W646.q09] |
+| Kingsberry | October 19 [W646.q06] | 41 [W646.q07] | 32.3 [W646.q09] |
+| Vitaberry | October 19 [W646.q06] | 41 [W646.q07] | 22.7 [W646.q09] |
+| Jukhyang | undetermined | 56 [W646.q07] | 0.3 [W646.q09] |
+
+- Over the whole season Altaking gave the most marketable fruit in every treatment [W646.q11].
+- Vitaberry was the firmest in February [W646.q16], and Kuemsil and Jukhyang were the sweetest [W646.q15].
+- The authors group Seolhyang, Altaking and Kingsberry as suited to accelerated forcing [W646.q19], and Kuemsil and Jukhyang
+  as late, lower in yield, sweet and firm [W646.q20].
+
+### Highberry against Seolhyang
+
+Highberry reached 97 percent of the marketable yield of Seolhyang [W654.q05], with a firmness of 15.3 against 11.7 g/mm2
+[W654.q06].
+
+### Parentage in a table of 61 cultivars
+
+A study of aroma lists the year and the parentage of each cultivar it grew.
+
+| cultivar | year | parentage | agreement with the origin above |
+|---|---|---|---|
+| Seolhyang | 2005 | Akihime x Redpearl [W652.q24] | agrees |
+| Maehyang | 2001 | Tochinomine x Akihime [W652.q18] | agrees, when Tochidomine above is read as Tochinomine |
+| Santa, as Ssanta | 2009 | Maehyang x Seolhyang [W652.q25] | agrees |
+| Daewang | 2010 | Maehyang x Wongyo3111ho [W652.q08] | agrees |
+| Kuemsil | 2016 | Maehyang x Seolhyang [W652.q17] | agrees |
+| Arihyang | 2017 | Tochiotome x Seolhyang [W652.q04] | agrees |
+| Kingsberry | 2016 | Akihime x NS001309 [W652.q15] | agrees and adds the pollen parent |
+| Jukhyang | 2009 | Maehyang x Seolhyang [W652.q14] | differs: Redpearl x Maehyang, 2012 [W129.q01] |
+| Vitaberry | 2014 | NS001309 x Daewang [W652.q33] | n/a |
+| Highberry | 2018 | NS071608 x Daewang [W652.q12] | n/a |
+| Merryqueen | 2017 | Seolhyang x Maehyang [W652.q19] | n/a |
+| Durihyang | 2017 | Sukhyang x Maehyang [W652.q09] | n/a |
+| Sunnyberry | 2017 | Kaho x Reiko [W652.q30] | n/a |
+| Misohyang | 2017 | Darselect x Wongyo3111ho [W652.q20] | n/a |
+| Eunhyang | 2021 | Daewang x Durihyang [W652.q10] | n/a |
+| Sunshine | 2021 | Benihoppe x Vitaberry [W652.q31] | n/a |
+| Damhyang | 2012 | Akihime x Maehyang [W652.q07] | n/a |
+| Okmae | 2010 | Toyonoka x Maehyang [W652.q21] | n/a |
+| Gamhong | 2009 | Johong x Maehyang [W652.q11] | n/a |
+| Sukyung | 2008 | Johong x Maehyang [W652.q28] | n/a |
+| Sunhong | 2005 | Johong x Maehyang [W652.q29] | n/a |
+| Kuemhyang | 2005 | Akihime x NS970016 [W652.q16] | n/a |
+| Johong | 2002 | Nyoho x Akihime [W652.q13] | n/a |
+| Sukhyang | 2009 | Akihime x Redpearl [W652.q27] | n/a |
+| Suhyang | 2009 | Kuemsil x Highberry [W652.q26] | n/a |
+
+- The year of Suhyang cannot be right as printed, since both its parents were named later; the year is not relied upon.
+- Seolhyang, Maehyang and Akihime stand among the parents of many of the cultivars in the table.
+- Misohyang held much gamma-decalactone, the compound of a peach-like aroma that most Korean cultivars lack [W652.q36]
+  [W652.q39].
+
 ## Limits
 
 - The release trials are single-site trials of the breeders, and they differ in season and in the measure of firmness. The
   firmness of Seolhyang reads 17.9 g/mm2 in one paper and 11.0 g/mm2 in another; a value is compared only inside its row.
 - The values of soluble solids of the magazine of the Rural Development Administration differ from those of the release papers
   for Kuemsil (11.4 against 11.1) and Jukhyang (12.8 against 11.2).
-- No source read states the breeder of Seolhyang, Maehyang and Santa; the unit of Seolhyang holds what its own source states.
+- The parentage and the year of Jukhyang differ between two sources; both stand in the section on second sources. The earliness
+  of Kuemsil against Seolhyang differs between its release paper [W124.q04] and the trial at Wanju [W646.q05].
+- No source read states the breeder of Maehyang and Santa; the breeder of Seolhyang stands in the section on second sources.
 - The release paper of Daewang disagrees with itself on powdery mildew; the unit of Daewang holds the three statements.
 - For Arihyang, Jukhyang, Kingsberry and Santa no release paper was read in full, so several cells are undetermined.
-- Vitaberry and Goseul are not in the table: no source of tier T1 or T2 on them was read.
+- Vitaberry and Highberry are not in the tables of the release trials; they stand in the section on second sources and in their own
+  units. No trial of Goseul was read.

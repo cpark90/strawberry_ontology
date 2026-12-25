@@ -4,7 +4,7 @@ type: knowledge
 title: "Supplemental photosynthetic lighting: intensity, hours and the yield response in forcing culture"
 status: draft
 domain: environment
-sources: [W320, W321, W327, W335, W336]
+sources: [W320, W321, W327, W335, W336, W838, W842, W843, W851]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -78,6 +78,31 @@ In the table of technologies against low sunshine the Rural Development Administ
 strawberry as moderate, the third of four grades of applicability and effect in the field, below the polyolefin film and
 carbon dioxide [W327.q13] [W327.q14] [W327.q15].
 
+## Second sources
+
+### Korean cultivars
+
+1. **Kuemsil**: LED light for 2 hours before sunrise and 2 hours after sunset [W842.q01] was started at planting, at the first or at the
+   second flowering [W842.q04]. Fruit weight, sugar and acidity rose; the start at planting or at the first flowering delayed the second and third
+   flowering [W842.q02]. The yield tended higher, and the start at planting had the lowest yield in March [W842.q03]. A start at the second
+   flowering is thus the treatment without a reported delay.
+2. **Pilot project**: the national agency supplies LED lamps, light sensors and automatic control in 20 cities and counties [W843.q01]. The lamps
+   give at least 100 micromoles per m2 and second and bring flowering in October and November forward by 8 to 10 days [W843.q03]; they switch off
+   above the target light [W843.q02].
+3. **What lost light costs**: curtains kept the morning light from Selhyang until 10:00, 12:00 or 14:00 [W851.q06], for 1,285, 1,139, 770 and
+   364 mol per m2 over the treatment [W851.q01]. The marketable yield was 482 g per plant without shade [W851.q02] and 330, 208 and 116 g
+   with it [W851.q03] [W851.q04] [W851.q05].
+
+### Cost against gain in Chiba, Japan
+
+LED lamps above the crop raised the yield from early January to mid February [W838.q08]. On 187.2 m2 the extra sales did not cover the
+electricity [W838.q12]:
+
+| cultivar | extra sales, yen | electricity, yen | ground |
+|---|---|---|---|
+| Tochiotome | 153,222 | 229,456 | [W838.q09] [W838.q10] |
+| Kaorino | 18,747 | 167,836 | [W838.q09] [W838.q11] |
+
 ## Limits
 
 - The two Japanese trials are one cultivar, Fukuoka S6, in bench culture at one research center [W335.q01] [W336.q07], with
@@ -85,5 +110,7 @@ carbon dioxide [W327.q13] [W327.q14] [W327.q15].
   for lamps high above the crop.
 - The intensity of the extension resource, 100 to 200 micromoles [W321.q08], and the intensity at the leaf in the Japanese
   trial, 400 to 1,200 micromoles [W335.q07], differ by a factor of two to twelve; both stand.
-- No source read reports a yield trial of supplemental photosynthetic lighting with the cultivar Seolhyang, the electricity
-  used per area or the cost against the gain in yield.
+- No source read reports a yield trial of supplemental photosynthetic lighting with Seolhyang against unlit plants, or the cost in Korea.
+- The balance of Chiba is one season at the prices of its trial; the lit and the unlit house differed in the heating plant as well.
+- The text of W851 calls the yields 69, 43 and 24% lower [W851.q07], while its table prints these numbers as percent of the control; the grams
+  follow the table.

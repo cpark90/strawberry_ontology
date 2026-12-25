@@ -4,7 +4,8 @@ type: knowledge
 title: "Leather rot of fruit (Phytophthora cactorum)"
 status: draft
 domain: diseases
-sources: [W300, W302]
+sources: [W300, W302, W587]
+agreement: [W302, W587]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -23,7 +24,7 @@ relations:
 Leather rot is the fruit rot that Phytophthora cactorum causes on strawberry at every stage of fruit development; the fruit turns
 brown and leathery and tastes bitter. Free water and splashing carry the disease, and one hour of wetness suffices for infection.
 The unit holds the symptoms, the conditions with their numbers, the spread, the survival and the management by practice, as
-extension sources of California and Ohio state them.
+extension sources of California, Ohio and North Carolina state them.
 
 ## Pathogen and symptoms
 
@@ -70,9 +71,22 @@ extension sources of California and Ohio state them.
 In California the disease is uncommon on annual plantings, since preplant fumigation and plastic mulch usually control it
 [W300.q41].
 
+## Second sources
+
+- In North Carolina it is recorded only sporadically in annual plastic-mulch systems and is more likely in matted rows
+  [W587.q01].
+- Zoospore infection needs moisture and 17 to 25 °C, with an optimum of 21 °C [W587.q03]. The range agrees with Ohio
+  [W302.q22].
+- After infection of the fruit new sporangia can form within 5 days at 15 to 25 °C [W587.q04].
+- Sun scald is the main look-alike [W587.q02].
+- One outbreak went with overhead irrigation for frost protection from a pond that drained a nursery of ornamental plants
+  [W587.q05].
+- Plastic mulch can collect water and increase splash [W587.q06].
+- Fungicides are often necessary in matted rows in wet years and rarely in plastic-mulch systems [W587.q07].
+
 ## Limits
 
-- The sources speak for the open field of California and Ohio, where rain wets the fruit. No source read states the disease for
+- The sources speak for the open field of California, Ohio and North Carolina, where rain wets the fruit. No source read states the disease for
   Korean greenhouse production or a material registered in Korea.
 - The numbers of wetness and temperature come from one fact sheet; it does not print the study behind them.
 - The unit DIS_PHYTOPHTHORA holds the Korean source on Phytophthora diseases of the plant; this unit holds the fruit rot only.

@@ -4,7 +4,8 @@ type: knowledge
 title: "Cultural and physical control: sanitation, plant vigour, resistant cultivars and insect nets"
 status: draft
 domain: ipm
-sources: [W220, W225, W233, W239]
+sources: [W220, W225, W233, W239, W142, W147]
+agreement: [W220, W233]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic, nursery]
@@ -14,7 +15,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr, us, jp]
 relations:
-  related_to: [DIS_GRAY_MOLD, DIS_POWDERY, DIS_ANTHRAX, PEST_MITE, PEST_THRIPS, PEST_APHID, PEST_WHITEFLY, IPM_SEASONAL, IPM_UV_LIGHT_POWDERY_MILDEW, ENV_RH, ENV_FAC_VENTILATION]
+  related_to: [DIS_GRAY_MOLD, DIS_POWDERY, DIS_ANTHRAX, PEST_MITE, PEST_THRIPS, PEST_APHID, PEST_WHITEFLY, IPM_SEASONAL, IPM_UV_LIGHT_POWDERY_MILDEW, ENV_RH, ENV_FAC_VENTILATION, IPM_TRANSPLANT_DISINFESTATION]
 ---
 # Cultural and physical control: sanitation, plant vigour, resistant cultivars and insect nets
 
@@ -83,6 +84,18 @@ A result sheet of Shizuoka Prefecture compares nets for strawberry greenhouses.
 In the trials of the Strawberry Research Institute of Chungnam, a light-reflecting sheet laid over the mulch gave the lowest
 density of the two-spotted spider mite under UV-B lamps [W225.q08].
 
+## Second sources
+
+Sanitation and work hygiene in the nursery, from the Rural Development Administration.
+
+1. Beds, fixing pins and shears are disinfected, for example with a chlorine agent [W142.q07].
+2. A diseased plant is removed as soon as it is found, so that the pathogen does not pass through substrate or water to its
+   neighbours [W142.q24].
+3. Dead mother plants are removed in the nursery [W147.q67], and dead plants after planting are isolated or burnt
+   [W147.q28].
+
+Heat treatment of transplants against mites and crown rot is held in [transplant-disinfestation.md](transplant-disinfestation.md).
+
 ## Limits
 
 - The Korean article states each measure in one line, without a threshold, an interval or a trial. No source read states how
@@ -93,4 +106,4 @@ density of the two-spotted spider mite under UV-B lamps [W225.q08].
   experiment. The sheet states both that the reflecting net has no effect on the air temperature [W239.q01] and that it holds
   the rise of the temperature down [W239.q04]. No source read states a mesh size recommended for Korean strawberry greenhouses.
 - The sanitation rules of California were written for the open field.
-- No source read in this task covers sulfur vaporizers in strawberry.
+- Sulfur vaporizers are held in [sulfur-vaporizer.md](sulfur-vaporizer.md), IPM_SULFUR_VAPORIZER.

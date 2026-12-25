@@ -4,7 +4,7 @@ type: knowledge
 title: "Measurement"
 status: draft
 domain: substrate
-sources: [PDF2]
+sources: [PDF2, W490, W494, W495, W496, W498, W499, W509, W187, W644, W717, W722]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp, all]
+relations:
+  related_to: [SUB_EC, SUB_PH, SUB_EC_METHODS_AND_CONVERSION, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION, SUB_DRAINAGE_COMPOSITION_BY_SUBSTRATE, NUT_TISSUE_AND_PETIOLE_SAP_TEST, METHOD_FIELD_TOOLS_AND_SERVICES]
 ---
 # Measurement
 
@@ -120,6 +122,46 @@ The statements are those of PDF2 p30 and p31.
 - **Systematic bias**: a mismatch of the method of measurement is a cause of systematic bias in the judgment of low or high
   substrate EC (`FT_REC`); the extraction method must be stated when values are compared.
 
+## Second sources
+
+- **Pour-through method**: the sheet of Cornell University lets the container drain for one hour after saturation and then
+  collects 50 mL of leachate with distilled water [W509.q01] [W509.q02]. This agrees with the time and the volume of PDF2 p28.
+  The limit of 70 mL of [PDF2.p029.q02] is not in the second source.
+- **Water to add for 50 mL of leachate**: 75 mL for a container of 4 to 6 inches, 100 mL for an azalea pot of 6.5 inches, 150 mL
+  for 4 quarts and 350 mL for 12 quarts [W509.q03]. The first source gives no such table.
+- **Method and value**: the EC depends on the method used for the test [W509.q09]. This agrees with the note on systematic bias
+  under Related features.
+- **Methods for soil**: the salt tolerance of crops rests on the saturated paste [W490.q02], the Korean survey of strawberry
+  soil on 1:5 [W496.q05] and the standard of Aichi on 1:2.5 by weight [W498.q03]. The 1:2 method of PDF2 p29 is by volume. A
+  probe in the soil often reads much higher than the paste extract [W494.q03]. The conversion is in
+  [ec-methods-and-conversion.md](ec-methods-and-conversion.md).
+- **pH of soil in Korea**: 5 g of soil and 25 mL of water are left to react for 30 minutes [W495.q05]. The 24 hours for soil of
+  PDF2 p30 belong to the 1:2 method; the difference is one of method.
+- **Soil sampling**: the Korean payment rule takes 12 to 15 places [W495.q03] at 0 to 15 cm [W495.q04]. PDF2 p25 takes 5 to 10
+  places and 20 cm or more. The numbers differ; the rule is for the check of a parcel, PDF2 for soil and substrate under the
+  crop.
+- **Leaf sampling**: North Carolina takes the most recently mature trifoliate leaf with its petiole [W499.q14] of 20 to 25
+  plants [W499.q08], against 20 to 30 plants in [PDF2.p027.q01]; the two agree within the range. The petiole is detached at once
+  from the leaf [W499.q09], which PDF2 does not state.
+- **Dispatch and frequency**: the sample goes to the laboratory within 24 hours [W499.q10], in agreement with [PDF2.p027.q02].
+  Tissue is sampled every two weeks during bloom and fruiting [W499.q11]; the 3 to 4 weeks of [PDF2.p025.q03] are for soil.
+- **Drainage in hydroponics**: in a Korean trial the drainage ran through a hose into a lidded container [W717.q17], was sampled about 30 minutes
+  after the last irrigation [W717.q15], and its EC and pH were measured every 2 days [W717.q16]. An American sheet asks for a daily
+  measurement of drip and drain [W187.q10]. The leachate of PDF2 p28 is drawn from a
+  pot with distilled water and is another sample.
+- **Soil test of the agricultural technology center in Korea**: soil of 0 to 15 cm [W644.q01] from 5 to 10 places is mixed to 1 to 2 kg
+  [W644.q02]. The number of places agrees with PDF2 p25; the depth and the amount differ. The test is taken after the harvest and before
+  the next crop, without fresh fertilizer [W644.q04].
+
+### Order of the analyses
+
+The order is a conclusion of this unit from the statements above.
+
+1. The source water is analyzed before the solution is calculated [W722.q01].
+2. The soil is tested between two crops, and the base fertilizer follows its result [W644.q04].
+3. The EC and the pH of supply and drainage are measured during the crop [W717.q16].
+4. The leaf is analyzed during bloom and fruiting [W499.q11] and is read together with the root zone.
+
 ## Limits
 
 - **Change of pH with time**: the statement of PDF2 p29 on the change with time breaks off in the ground record after the words
@@ -129,3 +171,4 @@ The statements are those of PDF2 p30 and p31.
 - **Element washed off**: in the statement on washing, the element named changes with the page of the source (N on PDF2 p40;
   P, K and Ca on PDF2 p42, p44 and p45).
 - **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
+- **pH and time**: no second source settles the broken passage of PDF2 p29 on the pH within 2 hours.

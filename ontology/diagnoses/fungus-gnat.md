@@ -4,8 +4,8 @@ type: diagnosis
 title: "Fungus gnat risk"
 status: draft
 aliases: [DGN_FUNGUS_GNAT]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142, W228]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  grounded_in: [PEST_FUNGUS_GNAT]
+  grounded_in: [PEST_FUNGUS_GNAT, IPM_FUNGUS_GNAT_BIOLOGICAL_CONTROL]
 ---
 # Fungus gnat risk
 
@@ -39,6 +39,10 @@ registry [`../entities/features.md`](../entities/features.md).
 - **Damage in the nursery** (requires observation, `OBS_PEST`): the pest occurs often in seedling raising, where it is a cause
   of missing plants, and the early growth worsens [PDF1.p097.q05].
 
+Conditions of further sources:
+
+- The agency names an over-wet condition in the greenhouse [W142.q26]. Requires observation (`OBS_NONNUTRIENT`).
+
 | cond | polarity | terms | stat | strength | origin | basis | wording | group |
 |---|---|---|---|---|---|---|---|---|
 | C1 | supports | `obs:OBS_NONNUTRIENT=soil-surface-moist-and-dark` | mean | undetermined | n/a | n/a | none | C1 |
@@ -47,12 +51,24 @@ registry [`../entities/features.md`](../entities/features.md).
 | C4 | supports | `obs:OBS_SYMPTOM_PATTERN=stem-base-softened` | mean | undetermined | n/a | n/a | none | C4 |
 | C5 | supports | `obs:OBS_ROOT=inner-root-tissue-damaged & obs:OBS_SYMPTOM_PATTERN=wilting` | mean | undetermined | n/a | n/a | none | C5 |
 | C6 | supports | `obs:OBS_EXTENT_TREND=missing-plants-in-nursery` | mean | undetermined | n/a | n/a | none | C6 |
+| `C7` | supports | `obs:OBS_NONNUTRIENT=over-wet-greenhouse` | mean | undetermined | n/a | n/a | none | `C7` |
+
+The ground records that state the added rows: `C7` [W142.q26].
 
 ## Mechanism
 
 - **Aggravation of wilt**: damage by the larvae of the fungus gnat aggravates the symptoms of wilt [PDF1.p051.q03].
 - **First flower cluster**: at the elongation stage of the first flower cluster the pest induces disease and makes the plant
   wilt [PDF1.p052.q03].
+
+## Measures by practice
+
+The table states for which practice a measure of the further sources stands. A measure of the section above that names a product is used under a practice only where the register or the certifier permits it.
+
+| practice | measure | source |
+|---|---|---|
+| pesticide-free | a soil-dwelling predatory mite, 3 to 4 releases in a season | [W228.q01] [W228.q04] |
+| all | yellow sticky traps near nursery benches and potato slices for the larvae | [W142.q17] [W142.q18] |
 
 ## Priors
 

@@ -4,15 +4,18 @@ type: knowledge
 title: "Thrips"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W592, W596, W599]
+agreement: [PDF1, W596]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [IPM_THRIPS_NATURAL_ENEMIES, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION]
 ---
 # Thrips
 
@@ -58,6 +61,40 @@ and is yellow [PDF1.p095.q03]. Thrips inhibit growth and cause deformed fruit [P
   and environment-friendly products [PDF1.p114.q08]; the environment-friendly list includes natural enemies (a minute pirate bug
   and the cucumber predatory mite) next to product names, which are not reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+### Life cycle
+
+- At 77 °F, about 25 °C, flower thrips take 10 to 16 days from egg to adult [W596.q01].
+- Larvae and adults feed in concealed parts of the plant; the prepupa and pupa are in the soil [W596.q02].
+
+### Damage and scouting
+
+- Feeding on flowers can wither anthers and stigmas, so that pollination is uneven and the fruit is malformed [W596.q03].
+- Bronzing of fruit also has other causes, among them the cyclamen mite and sprays [W596.q04].
+- Blooms are examined with a tenfold hand lens [W596.q05].
+- Recommended action thresholds range from 3 to 11 thrips per flower up to 50 per flower, for various species [W596.q06].
+
+### Course in the forcing greenhouse
+
+- On Jeju the western flower thrips is rare in the nursery and enters the house from outside in large numbers when flowering
+  begins [W592.q06].
+- Farmers usually notice it only when the harvested fruit is sorted [W592.q09].
+- An estimate of 4.0 insects per trap takes at least 13 yellow sticky traps for the western flower thrips [W592.q03]; one trap
+  per 200 square metres just after planting is stated as reasonable [W592.q04], 10 cm above the plants and read every 7 days
+  [W592.q05].
+
+### Cultural measures and resistance
+
+- UV-reflective mulch and less nitrogen are named as cultural measures [W596.q07].
+- Resistance of the western flower thrips is reported against many groups, among them organophosphates, neonicotinoids,
+  pyrethroids, avermectins and spinosyns [W596.q08].
+- In Gyeonggi, thrips of 2025 came from lettuce, strawberry, chrysanthemum and chive [W599.q01]. Thrips of lettuce and
+  strawberry at Hwaseong died little under all six insecticides tested [W599.q02], and acetamiprid gave below 10% mortality at
+  Hwaseong, Gimpo and Icheon [W599.q03]. A double concentration did not raise the effect clearly [W599.q04].
+- With a field test kit the most effective of the five ingredients differed by site: chlorfenapyr at Hwaseong and
+  cyantraniliprole on the strawberry of Gimpo [W599.q05].
 
 ## Source images
 
@@ -111,3 +148,5 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The product names of PDF1 p95 and p114 are not reproduced in this unit; the ground records hold the original wording.
 - The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
   scientific names.
+- The thresholds cited for Florida [W596.q06] stand beside other thresholds in the unit IPM_MONITORING_AND_ACTION_THRESHOLDS. No source read states a threshold for Korean greenhouse strawberry.
+- The resistance data of Gyeonggi cover one province and one season [W599.q01].

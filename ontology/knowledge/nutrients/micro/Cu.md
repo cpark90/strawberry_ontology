@@ -4,7 +4,8 @@ type: knowledge
 title: "Copper (Cu)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W455, W460, W463]
+agreement: [PDF2, W450]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 relations:
   antagonizes: [NUT_FE, NUT_MN, NUT_P]
 ---
@@ -68,6 +69,14 @@ The main physiological action of copper is the regulation of oxidation and reduc
 - **Iron, manganese and phosphorus**: excessive fertilization with Fe, Mn and P lowers the amount of Cu in the plant (PDF3 p43).
 - **Phosphorus**: when the phosphorus concentration rises, zinc, iron or copper deficiency follows [PDF3.p005.q08].
 - **Substrate**: the uptake of copper is inhibited when the Fe, Mn or Zn concentration of the substrate rises; Cu uptake is inhibited when the Mo concentration of the substrate rises (PDF2 p51).
+
+## Second sources
+
+- **Leaf blade range**: 3.3 to 5.8 ppm before harvest [W451.q13] and 2.6 to 4.9 ppm in the main harvest [W451.q24] in Albion, and 3 to 15 ppm in North Carolina [W450.q15]. The deficiency at 3 ppm or less of [PDF2.p085.q04] agrees with North Carolina; the range of Albion in harvest begins slightly below it.
+- **Symptom and position**: young leaves, pale green to bleached, with interveinal chlorosis before harvest [W455.q10]. The whitening and the young leaves agree with [PDF2.p004.q13]; the twisting of that passage is not named.
+- **Toxicity**: browning of the margin and patches between the veins of the lower leaves, which become necrotic [W460.q02]. Growth fell by 10% at 71.4, 57.9 and 74.8 mg/kg in the shoot of Keumhyang, Maehyang and Seolhyang [W460.q01]. The dry weight did not differ from 0.25 to 1.0 mM in Keumhyang and Maehyang and from 0.25 to 3.0 mM in Seolhyang [W460.q03], in line with the higher tolerance of Seolhyang in [PDF2.p087.q05]. The paper shares the family of PDF2.
+- **pH**: the abstract of W463 states more copper in the shoot of Seolhyang with the acid fertilizer than with the neutral and basic ones [W463.q03]. Its table gives 3.5 and 6.4 mg/kg with the acid, 4.7 and 7.2 mg/kg with the neutral and 2.9 and 4.9 mg/kg with the basic one at 100 and 200 mg/L nitrogen [W463.q09], so that only the difference from the basic one stands.
+- **Correction**: one application of 0.125 lb copper per acre at a low leaf value [W450.q40].
 
 ## Source images
 
@@ -143,3 +152,6 @@ The source diagnostic images of the pages this unit cites. The store and the nam
 - The three copper-containing products that PDF1 p65 names are not reproduced; a product name is checked against the pesticide register of the country before use.
 - The image `PDF1-p057-02` has a blue-violet colour cast and does not allow a judgement of findings specific to copper.
 - The statements of PDF2 p85 on the root-limited form and the statements of PDF3 p43 and p45, PDF2 p51 (causes) and PDF1 p65 carry page references only.
+- The damaged passage on the twisting of the young leaves [PDF2.p004.q13] is not settled: the new source names bleaching and interveinal chlorosis only.
+- The abstract and the table of W463 disagree on copper under the acid and the neutral fertilizer; the conflict lies within the source.
+- No source independent of PDF2 speaks on copper toxicity in strawberry.

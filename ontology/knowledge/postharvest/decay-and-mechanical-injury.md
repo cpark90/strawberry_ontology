@@ -4,7 +4,7 @@ type: knowledge
 title: "Decay after harvest and mechanical injury: gray mold, Rhizopus rot and their control"
 status: draft
 domain: postharvest
-sources: [W240, W242, W245, W246, W248, W249, W250, W254]
+sources: [W240, W242, W245, W246, W248, W249, W250, W254, W773, W775, W777]
 confidence: moderate
 applies_to:
   system: [all]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [all]
   stage: [harvest, postharvest]
   cultivar: [all]
-  region: [kr, us]
+  region: [kr, us, gb]
 relations:
-  related_to: [DIS_GRAY_MOLD, POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_CHLORINE_DIOXIDE_AND_SANITIZING_TREATMENTS, HARV_PICKING_METHOD_AND_FIELD_HANDLING]
+  related_to: [DIS_GRAY_MOLD, POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_CHLORINE_DIOXIDE_AND_SANITIZING_TREATMENTS, HARV_PICKING_METHOD_AND_FIELD_HANDLING, POST_BRUISING_BY_DROP_PRESSURE_AND_VIBRATION]
 ---
 # Decay after harvest and mechanical injury: gray mold, Rhizopus rot and their control
 
@@ -83,10 +83,21 @@ of mechanical injury.
 - The surface softens by decay organisms, by physical injury and by softening of the tissue during sorting, storage and
   distribution [W249.q01].
 
+## Second sources
+
+- Gray mold can start at the marks of a hand: in one package 13 of 19 Seolhyang fruit discolored in the shape of handprints
+  [W773.q04]. The study advises a disposable plastic glove over the work glove at picking and at sorting [W773.q05].
+- Untreated Seolhyang at 4 °C had 1.1 % of moldy fruit on day 8, 12 % on day 12 and 36 % on day 16 [W773.q03] [W773.q12].
+- Short warm periods raised the share of infected berries from 24.3 % to 42.3 % in a British trial whose punnets each held one berry
+  infected on purpose [W777.q03] [W777.q02] [W777.q08], which
+  agrees with the Korean statement on the change of temperature [W245.q10].
+- Pressure at picking and packing is named a more likely cause of bruises than a blow [W775.q07]; the tested drops, loads and vibrations stand in
+  the unit POST_BRUISING_BY_DROP_PRESSURE_AND_VIBRATION.
+
 ## Limits
 
 - The growth limits of the two fungi are stated by the handbook of the United States [W242.q17] [W242.q18]; the Korean
   review states activity of gray mold below 10 °C without a lower limit [W249.q03].
-- The days to gray mold by temperature come from one picking of Maehyang and Soogyeong [W246.q08] [W246.q09]; no source
-  read states them for Seolhyang, or states a measured bruise threshold in drop height or pressure.
+- The days to gray mold by temperature come from one picking of Maehyang and Soogyeong [W246.q08] [W246.q09]; the days
+  for Seolhyang come from one other picking [W773.q03]. The measured bruises by drop height are of American and British fruit.
 - The measures against gray mold in the crop before harvest stand in the unit DIS_GRAY_MOLD and are not repeated here.

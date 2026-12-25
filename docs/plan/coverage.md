@@ -36,10 +36,11 @@ The values below are the closed vocabulary; `all` stands for every value of a fa
 | propagation and transplants | `propagation/` | F2, F5 | seeded | mother plants, runner and pot propagation, treatments of flower induction, virus-free plants, the quality standard of a transplant, the diseases of the nursery; tissue culture plants, and the system that produces, tests and supplies disease-free plants in Korea and abroad (D14-a) |
 | cropping types and ways of growing | `cropping-systems/` | F2 | seeded | forcing, semi-forcing, open-field and summer cropping; soil beds, elevated benches, substrates, nutrient solution recipes, the facilities; the cropping types and the growing methods of Japan (D15-a) and of the Netherlands (D16-a) |
 | environment | `environment/` | F2, F4 | seeded: second sources stand beside the first | independent sources for the targets of temperature, humidity, carbon dioxide and light; supplemental light and the control of day length |
-| root zone and fertigation | `substrate/` | F2, F4 | single-source | soil cultivation: soil preparation, base fertilizer, soil tests; drainage EC and pH targets by stage from a second source |
-| nutrients | `nutrients/` | F1, F3 | single-source | tissue standards from a second source; organic fertilizers and their release |
-| physiological disorders | `physiological/` | F1 | single-source | disorders of open field and of summer cropping; albinism, fruit cracking, sunscald |
-| diseases | `diseases/` | F1, F3 | seeded: second sources stand beside the first | bacterial wilt; the epidemiology by way of growing |
+| environmental control | `control/` | F2, F4 | seeded | the systems, the methods and the algorithms of control (D20-a); trials on strawberry are fewer than on tomato and cucumber |
+| root zone and fertigation | `substrate/` | F2, F4 | seeded: second sources stand beside the first (D18-a) | soil cultivation: soil preparation, base fertilizer, soil tests; drainage EC and pH targets by stage from a second source |
+| nutrients | `nutrients/` | F1, F3 | seeded: second sources stand beside the first (D18-a) | tissue standards from a second source; organic fertilizers and their release |
+| physiological disorders | `physiological/` | F1 | seeded: second sources stand beside the first (D18-a) | disorders of open field and of summer cropping; albinism, fruit cracking, sunscald |
+| diseases | `diseases/` | F1, F3 | seeded: second sources stand beside the first | bacterial wilt has no unit (two surveys were stopped by a safeguard of the model); action by practice on the farm |
 | pests | `pests/` | F1, F3 | seeded: second sources stand beside the first | thresholds of action, natural enemies by pest, quarantine pests |
 | integrated management | `ipm/` | F3 | seeded: second sources stand beside the first | biological control, cultural control, the measures that organic and pesticide-free practice permit |
 | practice and certification | `certification/` | F3, F5 | seeded | organic and pesticide-free certification, GAP, the positive list system for residues, the safe-use standard of a pesticide, the record a farm keeps |
@@ -47,7 +48,7 @@ The values below are the closed vocabulary; `all` stands for every value of a fa
 | postharvest handling | `postharvest/` | F5 | seeded | precooling, grading standards, packing, storage temperature and atmosphere, the loss of quality, decay after harvest |
 | distribution | `distribution/` | F5 | seeded | the channels, the cold chain, the standards of a shipment, export requirements and destinations |
 | market and farm economics | `market/` | F5 | seeded | price by season, production and area, cost and income, consumer preference, processing and farm sales |
-| method of diagnosis | `diagnosis-method/` | F1 | single-source | none stated; the checklists come from two of the three first sources |
+| method of diagnosis | `diagnosis-method/` | F1 | seeded: second sources stand beside the first (D19-a) | the choice of a measure by the practice of the farm after a diagnosis |
 | data of a farm | `../entities/`, [`../../farmdata/README.md`](../../farmdata/README.md) | F4 | the registry of features and the tool exist | features of light, of vapour pressure deficit and of drainage from real farms; calibration of the graded conditions |
 
 ## Sources by tier

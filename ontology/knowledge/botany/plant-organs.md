@@ -4,7 +4,7 @@ type: knowledge
 title: "The strawberry plant and its organs"
 status: draft
 domain: botany
-sources: [W100, W101, W102, W109, W113, W116]
+sources: [W100, W101, W102, W109, W113, W116, W467]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [all]
 relations:
-  related_to: [BOT_RUNNER_AND_BRANCH_CROWN, BOT_POLLINATION_AND_FRUIT_SET, BOT_FRUIT_DEVELOPMENT_AND_RIPENING, ENV_STAGE]
+  related_to: [BOT_RUNNER_AND_BRANCH_CROWN, BOT_POLLINATION_AND_FRUIT_SET, BOT_FRUIT_DEVELOPMENT_AND_RIPENING, ENV_STAGE, BOT_ROOT_SYSTEM, BOT_LEAF_EMERGENCE_AND_LEAF_AREA, BOT_INFLORESCENCE_AND_FRUIT_POSITION, BOT_GROWTH_STAGES_BBCH, PHY_TIP_BURN]
 ---
 # The strawberry plant and its organs
 
@@ -76,12 +76,17 @@ The conditions that decide between runner and branch crown stand in `BOT_RUNNER_
 Pollination and fruit set stand in `BOT_POLLINATION_AND_FRUIT_SET`, and the ripening of the fruit in
 `BOT_FRUIT_DEVELOPMENT_AND_RIPENING`.
 
+## Water through the plant and guttation
+
+- Guttation occurs when the pressure in the xylem is high, the stomata are closed and hardly any water leaves the leaf, as in a humid night above 95% relative humidity at 15 degrees Celsius [W467.q08].
+- Plants grown under conditions where guttation is rarely seen typically show tipburn [W467.q06]. The disorder and its measures stand in `PHY_TIP_BURN`, the calculation of transpiration in the control domain.
+
 ## Limits
 
 - The counts of roots, the rooting depths and the days from flower to fruit are stated by W100 for open-field plants in Manitoba;
   no source read states them for a Korean cultivar, for a substrate bench or for forcing culture.
 - The two sources differ on the number of stamens: 20 to 35 [W100.q09] and 20 to 25 [W109.q02]. Both values are stored.
 - W100 writes `auxiliary buds` for the axillary buds; the ground record keeps its wording.
-- No source read states the number of leaves a plant holds, the rate at which leaves emerge or the diameter of a crown.
+- The number of leaves, the rate of leaf emergence and the crown diameter stand in `BOT_LEAF_EMERGENCE_AND_LEAF_AREA` and `BOT_GROWTH_MEASUREMENTS`; the sources of this unit state none of them.
 - No Korean official description of the morphology was read: the technical guide of the Rural Development Administration on the
   physiology of the strawberry was searched for and was not found as a page that loads.

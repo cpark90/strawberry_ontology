@@ -4,7 +4,7 @@ type: knowledge
 title: "pH of the supply and the drainage, drainage EC and what the drainage shows in hydroponic strawberry"
 status: draft
 domain: cropping-systems
-sources: [W180, W182, W183, W184, W185, W186, W187, W189]
+sources: [W180, W182, W183, W184, W185, W186, W187, W189, W688, W691, W697, W884, W886, W887, W888, W317]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [CV_SEOLHYANG, CV_MAEHYANG]
-  region: [kr, us]
+  region: [kr, us, nl]
 relations:
-  related_to: [CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_WATER_QUALITY, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, SUB_PH, SUB_EC, SUB_MEASURE, SUB_NUTRIENT_AVAIL]
+  related_to: [CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_WATER_QUALITY, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, SUB_PH, SUB_EC, SUB_MEASURE, SUB_NUTRIENT_AVAIL, CROP_HYDROPONIC_ION_CORRECTION_FROM_ANALYSIS, SUB_DRAINAGE_EC_TARGETS_AND_CORRECTION]
 ---
 # pH of the supply and the drainage, drainage EC and what the drainage shows in hydroponic strawberry
 
@@ -74,10 +74,34 @@ The sources read set the pH of the supplied solution at 5.5 to 6.0 or at 6.0 to 
 2. An irrigation set-up holds injectors of concentrated fertilizer, a drip system with pressure-compensated emitters and a lysimeter that measures the EC, the pH and the volume of the drip and the drain solution [W187.q13].
 3. Daily measurements of the drip and the drain solution are essential to keep the plants healthy with actively growing roots [W187.q10].
 
+## Second sources
+
+1. The ammonium of the supply steers the pH of the root zone: 0 to 0.5 mmol/L when the pH is too low and at most 1.5 mmol/L when it is too high, with a check of the pH each day [W691.q06].
+2. A sample of the root zone joins water from at least 20 places of the house [W691.q07]; drainage is always taken at the same time of the day [W691.q10].
+3. A laboratory analysis of the drainage every two weeks completes the daily EC and pH in recirculating culture [W697.q03].
+4. In a trial in Georgia the solution was held at pH 5.5 to 6.5 and EC 0.75 to 1.25 dS/m [W688.q07], which agrees with the ranges above; the nutrient film most often turned too acid [W688.q08].
+
+Korean rules for the drainage EC and the correction of the supply:
+
+| reading of the drainage | action | ground |
+|---|---|---|
+| 90 to 110 % of the supply EC | no change | [W888.q02] |
+| below that range | raise the EC of the supply | [W888.q02] |
+| above that range | lower the EC of the supply | [W888.q02] |
+| 1.0 to 1.2 dS/m, pH 5.8 to 6.2 | range that field support of 2019 calls suited | [W886.q01] |
+| 1.5 dS/m | supply lowered by 0.2 to 0.3, large doses at few times | [W886.q01] [W886.q03] |
+| far below 1.0 and below the supply | supply raised by 0.2 to 0.3 until the drainage reaches 1.0 to 1.2 | [W887.q03] [W887.q04] |
+
+1. The field support of 2019 steers the supply so that the EC and the pH of the bed stay 0.2 to 0.3 above those of the supply [W886.q02]; that of 2026 likewise asks for a drainage above the supply in EC and pH, to keep the roots active [W884.q12].
+2. The drainage is collected and measured at least once a week [W888.q02]. The pH of the supply is corrected when the substrate reaches pH 4.5 or below or 7.5 or above [W888.q05].
+3. A farm at Cheongju read pH 6.2 and EC 1.1 in the supply and pH 5.0 and EC 1.25 in the drainage [W884.q09]: the pH fell, the sign of weak roots or a surplus of cation uptake in the rules above [W182.q13] [W184.q09].
+
 ## Limits
 
 - The target ranges of the supply pH disagree: 6.0 to 6.5 in W180 and 5.5 to 6.0 in W187. W180 does not say whether its range means the supply or the root zone [W180.q04]. Both stand as stated.
-- No source read states a target EC of the drainage by growth stage; the values above are what experiments measured, and the flush threshold of 1.2 dS/m is one American statement [W187.q11].
+- No Korean source read states a target EC of the drainage by growth stage; the Dutch target of 2 mS/cm holds for the root zone of inert substrate over the whole crop [W691.q42]; the values above are what experiments measured, and the flush threshold of 1.2 dS/m is one American statement [W187.q11].
 - The article W189 prints the unit of its drainage EC in this passage as dS/cm [W189.q17].
 - The ranges of W182 and W183 for the root zone and the precipitation statement of W183 are cited by those articles from other publications [W182.q12] [W183.q10] [W183.q12].
 - The supply pH of W186 stood near 7.0, above every target range in this unit; the article does not discuss it [W186.q13].
+- **Drainage against supply**: 90 to 110 % of the supply [W888.q02] and 0.2 to 0.3 dS/m above it [W886.q02] do not agree: at a supply of 1.0 the second asks for 120 to 130 %, computed here. Neither names a trial.
+- **pH against Fusarium wilt**: a review advises a solution of pH 6 to 6.5 to lower the wilt [W317.q16], above the 5.5 to 6.0 of the American page [W187.q06].

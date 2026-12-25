@@ -4,15 +4,16 @@ type: knowledge
 title: "Cold injury"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W108, W471, W485]
+agreement: [PDF1, W471]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [flowering, fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 ---
 # Cold injury
 
@@ -59,6 +60,17 @@ This unit holds freezing injury and chilling injury, the disorders of low temper
 - **Minimum limit temperature**: growth abnormalities arise when the minimum limit temperature is 5 °C or below (PDF1 p14).
 - **Growth stop**: growth stops at high temperatures of 30 °C or above and at 5 °C or below (PDF1 p2).
 
+## Second sources
+
+- **Critical temperature by stage**: field strawberry, as an extension publication of Virginia states, shows injury of the tight bud at 22.0 °F, or -5.6 °C [W471.q01], of the slightly opened bud at 26.5 °F, or -3.1 °C [W471.q02], of the open blossom at 30.0 °F, or -1.1 °C [W471.q03], and of the fruit at 28.0 °F, or -2.2 °C [W471.q04]. The values come from a field observation of 1986 [W471.q05].
+- **A second table**: the extension service of North Carolina gives 30 °F for the open flower, 28 °F for the fruit and 22 to 27 °F for the tight flower [W485.q01]. The open flower and the fruit agree with the table above. For the tight bud W471 gives one value and W485 a range.
+- **Comparison with the first source**: PDF1 states that pollen freezes at 0 °C (PDF1 p16). The critical temperature of the open blossom lies about 1 °C lower [W471.q03]. The two differ in number and in the organ: the first source speaks of the pollen, the second of the whole blossom.
+- **Sign**: an open blossom with a black center is injured, no longer viable and sets no fruit; a yellow center marks a sound blossom [W471.q06]. This agrees with the dark brown pistils and stamens of PDF1 p73. The injury is visible within 24 hours [W485.q03], and the sources name dead flowers and misshapen fruit beside it [W485.q02].
+- **Loss of hardiness**: cold tolerance falls as the plant rehydrates after dormancy [W471.q07]. Plants need time to acclimatize before cold weather, high nitrogen in fall and winter is avoided, and field plants are protected below 10 °F [W485.q05]. The need for acclimation agrees with PDF1 p73.
+- **Winter injury of the plant**: necrosis of whole leaves or margins, stunted or dead plants and discoloration inside the crown [W485.q04].
+- **Protection in the field**: one row cover of 1 oz gives up to 3 to 4 °F [W471.q08]. Overhead irrigation starts a few degrees above the critical temperature, at 34 °F for open blooms in light wind [W471.q09].
+- **Protection in the Korean house**: the rural development authority advises a day temperature of 25 to 30 °C and a night temperature of 5 °C or above in a cold wave, by running a heater and covering with a thermal curtain [W108.q15]. The lower limit agrees with the 5 °C at which PDF1 p16 states injury.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -74,3 +86,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 
 - The statement on the slow recovery of vigor after cold injury concerns the cultivar Seolhyang only (PDF1 p9).
 - The statements carry a page and no ground id.
+- PDF1 p16 and W471 differ on the temperature of flower injury: freezing of the pollen at 0 °C against injury of the open blossom at 30.0 °F (-1.1 °C). The organ and the way of growing differ, and neither source states the duration of exposure.
+- The values of the tight bud differ between W471 (22.0 °F) and W485 (22 to 27 °F); both concern field strawberry. The values in Celsius are converted from the Fahrenheit of the sources.

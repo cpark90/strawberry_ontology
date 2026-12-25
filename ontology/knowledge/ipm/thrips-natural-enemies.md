@@ -4,7 +4,8 @@ type: knowledge
 title: "Natural enemies against thrips: Orius bugs and predatory mites"
 status: draft
 domain: ipm
-sources: [W220, W229, W234, W238]
+sources: [W220, W229, W234, W238, W750, W748, W825, W826, W832]
+agreement: [W229, W750]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic]
@@ -12,9 +13,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr, us, es]
+  region: [kr, us, es, gb, jp]
 relations:
-  related_to: [PEST_THRIPS, IPM_PREVENTIVE_RELEASE_WITH_HABITAT_PLANTS, IPM_MONITORING_AND_ACTION_THRESHOLDS, IPM_PESTICIDE_COMPATIBILITY_NATURAL_ENEMIES]
+  related_to: [PEST_THRIPS, IPM_PREVENTIVE_RELEASE_WITH_HABITAT_PLANTS, IPM_MONITORING_AND_ACTION_THRESHOLDS, IPM_PESTICIDE_COMPATIBILITY_NATURAL_ENEMIES, IPM_ENTOMOPATHOGENS]
 ---
 # Natural enemies against thrips: Orius bugs and predatory mites
 
@@ -61,6 +62,34 @@ two Orius species against a Scirtothrips species. No source read gives a release
 - For organically certified strawberry it names sprays of one formulation of spinosad, azadirachtin, Isaria fumosorosea and
   Beauveria bassiana, alone or combined [W220.q35].
 
+## Second sources
+
+The levy board of the United Kingdom states release rates per plant against the western flower thrips.
+
+| natural enemy | rate | timing and condition | ground |
+|---|---|---|---|
+| Neoseiulus cucumeris | at least 25 per plant every week or two weeks, 50 per plant when thrips increase | throughout the season from the first flowers | [W750.q06], [W750.q01] |
+| Statiolaelaps scimitus, a ground-dwelling mite | about 10 per plant, once | none stated | [W750.q02] |
+| Orius laevigatus | 0.25 to 1 per plant, repeated after two weeks | at least 15 degrees Celsius to lay eggs, above 20 degrees Celsius to establish | [W750.q03], [W750.q04] |
+
+- The board suspects that other thrips species arrive as adults, which Neoseiulus cucumeris, used against the western
+  flower thrips, does not control [W750.q05].
+- A foliar spray of the nematode Steinernema feltiae did not reduce flower thrips in Florida strawberry [W748.q02].
+
+### Release rates and temperatures for protected strawberry
+
+| natural enemy | statement | source |
+|---|---|---|
+| Amblyseius swirskii | one release of 50,000 per 10 a in late March on banker sheets held thrips larvae low until late May (Yamaguchi) | [W825.q02] |
+| Neoseiulus cucumeris | 25 per plant every two weeks from mid March to mid September for prevention in tunnel everbearers (United Kingdom) | [W826.q05] |
+| Orius | egg laying needs at least 15 °C and good establishment more than 20 °C | [W826.q06] |
+| Amblydromalus limonicus | active from 10 °C, more cold-tolerant than other phytoseiids | [W832.q03] |
+| choice by heating | Neoseiulus cucumeris in heated houses, A. limonicus in unheated houses | [W832.q04], [W832.q05] |
+
+In a British tunnel trial, blue sticky roller traps added to releases of predatory mites reduced western flower thrips by 61%
+and the resulting fruit damage by 55% in one season, without aggregation pheromone [W826.q08], [W826.q07]. Traps without
+predatory mites did not prevent fruit damage where thrips were many [W826.q09].
+
 ## Limits
 
 - The Korean trial is a two-page letter that reports one season; its first authors work at a producer of natural
@@ -69,7 +98,9 @@ two Orius species against a Scirtothrips species. No source read gives a release
   cage of four plants.
 - The statement that thrips rarely need control is for the open field of California. The sources read do not state whether it
   holds for Korean greenhouse strawberry, where the Jeju survey ranks the western flower thrips among the main pests.
-- No source read states a release rate per area, a timing or a temperature limit for Amblyseius swirskii or Neoseiulus
-  cucumeris in strawberry.
+- No source read states a release rate per area, a timing or a temperature limit for Amblyseius swirskii in strawberry. For
+  Neoseiulus cucumeris the British source states a rate per plant and not per area [W750.q01].
 - The registration of a named material for strawberry in Korea is a regulated fact of the register of the Rural Development
   Administration and is not stated by these sources.
+- The rate of Amblyseius swirskii per area stands on one Japanese trial [W825.q02] in spring; no source read states a winter
+  rate or a Korean one.

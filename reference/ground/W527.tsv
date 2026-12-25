@@ -1,0 +1,10 @@
+id	locator	quote
+W527.q01	table of the reference salts	Sodium Chloride 75.61 75.47 75.29 75.09
+W527.q02	table of the reference salts	Magnesium Chloride 33.30 33.07 32.78 32.44
+W527.q03	testing	was allowed to reach an equilibrium over a 24-hour duration
+W527.q04	testing	maximum of 0.25g of water per 1g salt was added to the salt dish
+W527.q05	performance	All sensors except for the BME280 and SHT40 were able to measure the correct RH within the rated accuracies without a calibration
+W527.q06	table of the sensors	SHT 40 $6 ($25)* Bluetooth and WIFI Y Y ±1.5%
+W527.q07	table 3	SHT40 5.6 6.8 7.3
+W527.q08	single point calibration	This method works best when the device is used at or near the single reference humidity.
+W527.q09	two point calibration	a two-point calibration will generally provide more accurate measurements.

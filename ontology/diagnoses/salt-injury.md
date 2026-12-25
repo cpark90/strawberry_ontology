@@ -4,8 +4,8 @@ type: diagnosis
 title: "Salt injury"
 status: draft
 aliases: [DGN_SALT_INJURY]
-sources: [PDF1, PDF3]
-confidence: low
+sources: [PDF1, PDF3, W181, W188]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -131,3 +131,5 @@ The ground records that state the conditions of the rows: C1 [PDF1.p039.q01] [PD
   [PDF1.p027.q05]; the row reads it on the finding of the roots.
 - The prior of the system reads soil culture [PDF1.p049.q03] as the value `soil-greenhouse`; the source does not say whether the
   open field is included.
+- The limit of about 1.5 [PDF1.p038.q03] speaks of soil. A Dutch target of 2.0 in the root environment of a recirculating substrate stands above it [W188.q09]; the rows read both kinds of reading on one feature, so a bench log above 1.5 dS/m is checked against the target of its own system before salt injury is assumed.
+- A Korean leaflet supplies 1.2 to 1.6 dS/m in January and February [W181.q07], above the 1.2 or below of [PDF1.p039.q02].

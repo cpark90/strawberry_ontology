@@ -1,0 +1,14 @@
+id	locator	quote
+W551.q01	2.3 Fuzzy Control	a fuzzy controller consists of a quantization (blurring) stage, a rule base, an inference engine, and a translation (debunking) stage
+W551.q02	3.1 Greenhouse and Irrigation System	the San Andreas strawberry variety was cultivated
+W551.q03	3.1 Greenhouse and Irrigation System	whose dimensions are 4 m long, 4 m wide, and 3 m to the highest point
+W551.q04	3.1 Greenhouse and Irrigation System	The first part consists of the first two containers used to implement a traditional timed irrigation system. The second part comprises the last two containers in which an irrigation system uses fuzzy control techniques.
+W551.q05	3.3 Control System	Fuzzy controller 1 generates control actions that regulate the water irrigation time with nutrients to the crop based on information from the substrate humidity, substrate temperature, and ambient temperature sensors.
+W551.q06	3.3 Control System	Fuzzy controller 2 is responsible for determining the irrigation time for water without nutrients. The input variables for this controller are electrical conductivity and pH.
+W551.q07	3.3.2 Fuzzy Rules	For fuzzy controller 1, there were 75 rules formed from the combination
+W551.q08	3.3.2 Fuzzy Rules	For fuzzy controller 2, 20 rules were established
+W551.q09	3.3.3 Controller Test	Given an ambient temperature inside the greenhouse of 26 ∘C, substrate temperature of 27 ∘C, and humidity value of 663, the fuzzy controller designed in Matlab generates an irrigation time (activation of the electric pump) of 502 s
+W551.q10	3.3.3 Controller Test	Given an electrical conductivity value of 1113 μS/cm and a pH value of 5, 2, the control action generated is to activate the electric pump for 310 s
+W551.q11	1 Introduction	resulting in a visible improvement in crop foliage and increased strawberry size compared to a timed irrigation system that does not consider the variables mentioned
+W551.q12	3.3.3 Controller Test	the PH values keep fluctuating most of the time in a range of values from 5 to 6, where the peaks shown are caused by a voltage drop in the sensor
+W551.q13	2.3 Fuzzy Control	The variables involved in the processes, through a set of logical “If-Then” rules, are based on the knowledge and experience of experts in the specific processes to be automated.

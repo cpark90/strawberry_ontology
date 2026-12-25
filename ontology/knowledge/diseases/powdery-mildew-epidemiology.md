@@ -4,7 +4,8 @@ type: knowledge
 title: "Powdery mildew epidemiology: temperature, humidity and free water"
 status: draft
 domain: diseases
-sources: [W315, W314, W300, W311, PDF1]
+sources: [W315, W314, W300, W311, PDF1, W584, W588, W586, W578, W834]
+agreement: [W300, W584]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [transplanting, establishment, vegetative, flowering, fruiting]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, gb, kr]
 relations:
   related_to: [DIS_POWDERY, DIS_GRAY_MOLD_EPIDEMIOLOGY, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION, IPM_CULTURAL_AND_PHYSICAL_CONTROL]
 ---
@@ -78,6 +79,21 @@ The experiment of California held inoculated detached leaves at constant tempera
 | chemical | no sulfur above 85 °F | [W314.q10] |
 | organic | mined sulfur or insecticidal soap | [W300.q79] |
 | biological | none stated | n/a |
+
+## Second sources
+
+- In Florida spore germination and growth are favored by 15 to 25 °C, a relative humidity of 75 to 98% and rapid vegetative
+  growth [W584.q09]; high temperatures, strong sunlight, heavy rain and wet leaves suppress the disease [W584.q10].
+- In North Carolina conidia spread in wind at 15 to 27 °C with moderate to high humidity, and neither infection nor germination
+  needs free water [W588.q04]. It is usually no problem in annual production [W588.q01] and can become one in high
+  tunnels and matted rows [W588.q02].
+- Under British tunnels the warm, dry but humid air favors infection and spread [W586.q01].
+- The Korean disease page agrees that a dry leaf surface does not prevent infection [W578.q02].
+
+### Tunnel management (United Kingdom)
+
+The daytime temperature is kept at 18 to 25 °C and the relative humidity below 75% by venting planned from the forecast
+[W834.q01].
 
 ## Limits
 

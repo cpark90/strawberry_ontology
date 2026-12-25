@@ -4,15 +4,16 @@ type: knowledge
 title: "Soft fruit"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W170, W473, W482, W483, W486, W488]
+agreement: [PDF1, W170, W486]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [fruiting, postharvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp, us]
 ---
 # Soft fruit
 
@@ -49,6 +50,16 @@ In soft fruit, an excess of nitrogen in the enlargement period makes the enlarge
 
 - **Numbers**: no source. The sources give no temperature or numeric criterion specific to soft fruit; they state only the related qualitative conditions high temperature, excess of nitrogen and excess moisture (PDF1 p76, PDF1 p44, PDF1 p56).
 
+## Second sources
+
+- **Temperature**: the firmness of Seolhyang was 2.2 N at 20 °C [W488.q02], 1.9 N at 22.5 °C [W488.q03] and 1.8 N at 25 °C [W488.q04]; it was highest at 20 °C and low at 25 °C in Maehyang as well [W488.q01]. PDF1 p44 agrees for Seolhyang and gives no number.
+- **Season**: the fruit of Seolhyang softens easily in the warm period from March [W170.q25]. Late in the harvest the period of the right maturity is short and the softening advances fast [W482.q05].
+- **Tip soft fruit**: the top of the ripe fruit turns pale white and soft, mostly in the first and second fruit of the first or the axillary cluster [W170.q20]. It occurs at high humidity, in dense planting that shades the fruit and at a low night temperature [W170.q21]. A review in Japan names a lack of photosynthate during ripening [W483.q07]. PDF1 p50 describes the same form.
+- **Measures against tip soft fruit**: rows at 25 cm and plants at about 18 cm [W170.q22], less irrigation and enough ventilation [W170.q23], less nitrogen and more calcium [W170.q24]. Nitrogen and calcium agree with PDF1 p76.
+- **Measures against heat**: shade of 30% from April [W170.q26], and more frequent picking at 70 to 80% color [W170.q28]. PDF1 p44 gives 80%. The Japanese ministry cools the crown to 18 to 20 °C and the substrate to 20 to 25 °C [W482.q07].
+- **Leaf area**: the removal of leaves lowered color and sugar and did not change the firmness of Seolhyang and Maehyang [W473.q02]. PDF1 p76 names excessive leaf removal or a small leaf area as a cause of soft fruit; the two contradict each other for these two cultivars.
+- **Nitrogen**: high nitrogen raises the softness and with it the damage of sunscald [W486.q03].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -72,3 +83,6 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The images `PDF1-p044-03` and `PDF1-p056-02` are not direct signals of soft fruit and serve as references only.
 - The observations of the images `PDF1-p076-01`, `PDF1-p076-02` and `PDF1-p076-03` in this unit differ from the observations of the same images in the units [hard-fruit.md](hard-fruit.md) and [deformed-fruit.md](deformed-fruit.md); which observation matches each image is unverified.
 - The statements carry a page and no ground id.
+- The values of firmness come from plants in pots and from one instrument (W488); the probe is not named in this unit, and the values do not compare with other instruments.
+- PDF1 p76 names a low leaf area as a cause of soft fruit, and W473 found no change of the firmness after the removal of leaves.
+- The color stage of picking differs in number: 80% in PDF1 p44 and 70 to 80% in W170.

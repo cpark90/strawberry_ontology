@@ -4,7 +4,8 @@ type: knowledge
 title: "Nitrogen (N)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W453, W454, W455, W461, W464, W465, W466]
+agreement: [PDF2, W453, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_K, NUT_S]
 ---
@@ -72,6 +73,17 @@ Most of the nitrogen of the plant is contained in protein, and nitrogen is also 
 - **Synergism with cations**: the uptake of Ca2+ or K+ increases when NO3- is absorbed [PDF2.p011.q02].
 - **Antagonism with sulfate**: when the application of NO3- increases and its uptake increases, the uptake of the SO4^2- ion decreases [PDF2.p010.q03].
 
+## Second sources
+
+- **Leaf blade range by stage**: in fields of Albion in California the blade held 3.1 to 3.8% before harvest [W451.q03] and 2.4 to 3.0% in the main harvest [W451.q14]. The state laboratory of North Carolina gives 3.0 to 4.0% [W450.q06], and Ontario 2.0 to 3.0% in recently matured leaves without petiole [W454.q01] [W454.q02]. These differ in number from the 1.5 to 3.0% of [PDF2.p002.q16], which names no leaf position and no stage; the leaf analysis example of 3 to 4.5% [PDF2.p007.q04] agrees with the range before harvest.
+- **Position of the deficiency**: the key of NC State places it on the mature leaves, pale green, orange red and at last wholly chlorotic, with small fruit, a red calyx and short red petioles [W455.q01]; the California guideline names light-green older leaves first, then uniform yellowing and reddening [W453.q01]. Both agree with [PDF2.p002.q14], and the red calyx agrees with [PDF3.p020.q01].
+- **Seolhyang in perlite**: without nitrogen or at 2.5 meq/L the new leaves are small and pale [W461.q01], and the older leaves yellow, take necrotic margins and die early [W461.q02]. The shoot held 0.49% nitrogen without nitrogen in the solution and 1.52% at 15 meq/L [W461.q04]; this is the whole shoot at 120 days and not the sampled leaf of the ranges above.
+- **Concentration of the solution**: Seolhyang gave its highest dry weight at 2.5 and 5 meq/L [W461.q03], and the abstract names 5 meq/L as the good solution [W461.q06]. This contradicts the 10 mM or more that [PDF2.p061.q03] requires for normal growth in a trial with Maehyang. Up to 5 meq/L the nitrogen was nitrate alone; the solutions of 10 and 15 meq/L also held ammonium, to which the authors ascribe the lower dry weight there [W461.q07].
+- **Shortage on alkaline soil**: on a soil of pH 8.3 with a compost of sea deposits [W466.q06] the plants yellowed and the worst turned reddish brown [W466.q01]. The shoot held 0.57% nitrogen [W466.q02] against 1.88% in a normal crop of another cultivar on soil with cow manure compost [W466.q03]. The authors name the volatilization of ammonium at high pH [W466.q04] and hold that the soil pH has to be lowered for a recovery [W466.q05]; the treatment that brought it lowered the pH and supplied nitrogen, phosphorus and potassium together [W466.q07]. PDF3 p19 names volatilization among the losses of nitrogen from the soil, without the pH.
+- **Excess**: overfertilization gives soft fruit, poor flavor, more disease and less yield [W450.q19], and excessive leaf growth and poor fruit quality [W453.q03]. Both agree with [PDF2.p060.q04] and [PDF2.p002.q15]. The California guideline adds fruit albinism in overcast weather after warm weather [W453.q04].
+- **Disease and EC**: in Seolhyang the nitrogen of the plant rose with the EC of the solution [W464.q05], and ammonium sulfate gave the most tipburn and gray mold among the nitrogen fertilizers [W464.q06]; in the second of the two trials the forms of nitrogen differed little in gray mold [W464.q08].
+- **Form of nitrogen**: the statements on nitrate and ammonium, with the conflict on the uptake of cations [W465.q02], stand in [`nitrogen-form-and-ammonium.md`](../nitrogen-form-and-ammonium.md).
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -102,3 +114,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The statements on the symptoms and the causes of an excess of nitrogen fertilizer in strawberry (PDF1 p56) and on the NO3:NH4 treatments of 'ME' strawberry (PDF2 p64) carry a page and no ground id.
 - The phrase "photographed sideways" in the observations of `PDF2-p061-02` and `PDF2-p064-01` is a literal rendering: the wording does not tell whether the plant was photographed from the side or the image lies on its side.
 - The phrase "a label is marked" in the observation of `PDF2-p061-02` is a literal rendering: the wording does not tell what the label states.
+- The conflict on the nitrogen concentration for best growth is open: 10 mM or more [PDF2.p061.q03] against 2.5 to 5 meq/L in Seolhyang [W461.q03]. W461 belongs to the family of PDF2, the two trials differ in cultivar, and the higher treatments of W461 differ in the form of nitrogen too.
+- The new sources do not speak on the thickness of the stem under nitrogen deficiency, so that the disagreement of the first sources stays open.

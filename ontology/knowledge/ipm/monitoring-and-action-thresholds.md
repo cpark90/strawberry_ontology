@@ -4,7 +4,7 @@ type: knowledge
 title: "Monitoring and action thresholds for the main pests"
 status: draft
 domain: ipm
-sources: [W220, W221, W222, W228, W229, W233, W238, W142]
+sources: [W220, W221, W222, W228, W229, W233, W238, W142, W823, W824, W825, W826, W827]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic, nursery]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [runner-propagation, establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr, us]
+  region: [kr, us, jp, gb]
 relations:
-  related_to: [PEST_MITE, PEST_APHID, PEST_THRIPS, PEST_WHITEFLY, PEST_FUNGUS_GNAT, IPM_SEASONAL, IPM_PREDATORY_MITES_FOR_SPIDER_MITE, IPM_APHID_PARASITOIDS, IPM_THRIPS_NATURAL_ENEMIES, IPM_WHITEFLY_MANAGEMENT, IPM_FUNGUS_GNAT_BIOLOGICAL_CONTROL]
+  related_to: [PEST_MITE, PEST_APHID, PEST_THRIPS, PEST_WHITEFLY, PEST_FUNGUS_GNAT, IPM_SEASONAL, IPM_PREDATORY_MITES_FOR_SPIDER_MITE, IPM_APHID_PARASITOIDS, IPM_THRIPS_NATURAL_ENEMIES, IPM_WHITEFLY_MANAGEMENT, IPM_FUNGUS_GNAT_BIOLOGICAL_CONTROL, IPM_SUMMER_AUTUMN_CALENDAR]
 ---
 # Monitoring and action thresholds for the main pests
 
@@ -23,8 +23,8 @@ relations:
 The unit holds how the main pests of strawberry are watched and at which count a measure begins. The thresholds for a
 pesticide treatment come from the guidelines of the University of California for the open field; the densities at which a
 predatory mite is released come from the Rural Development Administration of Korea; the way of setting sticky traps comes from
-Korean surveys and trials. Every threshold has the origin `source`. No source read states a treatment threshold made for
-Korean greenhouse strawberry.
+Korean surveys and trials. Thresholds of Japan and the United Kingdom for protected crops stand beside them. Every threshold
+has the origin `source`. No source read states a treatment threshold made for Korean greenhouse strawberry.
 
 ## Thresholds
 
@@ -68,14 +68,36 @@ the number of immature whiteflies on the leaves [W220.q42].
 - On Jeju the western flower thrips rose on the traps from the middle of February and sharply after the middle of April
   [W238.q05].
 
+## Second sources
+
+### Thresholds of Japan and the United Kingdom for protected strawberry
+
+| pest | crop and country | count at which a measure begins | source |
+|---|---|---|---|
+| flower thrips Frankliniella intonsa | elevated benches, cultivar Nyoho, Japan | 10 to 11 adults per 100 open flowers, or 10% of flowers with an adult; aim: at most 10% damaged ripe fruit | [W823.q01], [W823.q02], [W823.q03] |
+| thrips | forced strawberry, Yamaguchi, from May | 10 to 11 per 100 flowers; above it, other measures than the released predators | [W825.q04] |
+| western flower thrips, without predatory mites | tunnel everbearer Camarillo, United Kingdom | significant fruit damage at about 4 adults per flower | [W826.q01] |
+| western flower thrips, with Neoseiulus cucumeris in the flowers | as above | in controlled experiments significant damage avoided up to 8 adults per flower | [W826.q02] |
+| two-spotted spider mite | nursery, Japan | 1 mite per leaflet, named as the control threshold density | [W824.q01] |
+| aphids (strawberry aphid, cotton aphid) | United Kingdom, early season | no economic threshold determined; fewer than 5% of plants infested tolerated | [W827.q01], [W827.q02] |
+
+At least 20 flowers are tapped to count thrips [W826.q03]. Western flower thrips fly from 20 °C and are active and lay eggs
+in flowers below it [W826.q04].
+
 ## Limits
 
-- The treatment thresholds are those of open-field strawberry in California, counted per leaflet or per blossom. No source
-  read states a treatment threshold for mites, aphids, thrips or whiteflies in Korean greenhouse strawberry, nor a trap count
-  at which a measure begins.
+- The treatment thresholds of the first table are those of open-field strawberry in California, counted per leaflet or per
+  blossom; thresholds for protected crops of Japan and the United Kingdom stand under Second sources. No source read states a
+  treatment threshold for mites, aphids, thrips or whiteflies in Korean greenhouse strawberry, nor a trap count at which a
+  measure begins.
 - The two press releases of the Rural Development Administration state different starting densities for Phytoseiulus
   persimilis: 0.5 or more per leaf [W221.q05] and 1 or fewer per leaf [W222.q02]. Both stand as stated.
 - The thresholds of California for the spider mite vary with the location, the time of the season, the cultivar, the vigour of
   the plant, the yield potential and the miticides at hand [W220.q99].
 - The colour of the trap for each pest is stated only as yellow by the sources read here.
 - The trap settings of the Korean articles are those of a survey and of a trial, not a recommendation.
+- The thrips thresholds of Japan (10 to 11 adults per 100 flowers [W823.q01]) and of the United Kingdom (about 4 to 8 per
+  flower [W826.q01], [W826.q02]) differ by a factor of more than thirty. Species, cultivar and damage criterion differ; both
+  stand, and neither was made for a Korean greenhouse.
+- No source read states a trap count at which a measure begins, or a threshold for whiteflies or fungus gnats in protected
+  strawberry.

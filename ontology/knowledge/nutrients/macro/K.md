@@ -4,7 +4,8 @@ type: knowledge
 title: "Potassium (K)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W453, W454, W455, W456, W463, W464, W465]
+agreement: [PDF3, W453, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca, jp]
 relations:
   antagonizes: [NUT_N, NUT_CA, NUT_MG]
 ---
@@ -73,6 +74,17 @@ Potassium takes part in the translocation of sugars, the opening and closing of 
 - **Macronutrient cations**: the cations of the macronutrients are antagonistic to one another, and the optimal ratio is 4K : 2Ca : 1Mg [PDF3.p005.q04].
 - **Potassium and magnesium**: in most crops, the uptake of magnesium decreases when the uptake of potassium increases. Conversely, when magnesium is applied at high concentration and its uptake becomes large, the uptake of potassium decreases and the plant is likely to show the K deficiency symptom [PDF2.p010.q01].
 
+## Second sources
+
+- **Leaf blade range**: 1.8 to 2.2% before harvest [W451.q05] and 1.3 to 1.8% in the main harvest [W451.q16] in Albion, 1.1 to 2.5% in North Carolina [W450.q08], and 1.5 to 2.5% in Ontario [W454.q02]. They agree with the 1.5% or more at harvest of [PDF2.p003.q14] in order of size, although two of the ranges begin below it. The example of 3 to 4.5% [PDF2.p007.q02] lies above each of these ranges.
+- **Petiole**: above 2.5% before harvest and above 1.5% during harvest is adequate in the dry petiole [W453.q20].
+- **Symptom and position**: tanning, browning and drying begin at the upper margin of young mature leaves and progress inward between the veins [W453.q18]; then the lower blade, the midrib and part of the petiole darken and dry, mostly on older leaves, and the fruit is light in color, pulpy and insipid [W453.q19]. The key of NC State names mature leaves, necrosis of margin and interveinal tissue, and a petiole that darkens and dies [W455.q03]. This agrees with [PDF3.p017.q04] and with the dark spot at the joint of petiole and blade in [PDF2.p003.q12].
+- **Demand of the fruit**: the fruits accumulate more potassium than all other organs combined [W453.q22]. The amounts stand in [`nutrient-uptake-by-stage-and-yield.md`](../nutrient-uptake-by-stage-and-yield.md).
+- **Calcium and magnesium against potassium**: in Seolhyang the potassium of the shoot was lower with neutral and basic fertilizers, which the authors ascribe to antagonism between cations [W463.q01]. This agrees with [PDF2.p044.q02] and [PDF2.p044.q01].
+- **Potassium against calcium**: heavy dressings of cattle manure [W456.q07] can accumulate potassium in the soil [W456.q08], and the report asks for the antagonism with the other bases to be considered. High ratios of K to Ca and K to Mg are named among the causes of tipburn [W464.q04].
+- **Ammonium**: 2.5 me/L ammonium nitrogen in 5.5 me/L total did not inhibit the uptake of potassium in Akihime [W465.q02], against the suppression stated in [PDF2.p044.q03]; see [`nitrogen-form-and-ammonium.md`](../nitrogen-form-and-ammonium.md).
+- **Choice of the salt**: potassium chloride is avoided where sodium and chloride are high [W453.q23].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -100,3 +112,4 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The symptom "yellowing between the leaf veins" of an excess of potassium fertilizer (PDF1 p58) is a literal rendering: the source word reads either as leaf vein or as leaf stalk.
 - The cited passage on low temperature [PDF2.p018.q02] is cut off after the statement on phosphate and potassium.
 - The cited passage on nitrogen and potassium [PDF3.p005.q05] is abridged to the ratio 1N : 1K.
+- Potassium under ammonium is a conflict of sources: [PDF2.p044.q03] states suppression above 30 to 40 ppm NH4-N in the substrate, and W465 found none at 2.5 me/L in the solution. The second value is a solution concentration and not a substrate analysis.

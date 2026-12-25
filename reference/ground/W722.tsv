@@ -1,0 +1,22 @@
+id	locator	quote
+W722.q01	page 10-8 to 10-9, steps of the calculation	1. What is the final concentration desired, in ppm, of a particular element? | 2. Does the source water contain any essential elements (from water analysis)? If so, subtract that from what is needed
+W722.q02	page 10-8 to 10-9, steps of the calculation	SO, what is the proportion of the element in the compound? | From this, calculate (ratio) the ppm (mg/l) of the compound.
+W722.q03	page 10-8 to 10-9, steps of the calculation	4. What is the size of the tank? (mg/l needed x tank size in liters). | What dilution factor is the injector set for?
+W722.q04	page 10-8 to 10-9, steps of the calculation	Do not round off until the end of your calculation!
+W722.q05	page 10-8, important factors	1 ppm = 1 mg/l
+W722.q06	page 10-9, example	Always start with Calcium (it starts a “cascade” of calculations)
+W722.q07	page 10-9, example	Total concentration of calcium desired | = 170 ppm Ca | the source water contains | = 29 ppm Ca | = 141 ppm Ca
+W722.q08	page 10-9, example	19 % (proportion of 0.19) | 742.105 mg/l
+W722.q09	page 10-9, example	140,443.37 mg x 200 | = 28,088,674 mg | = 28.088674 kg calcium
+W722.q10	page 10-10, example	1.0 (prop. CaN) 742.105 ppm CaN | from calcium nitrate | X = 115 mg/l or 115 ppm N
+W722.q11	page 10-10 to 10-11, example, potassium nitrate	0.1385 or 13.85% N | = 534.3 ppm or 534.3 mg/l | 0.3867 or 38.67% K | = 206.6 ppm K added
+W722.q12	page 10-11 to 10-12, example, monopotassium phosphate	0.2278 or 22.78% P | X = 171.2 mg/l KH2PO4 | 28.75 % K | X = 49.2 mg/l or ppm
+W722.q13	page 10-12 to 10-13, example, potassium sulfate	0.4487 or 44.87% K | = 189.9 ppm or mg/l K2SO4 | 0.184 or 18.4% | X = 34.9 ppm of S
+W722.q14	page 10-13 to 10-14, example, magnesium sulfate heptahydrate	= 9.8% | X = 489.8 ppm or mg/l MgSO4 * 7H2O | = 12.9% | X = 63.2 ppm S
+W722.q15	page 10-11, example	THEREFORE, figure the P, or phosphorus, first.
+W722.q16	page 10-7, precautions	In high concentration (>50X) the calcium will combine with the phosphates and sulfates to form insoluble precipitates.
+W722.q17	page 10-7, precautions	Calcium & potassium nitrates/iron tank | Macro/Micro tank (all other macro and micro elements) | Acid (or base) tank (so pH can be adjusted individually)
+W722.q18	page 10-4, nutrient interactions	Increasing Cl- can decrease NO3- uptake
+W722.q19	page 10-8, note on the tomato recipe	Chloride levels should be 50-200ppm to improve fruit quality and taste.
+W722.q20	page 10-3	3 elements from air and/or water: C, O, H
+W722.q21	page 10-5, recommended nutrient levels	Recipe with three crops (UA CEAC GH): N=189, P=39, K=341, Mg=48, Ca=170

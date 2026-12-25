@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, undetermined]
 relations:
-  related_to: [PROP_MOTHER_PLANT_MANAGEMENT, PROP_NURSERY_ANTHRACNOSE, PROP_NURSERY_DISEASES_AND_PESTS, PROP_COLD_STORAGE, DIS_VIRUS]
+  related_to: [PROP_MOTHER_PLANT_MANAGEMENT, PROP_NURSERY_ANTHRACNOSE, PROP_NURSERY_DISEASES_AND_PESTS, PROP_COLD_STORAGE, DIS_VIRUS, PROP_DISEASE_FREE_SUPPLY_KOREA, PROP_DISEASE_FREE_LEGAL_FRAME_KOREA]
 ---
 # Virus-free plants from meristem culture and the multiplication scheme of certified plants
 
@@ -103,7 +103,7 @@ The values are the suggested tolerances of Table 2 of the standard, in per cent 
 - The tolerance of 2 per cent for viruses in certified material excludes the quarantine viruses of the producing country, for
   which the tolerance is zero [W159.q31]; the tolerance for Phytonemus pallidus fragariae counts live mites, not symptoms
   [W159.q32].
-- No source read states the stages, the generations, the tests or the tolerances of the Korean supply of stock plants, the
-  viruses found in Korean strawberry, or a Korean statute on the certification of strawberry plants.
+- The stages and the tests of the Korean supply of stock plants stand in the unit `PROP_DISEASE_FREE_SUPPLY_KOREA` and the
+  statute in the unit `PROP_DISEASE_FREE_LEGAL_FRAME_KOREA`; this unit states neither.
 - The standard names Colletotrichum acutatum; the anthracnose of Korean strawberry is mostly anthracnose crown rot [W157.q01],
   whose main pathogen is the Colletotrichum gloeosporioides complex [W157.q02].

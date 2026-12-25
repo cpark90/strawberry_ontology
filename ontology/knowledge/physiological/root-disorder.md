@@ -4,15 +4,15 @@ type: knowledge
 title: "Fruiting-stage root disorder"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W108, W251, W485, W506]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 ---
 # Fruiting-stage root disorder
 
@@ -38,6 +38,14 @@ The fruiting-stage root disorder is a disorder of the root zone in which, in the
 - **Numbers**: the source gives no numeric criterion specific to this disorder. It states only the qualitative conditions that the pH rises the longer the harvest period lasts (wilting) and that the EC concentration has risen sharply (acute wilting) (PDF1 p80).
 - **EC thresholds related to salts**: see [`../substrate/salt-injury.md`](../substrate/salt-injury.md), which cites EC 1.0 to 1.5 (PDF1 p27).
 
+## Second sources
+
+- **Fruit load**: the dry weight of the roots of Seolhyang fell during the harvest without thinning and at 30 fruits per plant [W251.q21], because the fruit draws the assimilates [W251.q23]. This agrees with the death through excessive fruiting of PDF1 p80.
+- **Wet root zone**: under low temperature and little sunshine an over-wet root zone delays the nutrient uptake and lowers the vigor of the roots [W108.q11]. PDF1 p80 names excess moisture as well.
+- **Temperature**: the main roots of Akihime in aeroponics grew best at 18 °C, and at 8 °C the lateral roots were fewest and shortest [W506.q02]. At 8 and 13 °C the fresh weight of the shoot and the leaf area did not differ significantly [W506.q04].
+- **Black root rot**: a complex of Pythium, Fusarium, Rhizoctonia and nematodes [W485.q21]; PDF1 p80 names Rhizoctonia for the wilting type, and phytophthora, crown rot and wilt for the acute death. Poor drainage, cold, drought, flooding, compaction and repeated freezing of the roots enhance it [W485.q22].
+- **Healthy and sick roots**: with age the main roots turn woody and dark, with a yellowish white core under the dark tissue, while the feeder roots of an active system stay white [W485.q23]. A brown main root alone is therefore no sign of the disorder. Infected plants do not respond to fertilizer or to better conditions [W485.q24].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -54,3 +62,4 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The source names the root-vigor product of the measure against wilting by trade name (PDF1 p80); the trade name is not rendered in this unit.
 - The image `PDF1-p027-01` belongs to PDF1 p27, the page on salt injury, and serves here as an example of browning of the root zone; its ground statement is cited from PDF1 p80.
 - The statements carry a page and no ground id.
+- The second sources separate a decline of the roots by fruit load, by a wet or cold root zone and by black root rot; PDF1 p80 treats them as one disorder. The disease is held in the unit `DIS_BLACK_ROOT_ROT`.

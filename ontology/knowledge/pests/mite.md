@@ -4,8 +4,8 @@ type: knowledge
 title: "Mite"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W590, W598]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [PEST_BROAD_MITE, PEST_CYCLAMEN_MITE, IPM_PREDATORY_MITES_FOR_SPIDER_MITE, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION]
 ---
 # Mite
 
@@ -60,6 +62,38 @@ When the density rises, the leaves fade [PDF1.p096.q07].
   products for mites [PDF1.p114.q05]; the environment-friendly list includes a natural enemy (the Chilean predatory mite) next
   to product names, which are not reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+### Course in the forcing greenhouse
+
+- The two-spotted spider mite enters the greenhouse early in the crop from the nursery or from weeds, and its density rises in
+  winter too because the greenhouse is heated [W590.q04].
+- When the initial density is not held down, the overall effect of later sprays falls [W590.q05].
+
+### Development by temperature
+
+The values are those of a trial with the two-spotted spider mite on eggplant leaves at 17, 22, 27, 32 and 37 °C [W598.q01].
+
+| quantity | value | source |
+|---|---|---|
+| development time | 25.8 days at 17 °C, 5.3 days at 37 °C, shorter as the temperature rises | [W598.q02] |
+| lower development threshold of the immature stage | 12.5 °C for females, 12.8 °C for males | [W598.q03] |
+| thermal constant | 80.5 degree-days for females, 74.7 for males | [W598.q03] |
+| eggs per female | most at 27 °C with 141.0, fewest at 37 °C with 78.0 | [W598.q04] |
+| mortality | lowest at 27 °C, higher above and below | [W598.q05] |
+
+### Acaricide response of strawberry populations
+
+- Two-spotted spider mites are named as the most serious pest of the strawberry farms of Korea [W590.q01].
+- The three farm strains were collected from March to April 2020 in strawberry greenhouses of Jeongeup, Cheongju and
+  Gangneung [W590.q09].
+- A susceptible strain died at about 90 to 100%, while the mortality of the strains from strawberry greenhouses differed by
+  product [W590.q02]; the authors attribute the difference to the products used and the number of sprays on each farm
+  [W590.q03].
+- All three farm strains showed very low mortality under one product [W590.q06], whose active ingredient is pyflubumide
+  [W590.q07].
+- The strain from a farm that mainly used an egg-yolk and oil mixture kept a high response to five products [W590.q08].
 
 ## Source images
 
@@ -127,3 +161,9 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The product names of PDF1 p96 and p114 are not reproduced in this unit; the ground records hold the original wording.
 - The natural enemy of the summary table is named by its Korean common name in the source; the species is not resolved to a
   scientific name.
+- The development times by temperature come from eggplant leaves and constant temperatures; no source read states them on
+  strawberry.
+- The resistance bioassay covers three farms of 2020 and does not give resistance ratios.
+- No source read states a treatment threshold for mites in Korean greenhouse strawberry.
+- The statement that occurrence is low at low temperature and high humidity [PDF1.p096.q03] stands beside a rise of the density
+  in winter in heated greenhouses [W590.q04]; the first does not speak of a heated house.

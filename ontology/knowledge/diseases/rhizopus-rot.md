@@ -4,15 +4,16 @@ type: knowledge
 title: "Rhizopus rot (leak) and Mucor fruit rot"
 status: draft
 domain: diseases
-sources: [W300]
+sources: [W300, W585]
+agreement: [W300, W585]
 confidence: moderate
 applies_to:
-  system: [open-field]
+  system: [open-field, elevated-hydroponic]
   practice: [conventional]
   cropping_type: [undetermined]
   stage: [harvest, postharvest]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, gb]
 relations:
   related_to: [DIS_GRAY_MOLD, DIS_GRAY_MOLD_EPIDEMIOLOGY, DIS_LEATHER_ROT]
 ---
@@ -23,7 +24,7 @@ relations:
 Rhizopus rot, also named leak, and Mucor fruit rot are soft rots of ripe and harvested strawberry fruit that wound-invading
 fungi of the genera Rhizopus and Mucor cause. They are diseases of warm weather and of fruit handling, held down by sanitation,
 careful picking and rapid cooling, not by fungicides. The unit holds the symptoms, the way to tell the two apart, the conditions
-and the management, as the guideline of California states them.
+and the management, as the guideline of California states them. The section Second sources adds British trials.
 
 ## Symptoms and identification
 
@@ -55,12 +56,21 @@ and the management, as the guideline of California states them.
 | chemical | fungicide applications are not recommended at present | [W300.q51] |
 | biological | none stated | n/a |
 
+## Second sources
+
+- In British table-top production under cover, fungicides against the soft rots of Mucor and Rhizopus gave only a small
+  reduction compared with untreated plots [W585.q04]. This agrees with California, which recommends no application [W300.q51].
+- Management of fruit waste at harvest, done against spotted wing drosophila, also helps to lower the soft rots of Mucor and Rhizopus
+  [W585.q06].
+
 ## Limits
 
-- The unit rests on one source of California for the open field. It states no relative humidity in percent, no time from
+- The sections before Second sources rest on one source of California for the open field, which states no relative humidity in percent, no time from
   infection to leak and no cultivar difference.
 - The guideline speaks two ways on the identification: a hand lens differentiates the two rots [W300.q46], and they can be
   difficult to differentiate in the field [W300.q82]. Both stand.
 - Cooling holds Rhizopus and does not hold the cold-tolerant species of Mucor [W300.q52]; the source states no temperature that
   stops Mucor.
 - No source read states the two rots for Korean greenhouse fruit or for the export chain of Korea.
+- The British statements concern bag-grown table-top crops under cover [W585.q02] [W585.q04]; the source does not name the
+  crop hydroponic, and the facet value elevated-hydroponic stands for the table-top culture.

@@ -4,7 +4,8 @@ type: knowledge
 title: "Poor color"
 status: draft
 domain: physiological
-sources: [PDF1, PDF2]
+sources: [PDF1, PDF2, W170, W470, W475, W476, W488]
+agreement: [PDF1, W475, W476]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp]
 ---
 # Poor color
 
@@ -62,6 +63,15 @@ In poor color the whole fruit does not show red and takes on only a pale pink (P
 - **Differential**: the reddish purple discoloration of the leaves by low temperature is not a symptom of phosphorus deficiency (PDF2 p65). The reddening of leaves at low temperature (accumulation of anthocyanin) is therefore to be told apart from phosphorus deficiency (PDF2 p65). There is almost no case in which the leaves turn reddish purple through damage by diseases and pests (PDF2 p65).
 - **Numbers of the differential**: the proper temperature of translocation is 13 °C, the threshold of a marked fall of translocation is 6 °C or below, and the time of translocation after sunset is 4 to 5 hours (PDF2 p65).
 
+## Second sources
+
+- **Mottled fruit**: in the Japanese cultivar Saga i9 it is an uneven color over the whole fruit, in contrast to the white-tip fruit, whose tip stays without color [W475.q04]. It increased under low temperature in the severe cold season without heating [W475.q01], and low temperature by day had more effect than by night [W475.q02]. This agrees with PDF1 p50 on low day and night temperature in winter.
+- **White-tip and tip mottled fruit**: the conditions in the soil and the house are held in [white-tip-fruit.md](white-tip-fruit.md).
+- **Soil acidity**: the acid soil that PDF1 p50 names agrees with two Japanese stations, in which a low soil pH promoted the poor color of the tip [W475.q03] [W476.q06].
+- **Temperature and anthocyanin**: low temperature during the development of the fruit inhibits enzymes of the synthesis of anthocyanin, and high temperature speeds its breakdown [W470.q44]. PDF1 p38 gives 23 to 25 °C by day and 8 to 10 °C by night for color.
+- **Speed of ripening**: Seolhyang and Maehyang ripened first at 25 °C and last at 20 °C [W488.q06]. The redness value a of Seolhyang was 46.9 at 25 °C [W488.q04] and 44.2 at 20 °C [W488.q02]. Warmth within this range gave no paler fruit.
+- **Nitrogen and shade**: excess nitrogen delays the color and softens the fruit [W170.q27]. High nitrogen, warmth and a cloudy sky lead to pale, soft fruit [W470.q39]; the disorder is held in [albinism.md](albinism.md). Both agree with overgrowth and shade as causes in PDF1 p77.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -92,3 +102,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The ground of the image `PDF1-p050-01` cites two statements that the section Symptoms cites from PDF1 p77, whereas the image belongs to PDF1 p50.
 - The image `PDF1-p044-03` is not a direct signal of poor color and serves as a reference only.
 - The statements carry a page and no ground id.
+- The first source uses one name for several forms. The second sources separate mottled fruit, white-tip fruit and albinism; the match of the Korean names with them rests on the symptom and is unverified.
+- W475 and W476 concern two Japanese cultivars that are prone to the disorder.

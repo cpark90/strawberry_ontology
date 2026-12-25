@@ -4,15 +4,17 @@ type: knowledge
 title: "Salt injury"
 status: draft
 domain: substrate
-sources: [PDF1, PDF3]
-confidence: low
+sources: [PDF1, PDF3, W169, W490, W491, W492, W494, W496, W497, W500, W502, W509]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, all]
+relations:
+  related_to: [SUB_SALT_TOLERANCE, SUB_EC, SUB_EC_METHODS_AND_CONVERSION, CROP_SALT_ACCUMULATION, DIS_BLACK_ROOT_ROT]
 ---
 # Salt injury
 
@@ -87,6 +89,31 @@ The methods are those of PDF1 p27 and p28.
 - **Lower limit**: deficiency symptoms appear when the EC of the substrate is 0.30 dS/m or below by the saturated extract method
   (PDF3 p3).
 
+## Second sources
+
+- **Symptoms on the leaf**: in crops in general the lower leaves dry up first, and the leaf edge or tip burns [W497.q10]. Under
+  saline water the older leaves of five strawberry cultivars became necrotic [W491.q09]. This agrees with the necrosis of the
+  leaf margin of PDF3 p4 and p18.
+- **Symptoms on the root**: in container plants in general the root tips die back and the plant can wilt in a moist medium
+  [W509.q11]. This agrees with the browning and the wilting of PDF1 p27.
+- **Order of the signs**: in a trial in California the yield fell before the symptoms on the plant appeared [W492.q06]. This
+  unit holds no such statement from the first sources.
+- **Ion that causes the injury**: in the leaf the injury is attributed to chloride and not to sodium [W491.q03]. PDF3 p4 names
+  chlorine as a cause of root damage; no first source cited in this unit names the ion for the leaf.
+- **EC of the injury**: PDF1 places the start at 1.0 in extremely sandy soil and the death of plants at 1.5 in ordinary soil,
+  without a method (PDF1 p27). By the saturated paste the yield falls above 1.0 dS/m [W490.q04]. In a field experiment the
+  survival under irrigation water of 2.5 dS/m, relative to water of 0.7 dS/m [W491.q12], was 94 % for Albion and 53 % for
+  Monterey [W491.q10] [W491.q11]. The number 1.0 is the same, but PDF1 names no method and holds it for extremely sandy soil
+  only. The rapid death at 1.5 is not seen in the experiment; a method of PDF1 that dilutes the soil can explain the difference.
+- **Upper limit**: PDF1 p2 manages sandy soil at 1.2 or below. The Korean optimum of strawberry soil is likewise below 1.2 dS/m,
+  at a soil to water ratio of 1:5 [W496.q02] [W496.q05]. The numbers agree; whether the methods agree is undetermined.
+- **Cause**: compost beyond 30 Mg per ha raised the soil EC to 1.8 times the optimum [W169.q10]. This agrees with the
+  over-application of PDF1 p27. Fertilizer in bands can raise the salinity near the root by 3.4 dS/m by calculation [W494.q05].
+- **Desalting by water**: sodium and chloride are easily leached from around the roots [W494.q04]; chloride is not held back by
+  the soil [W502.q03]. Rain and irrigation water leach excess salts [W500.q20], which supports
+  the leaching among the methods of PDF1 p27 and p28.
+- **Following disease**: a high salt level raises the incidence of Pythium root rot in container plants [W509.q07].
+
 ## Source images
 
 The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
@@ -121,3 +148,6 @@ The diagnostic images of the source pages that this unit cites. The store and th
   compared with the original PDF.
 - **Packaged compost**: the word of PDF1 p27 read as packaged compost is a literal reading; whether it means compost sold in
   bags or compost applied in the field is undetermined.
+- **EC values after the second sources**: the values 1.0 and 1.2 of PDF1 have a counterpart in W490 and W496, but the two use
+  different methods, so the method of PDF1 is still undetermined.
+- **Conflict on 1.5**: the rapid death at EC 1.5 of PDF1 p27 is not confirmed by the field experiment of W491.

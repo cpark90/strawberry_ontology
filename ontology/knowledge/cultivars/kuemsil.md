@@ -4,7 +4,7 @@ type: knowledge
 title: "Kuemsil (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W121, W123, W124, W131, W136]
+sources: [W120, W121, W123, W124, W131, W136, W646, W652, W160, W240]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -101,10 +101,34 @@ minimum of 8 °C and a day maximum of 25 to 28 °C in winter [W124.q26].
 In a soil greenhouse at Daegu in the season 2019 to 2020 [W136.q07] [W136.q09] the vegetative growth of Kuemsil and Seolhyang was
 greater than that of Jukhyang and Maehyang [W136.q01].
 
+## Second sources
+
+### Parentage
+
+A table of cultivars grown at Wanju gives the same parents and the year 2016 [W652.q17], in agreement with the release paper
+[W124.q01] [W124.q02].
+
+### Nursery in the heat and earlier harvest
+
+The trial stood at Wanju [W646.q30] in soilless culture in the season 2022 to 2023. The nursery plants received 8 h of
+daylight and 16 h of darkness [W646.q02] from July 4, 14 or 25; the control was planted on September 15 without treatment
+[W646.q01].
+
+- In the hot nursery Kuemsil grew too much leaf and weak roots [W646.q21]. The authors advise to plant the mother plants early
+  and to root the daughter plants early [W646.q22], and to hold the root zone at 18 to 20 °C [W646.q23].
+- Without treatment Kuemsil and Jukhyang budded and flowered last of the six cultivars [W646.q05]. The release paper found it
+  earlier than Seolhyang [W124.q04]; the two trials differ in nursery, planting date and site, and both statements stand.
+- With the treatment from July 4 the first harvest was on October 19 [W646.q06], 48 days before the control [W646.q07], and
+  the marketable yield of October was 16.2 g per plant [W646.q09].
+- The soluble solids reached 13.3 °Brix in February, with Jukhyang the highest of the six cultivars [W646.q15].
+- The authors sum it up as late and lower in yield, with a high sugar content and firmness [W646.q20].
+
 ## Limits
 
 - The soluble solids differ between the release paper (11.1 °Bx, mean of one harvest season) and the magazine of the Rural
   Development Administration (11.4 °Bx, no trial stated). Both stand.
+- The release paper finds Kuemsil earlier than Seolhyang [W124.q04], and the trial at Wanju finds it among the last to flower
+  [W646.q05]. Both stand.
 - The year 2016 is the year of naming in the release paper and the year of development in the magazine; the cross dates from 2007
   and the registration from 2018.
 - The data of the release paper come from one site and from forcing culture; the count of fruits was taken in hydroponic culture.
@@ -112,3 +136,5 @@ greater than that of Jukhyang and Maehyang [W136.q01].
 - The table of the release paper prints November 14 as the budding date of Seolhyang [W124.q31], 17 days before its first harvest,
   while the same paper gives 27.8 days from flowering to harvest [W124.q13]. The date stands as printed and is not relied upon.
 - The figure of 2022 on export items states no unit and no year.
+- The release paper gives about 29 days from flowering to harvest in late February [W124.q13]; a general statement gives 60 to 70 days in winter and 30 to 45 days in spring [W160.q02]. The second names no cultivar; both stand.
+- The magazine states that the taste is excellent at the full-ripe stage [W123.q04]; a guide on maturity holds that harvesting fully ripe or overripe fruit is undesirable for every cultivar because the skin is damaged in handling [W240.q07]. One speaks of taste and one of handling; both stand.

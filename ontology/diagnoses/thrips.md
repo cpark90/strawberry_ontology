@@ -4,8 +4,8 @@ type: diagnosis
 title: "Thrips risk"
 status: draft
 aliases: [DGN_THRIPS]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W220, W229, W234]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  grounded_in: [PEST_THRIPS]
+  grounded_in: [PEST_THRIPS, IPM_THRIPS_NATURAL_ENEMIES]
   consumes: [terms]
 ---
 # Thrips risk
@@ -66,6 +66,16 @@ inside the facility [PDF1.p095.q01], in 20 generations a year [PDF1.p095.q02].
   [PDF1.p095.q11].
 - **Products**: the source names four products that are used [PDF1.p095.q12]. A product name is a regulated fact and is
   checked against the pesticide register of the country before use.
+
+## Measures by practice
+
+The table states for which practice a measure of the further sources stands. A measure of the section above that names a product is used under a practice only where the register or the certifier permits it.
+
+| practice | measure | source |
+|---|---|---|
+| pesticide-free | Orius bugs released after planting with a habitat plant | [W229.q01] |
+| pesticide-free | predatory mites released before the thrips build up | [W234.q07] |
+| organic | one formulation of spinosad, azadirachtin, Isaria or Beauveria; sprays disrupt the control of spider mites | [W220.q35] [W220.q32] |
 
 ## Priors
 

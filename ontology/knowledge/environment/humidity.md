@@ -4,15 +4,17 @@ type: knowledge
 title: "Humidity"
 status: draft
 domain: environment
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W320, W324, W338]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp, us]
+relations:
+  related_to: [ENV_TARGETS_HUMIDITY_AND_VAPOUR_PRESSURE_DEFICIT, ENV_CONTROL_VENTILATION_AND_DEHUMIDIFICATION, ENV_FAC_VENTILATION]
 ---
 # Humidity
 
@@ -65,6 +67,25 @@ suppresses the growth of leaves, stems and fruit [PDF1.p021.q10], and humidity t
 - **Condition grounded by this unit**: high humidity read on `FT_RH`.
 - **Dehumidification control**: `FT_CIRC_FAN`, `FT_FCU_FAN` and ventilation.
 
+## Second sources
+
+- **Daytime**: an extension resource of the United States holds the day at 40 to 60% [W320.q19]. This is lower than the 70
+  to 80% of the first source [PDF1.p021.q07].
+- **While bees work**: the Rural Development Administration of Korea names about 60% at 21 to 25 °C for the hives
+  [W324.q09]. This lies at the lower end of the 60 to 80% for flowering and fertilization [PDF1.p021.q01].
+- **Vapour pressure deficit**: Japanese research holds 8 to 12 hPa as suited to strawberry [W338.q02]. The deficit joins
+  humidity and temperature and is no contradiction to a range in percent.
+- **Dry air by day**: low humidity by day reduces growth and yield [W338.q01], which agrees with the first source
+  [PDF1.p021.q10].
+- **Night**: too dry nights bring tipburn and calyx burn [W320.q17]; sensitive cultivars need 3 hours at 95% in 2 to 3
+  nights in a row [W320.q18]. The first source names only the harm of too much humidity at night [PDF1.p002.q04].
+- **Disease**: gray mold and flower mold arise near 20 °C under high humidity or dense planting [W324.q07]. This agrees with
+  the first source on gray mold [PDF1.p021.q03].
+- **Lowering the humidity**: ventilation and circulation fans run together, with a slow ventilation [W324.q04], and heating
+  early in the morning raises the temperature and lowers the humidity [W324.q05]. This agrees with the first source
+  [PDF1.p021.q12].
+
 ## Limits
 
-none
+- The daytime humidity differs between the sources: 70 to 80% [PDF1.p021.q07] against 40 to 60% [W320.q19]. The second value
+  is a recommendation for greenhouses in the United States; both stand.

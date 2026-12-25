@@ -4,7 +4,7 @@ type: knowledge
 title: "Day-extension and night-break lighting against dormancy in forcing culture"
 status: draft
 domain: environment
-sources: [W320, W322, W334, W336]
+sources: [W320, W322, W334, W336, W170, W837, W840, W841]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -87,15 +87,54 @@ break or for 10 minutes in each hour [W334.q05]; an extension resource of the Un
 5. With lighting of high irradiance for more than 12 hours a day the flower bud initiation of the second inflorescence of
    the cultivar Fukuoka S6 was inhibited [W336.q03].
 
+## Second sources
+
+### Start, hours and lamps in Korea
+
+| item | value | ground |
+|---|---|---|
+| start, manual of the national agency | early to mid December, when the harvest of the first cluster begins | [W170.q37] |
+| hours, the same manual | 10 minutes in each hour after sunset, about 60 bulbs of 60 W per house of 660 m2 | [W170.q33] |
+| start in the trial of Seongju | December 16, at the emergence of the first cluster, 22:00 to 01:00 | [W840.q03] |
+| incandescent bulbs for a house of 100 m | 64 bulbs of 60 W in 2 rows, 1.8 m high, 3 m apart: 3,840 W | [W840.q12] |
+| LED lamps for the same house | 52 lamps of 16 W in 2 rows, 2 m high, 3.75 m apart: 832 W, 78.3% less | [W840.q13] |
+
+50 lux of incandescent light equal 1.2 micromoles per m2 and second, and 8.75 lux of red and blue LED light at 4 to 1 [W840.q11]. An LED lamp
+is therefore set by micromoles and not by the lux of the bulb, which agrees with the resource of the United States [W322.q11].
+
+### Seolhyang lit and unlit
+
+The main cultivars of Korea have a weak dormancy and in general need no lighting [W840.q01]; the lamps serve the posture of the leaves
+[W840.q02], the purpose that the national manual names as well [W170.q38]. The trial with Seolhyang in soil at a night of 5 °C [W840.q04] gave
+for the first cluster:
+
+| treatment | yield of the first cluster, g per plant | mean fruit weight, g | ground |
+|---|---|---|---|
+| unlit | 169.9 | 16.9 | [W840.q06] |
+| incandescent bulbs | 169.1 | 19.8 | [W840.q07] |
+| LED lamps, PAR type | 160.8 | 21.1 | [W840.q08] |
+| LED bars | 156.4 | 21.2 | [W840.q09] |
+
+The bulbs and the PAR lamps gave 2 to 4 micromoles per m2 and second at the plant, the bars 100 to 120 [W840.q15]. The yields did not differ; the fruit was significantly larger under light [W840.q05] and 0.37 to 0.93 °Brix sweeter [W840.q10],
+a difference that the table marks as significant for the two LED lamps and not for the bulbs [W840.q16]. The gain
+is size and sugar, and the article leaves the cost open [W840.q14]. A second Korean study lit Daewang and Seolhyang from November 10 to March 20,
+17:00 to 23:00, at 75 micromoles per m2 and second [W841.q01]; blue LED light raised the yield above that under incandescent bulbs
+[W841.q02].
+
+Tochigi Prefecture, Japan, states that a night break and intermittent light act in fewer hours than a day extension [W837.q02]. The resource
+of the United States sees the stronger influence in cyclic light alone, above both the extension and the night break [W322.q06].
+
 ## Limits
 
 - The Korean practice is stated in lux of incandescent bulbs [W334.q05] and the resource of the United States in micromoles
-  of photons [W322.q10]; the resource advises against lux [W322.q11], and no source read converts one into the other.
+  of photons [W322.q10]; the resource advises against lux [W322.q11], and the article of Seongju gives one
+  conversion, 50 lux of incandescent light to 1.2 micromoles [W840.q11].
 - The hours differ: about 3 hours in Korea [W334.q05], 3 to 4 hours of night interruption or 4 to 6 hours of extension in
   the resource of the United States [W322.q05], and 6 hours in the Korean trial [W334.q07].
 - The Korean recommendation is a citation of a guide of 2013 that was not read. No source read states the date on which
-  lighting starts and ends by region, the need of the cultivar Seolhyang for lighting, or a trial that compares lit and unlit
-  plants of a Korean cultivar.
+  lighting ends, a start by region, or a trial of Kuemsil at low intensity. The trial of lit and unlit Seolhyang weighed the first cluster
+  alone [W840.q05].
 - The results with red light are one cultivar, Seolhyang, in one season [W334.q10], and the differences in yield are not
   significant [W334.q09].
+- The number of bulbs differs: 60 per 660 m2 [W170.q33], about 90 per 10 a by arithmetic, against about 50 per 10 a [W334.q05].
 - The unit BOT_DORMANCY_AND_CHILLING holds dormancy and the chilling requirement.

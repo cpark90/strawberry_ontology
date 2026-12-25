@@ -4,7 +4,7 @@ type: knowledge
 title: "Maturity index and coloring stage at picking by market channel"
 status: draft
 domain: harvest
-sources: [W240, W242, W244, W245, W246, W247, W248, W249, W250, W254, W255]
+sources: [W240, W242, W244, W245, W246, W247, W248, W249, W250, W254, W255, W774, W908, W123]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [HARV_PICKING_METHOD_AND_FIELD_HANDLING, POST_FRUIT_PHYSIOLOGY, POST_USDA_AND_UNECE_STANDARDS, BOT_FRUIT_DEVELOPMENT_AND_RIPENING, CV_SEOLHYANG, CV_MAEHYANG, CV_KUEMSIL]
+  related_to: [HARV_PICKING_METHOD_AND_FIELD_HANDLING, POST_FRUIT_PHYSIOLOGY, POST_USDA_AND_UNECE_STANDARDS, BOT_FRUIT_DEVELOPMENT_AND_RIPENING, CV_SEOLHYANG, CV_MAEHYANG, CV_KUEMSIL, CV_DAEWANG, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE]
 ---
 # Maturity index and coloring stage at picking by market channel
 
@@ -78,6 +78,20 @@ The source is a technical page of the National Institute of Horticultural and He
 - The standard of the United Nations Economic Commission for Europe states no color share; it requires fruit that is
   sufficiently developed and of satisfactory maturity or ripeness [W244.q07].
 
+## Second sources
+
+- A trial of a Korean research station stored Daewang and Seolhyang for 10 days: fruit picked at 50 % coloring still looked saleable at
+  4 and at 15 °C [W774.q04], and fully colored fruit was too ripe for the trade [W774.q03]. It advises ripe fruit for a short
+  storage and a lower ripeness for a long one [W774.q09], the same direction as the stages of the Rural Development Administration
+  [W240.q19], to which the station belongs.
+- Firmness at picking fell from 0.32 to 0.25 N per mm² in Daewang and from 0.26 to 0.15 in Seolhyang between 50 and 100 % coloring
+  [W774.q05]. The soft cultivar loses more by waiting.
+
+### Coloring stage by the temperature of the distribution
+
+A study of 2020 on Seolhyang sets the stage by the temperature of the way: 80 % for distribution at room temperature and at least 90 % for cold storage [W908.q09]. Fruit of 80 %
+agrees with the stage of the Rural Development Administration for Seolhyang [W240.q16]. Fruit below 80 % lost its market value below 5 °C before it was fully red [W908.q13].
+
 ## Limits
 
 - The stages of [W240] are stated for Korean greenhouse cultivars and name Seolhyang and Kuemsil; the source gives no stage
@@ -88,4 +102,9 @@ The source is a technical page of the National Institute of Horticultural and He
 - The page of [W240] assigns 80 % to export fruit [W240.q18], while the export studies on Maehyang picked at 60 ± 5 % or
   70 % [W245.q01] [W246.q02]; the sources stand side by side, and the cultivar and the transport time differ between them.
 - The paper [W247] states 80 % coloring in its abstract and 70 % in its methods for the same fruit [W247.q01] [W247.q08].
+- The stage of 50 % is a stage of the trial [W774.q01]; it judged look, firmness and content and no eating quality.
 - No source read states a coloring stage for the semi-forcing or the open-field season.
+- For cold storage the study on Seolhyang asks for 90 % and more [W908.q09], and the Korean page assigns 60 to 70 % to storage and long transport [W240.q19]. The first asks that the
+  fruit colors fully, the second holds the shipment until it has colored.
+- Kuemsil tastes best fully ripe [W123.q04], while the picking of fully ripe fruit is called undesirable for every cultivar [W240.q07]. The first speaks of the taste and the
+  second of the damage at picking and packing.

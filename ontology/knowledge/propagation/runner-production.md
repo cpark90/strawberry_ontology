@@ -4,7 +4,7 @@ type: knowledge
 title: "Runner production and the number of daughter plants"
 status: draft
 domain: propagation
-sources: [W140, W141, W144, W147, W148, W149, W150, W154]
+sources: [W140, W141, W144, W147, W148, W149, W150, W154, W106]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -79,6 +79,14 @@ A trial with the cultivar Seolhyang held the number of runners per mother plant 
   the lowland site and 15.1 °C at the highland site [W154.q02].
 - Disease: Fusarium wilt on a mother plant lowers the number of runners and deforms the new leaves of the runners [W144.q04].
 
+## Cultivar
+
+- Among Seolhyang, Maehyang and Santa, raised from mother plants under different winter treatments in two years, Seolhyang gave
+  the most runners and daughter plants and Maehyang the fewest [W106.q06].
+- Chilling below 5 °C for 1,000 hours or more raised the number of daughter plants against keeping the mother plants in a warm
+  house, with differences by year and cultivar [W106.q01] [W106.q02].
+- Santa showed no difference between the treatments in the first year [W106.q07].
+
 ## Limits
 
 - The target of 20 daughter plants per mother plant and the counts of W140 are for the pinned pot nursery; W141 counts runners
@@ -87,3 +95,5 @@ A trial with the cultivar Seolhyang held the number of runners per mother plant 
   W147 plans six or seven runners per mother plant. The two stand side by side.
 - The comparison of sites in W154 is one season of an open-field nursery.
 - No source read states the number of daughter plants per mother plant on an elevated bench with hanging runners.
+- W106 gives its counts only in figures; the unit renders the ranking. No source read states daughter plants per month for the
+  newer Korean cultivars.

@@ -1,0 +1,21 @@
+id	locator	quote
+W852.q01	2-1	排液 EC は、0.3～0.6ms/cm の範囲で管理
+W852.q02	2-1	排液率は、10～30％範囲で管理
+W852.q03	2-7 (1)	過去の試験では EC0.6～1.0 mS/cm 範囲では、生育・収量に大 | きく影響しないが、1.0mS/cm 以上ではチップバーンの発生リスクが高くなるため、注意が必要である。
+W852.q04	2-7 (2)	１～２月の低日照時期での１～３番果房の果実肥大の時に、排液 EC が落ちる場合が多い
+W852.q05	2-7 (2)	この時期は、肥 | 料の要求量が高いと思われるので、排液 EC が下がらないように管理する。
+W852.q06	2-7 (3)	排液 EC が高くなると、チップバーン（下記写真）が発生しやすくなり、さらに高いと葉縁が枯れる肥料焼けの症状が発生 | することがある
+W852.q07	2-7 (4)	葉柄汁中硝酸イオン濃度は 2000～ | 3000ppm 程度に維持される
+W852.q08	2-6 table 1, slow-release base with liquid feed: drainage EC 1.0 or above, column of a drainage rate of 10 to 30 percent	1.0以上 | かん水量５割増 | ＋減肥
+W852.q09	2-6 table 1: drainage rate 10 to 30 percent; drainage EC under 0.3, 0.3 to 0.6, 0.6 to 1.0	１０～３０％ 増肥                 適正範囲        減肥
+W852.q10	2-6 table 2, liquid feed only: feed at EC 0.8	給液ECを0.8→0.6
+W852.q11	2-6 table 2, drainage EC under 0.3	1.0に上げる
+W852.q12	2-6 table 1, heading	１週間の平均値を使い、１週間単位で調整する。
+W852.q13	2-6, note of the tables	※原水の EC 値が 0.2 で、上記の排液 EC 値には原水の EC 値を含む。
+W852.q14	2-2	排液の pH 値は 5.5～6.5 の範囲が適正であり、pH 値が 7.0 以上と高くなる場合は、微量要素の吸収阻害などで収量・品 | 質に影響が出る可能性がある
+W852.q15	2-4 table, uptake in mL per plant and day: October, November, December, January, February, March, April (estimate)	122    98    74   83    91    183    250
+W852.q16	1	培地中と排液中の窒素成分量 | の相関が高い
+W852.q17	2-4	特に２月から吸水量が急激に増え、日によって大きく変動するため、春先は特に注意が必要である。
+W852.q18	2-6 table 1, drainage rate 10 percent or below, drainage EC 0.3 to 0.6	１０％以下                   かん水量３割増
+W852.q19	2-6 table 2, liquid feed only, drainage rate 10 percent or below, drainage EC 0.3 to 0.6	１０％以下 | 養液量３割増
+W852.q20	2-6 table 1: drainage rate 30 to 50 percent; 50 percent or above	３０～５０％ | かん水量２割減 | ５０％以上 | かん水量３割減

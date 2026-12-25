@@ -4,8 +4,8 @@ type: knowledge
 title: "Root-lesion nematode"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W605, W606]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [PEST_ROOT_KNOT_NEMATODE, PEST_LEAF_NEMATODE]
 ---
 # Root-lesion nematode
 
@@ -54,6 +56,20 @@ In continuously cropped fields the nematode multiplies rapidly under high-temper
   reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
+## Second sources
+
+### Occurrence in Korea
+
+- A survey of 170 soil samples from plastic houses of the main producing areas in 2014 and 2015 [W605.q01] found root-lesion nematodes in 57 % and root-knot nematodes in 36 % of the fields [W605.q02]; Pratylenchus vulnus and Meloidogyne hapla appeared the dominant species [W605.q03].
+- The root-lesion nematode moves between root and soil, feeds inside the root and causes local necrotic lesions [W605.q06].
+- In 117 nursery soil samples of 2016 the incidence was 11 % for root-lesion and 3 % for root-knot nematodes [W606.q01].
+
+### Nursery and dispersal
+
+- Pot nurseries in plastic houses filled with bed soil had the lowest infection, 0 % [W606.q02].
+- Infested daughter plants carried P. vulnus into sterilized soil at a frequency of 33 % [W606.q03].
+- The authors of the nursery survey advise that before mother plants are set the planned nursery ground is checked for root-lesion and root-knot nematodes through the agricultural technology centre or the provincial service [W606.q05].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -76,3 +92,5 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The product names of PDF1 p106 are not reproduced in this unit; the ground records hold the original wording.
 - Most statements of PDF1 p106 stand with the same wording on p105 ([leaf-nematode.md](leaf-nematode.md)). The repetition is
   unverified against the original PDF; the statements are kept as the source text gives them.
+- Conflict: PDF1 p106 states root galls [PDF1.p106.q08]. The Korean survey states necrotic lesions for the root-lesion nematode [W605.q06] and galls for the root-knot nematode [W605.q05].
+- No source read states an economic threshold for root-lesion nematodes on strawberry in Korea.

@@ -1,0 +1,5 @@
+id	locator	quote
+W547.q01	text	Daily mean air and growing medium temperatures are lower in CE and CE&LED than | in the conventional due to the combination of nighttime cooling, ventilation, shading, | fogging, and medium cooling systems
+W547.q02	table 1, daily mean air temperature, November to May	Conventional | 23.1 | 21.5 | 20.0 | 19.3 | 23.1 | 25.5 | 25.3 | CE | 19.9 | 18.4 | 17.7 | 17.8 | 21.2 | 23.2 | 22.6
+W547.q03	table 2, fruits per plant, fruit weight, soluble solids	Conventional | 34.9 c | 10.6 b | 7.4 c | CE | 45.3 b | 13.6 a | 7.7 b | CE & LED | 56.2 a | 14.1 a | 8.0 a
+W547.q04	text	since the | effect is limited in environments where solar radiation exceeds 20 MJ m-2, it is necessary | to consider local weather conditions when introducing LED lighting.

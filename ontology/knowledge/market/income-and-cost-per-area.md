@@ -4,7 +4,7 @@ type: knowledge
 title: "Income and operating cost of protected strawberry per 10 a in the income survey of Korea, 2025"
 status: draft
 domain: market
-sources: [W285]
+sources: [W285, W790, W792]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [MKT_LABOR_HOURS_BY_WORK_STEP, MKT_INCOME_BY_SCALE_AND_SPREAD, MKT_HYDROPONIC_SHARE, HARV_YIELD_PER_PLANT_AND_PER_AREA, ENV_FAC_HEATING]
+  related_to: [MKT_LABOR_HOURS_BY_WORK_STEP, MKT_INCOME_BY_SCALE_AND_SPREAD, MKT_HYDROPONIC_SHARE, HARV_YIELD_PER_PLANT_AND_PER_AREA, ENV_FAC_HEATING, MKT_INVESTMENT_BREAK_EVEN_AND_START_UP_LOAN, MKT_PRODUCTION_COST_CALIFORNIA]
 ---
 # Income and operating cost of protected strawberry per 10 a in the income survey of Korea, 2025
 
@@ -92,6 +92,11 @@ The values are won of 2025; the value of 2024 stands in brackets.
   machines and facilities fell. [W285.q09]
 - In hydroponic culture the cost of transplants, depreciation of facilities and hired labor rose, and repair and organic
   fertilizer fell. [W285.q20]
+
+## Second sources
+
+- Fifteen smart strawberry farms in Chungnam, hydroponic, project of 2023: receipts of 33,454,046 won and an operating cost of 17,914,762 won per 10 a [W790.q01] [W790.q09]. The receipts lie below the hydroponic mean of 2025 [W285.q05]; the years and the region differ.
+- The income survey of 2022 for Jeonbuk, as a paper renders it: 3,564 kg, receipts of 31,982,549 won, an operating cost of 19,171,563 won and an income of 12,810,988 won per 10 a [W792.q02] [W792.q04] [W792.q05] [W792.q06]. The data are those of one province [W792.q11], so no trend to the national means of 2025 is drawn.
 
 ## Limits
 

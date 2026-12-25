@@ -4,7 +4,8 @@ type: knowledge
 title: "Zinc (Zn)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W454, W455, W458, W463]
+agreement: [PDF3, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_CA, NUT_MN, NUT_CU, NUT_FE, NUT_P]
 ---
@@ -63,6 +64,14 @@ Zinc is taken up mainly as the divalent ion Zn2+, and its uptake is inhibited by
 - **Divalent cations**: zinc is in antagonism with other divalent cations such as Ca, Mn, Cu and Fe, by which its uptake is inhibited [PDF2.p005.q15].
 - **Phosphorus**: excess phosphate leads to zinc deficiency (PDF3 p5).
 - **Substrate**: Zn uptake is inhibited when the P concentration of the substrate is too high, and when the Cu concentration of the substrate is too high (PDF2 p55).
+
+## Second sources
+
+- **Leaf blade range**: 13 to 28 ppm before harvest [W451.q10] and 11 to 20 ppm in the main harvest [W451.q21] in Albion, 15 to 60 ppm in North Carolina [W450.q14], and 15 to 100 ppm in Ontario [W454.q03]. The content of 20 to 100 mg/kg of [PDF2.p005.q02] differs in number at its lower end: fields of high yield in California lie at 20 ppm or below in harvest.
+- **Symptom and position**: distorted young leaves with a green halo at the margin and red spots inside [W455.q09]. The young malformed leaves agree with PDF3 p38; the green halo is not named in PDF1 to PDF3.
+- **pH**: the acid fertilizer gave more zinc in the shoot of Seolhyang than the neutral and basic ones [W463.q03], in line with [PDF2.p005.q14].
+- **Boron**: zinc in the shoot rose with the boron of the solution [W458.q03].
+- **Correction**: one application of 0.125 lb zinc per acre at a low leaf value [W450.q38].
 
 ## Source images
 
@@ -133,3 +142,4 @@ The source diagnostic images of the pages this unit cites. The store and the nam
 - The cultivar name Keumhyang is a romanization; the project holds no cultivar id for it.
 - The statement on the cultivar Maehyang [PDF2.p080.q05] and the statements of PDF2 p55 are abridged; passages inside them are elided.
 - The statements of PDF3 p37 to p39, PDF2 p55 (causes) and most statements of PDF1 p55 carry page references only.
+- No new source gives a content of zinc at which toxicity begins.

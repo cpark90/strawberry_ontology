@@ -4,7 +4,7 @@ type: knowledge
 title: "Sulfur (S)"
 status: draft
 domain: nutrients
-sources: [PDF2]
+sources: [PDF2, W450, W451, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 relations:
   antagonizes: [NUT_N]
 ---
@@ -70,8 +70,17 @@ Sulfur is a constituent of proteins and enzymes and takes part in photosynthesis
 
 - **Nitrate and sulfate**: antagonism in the uptake process also occurs between anions; when the application of NO3- increases and its uptake increases, the uptake of the SO4^2- ion decreases [PDF2.p010.q04].
 
+## Second sources
+
+- **Leaf blade range**: 0.19 to 0.23% before harvest [W451.q08] and 0.15 to 0.21% in the main harvest [W451.q19] in Albion, and 0.15 to 0.40% in North Carolina [W450.q11]. They differ in number from [PDF2.p003.q29], which gives 0.3 to 0.8% in the dry weight and a critical leaf value of 0.2%: the range of the fields of high yield in California reaches from below that critical value to just above it in harvest.
+- **Symptom and position**: the entire leaf of young leaves turns pale green and then wholly chlorotic, and fruit and plant stay small [W455.q06]. The position agrees with the upper growth named in [PDF2.p003.q26]. The uniform yellowing of young leaves separates sulfur from nitrogen, whose shortage the same key places on the mature leaves [W455.q01].
+- **Ratio of nitrogen to sulfur**: a ratio above 18 to 1 can lead to poor use of either element, even when the leaf contents of both are sufficient [W450.q35], and often yellows the leaves [W450.q20]. PDF2 holds no such ratio.
+- **Correction**: magnesium sulfate at 7 to 10 lb per acre and week supplies sulfur and magnesium in open-field fertigation [W450.q32].
+
 ## Limits
 
 - Some sentences of the passage on the deficiency symptom are unreadable through OCR damage and are excluded, among them a fragment on the pungent taste [PDF2.p003.q27].
 - The cited passages on the uptake form [PDF2.p003.q25], on the deficiency symptom [PDF2.p003.q26] and on the correction of high S through fertilizer [PDF2.p049.q11] are abridged in the unit; the omitted words are not rendered.
 - The unit has no source images.
+- The content of 0.3 to 0.8% [PDF2.p003.q29] names no plant part; the new ranges are those of the leaf blade.
+- The passage on the pungent taste that OCR damaged [PDF2.p003.q27] is not settled: no new source speaks on it.

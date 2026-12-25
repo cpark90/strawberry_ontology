@@ -4,7 +4,7 @@ type: knowledge
 title: "Shipping packages of strawberries in the Korean trade"
 status: draft
 domain: distribution
-sources: [W261, W267, W269, W270, W274, W276]
+sources: [W261, W267, W269, W270, W274, W276, W249]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [POST_PACKAGING_TYPES_AND_SIZES, POST_KOREAN_GRADE_STANDARD, DIST_LABELING_OF_ORIGIN_GRADE_AND_SAFETY, DIST_WHOLESALE_MARKET_AND_AUCTION, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS]
+  related_to: [POST_PACKAGING_TYPES_AND_SIZES, POST_KOREAN_GRADE_STANDARD, DIST_LABELING_OF_ORIGIN_GRADE_AND_SAFETY, DIST_WHOLESALE_MARKET_AND_AUCTION, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, POST_PARCEL_DELIVERY_PACKAGING]
 ---
 # Shipping packages of strawberries in the Korean trade
 
@@ -82,3 +82,5 @@ types and sizes of the domain postharvest.
 - The sources state no dimensions of the domestic boxes and no number of boxes per pallet.
 - The packages of export are stated as developments and plans of two agencies; their share of the export volume is not
   stated.
+- The survey of 2025 calls the clear inner container PVC of 0.5 or 0.75 kg [W261.q17]; the review of 2014 calls it PET of 250, 330 or 500 g [W249.q21]. A buyer with a rule on
+  packaging material asks the supplier for the material.

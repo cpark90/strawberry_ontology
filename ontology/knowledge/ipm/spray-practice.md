@@ -4,8 +4,8 @@ type: knowledge
 title: "Spray practice"
 status: draft
 domain: ipm
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W753, W754]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [IPM_SPRAY_APPLICATION_AND_OPERATOR_SAFETY]
 ---
 # Spray practice
 
@@ -71,6 +73,17 @@ Fungicides are sprayed in the morning [PDF1.p109.q12]; insecticides and nutrient
 - **Pesticides by disease**: the control agents of each disease are in the unit of that disease, for example
   [anthracnose.md](../diseases/anthracnose.md), [gray-mold.md](../diseases/gray-mold.md) and
   [powdery-mildew.md](../diseases/powdery-mildew.md).
+
+## Second sources
+
+- The Korean service of Jeju asks for spraying in the cool morning or evening and not in the heat of noon [W753.q02]. PDF1
+  p109 puts fungicides in the morning and insecticides in the afternoon [PDF1.p109.q12], [PDF1.p109.q13], a division by kind
+  of pesticide that the Jeju note does not make.
+- It asks for the compatibility table of the current year before mixing [W753.q04].
+- The Rural Development Administration asks for a mask, goggles and gloves already at mixing and for full protection at
+  spraying [W754.q02], [W754.q01]; PDF1 p109 names a mask and protective clothing [PDF1.p109.q11].
+- Deposition, calibration and the protection of the operator are held in
+  [spray-application-and-operator-safety.md](spray-application-and-operator-safety.md).
 
 ## Limits
 

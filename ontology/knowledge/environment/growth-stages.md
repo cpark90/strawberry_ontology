@@ -4,15 +4,18 @@ type: knowledge
 title: "Growth stages"
 status: draft
 domain: environment
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W140, W142, W143, W323, W324, W631]
+agreement: [PDF1, W323]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [transplanting, establishment, vegetative, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, au]
+relations:
+  related_to: [ENV_TARGETS_AIR_TEMPERATURE_BY_STAGE, ENV_CONTROL_CLIMATE_STRATEGY_BY_STAGE, CROP_FORCING_CALENDAR, ENV_STAGE_CHECKLIST]
 ---
 # Growth stages
 
@@ -92,8 +95,34 @@ below [PDF1.p032.q02].
 - **Shift of the baseline**: the temperature and moisture targets of each stage shift the baseline of `FT_DAYTEMP`,
   `FT_NIGHTTEMP`, `FT_RT` and `FT_RWC`.
 
+## Second sources
+
+| point | first source | Rural Development Administration of Korea | comparison |
+|---|---|---|---|
+| shade after transplanting | 7 to 10 days [PDF1.p022.q07] | two weeks [W323.q09]; net and film off after 10 to 14 days [W143.q17] | longer |
+| highest day temperature after transplanting | 28 °C [PDF1.p015.q08] | 30 °C [W323.q05] | 2 °C higher |
+| day in the period of growth promotion | 23 to 26 °C [PDF1.p015.q07] | 28 to 30 °C [W323.q01] | higher |
+| day in harvest | 20 to 23 °C in the late period [PDF1.p015.q12] | 20 to 23 °C [W323.q01] | same |
+| night in harvest | about 7 °C at dawn [PDF1.p015.q13] | 5 °C; 8 °C in hydroponic culture [W323.q01] [W323.q03] | differs by system |
+| start of insulation | night at 10 °C, middle to late October [PDF1.p032.q02] | night at 10 °C, middle of October in the centre, late October in the south [W323.q04] | same |
+| mulching | about 30 days after transplanting [PDF1.p032.q05] | just before the first cluster emerges, early October [W323.q11] | same time by another sign |
+
+- **Calendar of forcing culture**: transplanting falls in early to middle September, insulation in middle to late October
+  and the first harvest in November to December [W142.q02]. The mother plants are set in March [W140.q14].
+- **Start of insulation**: the day stays below 30 °C and the night below 13 °C, because the next cluster is then
+  differentiating [W323.q02]. The first source asks for a slow rise after insulation [PDF1.p032.q04] and names
+  no temperature for it.
+- **Establishment**: no leaf is removed until the plants are established, and at least four leaves stay until insulation
+  [W143.q16].
+- **Leaf growth**: over many studies the leaves grow at 90% of their best or more between a mean lower limit of 18.3 °C
+  [W631.q01] and a mean upper limit of 27.3 °C [W631.q02].
+- **Bees**: while the hives work the day is held at 21 to 25 °C [W324.q09].
+
 ## Limits
 
 - The Korean file cites the statement on the key to successful cultivation under PDF1 p14 (overview), while its ground id
   [PDF1.p003.q02] and its own note place it on p3 (points of success). The ground id is kept; the page attribution is
   unverified.
+- The day temperature of the early period differs: 23 to 26 °C [PDF1.p015.q07] against 28 to 30 °C [W323.q01]. The first
+  source names the early growth period and the second the period of growth promotion; the two terms are not shown to mean
+  the same weeks.

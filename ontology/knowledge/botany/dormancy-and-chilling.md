@@ -4,7 +4,7 @@ type: knowledge
 title: "Dormancy and chilling requirement"
 status: draft
 domain: botany
-sources: [W101, W103, W105, W106, W115]
+sources: [W101, W103, W105, W106, W115, W872]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [all]
 relations:
-  related_to: [BOT_FLOWER_INDUCTION, BOT_RUNNER_AND_BRANCH_CROWN, BOT_BREEDING_TRAITS]
+  related_to: [BOT_FLOWER_INDUCTION, BOT_RUNNER_AND_BRANCH_CROWN, BOT_BREEDING_TRAITS, CV_SEOLHYANG, CV_MAEHYANG, CV_DAEWANG]
 ---
 # Dormancy and chilling requirement
 
@@ -91,6 +91,13 @@ plants overwintering in the open field had passed [W103.q06], and judged for eac
 - Hongsil has a shallow dormancy and an early flower bud differentiation, which suits forcing culture [W115.q13].
 - A breeding report rates the chilling requirement low for Hongsil and Maehyang and medium for Seolhyang [W115.q09].
 
+## Second sources
+
+A research report of the Rural Development Administration published in 2014 compared growth and yield by the hours at or below
+5 °C that plants had passed after entering dormancy in late October [W872.q01]. It gives about 100 hours for Daewang and
+Seolhyang and about 200 hours for Maehyang to break physiological dormancy, and calls treatment in a cold store an efficient
+substitute for the test by natural chilling [W872.q05].
+
 ## Limits
 
 - The reports disagree on the hours of chilling of one cultivar: for Hokowase an earlier guide gives 400 to 500 hours, another
@@ -98,9 +105,10 @@ plants overwintering in the open field had passed [W103.q06], and judged for eac
   plants after the chilling was irregular, with a large deviation [W103.q20].
 - W101 states the chilling as weeks below 7 to 10 degrees Celsius [W101.q20] and W103 as hours at or below 5 degrees Celsius;
   the two measures use different thresholds and are not converted here.
-- The hours of W103 are of cultivars grown in Korea before 2000. No source read states the hours of chilling of Seolhyang,
-  Maehyang or another current Korean cultivar; W115 gives classes only.
+- The hours of W103 are of cultivars grown in Korea before 2000. The hours of Seolhyang, Maehyang and Daewang stand in the section on
+  second sources [W872.q02]; no source read states hours for Kuemsil or later cultivars.
 - The assignment of cropping types is the judgement of the authors of W103 for Chungnam province. W103 names the cropping
   type of the ordinary class in two ways: its abstract sets it between forcing and semi-forcing [W103.q09], and its Table 5
   names it semi-forcing culture with heating from the middle to the end of November and harvest from February to May
   [W103.q17]. The table above follows the abstract.
+- W115 rates the requirement of Maehyang low and of Seolhyang medium [W115.q09]; W872 gives more hours for Maehyang than for Seolhyang [W872.q02]. The abstract of W872 states no method beyond the measure of hours.

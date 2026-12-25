@@ -4,7 +4,7 @@ type: knowledge
 title: "Maehyang (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W121, W123, W124, W127, W131, W132, W135, W136]
+sources: [W120, W121, W123, W124, W127, W131, W132, W135, W136, W872, W160, W115]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -93,6 +93,12 @@ Fusarium wilt and Phytophthora crown rot, with slight aphids and moderate two-sp
 - Exporters of winter strawberries used Maehyang for a long time and lately use Kuemsil widely [W131.q10].
 - Maehyang held 2.6 percent of the domestic cultivars in 2019 [W121.q02] and 2.5 percent in 2021 [W120.q02].
 
+## Second sources
+
+A research report of the Rural Development Administration classes Maehyang as needing about 200 hours at or below 5 °C to break
+physiological dormancy, twice the value it gives for Seolhyang [W872.q02], and gives 4 to 5 fruit per cluster as the most
+effective load for marketable yield [W872.q03].
+
 ## Limits
 
 - The release paper of Maehyang (Korean Journal of Horticultural Science and Technology 22:434-437, 2004) was not read. No source
@@ -106,3 +112,5 @@ Fusarium wilt and Phytophthora crown rot, with slight aphids and moderate two-sp
 - The storage test ran at 10 °C; no source read states the decay of Maehyang at cold-chain temperature.
 - The way of growing and the practice of the trials are not stated beyond forcing culture, except for the comparison on elevated
   benches.
+- A breeding report rates the chilling requirement of Maehyang low and of Seolhyang medium (unit `BOT_DORMANCY_AND_CHILLING`, [W115.q09]); the hours of the research report rank the two the other way [W872.q02]. Both stand.
+- The release paper gives 26.7 days from flowering to harvest in late February [W124.q13]; a general statement gives 60 to 70 days in winter and 30 to 45 days in spring [W160.q02]. The second names no cultivar; both stand.

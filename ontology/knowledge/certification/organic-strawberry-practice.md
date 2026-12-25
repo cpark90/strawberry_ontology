@@ -4,7 +4,7 @@ type: knowledge
 title: "Organic and low-input strawberry production in practice"
 status: draft
 domain: certification
-sources: [W215, W216, W217]
+sources: [W215, W216, W217, W759]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [CERT_ORGANIC_CRITERIA, CERT_PERMITTED_MATERIALS, CERT_ORGANIC_RULES_US_EU, CV_SEOLHYANG, DIS_GRAY_MOLD, DIS_POWDERY, PEST_MITE]
+  related_to: [CERT_ORGANIC_CRITERIA, CERT_PERMITTED_MATERIALS, CERT_ORGANIC_RULES_US_EU, CERT_ORGANIC_YIELD_AND_ECONOMICS, CV_SEOLHYANG, DIS_GRAY_MOLD, DIS_POWDERY, PEST_MITE]
 ---
 # Organic and low-input strawberry production in practice
 
@@ -27,7 +27,7 @@ open-field organic production. A study of 13 pairs of commercial organic and con
 in forcing and semi-forcing culture [W217.q01]. All were read on 2026-12-25. They agree on the frame: fertility comes from
 rotation, cover crops and compost; diseases and pests are met first by cultivar, sanitation and a dry canopy; and the weak
 points are weeds, nitrogen supply and gray mold. None of the three states the yield of organic strawberries as a share of the
-conventional yield.
+conventional yield; a trial in California does, with 28 to 39 percent less [W759.q02].
 
 ## How an organic strawberry system is built (New York guide)
 
@@ -110,12 +110,27 @@ and no soil fumigation [W216.q05].
 The organic fields had been certified for at least 5 years [W216.q11], and all fields grew strawberries for one year on
 mounded rows 30 cm high under plastic mulch [W216.q12].
 
+## Second sources
+
+A trial of 3 years on the Central Coast of California grew the cultivar Chandler side by side in an organic and a conventional system
+[W759.q12].
+
+- **Yield.** The organic yield was 39, 30 and 28 percent lower in the first, second and third year [W759.q02]. The trial fills the gap
+  that the three sources above leave.
+- **Labour.** Weeding and a longer picking time per unit of yield raised the labour cost [W759.q05], in agreement with the New York
+  guide, which names hand weeding as the reason of the high labour [W215.q06].
+- **Rotation.** The trial names 1 to 2 years without strawberries after 2 to 3 years of cropping [W759.q07]; the New York guide asks for
+  rotations of 3 to 5 years [W215.q04].
+- **Compost.** The organic plots received 7.5, 15.0 and 7.5 tons per acre in the three years [W759.q15].
+
+`CERT_ORGANIC_YIELD_AND_ECONOMICS` holds the return and its conditions.
+
 ## Limits
 
-- The yield of organic strawberries relative to conventional strawberries is not stated by any source read. The California
+- The yield of organic strawberries relative to conventional strawberries is stated by the trial of the second sources alone, for the open
+  field of the late 1980s. Of the first three sources, the California
   study states fruit size and quality, not yield per area; the New York guide states that yields fall in older plantings and
-  gives no ratio; of the Korean study only the abstract was read, and it compares cultivars, not practices. No ratio is given
-  here.
+  gives no ratio; of the Korean study only the abstract was read, and it compares cultivars, not practices.
 - The New York guide speaks for open-field production in New York and the northeastern United States, in United States units, and its product
   tables hold only for that state; they were not used. It states that the effect of predatory mites was not assessed under
   New York conditions. The name of the second predatory mite is spelled as in current usage; the guide prints it with a

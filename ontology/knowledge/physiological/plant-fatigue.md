@@ -4,8 +4,9 @@ type: knowledge
 title: "Plant fatigue"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W170, W181, W251]
+agreement: [PDF1, W170, W251]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -53,6 +54,14 @@ Plant fatigue is a phenomenon of extremely poor growth under low temperature and
 - **EC and pH**: the EC and the pH are checked, and the EC is lowered to 0.9 (PDF1 p41).
 - **Period of occurrence**: late December through January (PDF1 p40).
 
+## Second sources
+
+- **Weight of the roots**: in elevated hydroponics Seolhyang held 3.57 g dry weight of root per plant on 24 November 2012 [W251.q22]. At the measurement of 7 March 2013 it had fallen to 3.22 g without thinning and to 3.45 g at 30 fruits per plant [W251.q21]. The assimilates go to the fruit and not to the root [W251.q23]. This gives a number to the lower root uptake of PDF1 p40.
+- **Next clusters**: a heavy load on one cluster delays the next and lowers its yield [W251.q17]. Without thinning a plant bore 55 fruits, and clusters 3 and 4 yielded less [W251.q18]. PDF1 p41 agrees on cluster 3.
+- **Yield against quality**: the total yield was 572.3 g per plant without thinning and 438.6 g at 20 fruits [W251.q08], while the share of marketable fruit was 40.1% and 64% [W251.q09].
+- **Fruit load**: 20 to 25 fruits per plant suited Seolhyang [W251.q01]. A manual leaves 7 flowers on the first cluster, 5 on the second and 3 from the third on [W170.q32]. PDF1 p40 thins the second cluster.
+- **Winter**: the heavy load of the first cluster weakens the plant [W170.q30], the following clusters fail to appear without a gap and the harvest rests [W170.q31]. Lighting at night and auxiliary heating support the vigor [W170.q33].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -64,3 +73,7 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The source states the EC values 0.9 without a unit (PDF1 p39, PDF1 p41).
 - The image `PDF1-p041-04` is grounded on PDF1 p41, whereas the statement that the plant looks without strength is cited from PDF1 p40 in the section Symptoms.
 - The statements carry a page and no ground id.
+- The number of fruits of W251 counts the whole plant over the season, and the number of flowers of W170 counts one cluster; the two do not compare directly.
+- No second source was found for the EC of 0.9 that PDF1 names against fatigue.
+- The number left on each cluster differs: W170 leaves 7, 5 and 3 flowers on the first, second and later clusters [W170.q32]; a report cited by W251 leaves 9 to 10, 6, 4 and 3 fruits on clusters one to four of Seolhyang [W251.q03].
+- The EC of 0.9 against fatigue lies below the 1.2 to 1.6 dS/m that a Korean leaflet gives for the same months [W181.q07]. The leaflet speaks of a sound crop and names no fatigue.

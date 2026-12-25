@@ -1,0 +1,9 @@
+id	locator	quote
+W524.q01	press release body, paragraph on tomato	단동 또는 높이가 낮은 하우스, 일 년 동안 2번 재배, 토양재배 또는 수경재배에서 시간‧횟수로 양분공급을 하는 농가는 단순제어1) 가 적합하다.
+W524.q02	press release body, paragraph on tomato	규모와 시설이 잘 갖춰지고 수경재배를 하고 있는 기술 수준이 높은 농가는 복합환경제어2)를 도입하는 것이 좋다.
+W524.q03	press release body, paragraph on strawberry and tomato	딸기, 토마토 등 수경재배 농가는 스마트 팜 도입 시 양액에 대한 급여정보와 작물이 흡수하고 남은 배액에 대한 데이터 측정이 필수사항이며
+W524.q04	press release body, paragraph on the sensors	온‧습도, 이산화탄소 센서는 온실의 출입구 쪽에서 약 10m 정도 떨어져 작물의 생장점 부근에 높이를 조절할 수 있도록 설치하는 것이 좋다.
+W524.q05	press release body, paragraph on the sensors	센서를 고정할 경우 지면에서 약 1.5m 높이에 위치하도록 한다.
+W524.q06	press release body, paragraph on soil moisture	채소의 경우 10cm 정도 깊이, 점적구로부터 20cm 정도 떨어진 곳에 센서를 묻어야 한다.
+W524.q07	press release body, footnote 1	한 가지 환경요소가 관련된 환경조절방법. 예) 온도에 의한 천측창 개폐, 토양수분에 의한 자동관수 등
+W524.q08	press release body, footnote 2	2개 이상의 환경요인이 복합적으로 관여하여 작물 생육에 적합한 환경을 만드는 것. 예) 일사+온도에 의한 천창개폐 등

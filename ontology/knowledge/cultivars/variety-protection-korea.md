@@ -4,7 +4,7 @@ type: knowledge
 title: "Plant variety protection and the registration of a strawberry cultivar in Korea"
 status: draft
 domain: cultivars
-sources: [W122, W124, W125, W127, W137]
+sources: [W122, W124, W125, W127, W137, W878]
 confidence: moderate
 applies_to:
   system: [all]
@@ -90,6 +90,12 @@ because a similar name existed abroad, and the cultivar was registered in 2019 u
 - By 2019, 58 strawberry cultivars bred in Korea were registered or applied for [W124.q28].
 - By 2021, 141 strawberry cultivars were applied for at the Korea Seed and Variety Service and 77 were registered [W125.q23].
 
+## Licences on varieties of the state
+
+A notice of the Rural Development Administration of 2019 shows how a licence is granted on a variety whose right the state holds:
+a non-exclusive licence by private contract [W878.q01], for at most 7 years from the contract within the term of protection
+[W878.q02], limited to the production and sale of seed within Korea [W878.q03].
+
 ## Limits
 
 - The Act does not name the strawberry, and no source read states whether the strawberry counts as a fruit tree for the term of
@@ -102,3 +108,4 @@ because a similar name existed abroad, and the cultivar was registered in 2019 u
   Queen, Geumhong, Candy, Misohyang and Bigstar are romanizations of the Korean names of the source. The register of the Korea
   Seed and Variety Service was not read.
 - This is a regulated fact: the statute is read again at the cycle of its source unit.
+- The notice of 2019 covers 6 crops and 11 varieties whose list was not read, so it is not shown to cover strawberry. Seolhyang and other cultivars of provincial breeders follow the licensing of the province; no source read states its procedure, fee or licensees, or a licence for growing abroad.

@@ -4,7 +4,7 @@ type: knowledge
 title: "Nutrient solution recipes for hydroponic strawberry: Yamazaki, Korean institutes, Dutch stations and Tochigi"
 status: draft
 domain: cropping-systems
-sources: [W182, W183, W184, W185, W186, W187, W188, W189, W191]
+sources: [W182, W183, W184, W185, W186, W187, W188, W189, W191, W691, W695, W688, W884, W885]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [CV_SEOLHYANG, CV_MAEHYANG]
   region: [kr, jp, nl, us]
 relations:
-  related_to: [CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_RECIRCULATION_AND_DRAINAGE_DISINFECTION, SUB_FERT, SUB_EC]
+  related_to: [CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_RECIRCULATION_AND_DRAINAGE_DISINFECTION, SUB_FERT, SUB_EC, CROP_HYDROPONIC_NUTRIENT_SOLUTION_CALCULATION, CROP_HYDROPONIC_STOCK_TANKS_AND_COMPATIBILITY, CROP_HYDROPONIC_TANK_SHEETS_KOREA, CROP_HYDROPONIC_SUMMER_SOLUTION_HIGHLAND]
 ---
 # Nutrient solution recipes for hydroponic strawberry: Yamazaki, Korean institutes, Dutch stations and Tochigi
 
@@ -110,6 +110,27 @@ Brochure 191 of the Dutch applied research gives, for strawberry in recirculatin
 | standard solution of the National Institute of Horticultural and Herbal Science | combined irrigation control, cultivar Seolhyang | [W186.q04] |
 | strawberry solution of the Chiba agricultural experiment station, composition not printed | crown heating and warm solution, cultivar Seolhyang | [W191.q05] |
 
+## Second sources
+
+Two later recipes that name their target:
+
+| ion | Dutch handbook, inert substrate, mmol/L | Dutch handbook, organic substrate, mmol/L | ground |
+|---|---|---|---|
+| EC, mS/cm | 1.6 | 1.6 | [W691.q42] [W691.q58] |
+| NH4 | 1 | 0.75 | [W691.q49] [W691.q64] |
+| K | 4.8 | 4.5 | [W691.q43] [W691.q59] |
+| Ca | 3.6 | 3.75 | [W691.q44] [W691.q60] |
+| Mg | 1.5 | 1.5 | [W691.q45] [W691.q65] |
+| NO3 | 12 | 11.75 | [W691.q46] [W691.q61] |
+| S | 1.5 | 1.5 | [W691.q47] [W691.q66] |
+| P | 1 | 1 | [W691.q48] [W691.q67] |
+
+1. The Dutch standard above is the solution for recirculating water; against the handbook it holds less calcium and nitrate and more potassium [W188.q10] [W691.q43] [W691.q44] [W691.q46]. The table of the handbook does not state whether the drainage is reused.
+2. Tank weights for this recipe, 1,000 L at 100 times the strength: tank A 78 kg of calcium nitrate and 7 kg of potassium nitrate, tank B 35 kg of potassium nitrate, 10 kg of monopotassium phosphate, 37 kg of magnesium sulfate and 3 kg of monoammonium phosphate [W691.q50] [W691.q51] [W691.q52] [W691.q53]. For organic substrate tank A holds 81 kg of calcium nitrate, and tank B 35 kg of potassium nitrate, 14 kg of monopotassium phosphate and the same magnesium sulfate [W691.q56] [W691.q57]. The unit on the calculation derives the first recipe.
+3. The trial of North Carolina gave, in ppm, 150 nitrate nitrogen, 9 ammonium nitrogen, 41 P, 150 K, 35 Mg, 140 Ca and 40 S [W695.q13], and from fruiting on 240 K and 115 Ca [W695.q12].
+4. A trial in Georgia gave a modified Yamazaki solution of 77 ppm N, 15 P, 120 K, 52 Ca, 12 Mg and 17 S [W688.q06], about half the nitrogen of the solution of North Carolina.
+5. The Gyeongnam provincial service prescribes for Seolhyang, in me/L, NO3 13.0, NH4 0.8, PO4 4.4, K 6.3, Ca 8.0, Mg 4.0 and SO4 4.0 [W884.q06] [W884.q08]. The tank weights for it stand in `CROP_HYDROPONIC_TANK_SHEETS_KOREA`.
+
 ## Limits
 
 - The recipes are printed in different units and at different strengths; this unit converts none of them, so the rows of different tables are not compared number by number.
@@ -117,4 +138,4 @@ Brochure 191 of the Dutch applied research gives, for strawberry in recirculatin
 - Table 2 of W183 prints me/L as the unit of the micro elements; the same numbers stand in ppm for the PBG solution in W182, so the two sources disagree in the unit of this row [W183.q08] [W182.q08].
 - The unit of the EC in the Dutch table is misprinted in the brochure; the other tables of the brochure give mS/cm [W188.q09]. The Dutch table gives no pH, and the brochure is of 2003.
 - The yield comparison of the five solutions covers one cultivar, Maehyang, in one season [W182.q16].
-- No source read prints the fertilizer salts and their weights per tank for a recipe.
+- The weights of the fertilizers per tank were read for the Dutch recipe of 2016 [W691.q50] and for the Gyeongnam solution on two farms [W884.q01] [W885.q01]; the other recipes stand without weights.

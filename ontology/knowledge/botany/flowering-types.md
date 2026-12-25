@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [all]
 relations:
-  related_to: [BOT_FLOWER_INDUCTION, BOT_RUNNER_AND_BRANCH_CROWN, BOT_VARIETY_EXAMINATION]
+  related_to: [BOT_FLOWER_INDUCTION, BOT_RUNNER_AND_BRANCH_CROWN, BOT_VARIETY_EXAMINATION, BOT_FLOWERING_GENES]
 ---
 # Flowering types: seasonal flowering and perpetual flowering
 

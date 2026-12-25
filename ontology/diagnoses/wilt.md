@@ -4,8 +4,8 @@ type: diagnosis
 title: "Wilt risk"
 status: draft
 aliases: [DGN_WILT]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142, W919]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -45,6 +45,11 @@ conditions at 28 °C [PDF1.p084.q03], and its incidence falls as the soil temper
 - **Symptoms on the plant** (requires observation, `OBS_IMAGE`): the plant shrinks, the flower trusses wilt, and harvest
   becomes impossible [PDF1.p051.q09].
 
+Conditions of further sources:
+
+- The Korean agency names a high temperature of about 28 °C with high salt and a low pH of the soil [W142.q09].
+- In elevated hydroponics the wilt on a bed mulched with green film began in early October and rose more than on a bare bed [W919.q03]; the substrate under the film was warmer [W919.q05]. Requires observation (`OBS_NONNUTRIENT`).
+
 | cond | polarity | terms | stat | strength | origin | basis | wording | group |
 |---|---|---|---|---|---|---|---|---|
 | `C1` | supports | `any:air-temp.wilt-outbreak & any:rh.excess` | mean | strong | elicited | PDF1.p084.q03 | occurs heavily | `air-temp-and-rh` |
@@ -59,6 +64,10 @@ conditions at 28 °C [PDF1.p084.q03], and its incidence falls as the soil temper
 | `C10` | supports | `obs:OBS_CROWN_CUT=vessels-blackish-brown` | mean | undetermined | n/a | n/a | none | `root-and-crown-symptom` |
 | `C11` | supports | `obs:OBS_ROOT=roots-rotted-blackish-brown & obs:OBS_SYMPTOM_PATTERN=wilting` | mean | undetermined | n/a | n/a | none | `root-and-crown-symptom` |
 | `C12` | supports | `obs:OBS_SYMPTOM_PATTERN=plant-shrunken-and-flower-trusses-wilted` | mean | undetermined | n/a | n/a | none | `C12` |
+| `C13` | supports | `any:air-temp.wilt-agency` | mean | undetermined | n/a | n/a | none | `air-temp-and-rh` |
+| `C14` | supports | `obs:OBS_NONNUTRIENT=bed-mulched-with-film-and-warm-substrate` | mean | undetermined | n/a | n/a | none | `C14` |
+
+The ground records that state the added rows: `C13` [W142.q09]; `C14` [W919.q03] [W919.q05].
 
 ## Terms
 
@@ -69,6 +78,7 @@ conditions at 28 °C [PDF1.p084.q03], and its incidence falls as the soil temper
 | `air-temp.wilt-hot` | `air-temp` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | high temperature together with acid soil [PDF1.p030.q03]; the source gives no number and no phase |
 | `supply-ph.wilt-acid` | `supply-ph` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | a soil pH value that is too low [PDF1.p084.q04]; the source gives no number, and the feature reads the supplied solution |
 | `substrate-temp.wilt-cool` | `substrate-temp` | left | n/a | n/a | 16 | undetermined | source | PDF1.p051.q02 | the incidence falls as the soil temperature drops to 16 °C or below |
+| `air-temp.wilt-agency` | `air-temp` | trapezoid | undetermined | 28 | 28 | undetermined | source | W142.q09 | high temperature of about 28 °C |
 
 ## Mechanism
 

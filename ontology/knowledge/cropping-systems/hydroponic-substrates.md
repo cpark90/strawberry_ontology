@@ -4,7 +4,7 @@ type: knowledge
 title: "Substrates of hydroponic strawberry: materials, mixes and stated properties"
 status: draft
 domain: cropping-systems
-sources: [W180, W182, W183, W185, W186, W187, W189, W194, W196, W197, W199]
+sources: [W180, W182, W183, W185, W186, W187, W189, W194, W196, W197, W199, W695, W696]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,15 +12,15 @@ applies_to:
   cropping_type: [forcing]
   stage: [transplanting, establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [all]
-  region: [kr, us]
+  region: [kr, us, no]
 relations:
-  related_to: [CROP_HYDROPONIC_SUBSTRATE_CONDITIONING_AND_REUSE, CROP_HYDROPONIC_BENCH_SYSTEMS, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, SUB_EC, SUB_PH]
+  related_to: [CROP_HYDROPONIC_SUBSTRATE_CONDITIONING_AND_REUSE, CROP_HYDROPONIC_BENCH_SYSTEMS, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, SUB_EC, SUB_PH, CROP_HYDROPONIC_WATER_CULTURE_NFT_AEROPONIC_AND_TOWER]
 ---
 # Substrates of hydroponic strawberry: materials, mixes and stated properties
 
 ## Summary
 
-The sources read name peat moss, perlite, granular rockwool, rice hull and coir as substrates of hydroponic strawberry, used alone or mixed [W180.q10] [W180.q11]. The Rural Development Administration of Korea states coir for production and a mix of cocopeat, peat moss, perlite and coal ash for raising plants [W196.q01] [W196.q04]. The strawberry root zone needs much oxygen, so a substrate of high porosity is recommended [W187.q18]. Measured physical properties were read for one mix only [W187.q21].
+The sources read name peat moss, perlite, granular rockwool, rice hull and coir as substrates of hydroponic strawberry, used alone or mixed [W180.q10] [W180.q11]. The Rural Development Administration of Korea states coir for production and a mix of cocopeat, peat moss, perlite and coal ash for raising plants [W196.q01] [W196.q04]. The strawberry root zone needs much oxygen, so a substrate of high porosity is recommended [W187.q18]. Measured physical properties were read for one American mix [W187.q21] and for coir, peat with perlite and wood fiber in a Norwegian trial [W696.q03]. In a crop of 259 days in North Carolina the yield differed between substrates; in a short crop it did not [W695.q06] [W695.q11].
 
 ## Why porosity leads the choice
 
@@ -64,10 +64,45 @@ The sources read name peat moss, perlite, granular rockwool, rice hull and coir 
 6. A fresh coir substrate had a pH of 5.04 and an EC of 4.58 dS/m, a level that causes salt stress after transplanting [W199.q01] [W199.q02].
 7. The fresh coir substrate had lower concentrations of nitrogen and calcium and higher concentrations of phosphate, potassium and sodium than the reused coir substrate [W199.q04].
 
+## Second sources
+
+### Physical properties of three substrates, Norway
+
+The values are for new substrate; air and water are measured at a suction of 10 cm water column [W696.q01].
+
+| property | coir | peat with 20 percent perlite | wood fiber | ground |
+|---|---|---|---|---|
+| dry bulk density, kg/m3 | 72.9 | 90.7 | 36.9 | [W696.q02] |
+| total pore volume, percent | 95.4 | 95.0 | 97.6 | [W696.q03] |
+| air volume, percent | 52.9 | 32.2 | 83.5 | [W696.q04] |
+| water volume, percent | 42.5 | 62.8 | 14.1 | [W696.q05] |
+| easily available water, percent | 15.8 | 28.9 | 6.9 | [W696.q06] |
+| cation exchange capacity, cmol/kg | 59.8 | 109.0 | 3.4 | [W696.q07] |
+| pH | 6.49 | 6.59 | 4.41 | [W696.q15] |
+
+1. Peat holds the most water that a plant takes up easily, wood fiber the least [W696.q06]. By these values wood fiber asks for smaller and more frequent doses than peat; this conclusion is drawn here.
+2. All three have about the same total pore volume [W696.q03]; the share of air in it separates them [W696.q04].
+
+### Yield by substrate, North Carolina
+
+The cultivar Albion grew from 27 September 2021 to 12 June 2022 [W695.q14]. Values with a common letter do not differ significantly.
+
+| substrate | marketable yield, g per plant | ground |
+|---|---|---|
+| European peat | 973.70 a | [W695.q06] |
+| Canadian peat with wood fiber | 958.40 ab | [W695.q10] |
+| Canadian peat with coir | 907.48 abc | [W695.q08] |
+| coir | 882.90 abc | [W695.q05] |
+| Canadian peat with bark | 860.75 bc | [W695.q07] |
+| Canadian peat with perlite | 810.96 c | [W695.q09] |
+
+In a crop of 102 days the substrate had no effect on the yield [W695.q11]. The amount and the share of the drainage did not differ between the substrates in the long crop [W695.q15].
+
 ## Limits
 
-- No source read states the physical properties (air porosity, water holding capacity, bulk density) of rockwool, peat moss, perlite or coir as single materials; the only measured values read are those of one mix [W187.q21].
-- No source read compares the yield of strawberry between substrate materials; the comparison of W194 is between coir slabs of different volume and ratio [W194.q06].
+- No source read states the physical properties (air porosity, water holding capacity, bulk density) of rockwool or perlite as single materials; the values of W696 are for coir, for peat with 20 percent perlite and for wood fiber, and W187 gives one mix [W187.q21] [W696.q03].
+- The yields by substrate material are of the United States and Norway; no Korean comparison between materials was read, and the comparison of W194 is between coir slabs of different volume and ratio [W194.q06].
+- The porosity of W696 is measured at a suction of 10 cm water column by the European method and that of W187 in a column of 10 cm height, so the values of the two are not compared number by number.
 - The method of the EC measurement of the fresh coir in W199 is not in the abstract that was read, so the value of 4.58 dS/m is not comparable with the target of 0.4 dS/m of W187 [W199.q02] [W187.q25].
 - The statement on the cation exchange capacity is from the introduction of an article on mother plants [W197.q01].
 - The mixes of experiments are what one experiment used, not recommendations.

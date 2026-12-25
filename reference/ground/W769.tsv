@@ -1,0 +1,10 @@
+id	locator	quote
+W769.q01	Abstract	three produce commodities (open leaf lettuce, vine tomatoes, and raspberries)
+W769.q02	Abstract	100% handwashing with a 5 log10 virus removal was necessary to achieve an infection risk below the threshold of 0.032 infections per consumption event.
+W769.q03	Abstract	none of the individual interventions modeled reduced produce contamination to below the norovirus infectious dose
+W769.q04	Section 3.2	100% glove compliance alone was unable to reduce maximum infection risk to below the risk threshold across all commodities (average risk per consumption event: 0.045).
+W769.q05	Section 4	The simulated 3 log10 virus removal is readily achieved with washing hands for at least 20s with liquid or foaming soap as recommended by health and produce safety agencies
+W769.q06	Abstract	the single interventions of 100% handwashing with 3 log10 virus removal (average 0.02 infection risk per consumption event) or furlough of the packer (average 0.03 infection risk per consumption event) reduced maximum infection risk to below the 0.032 threshold for all commodities
+W769.q07	Section 2.6	This was not simulated for raspberries as it was assumed no additional repackaging/handling would occur after placement in the clamshell by the harvester.
+W769.q08	Abstract, first scenario	In the first scenario with a norovirus-positive harvester and packer
+W769.q09	Abstract, second scenario	When community-based norovirus prevalence estimates were applied to the harvester and packer

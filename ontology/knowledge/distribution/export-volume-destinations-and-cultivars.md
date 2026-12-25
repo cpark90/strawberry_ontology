@@ -4,7 +4,7 @@ type: knowledge
 title: "Korean strawberry exports: volume and value by year, destinations and cultivars"
 status: draft
 domain: distribution
-sources: [W211, W260, W261, W263, W264, W265, W266, W270, W271, W272, W273]
+sources: [W211, W260, W261, W263, W264, W265, W266, W270, W271, W272, W273, W795]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_EXPORT_FRESHNESS_TREATMENTS, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, DIST_IMPORTS_AND_FROZEN_STRAWBERRY_TRADE, CV_KUEMSIL, CV_MAEHYANG, CV_ALTAKING, CV_KINGSBERRY, CV_ARIHYANG, CV_CULTIVAR_SHARE_KOREA]
+  related_to: [DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_EXPORT_FRESHNESS_TREATMENTS, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, DIST_IMPORTS_AND_FROZEN_STRAWBERRY_TRADE, CV_KUEMSIL, CV_MAEHYANG, CV_ALTAKING, CV_KINGSBERRY, CV_ARIHYANG, CV_CULTIVAR_SHARE_KOREA, DIST_COMPETITOR_EXPORTS_JAPAN_AND_UNITED_STATES]
 ---
 # Korean strawberry exports: volume and value by year, destinations and cultivars
 
@@ -95,6 +95,13 @@ Corporation [W261.q06].
   [W211.q03].
 - In 2021 the ministry named Hong Kong the first destination with a share of 32 percent [W264.q06]; Hong Kong and Singapore
   together held 63 percent of the export from December 2020 to April 2021 [W264.q10].
+
+## First half of 2026
+
+- By the agriculture ministry the export of the first half of 2026 was 60.7 million US dollars, 15.9 percent above the first half of 2025; the value is provisional [W795.q01]. The whole of 2025 stands there with 72.0 million US dollars [W795.q04], as in the earlier release [W272.q04].
+- Singapore took 19.2 million US dollars, up 26.1 percent, and Thailand 16.6 million, up 20.6 percent [W795.q02]. The two destinations hold 59 percent of the value, computed here [W795.q01] [W795.q02].
+- The ministry explains the growth by the quick repair after the heavy rain of 2025 and by the stronger control of diseases and pests, which secured enough fruit [W795.q03].
+- Latin America bought for 200 thousand US dollars, about four times the year before [W795.q05].
 
 ## The Korean fruit in the destinations
 

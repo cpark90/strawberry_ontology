@@ -1,0 +1,17 @@
+id	locator	quote
+W840.q01	introduction, p. 106	재배되고 있는 주요 품종은 휴면성이 약하고, 장일조건으로 되지 않더라도 휴면하지 않는 특성이 있기 때문에 일반적으로는 전조를 필요로 하지 않지만
+W840.q02	introduction, p. 106	전조 기술은 휴면 억제의 목적이 아니라 잎의 수광 태세를 개선하는 목적으로 이용된다
+W840.q03	materials and methods	전조는 2010년 12월 16일 정화방이 출현된 시기부터 시작하였고, 전조시간은 22:00~01:00까지 3시간 동안 연속 조명하였다.
+W840.q04	materials and methods	하우스 온도는 주간 25±2oC, 야간 5±2oC로 관리하였고
+W840.q05	results, first cluster	전조재배 후 정화방 과실의 수량은 처리 간에 통계적으로 유의성이 없었으나 평균 과중은 무처리보다 전조처리구에서 유의하게 증가하였다.
+W840.q06	table 1, unlit: yield, mean fruit weight	Non-trt. 169.9 a 16.9 b
+W840.q07	table 1, incandescent: yield, mean fruit weight	INC 169.1 a 19.8 a
+W840.q08	table 1, LED PAR: yield, mean fruit weight	LED PAR 160.8 a 21.1 a
+W840.q09	table 1, LED BAR: yield, mean fruit weight	LED BAR 156.4 a 21.2 a
+W840.q10	results, first cluster	당도 역시 무처리보다 전조 처리구가 0.37~0.93oBrix 높았으며
+W840.q11	results, light environment	조도는 50lux이며, 이 값을 광합성유효광양자속밀도(PPFD, Photosynthetic Photon Flux Density)로 환산할 경우 1.2µmol·m-2·s-1이다. LED R/B=4 광원을 백열등과 같은 기준으로 환산하면 8.75 lux가 되며
+W840.q12	results, simulation	60W 백열등은 지면에서 1.8m 높이에 3m 간격으로 2열 Z형태로 길이 100m 하우스에 설치할 경우 64개가 소요되고 소비전력은 3,840W이다.
+W840.q13	results, simulation	LED PAR는 지면에서 2m 높이에 3.75m 간격으로 2열 W형태로 설치할 경우 52개가 소요되고 소비전력은 832W로 백열등 대비 78.3%의 에너지 절감효과가 있었다.
+W840.q14	results, end	경제성을 고려할 경우 이에 대한 충분한 검토가 필요한 것으로 생각된다.
+W840.q15	materials and methods	백열등과 LED PAR 타입은 2~4µmol·m-2·s-1, LED BAR 타입은 100~120µmol·m-2·s-1이 되도록 높이를 조절하였다.
+W840.q16	table 1, soluble solids: unlit, incandescent, LED PAR, LED BAR	9.89 b 10.26 ab 10.82 a 10.82 a

@@ -4,7 +4,7 @@ type: knowledge
 title: "Losses of strawberries along the chain: shrinkage in the domestic trade and loss in export"
 status: draft
 domain: distribution
-sources: [W261, W262, W265, W266, W267, W269, W273, W274, W277]
+sources: [W261, W262, W265, W266, W267, W269, W273, W274, W277, W909]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [DIST_DISTRIBUTION_COST_AND_MARGIN, DIST_EXPORT_FRESHNESS_TREATMENTS, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, POST_DECAY_AND_MECHANICAL_INJURY, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE]
+  related_to: [DIST_DISTRIBUTION_COST_AND_MARGIN, DIST_EXPORT_FRESHNESS_TREATMENTS, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, POST_DECAY_AND_MECHANICAL_INJURY, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_PARCEL_DELIVERY_PACKAGING]
 ---
 # Losses of strawberries along the chain: shrinkage in the domestic trade and loss in export
 
@@ -68,6 +68,11 @@ border.
 | ordinary refrigerated container by sea | 70 (60 to 80) | [W266.q13] |
 | controlled atmosphere container by sea | 93 (90 to 95) | [W266.q13] |
 
+## Loss in parcel delivery
+
+A Korean study states a damage of 30 percent or more for strawberries in the ordinary parcel [W909.q01] and measured 3.3 to 6.7 percent with a cushioning tray on four
+routes of 1 to 1.5 days [W909.q02].
+
 ## Loss at the border
 
 - Each destination has its own maximum residue limits; fruit that does not keep them is refused at customs, destroyed there
@@ -79,8 +84,11 @@ border.
 
 ## Limits
 
-- No source read states a measured loss of strawberries on the farm, in domestic transport or in the household.
+- No source read states a measured loss of strawberries on the farm, in domestic truck transport or in the household.
 - The shrinkage rates are rates the survey applies in its cost statement; the survey does not report how they were measured.
 - The loss of 25 to 30 percent and the marketable shares are statements of an agency without the trial data; the decay
   after the simulated transport of ten days is reported without the number of fruit or replicates.
 - The two statements on the effect of the combined treatment differ in measure and size and are not reconciled.
+- The figures on sea transport disagree. The ordinary refrigerated container gave 90 percent decay in a simulated transport of ten days [W267.q04] and a marketable share of
+  60 to 80 percent on the way to Hong Kong [W266.q13]; the controlled atmosphere container gave 40 percent decay [W267.q04] and a marketable share of 90 to 95 percent [W266.q13].
+  The trial shipment to Hong Kong was checked 7 days after loading, without mold [W266.q04], so the time under way differs from the ten days.

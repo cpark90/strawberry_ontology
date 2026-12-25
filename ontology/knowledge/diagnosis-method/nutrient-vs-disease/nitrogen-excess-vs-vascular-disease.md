@@ -4,7 +4,7 @@ type: knowledge
 title: "Nitrogen excess versus vascular disease"
 status: draft
 domain: diagnosis-method
-sources: [PDF2]
+sources: [PDF2, W300, W485, W563, W640, W641]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [DIS_ROOT_CROWN_DIFFERENTIAL, METHOD_WILTING_DIFFERENTIAL, NUT_N]
 ---
 # Nitrogen excess versus vascular disease
 
@@ -40,6 +42,17 @@ The rows are from PDF2 p60.
   crown and observing the symptoms that appear (PDF2 p60). When the above-ground part alone leaves doubt, the cut through the
   crown is decisive.
 
+## Second sources
+
+- **What the cut shows**: with anthracnose crown rot white and reddish brown streaks or a firm rot [W640.q02]; with
+  Phytophthora crown rot a uniform brown that is not limited to the vessels [W641.q03]; with Fusarium wilt dark to
+  orange-brown vessels and cortex of the crown, while the inside of the main roots is typically not discolored [W300.q34].
+- **Browning without a disease**: winter injury also discolors the inside of the plant [W485.q04]. A brown crown after a cold
+  night is therefore no proof of a pathogen.
+- **How far the cut decides**: PDF2 p60 holds the cut for an easy way to tell nitrogen excess from a disease. Which crown
+  disease is present is a matter for a diagnostic clinic [W563.q03], and laboratory tools can be needed [W640.q05]. The two
+  statements answer different questions and do not conflict.
+
 ## Limits
 
 - The second row names the disease yellows (a wilt disease caused by a filamentous fungus). PDF2 p60 in
@@ -49,3 +62,4 @@ The rows are from PDF2 p60.
   stand as the Korean original of this unit gives them.
 - The disease names root rot, yellows and bacterial wilt render the Korean names of the source. The unit does not state
   whether yellows is the disease of the unit wilt (`DIS_WILT`).
+- The second sources are of the field crop in the United States and do not treat nitrogen excess.

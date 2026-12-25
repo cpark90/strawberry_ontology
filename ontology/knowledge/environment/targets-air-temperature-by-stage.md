@@ -4,7 +4,7 @@ type: knowledge
 title: "Air temperature targets by growth stage: official Korean table and independent sources"
 status: draft
 domain: environment
-sources: [W320, W323, W324, W328, W329, W330, W332, W333, W336, W339]
+sources: [W320, W323, W324, W328, W329, W330, W332, W333, W336, W339, W165]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -114,6 +114,8 @@ cost
   in hydroponic culture [W323.q03].
 - The table by stage names no cultivar and states no trial behind its values. The optimum and limit temperatures of the
   research articles are citations from guides that were not read in this task.
+- Two Korean sources on summer culture conflict: 25 to 30 °C by day after planting in a farming video of the agency [W165.q16], against an optimum of 17
+  to 20 °C with a delay from 25 °C in a research article [W330.q01].
 - No source read gives targets by stage for semi-forcing culture or for open-field culture, and none gives a target of the
   24-hour mean for a Korean cultivar.
 - The units ENV_TEMP_DAY, ENV_TEMP_NIGHT and ENV_TEMP_LIMIT hold the values of the first source; a reviewer compares them with

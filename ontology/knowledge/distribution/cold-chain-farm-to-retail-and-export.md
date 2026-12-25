@@ -4,7 +4,7 @@ type: knowledge
 title: "Cold chain of strawberries from the farm to the retailer and to the export market"
 status: draft
 domain: distribution
-sources: [W249, W261, W264, W265, W266, W267, W268, W269, W270, W271, W275, W277]
+sources: [W249, W261, W264, W265, W266, W267, W268, W269, W270, W271, W275, W277, W776, W908, W910]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [harvest, postharvest]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, gb, us]
 relations:
-  related_to: [POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, DIST_APC_AND_JOINT_SHIPMENT, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_EXPORT_FRESHNESS_TREATMENTS]
+  related_to: [POST_PRECOOLING, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, DIST_APC_AND_JOINT_SHIPMENT, DIST_EXPORT_AIR_AND_SEA_SHIPMENT, DIST_EXPORT_FRESHNESS_TREATMENTS, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE, POST_PACKING_ROOM_HYGIENE]
 ---
 # Cold chain of strawberries from the farm to the retailer and to the export market
 
@@ -73,10 +73,21 @@ temperatures in order.
   time of transport [W268.q04], and tells whether kinds may be mixed in one container and under which conditions
   [W268.q05].
 
+## Second sources
+
+- A study on Seolhyang takes 12 °C and 90 % relative humidity as the usual condition of cold distribution in Korea [W908.q02], far above the
+  temperatures stated for export fruit. It reports that refrigerated carts or vehicles without refrigeration are often used until early April [W908.q10], in the
+  same direction as the partial refrigeration on the way to the Garak market [W261.q57].
+- Fruit picked at 80 % coloring reaches full color in 3 days at 12 °C [W908.q04] and in 2 days at 16 °C or more [W908.q03]; the days for each stage stand in the unit
+  on coloring after harvest.
+- An extension publication of the United States holds the cold chain unbroken over the loading dock [W910.q15] and the display in the shop [W910.q16].
+- In British refrigerated vehicles set to 3 °C the measured temperature lay between about 2 and 8 °C [W776.q12], so the setting of a vehicle does not prove the
+  temperature of the load.
+
 ## Limits
 
 - No source read states a required temperature for domestic transport, for the wholesale market or for the display at a
-  retailer; the unit states none.
+  retailer; the unit states none. The 12 °C is the condition of a trial that the authors call common [W908.q02], and no recommendation.
 - The three statements on the temperature of export fruit differ (2 °C, 2 to 4 °C, 3 to 4 °C) and stand side by side; the
   storage temperatures of research stand in the unit on storage temperature and shelf life.
 - The share of the domestic volume that moves under refrigeration is not stated by any source read.

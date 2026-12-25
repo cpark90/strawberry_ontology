@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [all]
 relations:
-  related_to: [BOT_POLLINATION_AND_FRUIT_SET, BOT_BREEDING_TRAITS, PHY_LOW_SUGAR, PHY_SOFT_FRUIT, PHY_POOR_COLOR]
+  related_to: [BOT_POLLINATION_AND_FRUIT_SET, BOT_BREEDING_TRAITS, PHY_LOW_SUGAR, PHY_SOFT_FRUIT, PHY_POOR_COLOR, BOT_FRUIT_COMPOSITION, BOT_FRUIT_AROMA]
 ---
 # Fruit development and ripening
 
@@ -82,7 +82,7 @@ ripening of such fruit [W113.q16].
 ## Limits
 
 - No source read states the content of sugars or acids, the soluble solids, the firmness or the anthocyanin content of ripe
-  fruit as a range or a standard; values of single trials stand in `BOT_BREEDING_TRAITS`.
+  fruit as a range or a standard; values of single trials stand in `BOT_BREEDING_TRAITS` and `BOT_FRUIT_COMPOSITION`.
 - The statements on hormones come from reviews of molecular studies, several of them on the diploid woodland strawberry and
   each on its own cultivar.
 - The statement that high temperature promotes ripening is the summary sentence of W113; the review describes the mechanism

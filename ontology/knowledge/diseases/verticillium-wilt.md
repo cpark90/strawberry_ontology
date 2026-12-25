@@ -4,7 +4,8 @@ type: knowledge
 title: "Verticillium wilt"
 status: draft
 domain: diseases
-sources: [W300, W302, W317]
+sources: [W300, W302, W317, W567]
+agreement: [W300, W302]
 confidence: moderate
 applies_to:
   system: [open-field, nursery]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [runner-propagation, establishment, vegetative, fruiting]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, jp]
 relations:
   related_to: [DIS_WILT, DIS_CHARCOAL_ROT, DIS_FUSARIUM_WILT_RACES, DIS_PHYTOPHTHORA, CROP_SOIL_DISINFESTATION, PROP_COLD_STORAGE]
 ---
@@ -23,7 +24,7 @@ relations:
 Verticillium wilt is a soilborne vascular wilt of strawberry with a wide host range and a survival in soil of many years. The
 unit holds the pathogen as two sources name it, the symptoms that tell it from Phytophthora crown rot, the conditions, and the
 management by field choice, rotation, solarization, tolerant cultivars and preplant fumigation, as extension sources of
-California and Ohio state them.
+California, Ohio and Aichi Prefecture state them.
 
 ## Pathogen, hosts and survival
 
@@ -63,6 +64,11 @@ California and Ohio state them.
 | cultural | runner plants stored at 1 °C for 18 days or longer showed less disease (a study of 2002 cited by a Korean review) | [W317.q23] |
 | chemical | preplant fumigation is an important component of the management | [W300.q28] |
 | biological | none stated | n/a |
+
+## Second sources
+
+- In Japan the fungus enters through the roots, multiplies in the vessels and, after the outbreak, forms microsclerotia that
+  survive in soil for years [W567.q03].
 
 ## Limits
 

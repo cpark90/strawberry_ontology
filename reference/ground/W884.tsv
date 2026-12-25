@@ -1,0 +1,16 @@
+id	locator	quote
+W884.q01	table 4, tank A	A | 질산칼슘(10수염) | kg/톤 | 74.6 | 질산칼륨 | kg/톤 | 15.7 | 질산암모늄 | kg/톤 | 0.9 | 질산(60%) | L/톤 | 2.7 | 킬레이트철(Fe-DTPA, 6.1%) | L/톤 | 2.3
+W884.q02	table 4, tank B, main salts	B | 질산칼륨 | kg/톤 | 30.2 | 황산칼륨 | kg/톤 | 2.2 | 황산마그네슘 | kg/톤 | 43.5 | 제1인산칼륨 | kg/톤 | 19.8 | 질산(60%) | L/톤 | 2.7
+W884.q03	table 4, tank B, trace elements	붕산 | g/톤 | 294 | 황산망간 | g/톤 | 200 | 황산아연 | g/톤 | 87 | 황산구리 | g/톤 | 16 | 몰리브덴산나트륨 | g/톤 | 10
+W884.q04	table 4, tank C	C | 질산(60%) | L/톤 | 5.0
+W884.q05	direction of guidance, new prescription	농업기술센터에서 제공한 원수 수질분석을 토대로 설향 품종에 맞는 양액(100배액) 처방은〈표 4.〉와 같음
+W884.q06	table 1, columns NO3-, NH4+, PO43-, K+, Ca2+, Mg2+, SO42- in me/L, row of the standard	기준* | 13.0 | 0.8 | 4.4 | 6.3 | 8.0 | 4.0 | 4.0
+W884.q07	table 2, columns Fe, B, Mn, Zn, Cu, Mo in ppm, row of the standard	기준* | 3.0 | 0.5 | 0.5 | 0.2 | 0.04 | 0.04
+W884.q08	note to table 2	기준: 경남농업기술원 설향 처방농도
+W884.q09	survey, solution	급액 pH 6.2, EC 1.1 dS/m vs 배액 pH 5.0, EC 1.25 dS/m
+W884.q10	direction of guidance, single fertilizers	현재는 딸기 수확기이면서 봄철 온도 상승기이므로 급액 EC 농도를 1.2∼1.4 dS/m로 높여 공급할 필요가 있음
+W884.q11	direction of guidance, single fertilizers	현재 A통과 B통에 사용하는 양액 제조용 비료는 거의 같은 종류의 복합비료로 딸기 수경재배에 적합한 표준양액 농도를 유지하는데 어렵기 때문에 단용비료를 사용할 것을 권장함
+W884.q12	direction of guidance, tip burn	흐린 날이 지속되면 관수 횟수를 줄여야 하고, 배액량을 조절하여 배액의 pH와 EC를 급액보다 높게 하여 뿌리활력을 강하게 해야 함
+W884.q13	direction of guidance, calcium and boron	양액조제시 칼슘과 붕소 비율이 300∼450 : 1이 되도록 유지하는게 매우 중요함
+W884.q14	direction of guidance, amount of the solution	양액 1회 공급량은 배지 용적(1라인의 배지 부피)의 10∼15% 수준으로 공급하고
+W884.q15	table 3, Seolhyang after the third cluster, row of the standard; plant height in cm first	표준 | 34.2 | 11.7 | 9.2 | 20.12 | 5 | 5 | 3~4 | 10.4이상

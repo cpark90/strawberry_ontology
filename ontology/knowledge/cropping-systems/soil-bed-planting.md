@@ -4,7 +4,7 @@ type: knowledge
 title: "Soil culture in a plastic house: soil preparation, ridge, transplanting and establishment"
 status: draft
 domain: cropping-systems
-sources: [W162, W163, W172, W174]
+sources: [W162, W163, W172, W174, W497, W889, W893]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CROP_FORCING_CALENDAR, CROP_SOIL_FERTIGATION, CROP_SOIL_DISINFESTATION, CROP_SALT_ACCUMULATION, CROP_PLANTING_DENSITY, SUB_FERT]
+  related_to: [CROP_FORCING_CALENDAR, CROP_SOIL_FERTIGATION, CROP_SOIL_DISINFESTATION, CROP_SALT_ACCUMULATION, CROP_PLANTING_DENSITY, SUB_FERT, CROP_SEMI_FORCING, CROP_PLASTIC_MULCH_COLOUR]
 ---
 # Soil culture in a plastic house: soil preparation, ridge, transplanting and establishment
 
@@ -62,11 +62,19 @@ A ridge spacing narrower than about 110 cm leaves the top of a ridge of 50 to 60
 5. The leaflet of 2024 lays the mulch in early October, just before the first flower cluster emerges [W162.q41].
 6. Mulch film and drip irrigation keep the house from excess humidity in winter [W172.q09].
 
+## Second sources
+
+1. A video of the Chungnam service of 2023 applies per 10 a 3 t of ripe compost, 100 kg of dolomitic lime and three bags of a compound fertilizer for strawberry [W889.q08].
+2. It forms ridges 110 to 120 cm wide and 40 to 50 cm high [W889.q10] and plants two rows 25 cm apart with 18 cm between plants [W889.q11]. Both agree with the leaflet [W162.q09] [W162.q16].
+3. The standard amount of the agency for protected strawberry is N 9.6, P2O5 4.9 and K2O 7.4 kg per 10 a [W497.q02], with compost at 2,000 kg and lime at 200 kg per 10 a [W497.q01].
+4. Most growers use black film: it warms the soil less than clear film and keeps nearly all weeds down [W893.q11] [W893.q12].
+
 ## Limits
 
 - The two sources differ on the ridge height (40 to 50 cm against 50 to 60 cm), on the spacing in the row (18 cm against about 20 cm) and on the base fertilizer (a compound fertilizer at 40 kg per 10 a against nitrogen 10 to 20 kg, phosphate 15 kg and potash 15 kg per 10 a as elements). They differ also on the time of the mulch (early October against mid to late October). The scenario is of 2007 and the agency page is a leaflet of 2024; both stand above.
 - The plant number of about 10,000 per 10 a is of the scenario of 2007; the fertigation table of the agency page is set for 7,000 plants per 10 a (`CROP_SOIL_FERTIGATION`, `CROP_PLANTING_DENSITY`).
 - The agency page does not state the nutrient content of its compound fertilizer, so its 40 kg cannot be compared with the element amounts of the scenario.
-- No source read states the colour, the thickness or the material of the mulch film for a soil bed in a Korean plastic house.
+- No source read states the thickness of the mulch film for a soil bed in a Korean plastic house.
 - The trial house is the setting of a heating study with Seolhyang, not a recommendation.
 - Solarization before planting stands in `CROP_SOIL_DISINFESTATION`, and the shade and temperature after planting in `CROP_FORCING_CALENDAR`.
+- **Base fertilizer**: phosphate 15 kg and potash 15 kg per 10 a in the scenario of 2007 [W163.q03] are about three times and twice the standard amount of 4.9 and 7.4 kg [W497.q02]. The lime differs too, 100 kg [W163.q03] [W889.q08] against 200 kg [W497.q01]. A soil test decides.

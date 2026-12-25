@@ -4,7 +4,7 @@ type: knowledge
 title: "Jukhyang (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W121, W123, W129, W136]
+sources: [W120, W121, W123, W129, W136, W646, W652]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -64,10 +64,36 @@ In a soil greenhouse at Daegu in the season 2019 to 2020 [W136.q07] [W136.q09] t
 Jukhyang were lower than those of Arihyang, Kuemsil, Maehyang and Seolhyang [W136.q03], and its vegetative growth was less than
 that of Seolhyang and Kuemsil [W136.q01].
 
+## Second sources
+
+### Trial of six cultivars at Wanju
+
+The trial stood at Wanju [W646.q30] in soilless culture in the season 2022 to 2023. The nursery plants received 8 h of
+daylight and 16 h of darkness [W646.q02] from July 4, 14 or 25; the control was planted on September 15 without treatment
+[W646.q01].
+
+- In the hot nursery Jukhyang stayed short and developed its roots well, so the authors judge it suited to a hot nursery
+  [W646.q21].
+- Without treatment Jukhyang and Kuemsil budded and flowered last [W646.q05]. For an earlier harvest the authors advise the
+  treatment from July 4 [W646.q25], which brought the first fruit 56 days forward [W646.q07] and gave 0.3 g per plant in
+  October [W646.q09].
+- The marketable yield of the control was 315.7 g per plant, the lowest of the six cultivars [W646.q12], as many fruits were
+  below 12 g [W646.q24]. This agrees with the low yield of the comparison at Daegu [W136.q03].
+- The soluble solids reached 13.3 °Brix in February, with Kuemsil the highest [W646.q15], and the authors count the cultivar
+  among those of high sugar content and firmness [W646.q20].
+
+### Parentage: a difference between two sources
+
+A table of cultivars gives the parents Maehyang and Seolhyang and the year 2009 [W652.q14]. The release abstract states
+Redpearl and Maehyang and the year 2012 [W129.q01]. The release abstract is the statement of the breeder, and the table cites
+no reference for the row; both are kept.
+
 ## Limits
 
 - Only the abstract of the release paper was read. The title of the paper names firmness, and the abstract states no value of
   firmness; no source read states one.
+- The parentage and the year differ between two sources, Redpearl and Maehyang, 2012 [W129.q01], against Maehyang and Seolhyang,
+  2009 [W652.q14]. Both stand.
 - The soluble solids differ: 11.2 °Brix in the release abstract and 12.8 °Bx in the magazine of the Rural Development
   Administration, which states no trial. Both stand.
 - The release abstract calls the yield high, and the comparison at Daegu found the lowest yield of five cultivars in one season in

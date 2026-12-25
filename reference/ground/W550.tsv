@@ -1,0 +1,26 @@
+id	locator	quote
+W550.q01	Abstract, p. 42	the antecedent variables for fuzzy algorithm were used the control error and its slop, which was same value as the inside air temperature slop during the control period, and the conclusion variable was used the window aperture opening rate
+W550.q02	Abstract, p. 42	The control error and its slop were taken as 3 and 1.5 times compared with target error in steady state, and the window opening rate were taken as 30% of full size of the window aperture.
+W550.q03	Abstract, p. 42	The temperature control errors by the fuzzy control and PID control were lower than 1.3℃ and 2.2℃ respectively.
+W550.q04	Abstract, p. 42	The accumulated operating size of the window, the number of operating and the number of inverse operating for the fuzzy control were 0.4 times, 0.5 times and 0.3 times of those compared with the PID control.
+W550.q05	Materials and methods 1, p. 43	단동식 철골유리온실로서 폭×길이×측고×동고가 9.4 m×24 m×3.75×5.5 m이었다
+W550.q06	Materials and methods 3, equation 1, p. 45	ΔU(k) = U(k) - U(k - 1) = Kp{E(k) - E(k - 1)} + KI E(k) + KD{E(k) - 2E(k - 1) + E(k - 2)}
+W550.q07	Materials and methods 3, p. 45	각 게인의 최적 값은 KP=0.0194, KI=0.0479, KD=0.0338
+W550.q08	Results 2, p. 46	1회의 환기창 열음량을 너무 크게 하면 실내온도의 진동과 큰 진폭을 수반하므로
+W550.q09	Table 4, p. 47, settling time in min and error of steady state	Fuzzy 6.4 0.6 | 16.9 0.8 | 10.1 1.1 | 18.3 1.3; PID 14.8 1.0 | 4.2 2.2 | 8.3 1.6
+W550.q10	Table 5, p. 48, steady state, averages of fuzzy control	Average: Number of operating 9.2, Number of inverse operating 2.7, Accumulated operating (%) 40.7
+W550.q11	Results 3, p. 47	PID제어의 경우 실내외온도차가 클 때 환기창의 열음 조작량이 너무 크고 열림과 닫힘의 반복동작이 일어났다
+W550.q12	Results 3, p. 48	PID제어는 풍속의 세기와 방향에 따라 각 제어시점에서 게인의 조정이 필요한 것으로 나타났다
+W550.q13	Introduction, p. 42	종래의 환기제어 방법은 단순 On-Off제어였으나 최근에는 PID제어 등이 실용화되고 있다
+W550.q14	Materials and methods 3, p. 45	천창을 먼저 열고, 천창이 100% 열린 이후 측창을 열어가며, 닫음조작은 반대 수순으로 하였다
+W550.q15	Materials and methods 3, p. 44	제어시작점에서 60분 경과 시까지 환기창의 조작회수, 환기창 작동방향이 바뀐 회수(반전조작 회수) 및 누적 조작량을 조사하였다
+W550.q16	Materials and methods 3, p. 44	외기온 15~23℃ 사이의 조건일 때 두 제어를 교대로 반복하여 각 4회의 현장 성능실험을 실시하였다
+W550.q17	Results 2, p. 46	3분을 제어주기로 결정하였는데 3분 이내에 실내온도 강하는 65%로 이루어졌다
+W550.q18	Materials and methods 3, p. 44	제어규칙을 19개로 정하였다
+W550.q19	Materials and methods 3, p. 44	제어주기 동안의 실내온도 변화가 1℃ 이내로 되는 정정시간(Settling time)
+W550.q20	Results 3, p. 48	퍼지제어는 실내온도 하나만 계측되어도 높은 제어 성능을 발휘하므로
+W550.q21	Introduction, p. 43	실내외온도차와 외기풍속의 세기와 풍향은 실내온도 변화속도에 영향을 미치므로
+W550.q22	Introduction, p. 42, after Kamp and Timmerman 1996	네델란드 온실에 사용되는 환기제어의 경우 대부분 비례제어와 PID제어를 사용하고 있으며, 풍속의 세기와 실내외온도차에 따라 각 제어게인을 조정하여 환기창의 빈번한 작동을 방지하고 정밀한 온도제어가 가능하게 하고 있다
+W550.q23	Introduction, p. 42	환기창의 빈번한 여닫음을 초래하여 작동 에너지 낭비와 작동기의 수명을 짧게 하는 현상이 나타나고 있다
+W550.q24	Results 3, p. 47	정정시간은 퍼지제어가 길고, 정상상태 제어오차는 작게 나타났다
+W550.q25	Results 3, p. 46	실내온도의 변화만을 고려할 때 퍼지제어와 PID제어는 비슷한 결과를 나타내었다

@@ -4,7 +4,7 @@ type: knowledge
 title: "Certification of good agricultural practices (GAP) in Korea"
 status: draft
 domain: certification
-sources: [W203, W204, W205, W213]
+sources: [W203, W204, W205, W213, W768, W771]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [CERT_GAP_HAZARD_MANAGEMENT, CERT_PESTICIDE_SAFE_USE, CERT_FARM_RECORDS, CERT_POSITIVE_LIST_SYSTEM]
+  related_to: [CERT_GAP_HAZARD_MANAGEMENT, CERT_PESTICIDE_SAFE_USE, CERT_FARM_RECORDS, CERT_POSITIVE_LIST_SYSTEM, CERT_INSPECTION_AND_SANCTIONS, CERT_GLOBALGAP, CERT_FARM_WASTE]
 ---
 # Certification of good agricultural practices (GAP) in Korea
 
@@ -57,6 +57,35 @@ application [W204.q03].
 - At the on-site inspection the inspector is entitled to have harvested or stored produce analysed for pesticide residues,
   heavy metals and other hazards [W204.q08].
 
+### Limits of the soil and the water analysis
+
+The GAP standard names the public standards for soil [W203.q07] and water [W203.q13]. Two pages of local authorities, read on
+2026-12-25, print the figures.
+
+| soil, zone 1 concern standard [W771.q01], [W771.q02] | mg/kg |
+|---|---|
+| cadmium | 4 |
+| copper | 150 |
+| arsenic | 25 |
+| mercury | 4 |
+| lead | 200 |
+| hexavalent chromium | 5 |
+| zinc | 300 |
+| nickel, excepted under GAP [W203.q07] | 100 |
+
+| river water, grade IV [W768.q01] | value |
+|---|---|
+| pH | 6.0 to 8.5 |
+| biochemical oxygen demand | 8 mg/L or less |
+| chemical oxygen demand | 9 mg/L or less |
+| total organic carbon | 6 mg/L or less |
+| suspended solids | 100 mg/L or less |
+| dissolved oxygen | 2.0 mg/L or more |
+| total phosphorus, excepted under GAP [W203.q13] | 0.3 mg/L or less |
+
+Water that passes grade IV satisfies this rule, which does not judge its fitness for a nutrient solution; the salts that a substrate crop
+bears stand in `CROP_HYDROPONIC_WATER_QUALITY`.
+
 ## The chapters of the standard
 
 The standard marks each requirement as mandatory or recommended. The table names the recommended ones; the others are mandatory.
@@ -92,8 +121,9 @@ The standard marks each requirement as mandatory or recommended. The table names
 
 - The standard is general for all crops and has no clause for strawberry; that fresh strawberries fall under the soft-fruit
   clause is a reading of its wording, and no source read names the crop there.
-- The numeric limits for soil, water and residues stand in the statutes the standard refers to and were not read here, apart
-  from what `CERT_PREHARVEST_RESIDUE_LIMITS` reports.
-- The fees, the list of certification bodies, the evaluation sheet with its items and weights, and the sanctions were not read.
+- The figures for soil and river water are copies by a district and a city; the statutes themselves, and the standard for agricultural
+  groundwater, were not read. The limits of residues stand in `CERT_PREHARVEST_RESIDUE_LIMITS`.
+- The fees, the list of certification bodies and the evaluation sheet with its items and weights were not read. The
+  sanctions of the act stand in `CERT_INSPECTION_AND_SANCTIONS`.
 - The number of GAP-certified strawberry farms was not read; no source read states it.
 - The notices are amended often; the dates of the versions read stand in the summary.

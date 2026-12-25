@@ -4,17 +4,17 @@ type: knowledge
 title: "Semi-forcing culture: dormancy, the start of insulation and the temperature after it"
 status: draft
 domain: cropping-systems
-sources: [W163, W167, W170, W172]
+sources: [W163, W167, W170, W172, W217, W893, W497]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
   practice: [undetermined]
   cropping_type: [semi-forcing]
-  stage: [vegetative, flowering]
+  stage: [vegetative, flowering, transplanting, harvest]
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CROP_CROPPING_TYPES, CROP_FORCING_CALENDAR, CROP_WATER_CURTAIN_HEATING]
+  related_to: [CROP_CROPPING_TYPES, CROP_FORCING_CALENDAR, CROP_WATER_CURTAIN_HEATING, CROP_PLANTING_DENSITY, CROP_OPEN_FIELD_KOREA]
 ---
 # Semi-forcing culture: dormancy, the start of insulation and the temperature after it
 
@@ -65,11 +65,35 @@ The study grew the cultivar its abstract names Yeohong in pots outdoors from mid
 | intermediate zone | leaf and fruit vegetables | semi-forcing | early to late January | [W172.q03] |
 | zone of economical heating | fruit vegetables | forcing, semi-forcing | none | [W172.q04] |
 
+## Second sources: cultivars in organic semi-forcing culture
+
+A Korean trial of two years grew six cultivars organically in the forcing and the semi-forcing type. The yield of Seolhyang was the highest in both types [W217.q02], but the trial judges it unsuitable for semi-forcing, because its fruit loses firmness and sugar in the warm season [W217.q06]. The manual of 2011 likewise places Seolhyang in the forcing type [W170.q02].
+
+## Calendar and values of a Jeju text of 2007
+
+1. The plants are set about mid October, the house is covered from late November to December, and the harvest runs from February to mid June [W893.q01]. Planting later than early or mid October weakens the roots and lowers the yield [W893.q02].
+2. The spacing is 15 cm by 30 cm in two rows on a ridge of 35 cm or higher [W893.q03] [W893.q04].
+3. Fertilizer elements per 10 a are N 9.6, P2O5 4.9 and K2O 7.4 kg, with 3.5, 4.9 and 5.6 kg of them as base [W893.q05]; the standard of the agency for protected strawberry is the same [W497.q02].
+4. A plant of 15 to 25 cm after the start of heat retention shows the right start: a shorter one is dwarfed and a taller one overgrown, and both yield less [W893.q06].
+5. Chilling counts at 0 to 7 °C; 0 °C and below and 8 to 13 °C have no effect, and 13 °C or more cancels chilling [W893.q07].
+6. Hokowase, an old cultivar, leaves dormancy after about 500 hours at 5 °C or below [W893.q08], in the south about late December [W893.q18]. Without lighting and with weak insulation, heat retention starts after about 350 hours at 0 to 7 °C [W893.q09].
+
+| stage | highest of the day, °C | lowest of the night, °C | ground |
+|---|---|---|---|
+| start of heat retention | 30 to 35 | 10 | [W893.q10] |
+| emergence of the flower cluster | 28 to 30 | 8 to 10 | [W893.q10] |
+| flowering | 25 to 28 | 5 to 8 | [W893.q10] |
+| fruit swelling | 23 to 25 | 5 | [W893.q10] |
+| harvest | 20 to 23 | 5 | [W893.q10] |
+
+With planting in mid October clear film favours the roots, yet most growers use black film because of the weeds [W893.q12].
+
 ## Limits
 
-- No source read states the date of planting, the dates of harvest or the yield of semi-forcing culture in Korea.
-- No source read states the chilling hours of a present Korean cultivar. The only measured values are of one cultivar of the 1990s in one city under night lighting, read from the abstract alone; they are not values for other cultivars.
+- The dates of planting and harvest are of one teaching text of 2007 for Jeju. No source read states the yield of semi-forcing culture in Korea or its dates in the middle region.
+- No source read states the chilling hours of a present Korean cultivar. The measured values are of one cultivar of the 1990s in one city under night lighting, and the hours of Hokowase are of an old cultivar [W893.q08]; the first are read from the abstract alone; they are not values for other cultivars.
 - The rule and the steps come from a video scenario of 2007.
 - The table of zones speaks for greenhouse vegetables in general, not for strawberry alone, and the source does not locate the zones by place or by temperature.
 - The assignment of a cultivar to the type is of 2011.
 - The high day temperature of 35 to 45 °C holds only for the 10 to 15 days after the start of insulation in semi-forcing culture; the day temperatures of forcing culture stand in `CROP_FORCING_CALENDAR`.
+- The day temperature after the start of heat retention disagrees: 35 to 45 °C for 10 to 15 days in the scenario [W163.q20] against 30 to 35 °C in the text of Jeju [W893.q10]. Both are of 2007 and name no trial.

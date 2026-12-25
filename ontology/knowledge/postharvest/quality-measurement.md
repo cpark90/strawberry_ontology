@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [POST_KOREAN_GRADE_STANDARD, POST_FRUIT_PHYSIOLOGY, HARV_MATURITY_AND_COLORING_STAGE, BOT_BREEDING_TRAITS]
+  related_to: [POST_KOREAN_GRADE_STANDARD, POST_FRUIT_PHYSIOLOGY, HARV_MATURITY_AND_COLORING_STAGE, BOT_BREEDING_TRAITS, POST_SORTING_BY_IMAGE_AND_NEAR_INFRARED]
 ---
 # Measurement of strawberry fruit quality: soluble solids, firmness, acidity and color
 
@@ -78,5 +78,6 @@ soluble solids and the maximum acidity for acceptable flavor. The unit holds the
   [W242.q02]; no Korean official source read states a minimum sugar content for sale.
 - The size groups of the papers differ from one another and from the classes 2L, L, M and S of the Korean standard, which
   stand in the unit POST_KOREAN_GRADE_STANDARD.
-- No source read states a titration procedure for the acidity, the sampling place on the fruit for color in a standard, or a
-  non-destructive method.
+- No source read states a titration procedure for the acidity or the sampling place on the fruit for color in a standard.
+- The measurement of weight and of sugar content without damage to the fruit stands in the unit
+  POST_SORTING_BY_IMAGE_AND_NEAR_INFRARED.

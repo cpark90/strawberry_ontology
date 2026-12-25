@@ -4,7 +4,7 @@ type: knowledge
 title: "Legal frame of strawberry planting material in Korea"
 status: draft
 domain: propagation
-sources: [W360, W361, W362, W363, W369]
+sources: [W360, W361, W362, W363, W369, W873]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -94,6 +94,19 @@ that is the condition for an exemption from isolation after entry [W363.q01]; it
 - The lots are formed by farm, item and field, and a register makes the occurrence of pests traceable [W363.q02].
 - The field for Korea is kept apart from fields for other countries and for the home market [W363.q03].
 
+## Duties checked in the distribution survey
+
+The Korea Seed and Variety Service surveys producers, sellers and handlers of seed and seedlings [W873.q01]. Its page names
+these checks for all crops (Korea, page read 2026-12-25):
+
+- the registration of a seed business for who produces, conditions or repacks and sells seed as a business [W873.q02];
+- the registration of a seedling business for who produces and sells seedlings as a business [W873.q03];
+- the report to the service of a variety that is neither published for protection nor on the national list, before its seed is
+  produced or imported for sale [W873.q04];
+- the quality label on the container or package of seed that is not subject to the national variety list or that is sold without
+  self-certification [W873.q05];
+- the actual price marked on each item of seed, vegetative bodies included [W873.q06].
+
 ## Limits
 
 - No provision read states outright whether a producer who sells strawberry runner plants registers as a seed business. The
@@ -105,3 +118,4 @@ that is the condition for an exemption from isolation after entry [W363.q01]; it
 - No inspection standard for strawberry plants and no testing body designated for strawberry was found in the texts read.
 - The import annex lists no strawberry mottle virus, no Colletotrichum and no Fusarium; one of its rows is deleted.
 - The unit gives no legal advice; the provisions change, and the text in force is that of the authority.
+- The page of the distribution survey names no strawberry and does not say whether a runner plant is seed or seedling; the question stays with the service.

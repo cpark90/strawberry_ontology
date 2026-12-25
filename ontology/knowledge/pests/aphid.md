@@ -4,15 +4,17 @@ type: knowledge
 title: "Aphid"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W592, W602, W603]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, gb]
+relations:
+  related_to: [PEST_LESSER_STRAWBERRY_APHID, IPM_APHID_PARASITOIDS, IPM_MONITORING_AND_ACTION_THRESHOLDS]
 ---
 # Aphid
 
@@ -57,6 +59,36 @@ elongation [PDF1.p094.q05] [PDF1.p094.q06]. Aphids are virus vectors [PDF1.p094.
   products for aphids [PDF1.p114.q02]; the environment-friendly list includes natural enemies (the colemani aphid parasitoid
   wasp, the aphid gall midge and the ladybird beetle) next to product names, which are not reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+### Development of the cotton aphid
+
+The values come from cucumber, at constant temperatures of 15 to 30 °C and in a plastic house.
+
+- The nymphal period was longest at 15 °C with 12.2 days in the laboratory and shortest at 28.5 °C with 4.09 days in the plastic
+  house [W603.q01].
+- The lower development threshold of the nymphs was 6.8 °C [W603.q02] and the thermal constant 111.1 degree-days [W603.q03].
+- Mortality rose in the second and third stage at low temperature and in the third and fourth stage at high temperature
+  [W603.q04].
+- Outdoors in temperate regions the cotton aphid overwinters as an egg on woody hosts such as rose [W603.q05].
+
+### Course in the forcing greenhouse and trapping
+
+- In Jeju, in raised-bed hydroponic strawberry [W592.q10], the cotton aphid and the greenhouse whitefly
+  occur in the nursery, live on host plants outside the house and move into it from September, just after planting, where the density rises fast [W592.q07].
+- Farmers usually notice the cotton aphid only by sooty mould [W592.q09].
+- Yellow sticky traps at one per 200 square metres just after planting are stated as reasonable [W592.q04], set 10 cm above the
+  plants and read every 7 days [W592.q05].
+
+### Scouting of plants
+
+- Crops are checked at least once a week in spring and summer [W602.q01].
+- Ants running over the plants are a sign of aphids [W602.q02].
+- At least 10 points per hectare or tunnel are visited [W602.q03].
+- The folded youngest leaves in the crown and the undersides of older leaves in the middle of the canopy are examined
+  [W602.q04]; the cotton aphid can sit in or directly below the flowers [W602.q05].
+- Sticky traps catch many aphid species, including harmless ones, and take time to check [W602.q06].
 
 ## Source images
 
@@ -107,3 +139,6 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The product names of PDF1 p94 and p114 are not reproduced in this unit; the ground records hold the original wording.
 - The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
   scientific names.
+- The development values of the cotton aphid are from cucumber [W603.q01]; no source read states them on strawberry.
+- The trap density of Jeju [W592.q04] is a sampling recommendation of one trial for three flying pests together, not a
+  treatment threshold.

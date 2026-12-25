@@ -4,15 +4,18 @@ type: knowledge
 title: "Wilt"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142, W567, W568]
+agreement: [W142, W567]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp]
+relations:
+  related_to: [DIS_FUSARIUM_WILT_RACES, DIS_VERTICILLIUM_WILT, DIS_ROOT_CROWN_DIFFERENTIAL]
 ---
 # Wilt
 
@@ -66,6 +69,24 @@ gives, with the source images of PDF1 p29, p30, p51 and p84.
 - **Product lists**: the source lists 3 registered products, 2 unregistered products and 4 eco-friendly products for wilt; the
   eco-friendly list includes phosphorous acid [PDF1.p113.q06]. A product name is a regulated fact and is checked against the
   pesticide register of the country before use.
+
+## Second sources
+
+The wording of PDF1 p30 and p84 is read together with sources on Fusarium wilt.
+
+- The Korean guidance gives uneven leaflets, partial browning of the petiole, browning along the vessels, blackish-brown root rot,
+  wilting and death for Fusarium wilt [W142.q11].
+- The same guidance gives high temperature (28 °C), a high salt concentration (EC) of the soil and a low pH as conditions of
+  frequent occurrence [W142.q09].
+- In Japan one or two of the three leaflets of a new leaf turn yellow and small [W568.q08]; a runner carries the fungus from a
+  latently infected mother plant through its vessels to the daughter plant [W568.q09].
+- Drying during the nursery period damages roots, through which infection often follows [W568.q10].
+- The fungus can survive disinfection of nursery materials that carry soil, so the soil is washed off first or the material is
+  replaced [W568.q11].
+- Without pesticides: solarization from mid July to early August [W567.q01]; the optimum growth temperature of the pathogen is
+  about 28 °C [W567.q02].
+- Verticillium wilt enters through the roots, grows in the vessels and forms microsclerotia that live in soil for years
+  [W567.q03].
 
 ## Source images
 
@@ -153,3 +174,5 @@ The diagnostic images of the source pages that this unit cites. The store and th
   under their ground ids.
 - **Transmission in the summary table**: the summary table of the source has no row for wilt; see
   [summary-table.md](summary-table.md).
+- **Scope of the added statements**: the second sources speak of Fusarium wilt, caused by a fungus; they give no support to the
+  wording of PDF1 p30 that wilt is a bacterial disease.

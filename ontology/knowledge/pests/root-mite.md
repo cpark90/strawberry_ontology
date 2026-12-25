@@ -4,8 +4,8 @@ type: knowledge
 title: "Root mite"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W597]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -52,6 +52,19 @@ on the roots and causes sucking damage [PDF1.p103.q04].
   [PDF1.p103.q14].
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
+## Second sources
+
+The Rural Development Administration describes the bulb mite, Rhizoglyphus robini, as a pest of garlic; strawberry is not
+named on that page.
+
+- The mite is frequent in acid sandy soils rich in humus, for example with immature compost [W597.q01], which agrees with the
+  compost statement of [PDF1.p103.q03].
+- The optimum temperature for development is 20 to 25 °C and one generation usually takes 20 to 30 days [W597.q02].
+- The adult is 0.6 to 0.7 mm long, milky white and translucent [W597.q03].
+- Under unfavourable conditions a resting nymph with a thick skin appears [W597.q04].
+- The mite dies at 35 °C or above, so the soil is disinfested in July and August with a mulch film and a chemical,
+  among other means [W597.q05].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -78,3 +91,7 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The active ingredient in [PDF1.p103.q14] is abbreviated in the source; it is read here as dimethoate emulsifiable concentrate.
 - The area unit pyeong of [PDF1.p103.q14] is kept as the source gives it.
 - The product names of PDF1 p103 are not reproduced in this unit; the ground records hold the original wording.
+- The statements of W597 are made for garlic; their transfer to strawberry is not tested by a source read.
+- The body length differs: 1 mm [PDF1.p103.q05] and 0.6 to 0.7 mm [W597.q03]. The optimum temperature differs: 25 °C
+  [PDF1.p103.q01] and 20 to 25 °C [W597.q02].
+- No source read states the species of the root mite of strawberry in Korea.

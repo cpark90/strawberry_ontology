@@ -4,7 +4,7 @@ type: knowledge
 title: "Records a strawberry farm keeps for certification and residue control in Korea"
 status: draft
 domain: certification
-sources: [W200, W201, W203, W204, W212]
+sources: [W200, W201, W202, W203, W204, W212]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [CERT_ECO_FRIENDLY_SYSTEM, CERT_GAP_CERTIFICATION, CERT_PESTICIDE_SAFE_USE, CERT_EXPORT_RESIDUE_REQUIREMENTS]
+  related_to: [CERT_ECO_FRIENDLY_SYSTEM, CERT_GAP_CERTIFICATION, CERT_PESTICIDE_SAFE_USE, CERT_EXPORT_RESIDUE_REQUIREMENTS, CERT_INSPECTION_AND_SANCTIONS]
 ---
 # Records a strawberry farm keeps for certification and residue control in Korea
 
@@ -83,6 +83,12 @@ environment-friendly schemes [W200.q46] at once:
 | product name | yes [W203.q18] | yes, as the name of the material [W200.q46] |
 | amount used | yes [W203.q18] | yes [W200.q46] |
 | proof that the material is permitted | undetermined | yes [W200.q46] |
+
+## What a gap in the records costs
+
+- Under the environment-friendly schemes the certification is cancelled at the first case when the management records are not kept or are
+  falsified [W200.q80], and when they are not shown on request [W200.q90].
+- Documents of the certification that are not kept cost an administrative fine of up to 1 million won [W202.q15], [W202.q14].
 
 ## Limits
 

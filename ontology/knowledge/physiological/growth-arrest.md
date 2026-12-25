@@ -4,15 +4,15 @@ type: knowledge
 title: "Growth arrest"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W170, W334, W485, W487, W488, W506, W736, W737]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 ---
 # Growth arrest
 
@@ -43,6 +43,17 @@ Growth arrest arises when the uptake of the absolute amount of nutrients needed 
 
 - **Numbers**: no source. PDF1 p66 gives no temperature or numeric criterion specific to growth arrest.
 
+## Second sources
+
+- **Cold and little sunshine in Korea**: in the severe cold the plant enters dormancy after cold injury and its growth is delayed [W170.q29]. This agrees with growth arrest after cold injury in PDF1 p14.
+- **Lighting and heating**: against the weak growth of the severe cold the same manual sets about 60 bulbs of 60 W per 660 m², lit for 10 minutes in each hour after sunset [W170.q33]. PDF1 p66 gives no measure.
+- **Winter injury in the field**: stunted plants with small leaves over the whole field point to winter injury [W487.q08]; a vertical cut of the crown shows brown areas [W487.q09]. The extension service of North Carolina lists the same signs [W485.q04].
+- **Root-zone temperature**: Akihime in aeroponics grew the best main roots at 18 °C, and at 8 °C the elongation was least, with the fewest and shortest lateral roots [W506.q02]. A lower root-zone temperature reduced the fresh weight of root and shoot and the leaf area [W506.q03].
+- **Heat**: an article cites from earlier work that growth is delayed at 25 °C or above and stops at 30 °C or above [W488.q07]. PDF1 p2 gives the same upper limit of 30 °C. In the trial of the article the shoot grew better at 25 °C and the root at 20 °C [W488.q08], so 25 °C arrested no growth of the shoot.
+- **Flooding of the nursery**: seedlings under water stop the growth of their roots, and the new leaves do not develop properly [W736.q01]. The numbers and the measures stand in [flooding-injury-of-seedlings.md](flooding-injury-of-seedlings.md).
+- **Fungicide**: tebuconazole sprayed on seedlings, by earlier work that the article cites [W737.q03], and a dip in prochloraz-Mn for more than one hour [W737.q02] suppress the growth; see [chemical-injury.md](chemical-injury.md).
+- **Other causes of stunting**: fumigant residue [W485.q15], phytoplasma with several crowns [W485.q18] and the cyclamen mite with crumpled leaves [W485.q25].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -61,3 +72,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The general statement on preventive measures is the heading statement of PDF1 p29; it concerns disorders in general and not growth arrest in particular.
 - The uses for diagnosis of the images `PDF1-p029-01`, `PDF1-p029-02`, `PDF1-p029-03` and `PDF1-p066-02` are marked ambiguous.
 - The statements carry a page and no ground id.
+- No second source describes the three types of growth arrest or the simji phenomenon of PDF1 p66; the second sources concern the causes of stunting.
+- The number of lamps differs: about 60 bulbs of 60 W per 660 m² [W170.q33], which is about 90 per 10 a by arithmetic, against about 50 bulbs of 60 or 100 W per 10 a [W334.q05]. Both name light for 10 minutes in each hour; W334 also names continuous light of about 3 hours a night.

@@ -4,7 +4,7 @@ type: knowledge
 title: "Conditioning of the substrate before planting and its renewal and reuse in hydroponic strawberry"
 status: draft
 domain: cropping-systems
-sources: [W180, W181, W186, W187, W194, W199]
+sources: [W180, W181, W186, W187, W194, W199, W382, W417, W696, W698, W885, W889, W890, W894, W898]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [transplanting, establishment]
   cultivar: [all]
-  region: [kr, us]
+  region: [kr, us, jp, no]
 relations:
-  related_to: [CROP_HYDROPONIC_SUBSTRATES, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, SUB_SALT_INJURY, SUB_EC]
+  related_to: [CROP_HYDROPONIC_SUBSTRATES, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, SUB_SALT_INJURY, SUB_EC, CROP_HYDROPONIC_SEASON_START_AND_END]
 ---
 # Conditioning of the substrate before planting and its renewal and reuse in hydroponic strawberry
 
@@ -65,10 +65,22 @@ The values below are from the abstract of one study that compared fresh coir wit
 5. Reuse did not affect the fruit quality measured as colour, hardness and sugar content [W199.q08].
 6. The study concludes that the reuse of coir from hydroponic culture as the substrate of elevated strawberry culture answers the cost of new substrate and the disposal of substrate used once [W199.q09].
 
+## Second sources
+
+1. A Norwegian trial used coir, peat and wood fiber for up to three seasons. The yield on peat and wood fiber was highest in the first year and slightly lower in the second and third, and it stayed comparable with that on new and reused coir [W696.q11]. The result agrees with W199 that reused coir carries a crop at least as well [W199.q05].
+2. No excess of salts built up in the reused substrates [W696.q13], and they brought about 90, 117 and 38 kg of nitrogen per ha into the second crop on coir, peat and wood fiber [W696.q12].
+3. The manual of Hokkaido ends the wetting before planting at a drainage EC of 0.5 mS/cm or less [W382.q27].
+4. Aomori washes the substrate in the season with raw water until the EC of the drainage equals that of the raw water [W698.q07].
+5. Between crops the manual of Ehime heats the watered substrate by the sun under film for 10 to 14 days [W417.q20] [W417.q18], and the manual of Hokkaido keeps it under water with dilute ethanol for 21 days [W382.q37]. The unit on the start and the end of the season holds both methods.
+6. The field support of 2026 advises coir of chips and dust at 50 to 50 in place of pure chips, washed with plain water for about 5 days before use [W885.q08].
+7. Gangwon held coir soaked in calcium nitrate and then rinsed to be free of salt stress from sodium and chloride [W894.q18].
+8. In Gangwon peat was replaced every 3 years, at about 4 million won per 10 a in 2008 [W894.q12]. Coir cost 2.6 million [W894.q10].
+9. Korean practice loosens, flushes, disinfects and tops up a used substrate [W890.q01] [W890.q02] [W890.q03]; the steps, the sun, metam sodium and hypochlorite stand in the unit on the start and the end of the season [W889.q02] [W889.q04] [W898.q02].
+
 ## Limits
 
-- No source read states after how many crops a substrate is replaced, and no source read states a method to disinfect a used substrate between crops other than the chlorine item of W181.
+- The replacement every 3 years is a cost case for peat [W894.q12] and no limit found by a trial; the longest reuse tested is three seasons [W696.q11].
 - The leaflet W181 does not name what the chlorine disinfectant is applied to (the bed, the substrate or the lines), its product or its concentration [W181.q01].
 - Only the abstract of W199 was read: the cultivar, the season, the treatment of the spent substrate before reuse and a check for pathogens are not known. The Korean title of the article says that the spent substrate came from tomato culture [W199.q10].
 - The purpose of the nutrient-solution step of W186 is stated by that article in one clause without a measurement [W186.q02].
-- No source read gives the volume of water or the target EC of the drainage at which the washing of new coir ends, beyond the heading value of W187 [W187.q25].
+- No source read gives the volume of water at which the washing of new coir ends. The heading value of W187 [W187.q25] and the drainage EC of 0.5 mS/cm of the Hokkaido manual [W382.q27] are the only end points read; the latter is not stated for new coir.

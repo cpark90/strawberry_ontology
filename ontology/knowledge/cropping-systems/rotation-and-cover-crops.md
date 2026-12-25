@@ -4,7 +4,7 @@ type: knowledge
 title: "Crop rotation, after-crops and cover crops between strawberry crops"
 status: draft
 domain: cropping-systems
-sources: [W168, W170, W175, W176]
+sources: [W168, W170, W175, W176, W896]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr, us]
 relations:
-  related_to: [CROP_SOIL_DISINFESTATION, CROP_SALT_ACCUMULATION, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_MATTED_ROW]
+  related_to: [CROP_SOIL_DISINFESTATION, CROP_SALT_ACCUMULATION, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_OPEN_FIELD_MATTED_ROW, CERT_ORGANIC_CRITERIA, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION]
 ---
 # Crop rotation, after-crops and cover crops between strawberry crops
 
@@ -58,9 +58,25 @@ The same crop on the same land builds up pests and depletes the soil. In the ope
 7. The effect of mustard is weaker than that of a chemical fumigant, and some mustard species harbour Verticillium, which harms strawberry [W175.q80].
 8. Before a matted row, buckwheat or oats are sown and ploughed in before they set seed where the organic matter is low or perennial weeds are a problem [W176.q07].
 
+## Second sources
+
+A Korean trial of a green manure before Seolhyang, Icheon, 2011 to 2012. Crotalaria was sown on 17 June at 60 kg per ha and worked in on 24 July after 37 days [W896.q01]. It stood 139 cm high with 3,300 kg of fresh matter per 10 a [W896.q02] and brought 10.4 kg of nitrogen per 10 a [W896.q03]. The strawberry was planted on 8 September [W896.q07].
+
+| treatment | fruit yield, kg per 10 a | ground |
+|---|---|---|
+| no nitrogen | 1,520 | [W896.q04] |
+| crotalaria | 1,830 | [W896.q04] |
+| crotalaria with half the urea | 2,070 | [W896.q05] |
+| full urea | 2,110 | [W896.q05] |
+
+1. Crotalaria with half the recommended nitrogen held the mineral nitrogen of the soil at 35 to 50 mg per kg, similar to the full urea [W896.q06].
+2. Crotalaria is a summer annual that bears no cold, so it fits the gap between the harvest and the planting [W896.q08]. It binds nitrogen from the air and is held to suppress root-knot nematodes [W896.q09].
+3. Grasses such as rye and sudangrass bind no nitrogen and hold little of it, so they feed the next crop poorly [W896.q10]; sudangrass serves the state of the soil [W170.q10] and not the nitrogen supply.
+
 ## Limits
 
 - The two sources of the United States disagree on tomato and pepper: possible rotation crops in the Southeast, excluded for four years in Maine because of Verticillium. The guide of the Southeast itself excludes pepper where charcoal rot is present. Both statements stand.
 - The Korean manual advises against after-crops in summer and names flooded rice as a measure in the same list; it does not state how the two agree.
-- No source read gives a rotation for open-field strawberry in Korea, and none gives the effect of flooded rice or of a green manure on the yield of the next strawberry crop as a number.
+- No source read gives a rotation for open-field strawberry in Korea, and none gives the effect of flooded rice or of sudangrass on the yield of the next strawberry crop as a number.
 - The biomass and the nitrogen of the cover crop mixture are values of research in North Carolina. The source does not state the area to which the 3,000 pounds and the 45 pounds refer; the unit reads them per acre, as the seed rates of the same sentence pair are given, and the metric values are conversions by the author of this unit.
+- The trial of crotalaria is of one house and one season; it measured no wilt, no nematodes and no salts.

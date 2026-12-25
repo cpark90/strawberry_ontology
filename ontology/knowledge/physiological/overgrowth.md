@@ -4,15 +4,16 @@ type: knowledge
 title: "Overgrowth"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W108, W170, W403, W473, W478, W483]
+agreement: [PDF1, W108]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, jp]
 ---
 # Overgrowth
 
@@ -55,6 +56,15 @@ Overgrowth is excessive vegetative growth. Once a strawberry has overgrown, it k
 - **Night temperature under overgrowth**: when overgrowth is strong, the night temperature is lowered slightly, to 8 °C (PDF1 p16).
 - **Excess runners**: they occur frequently under management that promotes growth at a night temperature of 17 °C or above (PDF1 p48).
 
+## Second sources
+
+- **Little sunshine**: fewer hours of sunshine let the strawberry overgrow, and the tips of new leaves and sepals dry at the same time [W108.q10]. This agrees with low sunshine in PDF1 p11.
+- **Fertilizer and water**: the right amount of fertilizer prevents overgrowth [W108.q14]. In long periods of low temperature and little light the supply of water and nutrients to the soil is reduced [W170.q36]. PDF1 p42 names excess humidity.
+- **Spring**: as the temperature rises in spring, new leaves appear fast, and the excess of leaves makes the stand too dense [W473.q05].
+- **Heat**: plants in a tunnel closed throughout grew extremely soft and drawn, with few and small flowers [W478.q03].
+- **Air**: the ventilation fan and the circulation fan run together, and the ventilation is slow so that the temperature does not jump [W108.q12].
+- **Consequence for the flower bud**: too vigorous growth by excess fertilizer or gibberellin suppresses the movement of boron and calcium to the flower bud [W483.q04]. In early autumn rich nitrogen and high temperature suppress the floral transition, and in Ai-Berry the inflorescence becomes fasciated [W483.q01].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -70,3 +80,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The source names by trade name one product for sturdy petioles (PDF1 p42) and three products, among others, for the suppression of overgrowth (PDF1 p45); the trade names are not rendered in this unit.
 - The use for diagnosis of the image `PDF1-p042-02` is marked somewhat ambiguous.
 - The statements carry a page and no ground id.
+- No second source gives a plant height as a limit of overgrowth; the standard of 25 cm stands on PDF1 p42 alone.
+- The 25 cm name no cultivar and no stage. A Japanese method for Benihoppe and Kirapika aims at about 35 cm at the start of harvest [W403.q17], so a plant of 30 cm is overgrown by the first and short by the second.

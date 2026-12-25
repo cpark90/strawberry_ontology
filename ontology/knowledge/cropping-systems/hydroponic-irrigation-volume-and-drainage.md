@@ -4,7 +4,7 @@ type: knowledge
 title: "Irrigation of hydroponic strawberry: daily volume per plant, events per day, timing and drainage rate"
 status: draft
 domain: cropping-systems
-sources: [W180, W182, W184, W185, W186, W187, W189, W191, W192, W194, W195]
+sources: [W180, W182, W184, W185, W186, W187, W189, W191, W192, W194, W195, W382, W417, W688, W695, W698, W884, W887, W888, PDF1, PDF2]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, jp, us]
 relations:
-  related_to: [CROP_HYDROPONIC_IRRIGATION_CONTROL_BY_RADIATION_AND_MOISTURE, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_SUBSTRATE_CONDITIONING_AND_REUSE, ENV_WATER]
+  related_to: [CROP_HYDROPONIC_IRRIGATION_CONTROL_BY_RADIATION_AND_MOISTURE, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_FERTIGATION_FAULTS, CROP_HYDROPONIC_SUBSTRATE_CONDITIONING_AND_REUSE, ENV_WATER, CROP_HYDROPONIC_DRIP_HARDWARE_AND_UNIFORMITY]
 ---
 # Irrigation of hydroponic strawberry: daily volume per plant, events per day, timing and drainage rate
 
@@ -83,6 +83,27 @@ The scenario of the Nongsaro video gives the daily amount by period [W180.q07].
 1. A measurable amount of drainage at the first few irrigations of the day shows that the root zone is too wet [W187.q17].
 2. At a radiation sum of 250 J/cm2 the daily supply was 171 mL per plant, which the article judges to be less than the crop needs for suited growth [W186.q09] [W186.q10].
 
+## Second sources
+
+| source | country | statement | ground |
+|---|---|---|---|
+| manual of Hokkaido, Tochiotome, plants growing | jp | 200 to 300 mL per plant and day, drainage 20 to 30 percent | [W382.q30] |
+| same, fruit swelling | jp | 400 to 600 mL per plant and day | [W382.q31] |
+| same, early and middle harvest | jp | 400 to 600 mL per plant and day, drainage 40 to 60 percent | [W382.q32] |
+| same, Suzuakane in summer, early harvest | jp | 400 to 600 mL per plant and day in 5 or more doses | [W382.q34] |
+| manual of Ehime | jp | 4 doses on a sunny, 2 on a cloudy and 1 on a rainy day | [W417.q16] |
+| Aomori, self-built bench | jp | start at pF 1.7 to 1.8; the dose ends when drainage just drips from the planter | [W698.q04] [W698.q05] |
+| trial in North Carolina | us | from 2 minutes twice a day in the cold to 4 minutes 12 times a day in the heat | [W695.q04] |
+| trial in Georgia | us | 20 to 30 percent drainage per irrigation | [W688.q03] |
+
+1. The volumes of Hokkaido stand above the 120 to 300 mL of the Korean scenario [W180.q07]; season, substrate and drainage rate differ, so the two are not one comparison.
+2. In heat the manual of Hokkaido starts early in the morning and ends about one hour before sunset [W382.q41], against 2 hours before sunset in the Korean experiment [W185.q08].
+3. Too much water shows as moss on the substrate and too little as dry substrate; both make the growth uneven [W698.q14].
+4. The drainage of 20 to 30 percent of Georgia agrees with that of the Ohio State University [W688.q03] [W187.q16].
+5. The video of the national institute of 2013 gives 4 to 5 supplies a day in winter, stops at 15 to 16 h to keep the house dry, and gives 6 to 7 a day in spring [W888.q04].
+6. The field support of 2026 sets one dose at 10 to 15 % of the volume of the substrate in the line [W884.q14]. In dull weather the number of supplies is cut [W884.q12].
+7. A farm at Boryeong with three houses on 1,700 m2 supplied 250 L per house six times a day after planting [W887.q02] [W887.q05], about 2.6 L per m2 and day, computed here.
+
 ## Limits
 
 - The drainage rates disagree: 20 % for most of the season in W180, 20 to 30 % in W187, 30 to 40 % held in W189 and 47 to 49 % measured in W186. W189 collects the drainage for reuse, which sets it apart from an open system. All stand as stated.
@@ -90,4 +111,6 @@ The scenario of the Nongsaro video gives the daily amount by period [W180.q07].
 - The amount of 0.8 to 1.5 L per plant of W194 stands far above the other Korean values; the article gives no reason, and its greenhouse was one built for tomato and sweet pepper [W194.q07].
 - The Iwate value of 80 mL is from a trough with a soil medium and a liquid fertilizer, in northern Japan [W195.q07] [W195.q10].
 - The totals of W185 are sums from one experiment and leave out the weeks before December; the article gives them with letters of a statistical test that are part of the quote [W185.q11].
-- No source read states the irrigation of the summer months or of the raising of plants on a bench.
+- The irrigation of the summer months was read for the north of Japan only [W382.q34]; no source read states the irrigation of the raising of plants on a bench.
+- **Salts at 20 % drainage**: a general rule for substrates sees salts accumulate at a drainage of 20 % or less [PDF2.p033.q03]; the Korean scenario holds 20 % for most of the season [W180.q09].
+- **Number of supplies**: a farm record states that five or more a day on a bench suppress new roots [PDF1.p020.q08]; other sources give 6 to 12 [W187.q15], 6 [W189.q13] and 6 to 7 in spring [W888.q04].

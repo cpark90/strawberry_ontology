@@ -4,15 +4,17 @@ type: knowledge
 title: "Light"
 status: draft
 domain: environment
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W320, W321, W333, W335, W618, W624]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp, au]
+relations:
+  related_to: [ENV_TARGETS_DAILY_LIGHT_INTEGRAL, ENV_TARGETS_LIGHT_SATURATION_AND_COMPENSATION, ENV_CONTROL_SUPPLEMENTAL_LIGHTING, ENV_FAC_SHADE, ENV_PHOTOSYNTHESIS_BY_LIGHT_TEMPERATURE_AND_CO2]
 ---
 # Light
 
@@ -66,8 +68,30 @@ interception [PDF1.p012.q06], and from April adequate shading prevents high temp
 - **Chain of effects**: a decline of photosynthesis carries over to the growth deltas (`FT_DLEAF`, `FT_DCROWN`) and to fruit
   enlargement.
 
+## Second sources
+
+- **Light and yield**: a Korean glasshouse trial with Seolhyang counted 13.8 fruits per plant in natural light, 7.3 under a
+  shade of 30% and 6.0 under 50% [W624.q02], with the shade on for 90 days from transplanting [W624.q07]. The extension
+  resource of the United States states a yield almost in proportion to the light [W320.q10].
+- **Conditions of this trial**: the house was set to 20 °C by day [W624.q05] and 12 °C at night [W624.q06]. The light was
+  43.0 W per m2 without shade, 16.7 under the shade of 30% and 12.2 under 50% [W624.q01], so the shades cut more than their
+  names say.
+- **Light and quality**: the soluble solids fell from 7.8 °Brix in natural light to 3.9 and 3.7 °Brix under the two shades
+  [W624.q03]. The first source names slow enlargement and deformed fruit and no value of sugar [PDF1.p012.q05].
+- **Light and survival**: 60 days after transplanting 10.5% of the plants were lost under 30%, 20.0% under 50% and none in
+  natural light [W624.q04]. The statement that the plant grows well under weak light [PDF1.p012.q01] finds no support in
+  this trial.
+- **Morning**: on a sunny day in Japan assimilation was highest between 09 and 13 h [W618.q10], and in Arizona it fell from
+  09 to 15 h under constant light [W618.q11]. Both support the weight of the morning [PDF1.p012.q02]; neither gives a share
+  of 70%.
+- **Hours of shade**: leaves without shade assimilated 29 to 62% more than leaves shaded for 3 to 7 hours a day [W618.q12].
+- **Target**: the daily light integral inside the house is 12 mol per m2 and day at least, with an optimum of 20 to 25
+  [W320.q11]; lamps are planned to reach at least 12 together with the sun [W321.q10].
+
 ## Limits
 
 - The source wording of [PDF1.p002.q06] names the emergence of a "habang"; it is read as the emergence of the flower cluster
   ("hwabang"), which is taken to be a misprint of the source.
 - The absence of an illuminance column in the raw observation data is an assumption of the Korean file and is unverified.
+- The sources differ on the saturation by light: 28,000 lux [W333.q01], near 400 micromoles per m2 and second in one
+  cultivar [W335.q04], and a pooled mean of 1,031 [W618.q01].

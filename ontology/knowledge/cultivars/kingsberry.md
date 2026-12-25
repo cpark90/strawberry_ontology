@@ -4,7 +4,7 @@ type: knowledge
 title: "Kingsberry (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W123, W125, W132, W133, W134]
+sources: [W120, W123, W125, W132, W133, W134, W646, W652]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -79,10 +79,35 @@ With the three techniques of the press release applied together, the exported vo
   in 2022 [W120.q03].
 - In 2021, 80 percent of the national production of Kingsberry came from Nonsan [W134.q04].
 
+## Second sources
+
+### Parentage
+
+A table of cultivars gives the parents Akihime and the line NS001309 and the year 2016 [W652.q15], in agreement with the seed
+parent of the other source [W132.q04].
+
+### Trial of six cultivars at Wanju
+
+The trial stood at Wanju [W646.q30] in soilless culture in the season 2022 to 2023. The nursery plants received 8 h of
+daylight and 16 h of darkness [W646.q02] from July 4, 14 or 25; the control was planted on September 15 without treatment
+[W646.q01].
+
+- Without treatment Kingsberry budded and flowered in the same period as Seolhyang and Vitaberry [W646.q05].
+- With the treatment from July 4 the first harvest was on October 19 [W646.q06], 41 days before the control [W646.q07], and
+  the marketable yield of October was 32.3 g per plant [W646.q09], second to Seolhyang [W646.q08].
+- The soluble solids were the lowest of the six cultivars in February, 7.9 °Brix in the control [W646.q15]; the ratio of sugar
+  to acid in October was 13.8, 28 percent below Kuemsil [W646.q28].
+- The authors name it suitable for accelerated forcing culture [W646.q19] and count it among the cultivars of low firmness
+  [W646.q18], in agreement with the weak points above [W133.q01].
+
+### Aroma
+
+Kingsberry, Arihyang and Sunnyberry held the largest number of volatile compounds among the cultivars examined, 97 [W652.q35].
+
 ## Limits
 
-- No release paper of Kingsberry was read. The breeder is stated only by a grower in an interview; no source read states the
-  pollen parent, the plant habit, the earliness, the yield or the cropping type.
+- No release paper of Kingsberry was read. The breeder is stated only by a grower in an interview; the
+  pollen parent stands only as a line number in one table; no source read states the plant habit or the yield of a full season.
 - The measures of the press release and of the interview are reports from farms without a stated trial design. The result of
   withholding nitrogen is a statement of growers.
 - The storage test ran at 10 °C; no source read states the decay at cold-chain temperature. The firmness of Maehyang and of

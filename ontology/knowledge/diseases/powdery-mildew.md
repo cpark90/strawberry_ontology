@@ -4,15 +4,18 @@ type: knowledge
 title: "Powdery mildew"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W578, W576, W233, W144, W588, W586]
+agreement: [W578, W588]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, gb]
+relations:
+  related_to: [DIS_POWDERY_MILDEW_EPIDEMIOLOGY]
 ---
 # Powdery mildew
 
@@ -21,7 +24,7 @@ applies_to:
 Powdery mildew occurs in quantity at air temperatures of 20 to 25 °C [PDF1.p087.q05], when the difference between day and night
 temperature is large [PDF1.p087.q02], and all at once when hot, dry conditions lower the vigor of the plant [PDF1.p087.q08].
 The summary table of the source gives a growth temperature of 15 to 25 °C [PDF1.p110.q11]. The unit holds the conditions,
-symptoms, spread and management that the source gives, with the source images of PDF1 p30, p51 and p87.
+symptoms, spread and management that the source gives, with the source images of PDF1 p30, p51 and p87. The section Second sources adds statements of other publications.
 
 ## Conditions
 
@@ -62,6 +65,47 @@ symptoms, spread and management that the source gives, with the source images of
 - **Product lists**: the source lists 20 registered products, 2 unregistered products and 6 eco-friendly products for powdery
   mildew [PDF1.p114.q01]. A product name is a regulated fact and is checked against the pesticide register of the country before
   use.
+
+## Second sources
+
+Conditions and inoculum:
+
+- Fungal diseases of protected crops, powdery mildew among them, are frequent with a sharp day and night difference and a
+  cool, humid environment [W576.q01]; in protected strawberry the conidia travel through the air [W576.q02].
+- Infected nursery plants can be a main way of the pathogen into the fruiting field [W578.q01].
+- It develops easily in a rather cool and humid environment and, unlike other fungal diseases, infects without water on the leaf
+  [W578.q02]. The statement on water agrees with North Carolina [W588.q04].
+- In protected culture the risk is high when temperature and humidity change widely [W578.q03].
+- It occurs at about 20 °C also when humid, and more than other diseases also when dry, mainly on fruit and new shoots
+  [W144.q08].
+- Little sun, a large difference between day and night, a dry day and a humid night with much fertilizer increase it
+  [W576.q03].
+
+Signs:
+
+- As the disease advances the leaf margins curl upward, and reddish brown or reddish purple blotches can appear [W578.q04];
+  infection of flowers and buds can disturb pollination and give deformed or poorly developed fruit [W578.q05].
+- Infected berries have a dull sheen, and the mycelium shows under a lens of 20 to 30 times [W588.q03].
+- The white waxy residue with whitefly eggs can be mistaken for it; magnification shows the hyphae [W588.q06].
+
+Measures:
+
+- A site with good sun and little shade is chosen [W588.q05].
+- Healthy plants are used, and they are checked from the nursery stage on [W578.q06].
+- Ventilation and temperature control reduce sharp changes of temperature and humidity, and dense planting and rank growth are
+  avoided [W578.q07].
+- Diseased leaves and fruit are removed; at transplanting about three true leaves are left and the lower leaves are removed
+  [W144.q09]. The remains are removed early and the field is managed after harvest [W233.q07].
+- Control is preventive: in the nursery, at the start of heat retention and before flowering, since control during harvest is
+  difficult [W144.q10] [W578.q08].
+- Spore release is greatest from sunrise to about 10:00, and spraying before 10:00 is effective [W576.q04].
+
+Monitoring with a risk model:
+
+- A model of NIAB EMR predicts the infection risk from temperature and humidity data [W586.q02]. A managed programme with a
+  simplified form of it, weather forecasts and scouting used half the sprays of a weekly programme in high-risk seasons
+  [W586.q04], in a comparison on a very susceptible everbearer [W586.q06]; eradicant fungicides were used only where early signs were found [W586.q03].
+- The programme depends on recognizing young colonies and on regular scouting [W586.q05].
 
 ## Source images
 
@@ -127,3 +171,5 @@ The diagnostic images of the source pages that this unit cites. The store and th
   under their ground ids.
 - **Images that are contrasts**: the images PDF1-p030-01, PDF1-p030-02, PDF1-p030-03, PDF1-p030-04, PDF1-p051-01, PDF1-p051-02
   and PDF1-p051-03 do not show symptoms of powdery mildew.
+- No source read states the thresholds of the British risk model, so it cannot be computed from this unit; no source read reports a validation in Korea.
+- The sources differ on humidity: humid conditions [W578.q02], occurrence also under dryness [W144.q08], dry days with humid nights [W576.q03] and indoor humidity of 60% or below [PDF1.p087.q06].

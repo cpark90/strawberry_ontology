@@ -4,7 +4,7 @@ type: knowledge
 title: "Altaking (strawberry cultivar)"
 status: draft
 domain: cultivars
-sources: [W120, W125]
+sources: [W120, W125, W646]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -105,12 +105,33 @@ Seolhyang yielded more in December and January, and Altaking more in February an
 - The first exports went from the Gimcheon area to Singapore and Thailand in 2020 [W125.q24].
 - A figure published in 2022 gives Altaking 0.69 among the export items [W120.q03].
 
+## Second sources
+
+A trial compared six cultivars after short days and cooling in the nursery. The trial stood at Wanju [W646.q30] in soilless
+culture in the season 2022 to 2023. The nursery plants received 8 h of daylight and 16 h of darkness [W646.q02] from July 4,
+14 or 25; the control was planted on September 15 without treatment [W646.q01].
+
+- Without treatment Altaking budded and flowered first of the six cultivars, on October 10 and October 24 [W646.q04]. This
+  agrees with its earliness against Seolhyang in the release paper [W125.q04].
+- With the treatment from July 4 its first harvest was on September 30, the earliest of all [W646.q06] and 60 days before the
+  control [W646.q07].
+- It gave the highest marketable yield and the highest share of marketable fruit in every treatment [W646.q11]; the best was
+  921.5 g per plant with the treatment from July 14, 31 percent above the control [W646.q14]. In the release trial the total
+  yield equalled that of Seolhyang [W125.q10] [W125.q11]; site, season and culture differ.
+- The marketable yield of October was 31.8 g per plant with the treatment from July 4 [W646.q09]; the authors name the
+  treatment from July 14 the more advantageous one [W646.q10].
+- With the treatment from July 25 the firmness was the lowest, 10.8 g/mm2, equal to Seolhyang [W646.q17], in the summer, when
+  the heat of the greenhouse lowers the firmness [W646.q31]. The small, soft fruit of July is in demand at cafes and bakeries
+  [W646.q32], and the authors name Altaking for this use [W646.q18].
+
 ## Limits
 
 - The tables come from one season (transplanting on 2019-09-10), whose site the paper does not state. The soluble solids, the
   acidity and the firmness are means of November to May in that season.
-- The abstract dates flower bud differentiation to September 1 and the first harvest to the middle of November [W125.q31]; the body
-  states about September 3 [W125.q04] and its table November 25 [W125.q25]. Both stand.
+- The abstract dates flower bud differentiation to September 1 and the first harvest to the middle of November [W125.q31]; the
+  body states about September 3 [W125.q04] and its table November 25 [W125.q25]. Both stand.
 - The firmness is measured with a round probe of 5 mm and is not comparable with the values in g/mm2 of other release papers.
+- The release trial gives a total yield equal to Seolhyang, and the trial at Wanju gives Altaking the highest marketable yield.
+  Both stand.
 - No source read states the share of Altaking in the area of Korea.
 - The figure of 2022 on export items states no unit and no year.

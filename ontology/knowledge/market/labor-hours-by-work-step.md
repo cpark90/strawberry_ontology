@@ -4,7 +4,7 @@ type: knowledge
 title: "Labor hours of protected strawberry per 10 a by work step, family and hired labor"
 status: draft
 domain: market
-sources: [W280, W281, W283, W285, W291]
+sources: [W280, W281, W283, W285, W291, W786, W792]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [MKT_INCOME_AND_COST_PER_AREA, MKT_BUSINESS_RISKS, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CROP_HYDROPONIC_BENCH_SYSTEMS]
+  related_to: [MKT_INCOME_AND_COST_PER_AREA, MKT_BUSINESS_RISKS, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CROP_HYDROPONIC_BENCH_SYSTEMS, MKT_FOREIGN_WORKERS_FOR_FARMS]
 ---
 # Labor hours of protected strawberry per 10 a by work step, family and hired labor
 
@@ -86,6 +86,11 @@ The values are the sum of family and hired labor, in hours per 10 a.
 - Strawberry is picked twice a week or more, and soil culture asks for work in a crouched posture in narrow furrows.
   [W291.q06]
 - The cultivar Seolhyang yields much and asks for more labor than other cultivars. [W283.q11]
+
+## Second sources
+
+- Five teams of young farmers in a smart farm innovation valley worked 1,979 hours per 10 a on average in the survey of 2023, against 763 hours in the income survey of 2022 for Jeonbuk [W792.q07] [W792.q11].
+- A day of labor cost 120,000 won per person before and 100,000 won after the use of public seasonal work, by a survey of 2024 that the release names without a crop [W786.q02]. At a day of 8 hours this is 15,000 and 12,500 won per hour, computed here; the hired hour of the strawberry survey costs 12,061 to 14,236 won [W285.q31] [W285.q35].
 
 ## Limits
 

@@ -4,7 +4,8 @@ type: knowledge
 title: "Substrate pH"
 status: draft
 domain: substrate
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W175, W187, W317, W495, W496, W497, W498, W499, W500, W508, W509]
+agreement: [PDF2, W509]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [SUB_LIMING_SULFUR_AND_ORGANIC_MATTER, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING]
 ---
 # Substrate pH
 
@@ -135,6 +138,38 @@ The measures are those of PDF2 p32, PDF3 p13 and PDF3 p14.
 - **`NUT_FE`, `NUT_MN`, `NUT_B`**: the deficiency of micronutrients such as iron, manganese and boron
   ([micronutrients](../nutrients/micro/README.md)) follows from the sharp decrease of availability as the pH rises (PDF2 p12).
 
+## Second sources
+
+- **Optimum in soil**: the sources give different ranges for the strawberry in soil.
+
+| pH | area and method | ground |
+|---|---|---|
+| 6.0-6.5 | Korea, greenhouse soil, soil to water 1:5 | [W496.q02] [W496.q05] |
+| 5.4-6.2 | Aichi, Japan, before planting, soil to water 1:2.5 | [W498.q01] [W498.q02] [W498.q03] |
+| 5.4-6.5 | Oregon and Washington, method not stated in the passage | [W500.q01] |
+| 6.0-6.5 | Southeast of the United States, method not stated in the passage | [W175.q15] |
+| 6.0 in mineral, 5.5 in mineral/organic, 5.0 in organic soil | North Carolina, target | [W499.q02] |
+
+- **Lightweight substrate against mineral soil**: [PDF2.p012.q02] places the substrate at 5.6 to 6.3, 0.5 to 1.0 below mineral
+  soil. North Carolina likewise sets a lower target the more organic the soil is, 5.0 against 6.0 [W499.q02]. The direction and
+  the size agree. The ranges of Aichi and of Oregon and Washington for soil reach down to 5.4, below the range of PDF2 for the
+  substrate; here the sources differ in number.
+- **Container media in general**: a pH of 5.5 to 6.5 lets the nutrients be absorbed at adequate levels [W509.q04]. This is
+  slightly wider than the 5.6 to 6.3 of [PDF2.p012.q02] and includes the standard of 6 of [PDF1.p039.q03].
+- **High pH**: in container media phosphorus, iron, manganese, zinc and boron become less available [W509.q06]. This agrees with
+  PDF2 p12 and adds zinc. A low iron content of strawberry leaves is often associated with a high soil pH [W499.q07], in
+  agreement with [PDF1.p039.q04].
+- **Low pH**: in container media, below about 5.0 for most plants, the nutrients dissolve so far that they can become toxic
+  [W509.q05]. A low calcium content of strawberry leaves is often associated with a low soil pH [W499.q07], in agreement with
+  [PDF2.p032.q02].
+- **Nitrogen at low pH**: the change of ammonium to nitrate is much slower at a low pH [W500.q13].
+- **Availability in soil**: a Korean guide calls the availability of all nutrients in soil comparatively high at about pH 6.5
+  [W497.q11]; the 5.6 to 6.3 of [PDF2.p012.q02] is for a lightweight substrate. The difference is one of material.
+- **Legal range in Korea**: the payment rule accepts pH 5.5 to 7.5 in protected soil inland [W495.q01]. The range decides on
+  compliance and is no optimum.
+- **Lowering the pH of soil**: elemental sulfur works by soil microbes and takes months [W508.q01]. Rates of lime and sulfur are
+  in [liming-sulfur-and-organic-matter.md](liming-sulfur-and-organic-matter.md).
+
 ## Limits
 
 - **Criterion for the strawberry**: the standard of 6 of PDF1 p39 is stated for the management of the supply solution of elevated
@@ -142,3 +177,7 @@ The measures are those of PDF2 p32, PDF3 p13 and PDF3 p14.
   sources.
 - **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
 - **Molybdenum**: the statement on molybdenum is abridged from PDF2 p4 and p5; a passage between its two parts is omitted.
+- **Optimum of soil**: the second sources differ by up to 0.6 at the lower end of the range, 5.4 against 6.0. The soil to water
+  ratio differs between Korea and Japan, and two sources do not name it.
+- **Solution and Fusarium wilt**: a Korean source advises pH 6 to 6.5 of the solution to reduce Fusarium wilt [W317.q16]; an
+  American guide holds 5.5 to 6.0 [W187.q06]. The first argues from the disease and the second from the lack of iron at a high pH of the root zone [W187.q08].

@@ -1,0 +1,20 @@
+id	locator	quote
+W894.q01	2 다, single fertilizers	양액용 단용 비료 처리구에서는 정식 활착 후 딸기용 야마자키 처방액(질산태 질소 5.5, 암모니아태 질소 0.5, 인 0.67, 칼륨 3.5, 칼슘 3, 마그네슘 1me/L)을 이용하여 EC 0.7dS/m 농도로 공급하였 으며 개화기부터 EC를 1.0dS/m 수준으로 높였으며
+W894.q02	2 다, single fertilizers	착과기 이후에는 암모니아태 질소를 공 급하지 않고 EC를 1.2dS/m 수준까지 높여 공급하였다. 여름 고온기에는 EC를 0.7~0.8 dS/m 수준까지 내렸으며 가을 이후 저온기에는 EC를 1.2dS/m 수준까지 높여 관리하였다.
+W894.q03	2 가, substrate trial	정식 후 활착 전까지 약 10일 간 원수만 공급하였고
+W894.q04	2 가, substrate trial	EC 0.6dS/m 농도로 공급하였으며 개화기부터 EC를 0.8dS/m 수준으로 높였고
+W894.q05	2 가, substrate trial	EC를 1.0dS/m 수준까지 높여 공급하였다. 여름 고 온기에는 EC를 0.7dS/m 수준까지 내렸으며 가을 이후 저온기에는 EC를 1.1dS/m 수준까지 높여 관리하였다.
+W894.q06	2 가, substrate trial	재식밀도 5,000주/10a로 베드 당 2조식으로 식재
+W894.q07	3 다, fertilizers, table 13; columns fruit per plant, fruit weight, yield, index	단 비 49.2 9.3 2256.8 112 복 비 40.2 10.0 2010.0 100
+W894.q08	3 나, table 10; columns fruit per plant, fruit weight, total yield, marketable yield, index, marketable share	관 행 20.7 10.3 1473.9 1065.5 100 72.3 행 거 18.1 11.1 1382.4 1002.3 94 72.5 포 트 16.8 10.3 1176.9 864.0 81 73.4
+W894.q09	3 나, table 11, cost of installation in thousand won per 10 a; columns conventional, hanging, pot	설 치 비 14,400 9,780 15,010
+W894.q10	3 가, table 8, purchase cost of the substrate in thousand won per 10 a	피트모스 4,000 - 코코피트 2,600
+W894.q11	3 가, note to table 8	10a당 소요되는 배지부피 25㎥로 산정
+W894.q12	3 가, substrate	2008년 기준 구입비용이 10a당 약 4,000천원으로 3년 주기로 교체시 농가에 큰 부담으로 작용한다.
+W894.q13	3 나, bench systems	행거방식의 경우 비용이 상대적으로 가장 저렴한 반면 배지의 관리가 어렵고 온실 의 중방에 매달아야 하므로 시설구조상 하중을 견뎌야 하므로
+W894.q14	3 다, fertilizers	고설베드 내의 피트모스 또는 코 코피트로 구성되어 있는 배지에서는 토양처럼 다양한 미생물이 많이 포함되어 있지 않기 때 문에
+W894.q15	1, aim	2009년도 강원도 여름재배 생산 2 단수는 3.3m 당 6.2kg으로 일본의 50% 수준에 그치고 있어
+W894.q16	1, aim	3월 하순부터 4월 하순에 걸쳐 정식한 후 5~6월 하순에 수확을 시작하여 11~12월까지 6개월 간 수확한다.
+W894.q17	3 다, table 15, fertilizer cost per 10 a in won; compound A, compound B, single C	Poly-Feed (A) 9 100,000 900,000 복합비료 Universol (B) 9 180,000 1,620,000 단용비료 (C) 9 40,000 360,000
+W894.q18	3 가, coir	코코피트 배지를 질산칼슘에 포수시킨 후 수세를 하였을 경우 Na와 Cl에 의한 염류 스트레스를 유발하지 않을 것으로 판단되었다.
+W894.q19	3 다, fertilizers	본 비료들은 토양재배를 전제로 개발된 관비용 비료로서, 복합비료의 특성상 제조사가 정확한 성분별 조성에 대한 구체적인 자료를 제공하지 않으며, 질소 성분 중에서 요소태 질소를 함유하고 있으므로 토양 미생물이 거의 없는 배지경에서는 식물이 바로 흡수 이용할 수 없으므로

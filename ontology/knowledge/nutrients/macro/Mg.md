@@ -4,7 +4,8 @@ type: knowledge
 title: "Magnesium (Mg)"
 status: draft
 domain: nutrients
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W450, W451, W454, W455, W463, W465]
+agreement: [PDF3, W450, W455]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_K, NUT_CA, NUT_MN]
 ---
@@ -71,6 +72,14 @@ Magnesium is a constituent of chlorophyll and takes part in the activation of AT
 - **Competition**: in uptake magnesium competes with K+ and NH4+; in transport it competes with K+ and Ca+2; Mn also competes with Mg; NO3 has a positive effect on the uptake of Mg [PDF3.p031.q02].
 - **Potassium and magnesium**: in most crops, the uptake of magnesium decreases when the uptake of potassium increases. Conversely, when magnesium is applied at high concentration and its uptake becomes large, the uptake of potassium decreases and the plant is likely to show the K deficiency symptom [PDF2.p010.q01].
 
+## Second sources
+
+- **Leaf blade range**: 0.33 to 0.45% before harvest [W451.q07] and 0.28 to 0.42% in the main harvest [W451.q18] in Albion, 0.25 to 0.45% in North Carolina [W450.q10], and 0.25 to 0.5% in Ontario [W454.q02]. The lower limits lie near the critical 0.3% of [PDF2.p003.q22] and differ from it in number; the example of 0.2 to 0.5% [PDF2.p007.q03] agrees.
+- **Symptom and position**: yellowing between the veins of the older mature leaves that progresses to the leaf edge [W450.q31]; the key of NC State names mature leaves, interveinal chlorosis, then necrosis, and light fruit before harvest [W455.q05]. Both agree with [PDF3.p017.q05] and [PDF2.p003.q18].
+- **Acid fertilizer**: in Seolhyang the tissue between the veins of the lower leaves blackened and then yellowed, which the authors read as magnesium deficiency [W463.q06]; the deficiencies of calcium and magnesium were worst with the acid fertilizer [W463.q07]. The root zone fell to pH 4.69 there [W463.q04], in line with the lower uptake on acid soil in [PDF3.p031.q01].
+- **Ammonium**: the uptake of magnesium was not inhibited in Akihime at 2.5 me/L ammonium nitrogen [W465.q02].
+- **Correction**: 1 to 2 lb magnesium per acre at a low leaf value [W450.q37]; 7 to 10 lb magnesium sulfate (Epsom salts) per acre and week supplies magnesium and sulfur through the season [W450.q32]. The amounts apply to open-field fertigation.
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -85,3 +94,4 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The cited passages on the deficiency symptom [PDF2.p003.q18], on uptake and transport [PDF3.p031.q01], on the symptoms for judging the disorder in strawberry [PDF1.p069.q01] and on competition [PDF3.p031.q02] are abridged in the unit; the omitted words are not rendered.
 - The word rendered as "the veins twist" [PDF3.p032.q01] is not the regular word for leaf vein in the source text; it reads either as a misspelling of leaf vein or as lateral vein, and the unit reads it as leaf vein.
 - The ion is written Ca+2 as the source gives it [PDF3.p031.q02].
+- No new source gives a threshold for an excess of magnesium; the value of 2% [PDF2.p003.q23] stands on one source.

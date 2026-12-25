@@ -4,15 +4,15 @@ type: knowledge
 title: "Leaf curl"
 status: draft
 domain: physiological
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W485, W489, W731, W742]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 ---
 # Leaf curl
 
@@ -56,6 +56,16 @@ Leaf curl is a disorder in which an excessive uptake of nitrogen turns the new l
 
 - **Soil acidity**: the disorder occurs frequently when the soil acidity is pH 5.5 or below and nitrogen is abundant (PDF1 p68).
 
+## Second sources
+
+- **Direction of the curl**: PDF1 p68 describes leaves that bend downward with a dark green color under excess nitrogen. The second sources describe leaves that curl upward, which is a different symptom and no contradiction.
+- **Upward curl by calcium**: a lack of calcium lets the leaf expand improperly and curl upward; uneven irrigation is the usual cause, not a shortage of calcium [W489.q01]. The link with [tip-burn.md](tip-burn.md) agrees with PDF3 p28, cited there, on leaves that bend upward in young plants.
+- **Boron**: its deficiency gives asymmetrical, curled leaves [W489.q02].
+- **Hormonal herbicides**: 2,4-D, clopyralid and dicamba curl or crinkle the leaves as the first symptom [W489.q03], and 2,4-D twists the petioles [W485.q08].
+- **Dose of the hormonal herbicides**: at half the field rate dicamba deformed the leaves more than 2,4-D [W742.q05], and the deformation by 2,4-D had almost gone after 56 days [W742.q06].
+- **Gas of a heater**: in greenhouse vegetables ethylene curls leaves and petioles downward [W731.q03], and oxides of nitrogen at a low level curve the leaf margins downward and darken the leaves [W731.q06]. The signs resemble those of PDF1 p68, so the heater is checked before excess nitrogen is concluded; this step is a note of this unit. See [gas-injury-in-closed-houses.md](gas-injury-in-closed-houses.md).
+- **Green petal disease**: the leaves curl upward, the petals stay green and the fruit does not ripen [W489.q05].
+
 ## Source images
 
 Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
@@ -75,3 +85,5 @@ Original diagnostic images of the source pages that this unit cites, stored unde
 - The statement on rolling up (PDF1 p68) names the second and third layers only; they are read as the second and third film layers of the greenhouse, which the units [overgrowth.md](overgrowth.md) and [cold-injury.md](cold-injury.md) name.
 - The uses for diagnosis of the images `PDF1-p047-01`, `PDF1-p047-02` and `PDF1-p047-04` are marked ambiguous.
 - The statements carry a page and no ground id.
+- The signs of the gases were described on greenhouse vegetables and not on strawberry.
+- No second source was found for the downward bending under excess nitrogen and for the pH of 5.5 or below that PDF1 p68 names.

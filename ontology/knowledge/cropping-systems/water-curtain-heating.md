@@ -4,7 +4,7 @@ type: knowledge
 title: "Plastic house in winter: structure, covering layers, water-curtain insulation and auxiliary heating"
 status: draft
 domain: cropping-systems
-sources: [W164, W170, W172, W173, W174]
+sources: [W164, W170, W172, W173, W174, W702, W705, W323]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CROP_FORCING_CALENDAR, CROP_SEMI_FORCING, ENV_FAC_INSULATION, ENV_FAC_HEATING, ENV_TEMP_NIGHT, ENV_TEMP_LIMIT, PHY_COLD_INJURY]
+  related_to: [CROP_FORCING_CALENDAR, CROP_SEMI_FORCING, ENV_FAC_INSULATION, ENV_FAC_HEATING, ENV_TEMP_NIGHT, ENV_TEMP_LIMIT, PHY_COLD_INJURY, CROP_WATER_CURTAIN_GROUNDWATER_USE, CROP_HOUSE_SNOW_AND_WIND_DESIGN, CROP_HOUSE_SEASONAL_HEATING_LOAD]
 ---
 # Plastic house in winter: structure, covering layers, water-curtain insulation and auxiliary heating
 
@@ -96,6 +96,12 @@ On a cold day the multi-layer thermal curtain of the roof is closed somewhat ear
 3. In a multi-span house the snow is removed from the valleys [W172.q20].
 4. A plastic house is exposed to fire in winter and is inspected often [W164.q04].
 
+## Second sources
+
+1. In a strawberry area of Cheongwon most growers ran the water curtain when the daily minimum fell below -5 °C, and only some between 0 and -5 °C [W702.q11]. The growers of the first source start below 0 °C [W173.q08]. The two are reports of practice at different places.
+2. The use of groundwater there was about 585 m3 per hectare and day [W702.q02]; the use, the fall of the water table and the change of its conductivity stand in `CROP_WATER_CURTAIN_GROUNDWATER_USE`.
+3. For heavy snow a leaflet of the agency has the grower open the curtain and the inner film layer and run the heater, so that the heat reaches the roof [W705.q11]; this agrees with the advice to melt the snow from inside [W172.q19]. The design values for snow and wind by place stand in `CROP_HOUSE_SNOW_AND_WIND_DESIGN`.
+
 ## Limits
 
 - The manual of 2011 names hot-water heating and does not describe it. No source read gives the specification of a single-span or a multi-span plastic house (pipe, span, covering material by grade); the structure above is what the trial houses and one general page state.
@@ -105,4 +111,5 @@ On a cold day the multi-layer thermal curtain of the roof is closed somewhat ear
 - The area of water-curtain houses is a figure of 2014 for all crops; the article quotes it from a ministry report that was not read.
 - The costs of heating are dated facts of Korea in the winter of 2011 to 2012, in won.
 - Table 1 of the heating trial prints the night temperatures with a minus sign where its text and its abstract give positive values; the unit follows the text.
-- The amount of groundwater a water curtain draws in a season and the limits on groundwater use are not stated by the sources read.
+- The amount of groundwater a water curtain draws in a season stands in `CROP_WATER_CURTAIN_GROUNDWATER_USE`; the legal limits on groundwater use are not stated by the sources read.
+- **Night at flowering**: the general table names 10 °C as the lowest limit when strawberry flowers [W172.q07]; the table for forcing culture aims at 5 to 8 °C at night in the same stage [W323.q01]. The two contradict each other.

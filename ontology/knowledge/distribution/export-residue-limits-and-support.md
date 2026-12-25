@@ -15,7 +15,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CERT_EXPORT_RESIDUE_REQUIREMENTS, CERT_PESTICIDE_SAFE_USE, CERT_POSITIVE_LIST_SYSTEM, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, DIST_LOSSES_ALONG_THE_CHAIN]
+  related_to: [CERT_EXPORT_RESIDUE_REQUIREMENTS, CERT_PESTICIDE_SAFE_USE, CERT_POSITIVE_LIST_SYSTEM, DIST_EXPORT_PHYTOSANITARY_REQUIREMENTS, DIST_LOSSES_ALONG_THE_CHAIN, DIST_RESIDUE_LIMITS_BY_DESTINATION]
 ---
 # Pesticide residue limits in the export of Korean produce: consequences of a violation and the support of the grower
 
@@ -67,6 +67,7 @@ requirements of the domain certification.
 
 - The release of 2026-10-28 speaks of all export crops; only the new guideline for Thailand names the strawberry. The facet
   `indirect: crop` marks this.
-- No maximum residue limit of a destination is stated as a number, because no table of limits was read in a selected source.
+- This unit states no limit as a number; the limits of Hong Kong, Thailand, Taiwan and Singapore stand in the unit
+  DIST_RESIDUE_LIMITS_BY_DESTINATION.
 - The guidelines themselves were not read; a grower takes the usable products and intervals from the current guideline.
 - No list of products or trade names is rendered.

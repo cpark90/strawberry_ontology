@@ -4,7 +4,7 @@ type: knowledge
 title: "Summer and autumn culture with ever-bearing cultivars in the highlands"
 status: draft
 domain: cropping-systems
-sources: [W165, W166, W179]
+sources: [W131, W165, W166, W179, W648, W715, W892, W894, W895, W330, W647, W331, W160]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CROP_CROPPING_TYPES, CROP_DAY_NEUTRAL_AND_TUNNELS, CROP_PLANTING_DENSITY]
+  related_to: [CROP_CROPPING_TYPES, CROP_DAY_NEUTRAL_AND_TUNNELS, CROP_PLANTING_DENSITY, CV_SUMMER_CULTIVARS, CROP_PLASTIC_MULCH_COLOUR, CROP_HYDROPONIC_SUMMER_SOLUTION_HIGHLAND, CROP_GREENHOUSE_AND_BENCH_COST_KOREA]
 ---
 # Summer and autumn culture with ever-bearing cultivars in the highlands
 
@@ -81,10 +81,36 @@ Two trials give dated examples of this calendar.
 3. Holding Goha to one crown killed 16 % of the plants through the heavy removal of axillary buds; no plant died in the other treatments [W166.q08].
 4. With Jangha the vigour falls suddenly after the heavy harvest of July and August, so fruit or flower clusters are thinned in June and July to keep the vigour [W179.q08] [W179.q09].
 
+## Second sources
+
+| point | first sources | second sources | ground |
+|---|---|---|---|
+| altitude | 600 m or more | 500 m or more | [W179.q02] [W715.q02] |
+| planting | April to May | March to April; late March to mid April | [W165.q10] [W715.q02] [W131.q05] |
+| harvest | mid June to 31 October in one trial | June to November | [W166.q07] [W715.q02] [W131.q05] |
+| marketable yield of Goha | 17,372 kg per ha with unrestricted crowns | 23,970 kg per ha | [W166.q09] [W131.q03] |
+
+1. Summer production is less than 0.3 % of the strawberry production of Korea [W715.q02]. The fruit is used only for confectionery, so fresh strawberry is short from June to November [W715.q03].
+2. The first production area for summer strawberry started in 2003 at 800 m in Daegwallyeong with the cultivar Flamenco for export [W131.q04].
+3. In summer culture at Daegwallyeong the marketable yield was 37,393 kg per ha with Miha [W131.q03] and 25,931 kg per ha with Jinha, whose check cultivar Flamenco gave 5,900 kg per ha [W648.q04] [W648.q05].
+4. Jinha is grown commercially in Muju [W648.q14].
+5. The firmness of the fruit falls in the heat of July to September and shortens its shelf life [W131.q05]. A soft cultivar such as Jinha is picked in the cool of dawn [W648.q06].
+6. After planting, wet substrate or heavy irrigation can turn the new leaves yellow for lack of iron and manganese, so the pH of the substrate is held at 5.5 to 6.5 [W131.q09].
+7. The work schedule of the agency plants in mid April to early May at 5,000 plants per 10 a and harvests from late June to mid November, with the peak from early October [W892.q02] [W892.q01].
+8. The house is ventilated by force above 25 °C [W892.q03] and insulated at the roof and the sides in March and April and from October to hold 10 °C or more [W892.q04]. At 25 °C or more from June to August the fruit stays small and new leaves come more slowly [W892.q06].
+9. With cultivars for export, leaving the first flower cluster on the plant and holding two to three axillary buds raised the yield by 14 to 20 % [W892.q05].
+10. The schedule names cultivars by use: Miha for firmness, Jangha for sweetness, Muha and Goha for confectionery, Bokha for yield and Goseul for quality and aroma [W892.q08]. It advises elevated benches in summer, with a substrate of pH 5 to 7 [W892.q07].
+11. Growers of Gangwon harvested a mean of 6.2 kg per 3.3 m2 in 2009, half the level of Japan [W894.q15]; this is about 1.9 t per 10 a, computed here.
+12. At about 800 m Pechika yielded 52 % more than in the lowland [W895.q04].
+
 ## Limits
 
-- The yield is one value of one trial of 2012 with one cultivar at one site; no source read states a yield for farms.
+- The yield of the section on crown number is one value of one trial of 2012 with one cultivar at one site; the only yield of farms is that of Gangwon in 2009.
 - The spacing of that trial is stated two ways in the same article; both stand above.
 - The scenario of 2007 names foreign cultivars; the Korean ever-bearing cultivars were released from 2007 on. The traits of each cultivar belong to the units on cultivars.
-- The sources state no altitude limit other than 600 m or more, no region by name beyond Daegwallyeong as a trial site, and no calendar for culture in soil or in the open field of the highlands.
-- The concentration of the nutrient solution of the trial is not rendered here; it belongs to the units on hydroponic culture.
+- The first sources state no altitude limit other than 600 m or more, no region by name beyond Daegwallyeong as a trial site, and no calendar for culture in soil or in the open field of the highlands.
+- The nutrient solution of the summer crop stands in `CROP_HYDROPONIC_SUMMER_SOLUTION_HIGHLAND`.
+- The yields of the cultivars come from trials of different years by one institute; they are no farm yields. The two yields of Goha differ by trial.
+- **Temperature after planting**: the scenario holds 25 to 30 °C by day [W165.q16]; a study states that the growth of summer strawberry is delayed at 25 °C or more and stops at 30 °C or more [W330.q01].
+- **Marketable share of Goha**: 45.0 % in one table [W647.q08], 76.6 to 78.2 % without treatment in another trial [W331.q06]. The grading of the two is not compared.
+- **Use of the fruit**: only confectionery [W715.q03] against fresh use as well [W160.q07].

@@ -4,7 +4,7 @@ type: knowledge
 title: "Leaf scorch (Diplocarpon earliana) and Phomopsis leaf blight"
 status: draft
 domain: diseases
-sources: [W302]
+sources: [W302, W584]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [us]
 relations:
-  related_to: [DIS_SNAKE_EYE, DIS_DOUBLE_SPOT, DIS_NEOPESTALOTIOPSIS, DIS_ANTHRAX]
+  related_to: [DIS_SNAKE_EYE, DIS_DOUBLE_SPOT, DIS_NEOPESTALOTIOPSIS, DIS_ANTHRAX, DIS_LEAF_SPOT_DIFFERENTIAL]
 ---
 # Leaf scorch (Diplocarpon earliana) and Phomopsis leaf blight
 
@@ -23,7 +23,7 @@ relations:
 Leaf scorch and leaf blight are two fungal leaf diseases of strawberry that, with common leaf spot, overwinter in infected leaves
 and spread with spores under moist, warm conditions. Leaf scorch shows as small purplish blotches, leaf blight as V-shaped zoned
 lesions, and the leaf blight fungus also rots fruit. The unit holds the pathogens, the symptoms that tell them apart, the
-conditions of wetness and the management, as fact sheets of Ohio State University state them.
+conditions of wetness and the management, as fact sheets of Ohio State University state them. The section Second sources adds a publication of the University of Florida.
 
 ## Common traits
 
@@ -68,12 +68,26 @@ conditions of wetness and the management, as fact sheets of Ohio State Universit
 | chemical | none named; the source refers to a regional spray guide that was not read | n/a |
 | biological | none stated | n/a |
 
+## Second sources
+
+These statements of the University of Florida concern the annual winter production.
+
+- Leaf scorch is told from common leaf spot by the centres of the blotches, which stay purple or turn slowly to a small
+  brownish centre [W584.q04].
+- Leaf scorch is favored by long leaf wetness, frequent rain and 15 to 25 °C [W584.q05]. This adds a temperature range that the
+  Ohio fact sheets do not state.
+- Early leaf blight can hardly be told from common leaf spot [W584.q06]; later the spots become V-shaped with a light brown
+  centre and a darker outer zone [W584.q07], which agrees with Ohio [W302.q48].
+- Pink and red fruit are mostly affected by leaf blight, first with round, light pink, water-soaked lesions [W584.q08].
+
 ## Limits
 
-- The unit rests on fact sheets of one author for the perennial open-field plantings of Ohio; renovation after harvest is a
+- The sections before Second sources rest on fact sheets of one author for the perennial open-field plantings of Ohio; renovation after harvest is a
   practice of that system.
 - The fact sheets differ on leaf blight: one states that no variety has reported resistance [W302.q51], the other that varieties
   appear to differ in susceptibility while specific information is generally not available [W302.q66]. Both stand.
 - The fact sheets state no temperature range in degrees for either disease and name no fungicide.
 - No source read states leaf scorch or Phomopsis leaf blight for Korea; the Korean units on leaf spots are DIS_SNAKE_EYE and
   DIS_DOUBLE_SPOT.
+- The Florida publication [W584] lists the Ohio fact sheet of leaf diseases among its references, so the two are not
+  independent where they state the same.

@@ -1,0 +1,11 @@
+id	locator	quote
+W836.q01	part on frost, symptoms of low-temperature injury, (1) strawberry	茎葉及び肥大した果実は０℃でも被害はほとんど受けないが、幼果や雌ずいは０℃以下になると被害を受けやすくなる。
+W836.q02	part on frost, 2 (2) prevention by covers	外気温が－４℃以下に下がると、無加温ハウス内の気温は－１℃程度まで下がり
+W836.q03	part on frost, 2 (2) prevention by covers	トンネルについても外気温が－３℃に下がると、ビニル被覆だけでは－１℃程度になるので、マット類の保温資材をかけて３℃以上の温度を確保し低温障害を防止する。
+W836.q04	part on frost, 2 (1) prevention by the heater	停電時の電源確保、補助暖房器具等を確保しておく。
+W836.q05	part on snow, 3 vegetables, (1) common management	降雪後晴れたときには、ハウス内の温度が急激に上昇するとともに、光の透過量が増し、果実に高温障害や日焼け症状が発生しやすくなるので、換気に注意するとともに、必要に応じて遮光する。
+W836.q06	part on snow, 3 vegetables, (1) common management	茎葉の破損や地温低下等により根の活性が低下しているので、草勢回復のため状況に応じて液肥の施用や葉面散布を行う。
+W836.q07	part on snow, 3 vegetables, (1) common management	低温障害の程度が甚大な場合は、廃作とし次作の準備をする。
+W836.q08	part on snow, 3 vegetables, (2) strawberry	循環扇が導入されているハウスは、ハウス密閉時に稼働させ空気の流れを作る。
+W836.q09	part on snow, 3 vegetables, (2) strawberry	ハウス内が多湿になると灰色かび病、菌核病が発生しやすくなる。損傷した茎葉を摘除するとともに、病害予防のため天候の回復を待って、殺菌剤を散布する。
+W836.q10	part on power cuts, II 1 with a generator	停電が確認され次第、発電機を稼働する。稼働後は、制御装置が初期化されている場合があるので、設定を再確認する。

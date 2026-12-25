@@ -4,7 +4,7 @@ type: knowledge
 title: "Precooling of strawberries: methods, target temperatures and cooling time"
 status: draft
 domain: postharvest
-sources: [W240, W242, W245, W246, W249, W250, W254, W255]
+sources: [W240, W242, W245, W246, W249, W250, W254, W255, W908]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [POST_FRUIT_PHYSIOLOGY, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_DECAY_AND_MECHANICAL_INJURY, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CV_MAEHYANG]
+  related_to: [POST_FRUIT_PHYSIOLOGY, POST_STORAGE_TEMPERATURE_AND_SHELF_LIFE, POST_DECAY_AND_MECHANICAL_INJURY, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CV_MAEHYANG, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE]
 ---
 # Precooling of strawberries: methods, target temperatures and cooling time
 
@@ -105,4 +105,5 @@ The unit holds the methods, the targets, the cooling times and the conflicts bet
   life of Charlotte [W254.q11]; the two stand side by side.
 - The Florida circular is from 1998 and its publisher marks it as an archival copy; its air flow and its cooling time
   hold for the fiberboard flats and pallets it describes.
-- No source read states a precooling target or a cooling time for the cultivar Seolhyang in a Korean packing house.
+- No source read states a precooling target or a cooling time for the cultivar Seolhyang in a Korean packing house. A study on its coloring kept the firmness of
+  picking at 4 °C [W908.q11], which is a storage result and no target of precooling.

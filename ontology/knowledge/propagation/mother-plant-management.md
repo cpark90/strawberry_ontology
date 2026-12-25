@@ -4,7 +4,7 @@ type: knowledge
 title: "Management of the mother plant in the nursery"
 status: draft
 domain: propagation
-sources: [W140, W141, W145, W147, W148, W149]
+sources: [W140, W141, W145, W147, W148, W149, W674, W676, W869]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [PROP_RUNNER_PRODUCTION, PROP_NURSERY_CALENDAR, PROP_CERTIFIED_PLANTS, PROP_NURSERY_ANTHRACNOSE, ENV_NURSERY]
+  related_to: [PROP_RUNNER_PRODUCTION, PROP_NURSERY_CALENDAR, PROP_CERTIFIED_PLANTS, PROP_NURSERY_ANTHRACNOSE, ENV_NURSERY, PROP_COLD_STORAGE, BOT_DORMANCY_AND_CHILLING]
 ---
 # Management of the mother plant in the nursery
 
@@ -101,6 +101,24 @@ the care after planting, and the interval at which the flower trusses of the mot
   practice, in a publication of 2025 [W145.q06].
 - The trusses are cut with disinfected scissors, and not on a rainy or humid day [W145.q08].
 
+## Nutrient solution
+
+A trial with Maehyang compared EC 0.6, 1.2 and 1.8 dS/m for the mother plant [W674.q03] and concluded EC 0.6 [W674.q06]; a pot
+nursery of Seolhyang used EC 0.5 to 0.65 until late July and 0.4 from 1 August [W676.q01]. The volumes and the
+supply to daughter plants stand in the unit on nursery fertigation (`PROP_NURSERY_FERTIGATION`).
+
+## Storage of potted mother plants over winter
+
+A trial of the Strawberry Research Institute of Chungnam stored potted Seolhyang mother plants, sealed in polyethylene film from
+20 November [W869.q01].
+
+- Survival was 91 per cent with overwintering without cold store and 100 per cent at 0, -2 and -5 °C [W869.q02].
+- Daughter plants were most numerous after storage at -2 °C, 22.8 per plant [W869.q03]; at -5 °C the plant survived but growth
+  and daughter plants fell markedly [W869.q04].
+- Storage for 4 months gave vigorous mother plants and the most runners and daughter plants [W869.q05].
+- A substrate moisture of 30 to 50 per cent by mass gave the best growth and daughter plants [W869.q06]; below 10 per cent the
+  survival fell to 85 per cent [W869.q07].
+
 ## Limits
 
 - The planting dates differ between sources: March in W140, mid to late March in W147, late February to early March in W148,
@@ -111,4 +129,6 @@ the care after planting, and the interval at which the flower trusses of the mot
 - The nursery area is one sixth and one fifth of the cropping area within W147.
 - The headline of W145 holds for Miha and not for Goseul, where daily removal gave more daughter plants; the counts state no
   unit of area or of plants.
-- No source read states the nutrient solution strength for the mother plant, or the number of leaves kept on it.
+- The official guidance read for this unit states no nutrient solution strength; the strengths above are those of single trials.
+  No source read states the number of leaves kept on the mother plant.
+- The storage trial is one cultivar and one site; a planting date later than that of the trial changes the date of lifting from the store.

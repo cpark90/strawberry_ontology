@@ -4,7 +4,7 @@ type: knowledge
 title: "Yield per plant and per area of greenhouse strawberries in Korea"
 status: draft
 domain: harvest
-sources: [W251, W252, W253]
+sources: [W251, W252, W253, W286]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD, CROP_PLANTING_DENSITY, CV_SEOLHYANG]
+  related_to: [HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD, CROP_PLANTING_DENSITY, CV_SEOLHYANG, MKT_LABOR_HOURS_BY_WORK_STEP, HARV_PICKING_RATE_AND_MISSED_FRUIT, MKT_AREA_PRODUCTION_AND_YIELD_KOREA]
 ---
 # Yield per plant and per area of greenhouse strawberries in Korea
 
@@ -46,6 +46,7 @@ are gross receipts, yield, price, operating cost and income [W253.q02].
 ## National area and production
 
 - The agency stated in 2020 an area of about 6,000 ha and a production of 200,000 t a year for Korea [W252.q01].
+  The official statistic counts 5,683 ha and 163,646 t for 2020 [W286.q14].
 - Elevated hydroponic culture has a harvest period that is more than a month longer than that of soil culture, and a
   higher productivity [W252.q05].
 
@@ -57,5 +58,7 @@ are gross receipts, yield, price, operating cost and income [W253.q02].
   yield by cropping type is therefore not stated by a source read.
 - The yield per plant of [W251] covers the first four clusters of one season and one site; it is no yield of a whole
   season, and the trial does not convert it to an area.
-- No source read states the labor hours of the strawberry crop per 10 a or the share of harvest in them.
+- The labor hours per 10 a and the share of harvest in them stand in the unit MKT_LABOR_HOURS_BY_WORK_STEP.
 - A price and an income are dated market facts of the survey year and are read again after the cycle of the source.
+- The production of 200,000 t is a round figure of a magazine page [W252.q01] and stands about 22 percent above the statistic of 2020 [W286.q14], computed here. The statistic is used where
+  a number is needed.

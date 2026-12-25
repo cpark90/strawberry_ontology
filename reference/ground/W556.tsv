@@ -1,0 +1,22 @@
+id	locator	quote
+W556.q01	2.1 Greenhouse	six identical compartments at Wageningen University & Research, Bleiswijk, The Netherlands. Each compartment measured 96 m2 floor area
+W556.q02	2.2 Teams	A sixth greenhouse compartment (303) was manually controlled by Dutch growers and served as a reference.
+W556.q03	2.2 Teams	varying from conditional, rule-based algorithms, to data enabled predictive control (DeePC), long short-term memory networks (LSTM), bidirectional LSTM, reinforcement learning, and imitation learning
+W556.q04	2.3 Sensors	Both setpoints for control of equipment and measured data were exchanged at a 5-min-interval.
+W556.q05	2.4 Crop	The first harvest was on 13 February 2020, and the last harvest was for all teams set to 29 May 2020.
+W556.q06	Table 3, total costs, total income, net profit in €/m2	306 26.07 37.22 6.86 | 302 25.04 35.27 6.27 | 305 28.64 35.09 3.59 | 304 25.36 33.00 3.35 | 301 29.58 36.73 3.19 | 303 29.38 35.56 3.10
+W556.q07	3.5 Economic Result	Net profit ranged from 3.10 to 6.86 €/m2. All AI operated greenhouses were able to reach higher net profits than the reference.
+W556.q08	3.4 Resource Use Efficiency	Reference growers (303) ranked lowest in resource use efficiency with a high usage of heating, water, and nutrients, but average usage of electricity and CO2
+W556.q09	4.4 Discussion of algorithms	none of the teams had implemented a fully autonomous AI based control yet. All teams used humans in the decision loop.
+W556.q10	4.4 Discussion of algorithms	The decision-making scheme of team 306 consisted of three managerial levels: strategic, tactical, and operational.
+W556.q11	4.4 Discussion of algorithms	Tactical decisions defined their climate strategy and generated 24-h baseline setpoints based on weather forecast, outputs of the strategic level, and indoor climate measurements.
+W556.q12	4.4 Discussion of algorithms	the team applied an irrigation control algorithm that related total solar radiation and the gradient water content (WC) in the slab after the last irrigation
+W556.q13	3.6 Performance Analysis	the response of net profit on the application of light is much stronger than the response of changes in CO2 dosing and temperature
+W556.q14	5 Conclusions	Objective is data needed on all aspects of growing since the lack of data hampers further development of AI and/or optimum control strategies.
+W556.q15	3.1 Climate and irrigation	a peak can be noted in compartment 305 in the middle of the growing period. Probably there was a short period where the control algorithm was not paying enough attention to the EC-control.
+W556.q16	2.4 Crop	The experiment was conducted with an indetermined type of cherry tomato crop.
+W556.q17	4.4 Discussion of algorithms	Greenhouse climate and crop photosynthesis respond rapidly to changes in control and external inputs, whereas crop growth and production respond comparatively slow to changes in control
+W556.q18	3.1 Climate and irrigation	The amount of irrigation water supplied varied between 533 L/m2 for compartment 302 to 832 L/m2 for compartment 304.
+W556.q19	4.4 Discussion of algorithms	Prior to the start of the greenhouse crop experiment, teams could explore, build, and train algorithms using a virtual greenhouse environment
+W556.q20	3.5 Economic Result	Lowest costs were realized by the second in ranking team, 302 (33.0 €/m2)
+W556.q21	2.8 Performance analysis	The virtual greenhouse crop production model consisted of a combination of a dynamic greenhouse climate model KASPRO [24] and a tomato crop model INTKAM

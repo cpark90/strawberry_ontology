@@ -4,7 +4,8 @@ type: knowledge
 title: "Picking method, time of day, picking interval and handling at the field"
 status: draft
 domain: harvest
-sources: [W240, W242, W245, W246, W249, W251, W252]
+sources: [W240, W242, W245, W246, W249, W251, W252, W773, W775]
+agreement: [W240, W775]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -14,7 +15,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [HARV_MATURITY_AND_COLORING_STAGE, POST_PRECOOLING, POST_DECAY_AND_MECHANICAL_INJURY, DIS_GRAY_MOLD]
+  related_to: [HARV_MATURITY_AND_COLORING_STAGE, POST_PRECOOLING, POST_DECAY_AND_MECHANICAL_INJURY, DIS_GRAY_MOLD, HARV_PICKING_RATE_AND_MISSED_FRUIT, POST_BRUISING_BY_DROP_PRESSURE_AND_VIBRATION]
 ---
 # Picking method, time of day, picking interval and handling at the field
 
@@ -89,10 +90,21 @@ interval that Korean sources state, and one Korean trial that compares picking a
 - Sorting is done by hand because the skin is weak, and injured fruit is removed at sorting since the injured part
   discolors or rots and affects other fruit [W249.q08].
 
+## Second sources
+
+- In one package of a Korean trial gray mold started from handprints on the fruit [W773.q04]; a disposable plastic glove over the work glove at picking and
+  sorting keeps the spores off the fruit [W773.q05].
+- An older study, cited by an American paper, found losses of 33.7 % after 8 days at 5 °C with a less careful picker and of 14.4 % with
+  a trained one [W775.q06].
+- The same paper calls the harvest the step at which losses are best kept low [W775.q13], which agrees with the first rule of the Rural
+  Development Administration, the least injury at picking [W240.q23].
+- Pressure bruises more than a blow [W775.q12], and bruising starts in the field, at picking and field packing [W775.q07].
+
 ## Limits
 
 - The source [W240] states no clock time for the end of picking and no fruit temperature limit; the times 07:00 and 15:00
   come from one trial in May with the cultivar Maehyang [W245.q01].
 - No source read states a picking interval in days for each month; the interval of 2 to 3 days is the practice of one
   trial, not a recommendation [W251.q06].
-- No source read states the labor hours of picking per area.
+- The labor hours of picking per area stand in the unit MKT_LABOR_HOURS_BY_WORK_STEP, and the rate per hour in the unit
+  HARV_PICKING_RATE_AND_MISSED_FRUIT.

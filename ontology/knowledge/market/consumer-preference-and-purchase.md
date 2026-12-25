@@ -4,7 +4,7 @@ type: knowledge
 title: "Consumer preference and purchase behavior for strawberry in Korea"
 status: draft
 domain: market
-sources: [W280, W282, W283, W284, W290, W292, W295, W299]
+sources: [W280, W282, W283, W284, W290, W292, W295, W299, W798]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [MKT_WHOLESALE_PRICE_THROUGH_THE_SEASON, MKT_CONSUMPTION_TRADE_AND_PROCESSING, CV_SEOLHYANG, CV_KUEMSIL, CV_KINGSBERRY, CV_ARIHYANG, POST_QUALITY_MEASUREMENT]
+  related_to: [MKT_WHOLESALE_PRICE_THROUGH_THE_SEASON, MKT_CONSUMPTION_TRADE_AND_PROCESSING, CV_SEOLHYANG, CV_KUEMSIL, CV_KINGSBERRY, CV_ARIHYANG, POST_QUALITY_MEASUREMENT, DIST_ONLINE_AND_EARLY_MORNING_CHANNELS]
 ---
 # Consumer preference and purchase behavior for strawberry in Korea
 
@@ -96,6 +96,12 @@ Survey of 2025-12-05 to 2025-12-10, 1,000 persons. [W280.q22]
   acid. [W295.q10]
 - The mean willingness to pay is 5,930 won per 500 g, with a minimum of 4,000 and a maximum of 10,000 won. [W295.q11]
   [W295.q12]
+
+## Place of purchase, all food
+
+- In 2025, 16.3 percent of the households in Korea buy food mainly online, against 9.7 percent the year before [W798.q01]; with a head of household in the forties or younger it is 30.4 percent [W798.q02].
+- Asked for their response to higher food prices, the main buyers of food named buying less of an item whose price rose much in 22.6 percent of the answers, with several answers allowed [W798.q05].
+- The survey speaks of all food and not of strawberry.
 
 ## Limits
 

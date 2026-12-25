@@ -4,7 +4,7 @@ type: knowledge
 title: "Treatments of the nursery that induce flower buds"
 status: draft
 domain: propagation
-sources: [W141, W146, W147, W151, W153, W154, W155, W158]
+sources: [W141, W146, W147, W151, W153, W154, W155, W158, W877]
 confidence: moderate
 applies_to:
   system: [nursery]
@@ -92,6 +92,16 @@ cultivar.
 | W155 | Temperature acts more strongly than day length, and day length acts as a support [W155.q02] |
 | W158 | The initiation of flower buds is controlled primarily by photoperiod and to a much lesser degree by temperature [W158.q23]; the optimal day length for short-day cultivars is generally 8 to 12 hours, and photoperiod counts more at temperatures above 15 °C [W158.q24] |
 
+## Second sources
+
+A trial on rain-sheltered pot transplants of Seolhyang supplied a solution of EC 0.8 dS/m and stopped it at dates from
+25 July to 5 September [W877.q01].
+
+- The early stop advanced budding, flowering and harvest of the first cluster [W877.q02].
+- Supply continued after mid August delayed the harvest by more than two weeks [W877.q03].
+- The marketable yield per plant to the end of January and of February after a stop on 25 July was 71 and 12 per cent above that
+  after a stop on 5 September [W877.q04].
+
 ## Limits
 
 - W155 and W158 disagree on whether temperature or day length leads; W155 cites Japanese and Korean studies, W158 studies of North American short-day cultivars. The two stand side by side.
@@ -102,3 +112,4 @@ cultivar.
 - The highland comparison is one season of an open-field nursery.
 - No source read states the leaf nitrogen content at which differentiation proceeds, or the response of the cluster number or of
   the yield to the interruption of nitrogen.
+- The trial published in 2013 favors a stop on 25 July; the schedule of W147 stops the supply from early August [W147.q12]. Both stand.

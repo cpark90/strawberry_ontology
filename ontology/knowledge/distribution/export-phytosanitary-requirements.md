@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [DIST_EXPORT_RESIDUE_LIMITS_AND_SUPPORT, DIST_LABELING_OF_ORIGIN_GRADE_AND_SAFETY, DIST_SHIPPING_PACKAGES_IN_TRADE, DIST_EXPORT_VOLUME_DESTINATIONS_AND_CULTIVARS, IPM_MONITORING_AND_ACTION_THRESHOLDS, CERT_GAP_CERTIFICATION]
+  related_to: [DIST_EXPORT_RESIDUE_LIMITS_AND_SUPPORT, DIST_LABELING_OF_ORIGIN_GRADE_AND_SAFETY, DIST_SHIPPING_PACKAGES_IN_TRADE, DIST_EXPORT_VOLUME_DESTINATIONS_AND_CULTIVARS, IPM_MONITORING_AND_ACTION_THRESHOLDS, CERT_GAP_CERTIFICATION, DIST_IMPORT_RULES_HONG_KONG_SINGAPORE_THAILAND]
 ---
 # Phytosanitary requirements for the export of Korean strawberries to Australia, Canada, the Philippines and Brazil
 
@@ -123,8 +123,8 @@ the four notices as read on 2026-12-25.
 ## Limits
 
 - The unit renders four destinations for which a strawberry notice was read. No such notice was read for Hong Kong,
-  Singapore, Thailand, Vietnam and Malaysia, the main destinations of the Korean fruit; their requirements are not stated
-  here.
+  Singapore, Thailand, Vietnam and Malaysia, the main destinations of the Korean fruit; what was read on the import rules of
+  Hong Kong, Singapore and Thailand stands in the unit DIST_IMPORT_RULES_HONG_KONG_SINGAPORE_THAILAND, and nothing was read for Vietnam and Malaysia.
 - The notices are the Korean procedures; the import conditions that the four countries publish themselves were not read.
 - The annexes of the notice for Australia on the management options for the spotted wing drosophila are rendered only by
   their headings.

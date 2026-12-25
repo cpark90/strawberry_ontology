@@ -1,0 +1,41 @@
+id	locator	quote
+W450.q01	Manual, Table 1	B 2 2,500 – 4,000
+W450.q02	Manual, Table 1	B 5 1,700 – 3,200
+W450.q03	Manual, Table 1	F 9 900 – 2,800
+W450.q04	Manual, Table 1	F 11 600 – 1,700
+W450.q05	Manual, Table 1, note	In 2016, NCDA&CS changed the NO3‐N analysis method on strawberry petioles from Ion Specific electrode (ISE) to continuous flow analysis. Petiole NO3‐N target ranges were re‐calibrated at that time to account for changes between the two methods.
+W450.q06	Manual, Table 2	N (%) 3.0 – 4.0
+W450.q07	Manual, Table 2	P (%) 0.2 – 0.4
+W450.q08	Manual, Table 2	K (%) 1.1 – 2.5
+W450.q09	Manual, Table 2	Ca (%) 0.1 – 1.5
+W450.q10	Manual, Table 2	Mg (%) 0.25 – 0.45
+W450.q11	Manual, Table 2	S (%) 0.15 – 0.40
+W450.q12	Manual, Table 2	Fe (ppm) 50 – 300
+W450.q13	Manual, Table 2	Mn (ppm) 30 – 300
+W450.q14	Manual, Table 2	Zn (ppm) 15 – 60
+W450.q15	Manual, Table 2	Cu (ppm) 3 – 15
+W450.q16	Manual, Table 2	B (ppm) 25 – 50
+W450.q17	Manual, Table 2, note	Low leaf tissue concentrations of Ca are often associated with low pH soils. Low leaf concentrations of Fe are often associated with high pH soils.
+W450.q18	Manual, Post-planting fertilization, Nitrogen	Petiole NO3‐N levels represent a snapshot of N moving from the soil into the plant and are a better predictor of N needs than leaf tissue N.
+W450.q19	Manual, Post-planting fertilization, Nitrogen	Overfertilization can result in soft fruit, poor flavor, increased disease susceptibility and reduced yield.
+W450.q20	Manual, Post-planting fertilization, Sulfur	An elevated N:S can lead to poor assimilation of either of these nutrients and often causes yellowing of the leaves.
+W450.q21	Manual, Post-planting fertilization, Boron	Boron deficiency causes many symptoms, but among the most obvious are deformed berries, asymmetrical leaves, and stubby roots. If B is low or deficient, 0.125 lb B/acre will be recommended on the soil test report.
+W450.q22	Manual, Post-planting fertilization, Boron	Be careful to apply only the recommended amount of B as the line between B sufficiency and B toxicity is very narrow.
+W450.q23	Manual, Strawberry tissue sampling, Sample collection	MRMLs are fully expanded and consist of one petiole (leaf stalk) with three leaflets. They are usually located three to five leaves back from the growing point.
+W450.q24	Manual, Strawberry tissue sampling, Sample collection	Collect a trifoliate leaf with petiole from 20 to 25 plants randomly selected within a uniform area for a representative sample.
+W450.q25	Manual, Strawberry tissue sampling, Sample collection	collect samples before noon on noncloudy days. Solar exposure strongly effects petiole nitrate‐nitrogen levels in strawberry tissues.
+W450.q26	Manual, Strawberry tissue sampling, Sample collection	Immediately detach petioles from the trifoliate leaves. This action stops nutrient transfer between the two plant parts, which are analyzed separately and for different purposes.
+W450.q27	Manual, Strawberry tissue sampling, Sample submission	When submitting diagnostic samples, be sure to collect both “good” and “bad” plant tissue and soil samples for comparison.
+W450.q28	Manual, Strawberry tissue sampling	Growers should submit strawberry tissue samples every two weeks throughout the blooming and fruiting stages.
+W450.q29	Manual, Tips	Ship samples to the lab in a paper bag or envelope within 24 hours. Do not use plastic bags as they will speed plant tissue decay.
+W450.q30	Manual, Land preparation, Apply lime	The target soil pH for strawberries is 6.0 for mineral soils (most soils), 5.5 for mineral/organic soils, and 5.0 for organic soils.
+W450.q31	Press release 2023-03-07, Magnesium	Deficient magnesium causes yellowing between the veins of the older mature leaves and then progressing to the leaf edges.
+W450.q32	Press release 2023-03-07, Magnesium	Injections of 7-10 lbs. of Epsom salts per acre per week is generally sufficient to adequately supply both magnesium and sulfur throughout the production season.
+W450.q33	Press release 2023-03-07, Boron	8% of strawberry samples were below the critical concentration of 22 ppm boron.
+W450.q34	Press release 2023-03-07, Boron	boron toxicity presents as scorching of the leaf edges
+W450.q35	Press release 2023-03-07, Sulfur	When N:S is greater than 18:1, it can lead to poor utilization of either or both nitrogen and sulfur, even when tissue levels of these nutrients are sufficient.
+W450.q36	Manual, Table 2	P (%) 0.2 – 0.4 10 lb P2O5/A
+W450.q37	Manual, Table 2	Mg (%) 0.25 – 0.45 1‐2 lb Mg /A
+W450.q38	Manual, Table 2	Zn (ppm) 15 – 60 0.125 lb Zn/A
+W450.q39	Manual, Table 2	Mn (ppm) 30 – 300 0.125 lb Mn/A
+W450.q40	Manual, Table 2	Cu (ppm) 3 – 15 0.125 lb Cu/A

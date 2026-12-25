@@ -4,7 +4,7 @@ type: knowledge
 title: "Open-field annual hill plasticulture: site, bed, planting, fertigation and harvest"
 status: draft
 domain: cropping-systems
-sources: [W175]
+sources: [W175, W709]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [us]
 relations:
-  related_to: [CROP_OPEN_FIELD_MATTED_ROW, CROP_OPEN_FIELD_COLD_PROTECTION, CROP_SOIL_DISINFESTATION, CROP_ROTATION_AND_COVER_CROPS, CROP_PLANTING_DENSITY, CROP_CROPPING_TYPES]
+  related_to: [CROP_OPEN_FIELD_MATTED_ROW, CROP_OPEN_FIELD_COLD_PROTECTION, CROP_SOIL_DISINFESTATION, CROP_ROTATION_AND_COVER_CROPS, CROP_PLANTING_DENSITY, CROP_CROPPING_TYPES, CROP_WEED_CONTROL_FIELD, CROP_OPEN_FIELD_CALIFORNIA, CROP_PLASTIC_MULCH_COLOUR]
 ---
 # Open-field annual hill plasticulture: site, bed, planting, fertigation and harvest
 
@@ -89,6 +89,23 @@ The guide gives the expected marketable yield of the cultivar Chandler by spacin
 | 14 inches (36 cm) | 15,000 (37,100 per ha) | 15,000 lb per acre (16,800 kg per ha) | 22,500 lb per acre (25,200 kg per ha) | [W175.q28] [W175.q29] [W175.q30] |
 | 16 inches (41 cm) | 14,000 (34,600 per ha) | 14,000 lb per acre (15,700 kg per ha) | 21,000 lb per acre (23,500 kg per ha) | [W175.q28] [W175.q29] [W175.q30] |
 
+## Second sources: Florida
+
+The production handbook of the University of Florida gives the dates and the layout of the same system for a winter crop.
+
+| quantity | Florida | the Southeast, first source | ground |
+|---|---|---|---|
+| planting, north Florida | September 20 to October 15 | late September to the middle or the end of October | [W709.q01] [W175.q31] |
+| planting, central Florida | September 25 to October 25 | the same | [W709.q02] [W175.q31] |
+| planting, south Florida | October 1 to November 1 | the same | [W709.q03] [W175.q31] |
+| distance between beds | 48 to 60 inches (122 to 152 cm) | 5 to 6 feet (152 to 183 cm) as row width | [W709.q04] [W175.q22] |
+| spacing in the row | 12 to 16 inches (30 to 41 cm) | 12 to 16 inches (30 to 41 cm) | [W709.q05] [W175.q25] |
+| distance between the rows | 12 to 14 inches (30 to 36 cm) | 12 to 16 inches (30 to 41 cm) | [W709.q06] [W175.q25] |
+| plants per acre | 16,000 to 20,000 (39,500 to 49,400 per ha) | 14,000 to 17,500 (34,600 to 43,200 per ha) | [W709.q08] [W175.q28] |
+| days to the first ripe fruit | 35 to 50 | not stated | [W709.q07] |
+
+The sources agree on the spacing. Florida sets its beds closer and so reaches more plants per acre, and its crop ripens in winter without the dormant phase of the first source.
+
 ## Limits
 
 - The unit speaks for the southeastern United States and for short-day cultivars such as Chandler and Camarosa. No source read describes open-field culture in Korea beyond its months of harvest, so no date, rate or yield of this unit is a Korean value.
@@ -97,3 +114,4 @@ The guide gives the expected marketable yield of the cultivar Chandler by spacin
 - Fumigation, mulch film, cover crops and rotation of this system stand in `CROP_SOIL_DISINFESTATION` and `CROP_ROTATION_AND_COVER_CROPS`; the protection against cold in `CROP_OPEN_FIELD_COLD_PROTECTION`.
 - The fertility tables of the appendix of the guide and its chapter on cultivars and economics were not read and are not rendered.
 - The guide addresses conventional production; its statements on fumigants exclude organic production, and it gives no separate programme for an organic field in the passages read.
+- The remark that the crop of Florida ripens in winter follows from its planting dates and its 35 to 50 days to the first ripe fruit; the chapter gives no harvest calendar in the parts read.

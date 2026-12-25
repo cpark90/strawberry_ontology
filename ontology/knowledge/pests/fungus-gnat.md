@@ -4,8 +4,8 @@ type: knowledge
 title: "Fungus gnat"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W593]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [IPM_FUNGUS_GNAT_BIOLOGICAL_CONTROL]
 ---
 # Fungus gnat
 
@@ -64,6 +66,24 @@ This section covers the induction of disease.
   products for the fungus gnat [PDF1.p114.q03]; the environment-friendly list includes natural enemies (entomopathogenic
   nematodes, the aculeifer predatory mite and a brown rove beetle) next to product names, which are not reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+The values come from Bradysia difformis collected in strawberry houses and reared in the laboratory at 10 to 30 °C.
+
+| temperature (°C) | egg (days) | larva (days) | pupa (days) | female adult life (days) | source |
+|---|---|---|---|---|---|
+| 10 | 13.1 | 34.3 | 2.0 | 10.1 | [W593.q03], [W593.q05] |
+| 15 | 7.7 | 25.6 | 6.9 | 8.2 | [W593.q03], [W593.q05] |
+| 20 | 3.5 | 13.2 | 4.2 | 5.2 | [W593.q03], [W593.q05] |
+| 25 | 3.8 | 14.7 | 4.3 | 3.2 | [W593.q03], [W593.q05] |
+| 30 | 4.1 | 15.5 | 3.9 | 3.0 | [W593.q03], [W593.q05] |
+
+- Development is fastest at 20 °C [W593.q04], where hatching, pupation and adult emergence are also highest [W593.q01].
+- A female lays most eggs at 20 °C, 144 on average [W593.q02]; this lies within the 100 to 300 of [PDF1.p097.q02].
+- At 30 °C adult emergence falls to 35.0%, and at 10 °C no adult emerges [W593.q06].
+- Larvae and adults can carry pathogens such as Botrytis, Fusarium, Pythium and Verticillium and so add indirect damage
+  [W593.q07].
 
 ## Source images
 
@@ -173,3 +193,6 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The product names of PDF1 p97 and p114 are not reproduced in this unit; the ground records hold the original wording.
 - The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
   scientific names.
+- The development data are laboratory values on artificial media [W593.q03]; no source read states them on a strawberry
+  substrate.
+- The pupal period at 10 °C is shorter than at higher temperatures in the source [W593.q03]; the value stands as stated.

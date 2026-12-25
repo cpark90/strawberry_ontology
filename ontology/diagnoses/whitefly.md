@@ -4,8 +4,8 @@ type: diagnosis
 title: "Whitefly risk"
 status: draft
 aliases: [DGN_WHITEFLY]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W220]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  grounded_in: [PEST_WHITEFLY]
+  grounded_in: [PEST_WHITEFLY, IPM_WHITEFLY_MANAGEMENT]
   consumes: [terms]
 ---
 # Whitefly risk
@@ -78,6 +78,16 @@ in the registry [`../entities/features.md`](../entities/features.md).
 - **Drench**: about 10 days after transplanting, an insecticide is drenched at a rate of 1 g per pyeong [PDF1.p098.q11].
 - **Heavy occurrence**: in the period of heavy occurrence, the spray is applied 3 times at intervals of 4 days
   [PDF1.p098.q12].
+
+## Measures by practice
+
+The table states for which practice a measure of the further sources stands. A measure of the section above that names a product is used under a practice only where the register or the certifier permits it.
+
+| practice | measure | source |
+|---|---|---|
+| organic | releases of Encarsia formosa into hot spots at low to moderate numbers | [W220.q38] |
+| organic | narrow range oil, azadirachtin, Isaria, Beauveria or insecticidal soap | [W220.q46] |
+| all | topping of old leaves in spring in summer plantings and taking the cut material out of the field | [W220.q43] [W220.q44] |
 
 ## Limits
 

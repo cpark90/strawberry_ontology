@@ -4,7 +4,7 @@ type: knowledge
 title: "Fertilization"
 status: draft
 domain: substrate
-sources: [PDF2]
+sources: [PDF2, W494, W496, W497, W499, W505, W506, W722, W724]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION, SUB_ROOT_TEMPERATURE, SUB_EC, CROP_SOIL_FERTIGATION, NUT_FERTILIZER_MATERIALS_AND_SALT_INDEX, NUT_NUTRIENT_SOLUTION_CALCULATION]
 ---
 # Fertilization
 
@@ -112,6 +114,28 @@ on several elements (PDF2 p39 to p46).
 - **Corrective fertilization**: the general principles of corrective fertilization (PDF2 p20, p36) are the ground of knowledge
   for the direction in which an excess or a shortage of EC and nutrients is corrected.
 
+## Second sources
+
+- **Over-fertilization**: the survey of 435 strawberry greenhouses found a mean of 910 mg/kg of available phosphate against an
+  optimum of 350 to 450 [W496.q03] [W496.q02], and only 5.3 % of the samples within it [W496.q04]. This agrees with
+  [PDF2.p013.q04], that protected strawberries receive more fertilizer than is adequate.
+- **Standard amount in Korea**: 9.6 kg of N, 4.9 kg of P2O5 and 7.4 kg of K2O per 1,000 square metres for the protected
+  strawberry [W497.q01]. The first source gives no amount. The split into base and top fertilizer and the field amounts are in
+  [soil-standards-and-fertilizer-recommendation.md](soil-standards-and-fertilizer-recommendation.md).
+- **Amount in North Carolina**: about 120 lb of nitrogen per acre in the season, half of it before planting [W499.q05].
+- **Salt from the base fertilizer**: 90 lb of nitrogen per acre in two bands on a bed of 52 inches can raise the salinity of the
+  root zone by 3.4 dS/m by calculation [W494.q05]. This supports the statement that an excess is harmful [PDF2.p016.q09].
+- **Supply in balance with the uptake**: North Carolina adjusts the fertigation by a tissue analysis every two weeks [W499.q13].
+  The method differs from the measurement of pH and EC of the root zone of [PDF2.p016.q10]; the aim is the same.
+- **Low temperature**: a low root temperature lowered the fresh weight of root and shoot of Akihime in aeroponics [W506.q03],
+  which agrees in direction with the loss of vigor of [PDF2.p018.q07]. In deep flow culture of Tochiotome [W505.q06] 10 °C
+  raised the root biomass against 20 °C [W505.q02], which does not agree. Neither source measured the uptake of nutrients.
+- **Salt of the fertilizer**: potassium chloride has a salt index of 116 and potassium sulfate of 46 [W724.q01] [W724.q02]. That
+  the choice of the fertilizer bears on the injury by an excess of [PDF2.p016.q09] is a conclusion of this unit; the table is in
+  [fertilizer-materials-and-salt-index.md](../nutrients/fertilizer-materials-and-salt-index.md).
+- **Error in the concentrate**: PDF2 p39 names a wrong calculation as a cause of a wrong EC. The steps of the calculation [W722.q01] [W722.q03] are
+  in [nutrient-solution-calculation.md](../nutrients/nutrient-solution-calculation.md).
+
 ## Limits
 
 - **Reconstructed words**: in the statement of PDF2 p36 on correction without a diagnosis, the words for the cause and for the
@@ -121,3 +145,7 @@ on several elements (PDF2 p39 to p46).
 - **Crop of the data**: the data on uptake by soil temperature are for the tomato, and the data on the uptake of P are for the
   chrysanthemum; they are not data on the strawberry.
 - **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
+- **Uptake by temperature**: the second sources measured growth and not uptake, so the data on uptake remain those of the
+  tomato.
+- **Standard amounts at second hand**: W497 reproduces the standard of the Rural Development Administration; the original was not
+  reached.

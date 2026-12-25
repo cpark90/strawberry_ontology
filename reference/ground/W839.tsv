@@ -1,0 +1,13 @@
+id	locator	quote
+W839.q01	4 method	省エネ 1 区はハウス内温度を午前及び午後ともに 27 ℃とし、炭酸ガスを 6 時から 16 時まで 1000ppm となるよう施用し、最低夜温を 5 ℃とした。
+W839.q02	4 method	慣行区は午前 27 ℃ 、午後 23 ℃とし、最低夜温を 8 ℃とした。
+W839.q03	table 1, saving 1: yield early, middle, late, total, ratio	312 637 344 1293 112
+W839.q04	table 1, saving 2: yield early, middle, late, total, ratio	298 674 369 1341 117
+W839.q05	table 1, usual: yield early, middle, late, total, ratio	273 512 365 1150 100
+W839.q06	table 2, saving 1: cooling, heating, subtotal, heater, carbon dioxide, total, ratio	8.7 1.4 10.1 1.7 43.8 55.6 78
+W839.q07	table 2, saving 2: cooling, heating, subtotal, heater, carbon dioxide, total, ratio	8.7 4.0 12.7 9.6 41.7 64.0 90
+W839.q08	table 2, usual: heater, carbon dioxide, total, ratio	63.5 7.9 71.4 100
+W839.q09	4 method	電照は 11 月 22 日から 3 月 20 日まで日没後 2 時間の日長延長処理を行った。
+W839.q10	4 method	省エネ 2 区はハウス内温度および炭酸ガス濃度を省エネ 1 区と同様とし、最低夜温を 8 ℃とした。
+W839.q11	1 summary	蓄熱水槽を栽培ベッドの下に配置し、ヒートポンプにより昼間に蓄熱し夜間に放熱する蓄熱式環境制御システムにより
+W839.q12	5 results, (1)	炭酸ガス濃度はおよそ 800 ～ 1900ppm の範囲に管理されたが

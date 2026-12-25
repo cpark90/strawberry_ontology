@@ -4,8 +4,8 @@ type: knowledge
 title: "Whitefly"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W592]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -13,6 +13,8 @@ applies_to:
   stage: [undetermined]
   cultivar: [undetermined]
   region: [kr]
+relations:
+  related_to: [IPM_WHITEFLY_MANAGEMENT]
 ---
 # Whitefly
 
@@ -55,6 +57,19 @@ This section covers vectoring.
   whitefly parasitoid wasp and a second parasitoid wasp) next to a product name, which is not reproduced here.
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
+## Second sources
+
+The statements of Jeju concern the greenhouse whitefly (Trialeurodes vaporariorum) in raised-bed hydroponic strawberry
+[W592.q01], [W592.q10].
+
+- The greenhouse whitefly occurs in the nursery and on hosts outside the house, and moves into the house from September just
+  after planting [W592.q07]; it enters from outside more than it arises inside [W592.q08].
+- Farmers usually notice it only by sooty mould [W592.q09].
+- On yellow sticky traps the three flying pests of the trial show a clumped distribution [W592.q02]; an estimate of 4.0 insects
+  per trap takes at least 10 traps for the greenhouse whitefly [W592.q03].
+- One trap per 200 square metres just after planting is stated as reasonable [W592.q04], 10 cm above the plants and read every
+  7 days [W592.q05].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -90,3 +105,5 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The product names of PDF1 p114 are not reproduced in this unit; the ground records hold the original wording.
 - The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
   scientific names.
+- The second source concerns the greenhouse whitefly and not the tobacco whitefly of the first source. No source read states the
+  development time of the tobacco whitefly on strawberry.

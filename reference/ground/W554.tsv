@@ -1,0 +1,21 @@
+id	locator	quote
+W554.q01	1 Introduction	MPC methods demand high computational efforts, which becomes more pressing for high-fidelity models and long-term horizons.
+W554.q02	1 Introduction	RL learns (near-)optimal control policies offline from numerous interactions with a simulation model.
+W554.q03	2.3 Controller	Lamps (ulamp) are on between 00:00-18:00, unless outdoor radiation exceeds 400 W m−2, or the predicted outdoor global solar radiation sum over the day is above 10 MJ m−2 d−1.
+W554.q04	2.3 Controller	is injected during the light period whenever the concentration drops below 800 ppm (P-controlled).
+W554.q05	2.3 Controller	is applied whenever the indoor temperature drops below the target set-point, 19.5°C during the light period or 16.5°C during the dark period (P-controlled).
+W554.q06	2.3 Controller	are opened whenever the indoor temperature is 5°C above the target set point or if the indoor relative humidity is over 85%. Vents are closed if the indoor temperature is 1 °C below the target set point (both P-controlled).
+W554.q07	2.3 Controller	are closed if the outdoor temperature is below 5°C during the day and below 10°C at night. Screens are opened if the indoor temperature is 4°C above the target set-point or when the indoor relative humidity is over 85%.
+W554.q08	2.1 GreenLight model	is the state of the greenhouse model consisting of indoor climate and crop variables
+W554.q09	5.2 RL for greenhouse production control	RL-based controllers outperform the rule-based baseline across the entire range of uncertainty values.
+W554.q10	5.2 RL for greenhouse production control	the high electricity cost of supplementary lighting outweighed its revenue benefits and thus minimized its usage
+W554.q11	5.2 RL for greenhouse production control	Tuning the control rules from subsection 2.3 would yield a more competitive baseline.
+W554.q12	5.2 RL for greenhouse production control	The reported controller performance should be interpreted as an upper limit since accurate input measurement and complete knowledge of the weather trajectory were assumed.
+W554.q13	4.2 RL under parametric uncertainty	The goal of the controllers was maximizing EPI while minimizing state constraint violations over 60 consecutive days.
+W554.q14	3.2 Reward function	The EPI was defined by revenue, driven by tomato fruit growth, minus resource consumption, resulting from boiler activation, CO2 injection, and turning on the lights.
+W554.q15	5.2 RL for greenhouse production control	This could result from the delayed effect of opening the roof ventilation on humidity.
+W554.q16	4.2 RL under parametric uncertainty	The weather remained fixed during training and testing.
+W554.q17	2.1 GreenLight model, equation 1	xk+1 = f(xk, uk, dk, p), x ∈ R28, u ∈ R8, d ∈ R10, p ∈ R208
+W554.q18	2.3 Controller	These rule-based controllers can serve as a baseline for RL-based controllers.
+W554.q19	3.2 Reward function	The final reward combines the EPI reward and the linear penalty function
+W554.q20	2.3 Controller	are closed if the lamps are on during the dark period

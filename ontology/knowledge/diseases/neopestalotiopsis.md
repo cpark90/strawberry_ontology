@@ -4,7 +4,8 @@ type: knowledge
 title: "Neopestalotiopsis leaf spot and fruit rot (Pestalotia)"
 status: draft
 domain: diseases
-sources: [W309]
+sources: [W309, W582, W569]
+agreement: [W309, W582]
 confidence: moderate
 applies_to:
   system: [open-field, nursery]
@@ -12,7 +13,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [transplanting, establishment, vegetative, fruiting, harvest]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, kr]
 relations:
   related_to: [DIS_ANTHRAX, DIS_LEAF_SCORCH_LEAF_BLIGHT, DIS_SNAKE_EYE, DIS_CROWN_ROT, PROP_CERTIFIED_PLANTS]
 ---
@@ -23,7 +24,8 @@ relations:
 Neopestalotiopsis species cause leaf spot, fruit rot and a root and crown rot of strawberry; an aggressive form caused severe
 outbreaks in Florida from 2018, linked to the nursery source of the transplants. The unit holds the pathogen, the symptoms on
 fruit, leaves, roots and crowns, the conditions of temperature and rain, the spread, and the cultural and chemical management, as
-the extension service of the University of Florida states them.
+the extension service of the University of Florida states them. The section Second sources adds North Carolina and a Korean
+report of a crown and root rot.
 
 ## Pathogen and outbreaks
 
@@ -68,9 +70,33 @@ the extension service of the University of Florida states them.
 | chemical | isolates of the new Neopestalotiopsis are resistant to strobilurin fungicides | [W309.q18] |
 | biological | none stated | n/a |
 
+## Second sources
+
+Occurrence in Korea:
+
+- Crown and root rot of strawberry was reported in greenhouses of Sancheong and Hamyang in June 2019 [W569.q01], caused by
+  Neopestalotiopsis clavispora [W569.q03].
+- The infected plants showed browning rot of the inner crown and root, delayed development, lack of growth and poor rooting
+  [W569.q02]. The disease stayed within 5% in the fields observed [W569.q04].
+
+North Carolina:
+
+- Leaf spots are often the first visible sign in newly planted fields, in autumn and winter [W582.q01]; infected plants often
+  look healthy at planting [W582.q04].
+- Crown rot reddens older leaves, stunts and mottles new leaves and ends in wilt and death [W582.q03].
+- A diagnosis needs culture or a moist chamber with microscopy [W582.q02].
+- Spread in the field is likely by rain splash, wind, hands, clothing and equipment, with infection in long leaf wetness
+  [W582.q05].
+- Where clean plants were used the next year, infested fields showed little or no disease [W582.q06].
+- Disease-free plants are the primary measure, and no resistant cultivar is known [W582.q07]. This agrees with Florida that all
+  commercial cultivars are susceptible [W309.q20].
+- Wet plants are not handled, and hands, clothing, boots and tools are kept clean [W582.q08]; problem fields are worked last
+  [W582.q09]; diseased plants are removed with crown and roots [W582.q10].
+
 ## Limits
 
-- The unit rests on one source of Florida for the annual open field and its nurseries. The fungicides named are results of
+- The sections before Second sources rest on one source of Florida for the annual open field and its nurseries. The fungicides named are results of
   trials; the source states that none is labeled against the disease, and none is a registration for Korea.
-- No source read states the occurrence of the disease in Korea, a wetness duration in hours or a cultivar of Korea.
+- No source read states a wetness duration in hours or a reaction of a Korean cultivar.
 - The source states its temperatures in degrees Fahrenheit and Celsius; the unit holds the Celsius values.
+- The Korean report names a crown and root rot and no leaf spot or fruit rot [W569.q03]; no source read states the leaf spot or the fruit rot for Korea.

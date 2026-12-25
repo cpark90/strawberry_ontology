@@ -4,8 +4,8 @@ type: diagnosis
 title: "Anthracnose risk"
 status: draft
 aliases: [DGN_ANTHRAX]
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142, W562, W567, W568, W871]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  grounded_in: [DIS_ANTHRAX]
+  grounded_in: [DIS_ANTHRAX, IPM_MICROBIAL_AND_NATURAL_MATERIALS]
   consumes: [terms]
 ---
 # Anthracnose risk
@@ -40,6 +40,12 @@ diseases gives a growth temperature of 28 to 32 °C (PDF1 p110).
 - **Nitrogen bias and residue**: the risk rises when the fertilization is biased toward nitrogen in the basal and the top
   dressing, and when plant residue and diseased fruit are abundant in the field [PDF1.p089.q01].
 
+Conditions of further sources:
+
+- The Korean agency names a hot, humid condition of 25 to 30 °C [W142.q03].
+- The crown rot pathogens grow best above 25 °C (Florida) [W562.q01].
+- A crown cut lengthwise shows a firm, reddish-brown rot [W562.q05]. Requires observation (`OBS_CROWN_CUT`).
+
 | cond | polarity | terms | stat | strength | origin | basis | wording | group |
 |---|---|---|---|---|---|---|---|---|
 | `C1` | supports | `any:air-temp.anthracnose-outbreak & any:rh.excess` | mean | undetermined | n/a | n/a | none | `hot-humid-period` |
@@ -56,6 +62,11 @@ diseases gives a growth temperature of 28 to 32 °C (PDF1 p110).
 | `C12` | supports | `obs:OBS_SYMPTOM_PATTERN=sunken-fruit-spots` | mean | undetermined | n/a | n/a | none | `C12` |
 | `C13` | supports | `obs:OBS_SYMPTOM_PATTERN=runner-blackish-brown-dots` | mean | undetermined | n/a | n/a | none | `C13` |
 | `C14` | supports | `obs:OBS_SYMPTOM_PATTERN=petioles-reddened & obs:OBS_CROWN_CUT=crown-browned` | mean | undetermined | n/a | n/a | none | `C14` |
+| `C15` | supports | `any:air-temp.anthracnose-agency & any:rh.excess` | mean | undetermined | n/a | n/a | none | `hot-humid-period` |
+| `C16` | supports | `any:air-temp.anthracnose-florida` | mean | undetermined | n/a | n/a | none | `hot-humid-period` |
+| `C17` | supports | `obs:OBS_CROWN_CUT=firm-reddish-brown-rot` | mean | undetermined | n/a | n/a | none | `C17` |
+
+The ground records that state the added rows: `C15` [W142.q03]; `C16` [W562.q01]; `C17` [W562.q05].
 
 The ground records that state the rows: `C1` [PDF1.p089.q06]; `C2` [PDF1.p089.q05]; `C3` [PDF1.p110.q06]; `C4` [PDF1.p021.q04];
 `C5` [PDF1.p089.q04]; `C6` [PDF1.p089.q02]; `C7` [PDF1.p089.q02]; `C8` [PDF1.p089.q11]; `C9` [PDF1.p089.q01]; `C10`
@@ -72,6 +83,8 @@ The ground records that state the rows: `C1` [PDF1.p089.q06]; `C2` [PDF1.p089.q0
 | `air-temp.anthracnose-mid-to-high` | `air-temp` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | "mid-to-high temperature" [PDF1.p021.q04]; no number |
 | `air-temp.anthracnose-hot` | `air-temp` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | a hot, humid environment that persists [PDF1.p089.q04]; no number |
 | `substrate-water.anthracnose-over-wet` | `substrate-water` | word | undetermined | undetermined | undetermined | undetermined | n/a | n/a | over-wet soil [PDF1.p089.q02]; no number |
+| `air-temp.anthracnose-agency` | `air-temp` | trapezoid | undetermined | 25 | 30 | undetermined | source | W142.q03 | hot and humid condition of the agency |
+| `air-temp.anthracnose-florida` | `air-temp` | right | undetermined | 25 | n/a | n/a | source | W562.q01 | growth best above 25 °C |
 
 ## Measures
 
@@ -81,6 +94,16 @@ The ground records that state the rows: `C1` [PDF1.p089.q06]; `C2` [PDF1.p089.q0
 - **Products**: the source names two products for safe spraying [PDF1.p089.q03]; a product name is a regulated fact and is
   checked against the pesticide register of the country before use.
 - **Irrigation**: excessive irrigation and furrow irrigation call for caution (PDF1 p89).
+
+## Measures by practice
+
+The table states for which practice a measure of the further sources stands. A measure of the section above that names a product is used under a practice only where the register or the certifier permits it.
+
+| practice | measure | source |
+|---|---|---|
+| pesticide-free | rain cover over the nursery, drip irrigation, watering in the morning, removal of plants around a diseased one | [W567.q04] [W562.q15] [W568.q05] [W568.q07] |
+| pesticide-free | in a Korean nursery study, a calendar with Bacillus velezensis and sodium silicate; Trichoderma harzianum before planting with B. velezensis gave control similar to the chemical calendar | [W871.q03] [W871.q07] |
+| conventional | weekly protectant sprays slow the spread and do not stop symptoms in an infected plant | [W562.q13] [W562.q14] |
 
 ## Priors
 

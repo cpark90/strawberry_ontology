@@ -4,7 +4,7 @@ type: knowledge
 title: "Local cooling of the crown and the root zone in summer production"
 status: draft
 domain: environment
-sources: [W323, W325, W326, W330, W331]
+sources: [W323, W325, W326, W330, W331, W165]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -86,6 +86,8 @@ A house with a cooling facility, fog cooling or crown cooling, can be planted ea
   [W325.q11] [W325.q13].
 - In the provincial trial the local cooling ran in the control as well, so that trial measures no effect of the local cooling
   [W331.q01].
+- The agency names 25 to 30 °C by day after planting in summer culture [W165.q16], the range in which growth is delayed by the trial
+  article [W330.q01]; the two stand side by side.
 - No source read gives the cooling capacity per area as a standard, the cost of the system or a result for a June-bearing
   cultivar in the hot time after an early transplant.
 - The unit CROP_HYDROPONIC_ROOT_ZONE_TEMPERATURE holds the cooling of the substrate after an early transplant from other

@@ -4,15 +4,16 @@ type: knowledge
 title: "Slime mold"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W583]
+agreement: [PDF1, W583]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
 ---
 # Slime mold
 
@@ -20,8 +21,7 @@ applies_to:
 
 Slime mold is caused by an organism of the Myxomycota that forms sporangia and a plasmodium [PDF1.p093.q01]. It occurs when
 contaminants are abundant inside the facility [PDF1.p093.q02] and forms fruiting bodies in a cool, humid environment
-[PDF1.p093.q03]. The unit holds the conditions, symptoms, spread and management that the source gives, with the source images
-of PDF1 p93.
+[PDF1.p093.q03]. The unit holds the conditions, symptoms, spread and management that the source gives, with the source images of PDF1 p93. The section Second sources adds statements of other publications.
 
 ## Conditions
 
@@ -48,6 +48,18 @@ of PDF1 p93.
 - **Compost and fertilization**: fully matured compost is used and fertilization is balanced [PDF1.p093.q08].
 - **Fungicides**: benomyl, captan and thiophanate-methyl agents are sprayed [PDF1.p093.q09]. The registration of an agent is
   a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+These statements of the handbook of the Pacific Northwest concern strawberry.
+
+- Slime molds are not parasitic; they live in soil or organic matter and are favored by wet weather and much leaf litter
+  [W583.q01].
+- The appearance is not counted a disease and recedes after 1 to 2 weeks [W583.q02]; the masses can smother single leaves for a
+  time [W583.q03].
+- It is infrequent in strawberry fields and under poly tunnels [W583.q04].
+- Stems or leaves carry a grayish or purplish brown or white mass of small round sporangia [W583.q05].
+- No control is usually needed, and some materials used against other diseases also act on it [W583.q06].
 
 ## Source images
 
@@ -81,3 +93,4 @@ The diagnostic images of the source pages that this unit cites. The store and th
   text, and the reading of the word is unverified.
 - **Transmission in the summary table**: the summary table of the source has no row for slime mold; see
   [summary-table.md](summary-table.md).
+- The sources differ on control: the first source states a fungicide spray [PDF1.p093.q09], and the handbook states that control is usually not needed [W583.q06]. Both stand.

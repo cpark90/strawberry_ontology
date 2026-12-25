@@ -4,15 +4,18 @@ type: knowledge
 title: "Phytophthora"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W142, W147, W563, W565, W567, W570]
+agreement: [W142, W563]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
-  stage: [mother-plant, runner-propagation]
+  stage: [mother-plant, runner-propagation, transplanting, establishment, fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [DIS_ROOT_CROWN_DIFFERENTIAL, DIS_RED_STELE, DIS_ANTHRAX, DIS_LEATHER_ROT]
 ---
 # Phytophthora
 
@@ -63,6 +66,51 @@ p90.
   names three products and phosphorous acid for drench treatment [PDF1.p030.q02].
 - **Product lists**: the source lists 1 registered product, 6 unregistered products and 4 eco-friendly products for phytophthora
   [PDF1.p113.q04]. A product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+### Species, temperature and season
+
+- Phytophthora cactorum was first reported on strawberry in Korea [W570.q04] from vinyl houses of Gyeongbuk, with wilting after
+  planting from October 1997 [W570.q01] and browning rot of the inner crown and the roots ending in death [W570.q02]; its isolate grew
+  from 7 to 32 °C with an optimum of 20 to 25 °C [W570.q03].
+- The Korean guidance names 25 °C, continuous cropping, excess moisture and poor drainage, with spread by water [W142.q14], in the nursery
+  from April to June and from October to December after transplanting [W142.q15].
+- In Japan, Phytophthora rot occurs in the hot season and is hard to tell from anthracnose [W567.q14].
+- In Florida the crown rot is caused mainly by P. cactorum [W563.q01].
+
+### Field signs
+
+- Plants first are stunted with small leaves [W565.q07]; collapse follows, in fruit fields as a sudden wilt, and a crown cut open
+  shows brown to orange dead areas [W563.q02].
+- The roots turn brown, and the crown browns between the vessels and forms holes [W147.q61].
+- Crown rots of different pathogens are hard to tell apart and are managed differently, so a sample goes to a diagnostic clinic
+  [W563.q03].
+
+### Sources and conditions
+
+- In Florida P. cactorum and P. nicotianae do not seem to survive the summer in soil, and quiescently infected nursery plants are
+  the likely first source [W563.q04].
+- Outbreaks are common early in the season under overhead irrigation, warmth and fast young growth [W563.q05] and can recur at
+  the peaks of fruiting after heavy rain [W563.q06].
+- Seolhyang is susceptible, and flooding can raise the disease [W147.q60].
+
+### Measures by practice
+
+| practice | measure | source |
+|---|---|---|
+| all | better soil drainage lowers the incidence | [W563.q07] |
+| all | no runoff water of infested fields for irrigation or for wetting field roads | [W565.q08] |
+| pesticide-free | no dense planting | [W567.q12] |
+| pesticide-free | pull and discard diseased plants when found | [W567.q13] |
+| all | aerated steam treatment of transplants at 37 °C for 1 hour and then 44 °C for 4 hours lowered death by crown rot | [W563.q08] |
+| conventional | a fungicide against Phytophthora is drenched into the soil after flooding of a nursery (Korea) | [W147.q62] |
+| conventional | with susceptible cultivars or a history of the disease, fosetyl-aluminium dips and sprays or mefenoxam to soil | [W565.q09] |
+| conventional | mefenoxam again 45 to 60 days after transplanting, usually at fruit set (Florida) | [W563.q09] |
+| conventional | phosphite by foliar spray or drip at intervals of 2 to 3 weeks after establishment | [W563.q10] |
+| conventional | phosphite not tank-mixed with copper, adjuvants or foliar fertilizers | [W563.q11] |
+| conventional | phosphite works less well against P. nicotianae | [W563.q12] |
+| conventional | resistance to mefenoxam has appeared at low frequency | [W563.q13] |
 
 ## Source images
 
@@ -159,3 +207,7 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
   under their ground ids.
 - **Images with low specificity**: the images PDF1-p030-04 and PDF1-p051-04 do not show symptoms specific to phytophthora.
+- **Season**: Korea places the disease from April to June and from October to December [W142.q15], Japan in the hot season
+  [W567.q14] and Florida early in the season and at fruiting peaks after rain [W563.q05] [W563.q06]; the calendars differ with the
+  way of growing.
+- **Registrations**: the materials and timings of the United States are no statement about Korea.

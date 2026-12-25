@@ -4,7 +4,8 @@ type: knowledge
 title: "Resistance management by rotating modes of action"
 status: draft
 domain: ipm
-sources: [W220, W221, W223, W233, W235]
+sources: [W220, W221, W223, W233, W235, W590]
+agreement: [W220, W233]
 confidence: moderate
 applies_to:
   system: [all]
@@ -75,7 +76,8 @@ Sulfur is a multi-site material of low resistance potential [W220.q63].
   shows no date of its own.
 - The Hangul symbols for fungicides are a Korean notation; the mapping of each symbol to a FRAC code was not read in this
   task.
-- No source read reports measured resistance of the two-spotted spider mite or of the gray mold fungus on Korean strawberry
-  farms by active ingredient.
+- A Korean bioassay of three farm strains of the two-spotted spider mite found very low mortality under a product of
+  pyflubumide in all three [W590.q06], [W590.q07]; it gives no resistance ratios. No source read reports measured resistance of
+  the gray mold fungus on Korean strawberry farms by active ingredient.
 - The facets name every system and stage because the principle is general; the rules of California were written for the open
   field.

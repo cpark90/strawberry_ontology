@@ -4,7 +4,8 @@ type: knowledge
 title: "Storage temperature, relative humidity and shelf life of strawberries"
 status: draft
 domain: postharvest
-sources: [W240, W242, W245, W246, W248, W249, W250, W254, W255]
+sources: [W240, W242, W245, W246, W248, W249, W250, W254, W255, W773, W774, W776, W777, W778, W311, W772, W908]
+agreement: [W242, W778]
 confidence: moderate
 applies_to:
   system: [all]
@@ -12,9 +13,9 @@ applies_to:
   cropping_type: [forcing, summer-autumn]
   stage: [postharvest]
   cultivar: [all]
-  region: [kr, us]
+  region: [kr, us, jp, gb]
 relations:
-  related_to: [POST_PRECOOLING, POST_FRUIT_PHYSIOLOGY, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_DECAY_AND_MECHANICAL_INJURY, HARV_MATURITY_AND_COLORING_STAGE]
+  related_to: [POST_PRECOOLING, POST_FRUIT_PHYSIOLOGY, POST_MODIFIED_ATMOSPHERE_AND_CO2_TREATMENT, POST_DECAY_AND_MECHANICAL_INJURY, HARV_MATURITY_AND_COLORING_STAGE, CV_SEOLHYANG, CV_DAEWANG, CV_BENIHOPPE, CV_KIRAPIKA, POST_COLORING_AFTER_HARVEST_BY_TEMPERATURE]
 ---
 # Storage temperature, relative humidity and shelf life of strawberries
 
@@ -81,6 +82,58 @@ sources state, and the effect of a change of temperature on the way.
 - A sorting place without a cold room uses a ventilated stacking place that keeps packed fruit from warming by its own
   respiration heat [W240.q38].
 
+## Second sources
+
+### Days of storage of Seolhyang and Daewang
+
+| fruit and storage | result | source |
+|---|---|---|
+| Seolhyang from Sancheong, cold store at 4 °C, no treatment | moldy fruit 1.1 % on day 8, 12 % on day 12, 36 % on day 16 | [W773.q01] [W773.q03] [W773.q12] |
+| Seolhyang and Daewang, 100 % colored, 4 or 15 °C | too ripe for the trade after 10 days at both temperatures | [W774.q01] [W774.q02] [W774.q03] |
+| Seolhyang and Daewang, 50 % colored, 4 or 15 °C | the look of saleable fresh fruit after 10 days at both temperatures | [W774.q01] [W774.q02] [W774.q04] |
+
+- The study on ripeness advises ripe fruit for a short storage and less ripe fruit for a long one, at 4 °C [W774.q09].
+- Fruit takes from 3 to more than 10 days from the farm through the wholesale and the retail market to the consumer [W774.q10].
+
+### Storage at 0 and 3 °C for 28 days, Japan
+
+The Japanese cultivars Benihoppe and Kirapika were stored in a 20-foot refrigerated container [W778.q01] after 18 hours of precooling
+at 3 °C [W778.q14]. The values were taken after a further day at 20 °C.
+
+| cultivar | package | decay at 0 °C (%) | decay at 3 °C (%) | source |
+|---|---|---|---|---|
+| Benihoppe | without film | 10.0 | 23.3 | [W778.q03] [W778.q04] |
+| Kirapika | without film | 16.6 | 53.3 | [W778.q05] [W778.q06] |
+| Benihoppe | with film | 0 | 6.6 | [W778.q07] [W778.q08] |
+| Kirapika | with film | 0 | 10.0 | [W778.q07] [W778.q08] |
+
+- With film the fruit kept 95 % or more of its weight, without film 90 % or less at both temperatures [W778.q09]: cold alone does
+  not stop the drying.
+- The air in the film held only 1.4 to 2.1 % carbon dioxide [W778.q11], since the authors chose a film with a high passage
+  of gas [W778.q17]; the film worked against drying and not as a modified atmosphere.
+- At 3 °C Kirapika softened and Benihoppe did not [W778.q12]. A panel found no difference in flavor and overall taste between the juice
+  of fresh fruit and of fruit stored at 0 °C in film [W778.q15]; the juice of stored Benihoppe tasted less sour [W778.q18].
+- The container set to 0 °C ran between -0.7 and 0.2 °C [W778.q02] without damage by frost; the freezing point of the fruit is
+  reported at about -1.1 °C [W778.q10].
+- The result agrees with the storage at 0 °C of the handbook of the United States [W242.q07] and goes beyond its 7 days by means of the
+  film.
+
+### Short warm periods and condensation
+
+- Punnets that left the store of 2 °C for 30 minutes at 30 °C each day [W777.q01] had 42.3 % of infected berries [W777.q02],
+  against 24.3 % at a constant 2 °C [W777.q03]. Each punnet held one infected berry from the start [W777.q08].
+- They lost more than 3 % of their weight in 3 days, against less than 2 % [W777.q04].
+- The air in the punnet was below 4 °C again in less than an hour, and the berries took over three hours [W777.q05]. An air
+  thermometer therefore reports the return to the cold too early.
+- Water condensed in the lower punnets of a stack and not in the top one [W777.q06]. Consumers are advised to place punnets side by side where the room
+  allows [W777.q07], and vents and an absorbing pad at the bottom are named as a possible help [W777.q09].
+- In British refrigerated vehicles set to 3 °C the measured temperature lay between about 2 and 8 °C [W776.q12].
+
+### Coloring during storage
+
+Seolhyang colored on by 10 % of its surface a day at room temperature, 5 % at 10 to 12 °C and 3 % at 5 °C [W908.q01]. The study asks for at least 90 % coloring before cold storage
+[W908.q09], against the lower stages of the trial at 4 °C [W774.q09]; the unit on coloring after harvest sets the two side by side.
+
 ## Limits
 
 - The handbook recommends 0 °C [W242.q07]; the Korean trials did not test a storage temperature below 4 °C, so their
@@ -89,5 +142,15 @@ sources state, and the effect of a change of temperature on the way.
   about 6 %, which stands in the unit POST_FRUIT_PHYSIOLOGY.
 - The handbook states up to 7 days at 0 °C [W242.q07]; the Korean study on chlorine dioxide reports 7 to 15 days of sea
   transport [W248.q06]. The sources do not state the temperature of the sea container.
-- No source read states a relative humidity recommended for Korean storage, a shelf life of Seolhyang without treatment, or
-  a storage recommendation of a Korean agency in degrees.
+- The handbook stores at 90 to 95 % relative humidity [W242.q07]; a review on gray mold states about 85 to 90 %, which limits the growth of the fungus [W311.q15]. The two stand
+  side by side.
+- Sea transport lasts 7 to 15 days from harvest to the importer [W248.q06]; a Korean trial simulates 10 days at 2 °C and 11 days at 8 °C [W772.q01]. The trial does not say
+  whether its second part stands for the time of sale.
+- No source read states a relative humidity recommended for Korean storage. The storage at 4 °C is the conclusion of a trial of a
+  Korean research station [W774.q09] and no official standard.
+- The trial on ripeness judged the look of the fruit at 60 % relative humidity [W774.q02] and states no share of decay. It keeps
+  fully colored fruit for a short storage [W774.q09], while the Korean page on harvest calls the picking of fully colored fruit
+  undesirable [W240.q07]; the two stand side by side.
+- The 28 days of the Japanese study rest on 30 fruit per treatment of one picking, sorted to one ripeness; the authors name the small
+  number themselves [W778.q16].
+- The trial on warm periods used three punnets per treatment, so its shares show a direction and no rate.

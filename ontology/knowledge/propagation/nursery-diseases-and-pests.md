@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [PROP_NURSERY_ANTHRACNOSE, PROP_MOTHER_PLANT_MANAGEMENT, PROP_CUTTING_PROPAGATION, PROP_CERTIFIED_PLANTS, DIS_WILT, DIS_PHYTOPHTHORA, DIS_POWDERY, PEST_MITE, PEST_FUNGUS_GNAT, PEST_APHID]
+  related_to: [PROP_NURSERY_ANTHRACNOSE, PROP_MOTHER_PLANT_MANAGEMENT, PROP_CUTTING_PROPAGATION, PROP_CERTIFIED_PLANTS, DIS_WILT, DIS_PHYTOPHTHORA, DIS_POWDERY, PEST_MITE, PEST_FUNGUS_GNAT, PEST_APHID, PROP_ORGANIC_NURSERY]
 ---
 # Fusarium wilt, Phytophthora rot, powdery mildew, mites and fungus gnats in the nursery
 
@@ -92,4 +92,4 @@ of the official guidance. Anthracnose stands in its own unit.
   nursery period.
 - W142 and W144 agree on the months of Fusarium wilt; no source read states the race or the incidence of Fusarium wilt in Korean
   nurseries.
-- No source read states which measures organic and pesticide-free practice permit in the nursery.
+- The measures of organic and pesticide-free practice in the nursery stand in the unit `PROP_ORGANIC_NURSERY`.

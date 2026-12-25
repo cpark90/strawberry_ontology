@@ -1,0 +1,11 @@
+id	locator	quote
+W791.q01	Data, installation cost	약 0.33 ha 기준 2천 만원(10 a 기준 6,060,606원)을 사용했으며, 총 비용의 50% (국고 보조금 20%, 지방비 30%)는 지원된다고 가정
+W791.q02	Data, own part	나머지 50% (융자 30%, 자부담 20%)만을 반영
+W791.q03	Data, discount rate	사회적 할인율은 한국개발연구원에서 제시한 4.5% 를 적용
+W791.q04	Data, period	시설의 내구년수를 고려하여 공사완료 후 25년으로 하였다
+W791.q05	Table 4, strawberry	Strawberry 82,610 3,797
+W791.q06	Results, critical price	딸기의 임계가격은 3,797원으로 나타났다
+W791.q07	Data, rise of income	스마트팜을 도입했을 때 소득 증가율은 11.6%로 나타났다
+W791.q08	Results, mean price of three years	토마토와 딸기의 2018년 기준 3개년 평균 가격은 각각 약 1,869원, 6,384원
+W791.q09	Footnote 1	이미 시설을 갖추고 있는 농가가 현재 갖추고 있는 시설을 유지한 채 스마트 팜 시스템만을 도입하는 경우
+W791.q10	Method, equation 1	수익 은 당해연도의 단위면적당 생산량과 판매가격의 곱으로 정의되며

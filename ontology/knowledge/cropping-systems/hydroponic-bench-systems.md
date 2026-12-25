@@ -4,7 +4,7 @@ type: knowledge
 title: "Elevated bench systems of hydroponic strawberry: structure, containers and substrate volume per plant"
 status: draft
 domain: cropping-systems
-sources: [W180, W181, W182, W183, W185, W186, W187, W189, W192, W193, W194, W195]
+sources: [W180, W181, W182, W183, W185, W186, W187, W189, W192, W193, W194, W195, W382, W417, W695, W698, W699, W696]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -12,15 +12,15 @@ applies_to:
   cropping_type: [forcing]
   stage: [transplanting, establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [all]
-  region: [kr, jp, us]
+  region: [kr, jp, us, no]
 relations:
-  related_to: [CROP_HYDROPONIC_SUBSTRATES, CROP_HYDROPONIC_ROOT_ZONE_TEMPERATURE, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, CROP_PLANTING_DENSITY, CROP_CROPPING_TYPES]
+  related_to: [CROP_HYDROPONIC_SUBSTRATES, CROP_HYDROPONIC_ROOT_ZONE_TEMPERATURE, CROP_HYDROPONIC_IRRIGATION_VOLUME_AND_DRAINAGE, CROP_PLANTING_DENSITY, CROP_CROPPING_TYPES, CROP_HYDROPONIC_SYSTEM_COST_AND_CONSTRUCTION_LABOUR, CROP_HYDROPONIC_DRIP_HARDWARE_AND_UNIFORMITY, CROP_HYDROPONIC_WATER_CULTURE_NFT_AEROPONIC_AND_TOWER]
 ---
 # Elevated bench systems of hydroponic strawberry: structure, containers and substrate volume per plant
 
 ## Summary
 
-Elevated hydroponic culture sets a growing container on a frame, fills it with substrate and feeds the plants with a nutrient solution [W180.q01]. The sources read describe three structures (a table-top gutter on legs, a hanging gutter, a raised trough) and several containers (sheet trough, polystyrene bed, moulded plastic bed, slab, pot). The beds of three Korean experiments are 80 to 100 cm high, two of them 28 and 33 cm wide and one 69 cm wide [W182.q03] [W183.q03] [W185.q03]. Two sources set the substrate volume at about 2 L or more per plant [W187.q27] [W195.q01]. No source read states a slope of the bench.
+Elevated hydroponic culture sets a growing container on a frame, fills it with substrate and feeds the plants with a nutrient solution [W180.q01]. The sources read describe three structures (a table-top gutter on legs, a hanging gutter, a raised trough) and several containers (sheet trough, polystyrene bed, moulded plastic bed, slab, pot). The beds of three Korean experiments are 80 to 100 cm high, two of them 28 and 33 cm wide and one 69 cm wide [W182.q03] [W183.q03] [W185.q03]. Two sources set the substrate volume at about 2 L or more per plant [W187.q27] [W195.q01]. A trial of North Carolina State University set its gutters on a slope of about 2 percent [W695.q01]; no Korean source read states a slope.
 
 ## What the system is
 
@@ -74,9 +74,35 @@ The dimensions that the sources read state stand side by side below. Each row is
 2. The suited spacing between plants in the row is 18 to 20 cm for the forcing cultivars Nyoho and Sachinoka; 18 cm gives the larger total yield and 20 cm the larger yield before the new year [W195.q02] [W195.q04]. The same sheet reports the highest yield at 15 cm and advises that the spacing also takes into account the supply of plants and the ease of work such as the removal of side buds [W195.q11].
 3. On an elevated bench the plants are set close to the left and the right edge of the bed [W181.q04].
 
+## Second sources
+
+Dimensions that Japanese and American sources state beside the Korean experiments above:
+
+| item | value | country | ground |
+|---|---|---|---|
+| slope of the gutter | about 2 percent, in sections of 8 feet | us | [W695.q01] |
+| height, rule of the manual of Ehime | the elbow hangs slightly down when the worker stands upright | jp | [W417.q14] |
+| height of the bed, Ibaraki | about 100 cm | jp | [W699.q01] |
+| width and depth of the bed, Ibaraki | 30 cm and 30 cm | jp | [W699.q01] |
+| distance of the legs, Ibaraki | about 150 cm | jp | [W699.q01] |
+| aisle, Ibaraki | 87 cm | jp | [W699.q01] |
+| distance of the rows across the aisle, Hokkaido | 1 m; an aisle of 0.9 m or less is narrow and hinders the work | jp | [W382.q26] |
+| length of a bench, Hokkaido | 43 m, with a drain pipe of 0.06 m | jp | [W382.q24] [W382.q25] |
+| distance of the benches, Aomori | 120 cm, 5,833 plants per 10 a | jp | [W698.q08] |
+| substrate per plant, Ibaraki and Aomori | 4 L and 4.28 L | jp | [W699.q02] [W698.q13] |
+
+1. The elbow rule agrees with the statement of Iwate that the body height of the workers sets the height [W417.q14] [W195.q06].
+2. The aisle of 87 cm of Ibaraki stands below the width of 0.9 m that the manual of Hokkaido already calls narrow [W699.q01] [W382.q26]; the two are sources of different systems.
+3. These two Japanese benches hold 4 L and 4.28 L per plant, about twice the recommendation of about 2 L [W699.q02] [W698.q13] [W187.q27].
+4. Uprights stand on a pipe that keeps the frame from sinking into the ground [W417.q15] [W698.q10].
+5. Growers build such frames themselves: Aomori joins straight steel pipe with clamps, with cut pipes of 1.2 m as uprights and a film of 0.15 mm as the drain sheet below planters of 30 L [W698.q01] [W698.q12] [W698.q09] [W698.q02]; North Carolina carried the gutters on posts of about 4 feet driven into the ground [W695.q02].
+6. Ibaraki hangs the bed over a tank that holds about 5 L of water per plant. The surplus solution falls through the cloth into the tank and returns to the plants [W699.q03] [W699.q07], and the water, warmed by day, gives its heat to the bed at night [W699.q04].
+7. The Norwegian trial of table-top culture used trays of 8 L with four plants, 2 L per plant, 14 cm deep [W696.q08], which agrees with the recommendation of about 2 L [W187.q27].
+8. Collecting and circulating the drainage instead of letting it run out keeps the humidity of the house lower, which helps against disease [W417.q22].
+
 ## Limits
 
-- No source read states a slope of the bench or of the drainage gutter, and no source read states a standard height or width issued by an authority; the heights of 80 cm and 100 cm are those of experiments [W182.q03] [W183.q03] [W185.q03].
+- The slope of about 2 percent is of one American trial with gutter sections of 8 feet [W695.q01]; no Korean source read states a slope, and no source read states a standard height or width issued by an authority; the heights of 80 cm and 100 cm are those of experiments [W182.q03] [W183.q03] [W185.q03].
 - The substrate volumes disagree in their base: W187 and W195 state a recommendation of about 2 L per plant, W193 describes farm containers of about 1.7 L and 2.5 L per plant, and W194 uses slabs of 20 to 40 L for five plants. The statements stand side by side.
 - The Iwate trial used a trough filled with field soil over rice hulls and two Japanese cultivars; its yields are not measured for a Korean coir bench [W195.q10].
 - The yield of W194 is the first flower cluster only, and the slab of 15 cm also differed in the ratio of chip to dust [W194.q06] [W194.q10].

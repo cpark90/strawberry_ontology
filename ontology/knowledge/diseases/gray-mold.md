@@ -4,15 +4,18 @@ type: knowledge
 title: "Gray mold"
 status: draft
 domain: diseases
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W577, W576, W589, W464, W585, W233]
+agreement: [W577, W589]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [flowering, fruiting]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, gb]
+relations:
+  related_to: [DIS_GRAY_MOLD_EPIDEMIOLOGY, DIS_RHIZOPUS_ROT]
 ---
 # Gray mold
 
@@ -21,7 +24,7 @@ applies_to:
 Gray mold occurs mainly under cool, humid conditions at 15 to 20 °C [PDF1.p086.q06] and spreads rapidly to the fruit under
 closed, humid conditions [PDF1.p051.q13]. Its pathogen is a saprophytic fungus [PDF1.p051.q11]. The summary table
 of the source gives a growth temperature of around 20 °C [PDF1.p110.q01]. The unit holds the conditions, symptoms, spread and
-management that the source gives, with the source images of PDF1 p51 and p86.
+management that the source gives, with the source images of PDF1 p51 and p86. The section Second sources adds statements of other publications.
 
 ## Conditions
 
@@ -64,6 +67,51 @@ management that the source gives, with the source images of PDF1 p51 and p86.
 - **Product lists**: the source lists 13 registered products and 5 eco-friendly products for gray mold; the eco-friendly list
   includes hydrogen peroxide [PDF1.p113.q03]. A product name is a regulated fact and is checked against the pesticide register
   of the country before use.
+
+## Second sources
+
+Pathogen, conditions and infection:
+
+- The pathogen is Botrytis cinerea; it survives as sclerotia or mycelium in remains of diseased plants, and the conidia formed
+  there are the primary inoculum [W577.q01].
+- It enters easily through wounds and aged tissue and can infect through the petals, pistils and stamens of the flower [W577.q02];
+  conidia on the bodies of pollinating bees also carry it [W577.q03].
+- An infection of the petal or the calyx at flowering can enter the young fruit, stay latent and show when the fruit swells and
+  colors [W577.q04].
+- In protected culture it is frequent from December to April, when a cool and humid environment persists [W577.q06].
+- The incidence rises sharply when a house temperature of about 15 °C goes with a saturated air, with dew on the film of the
+  roof, for a long time [W576.q05]. The temperature agrees with the range of the first source [PDF1.p086.q06].
+- Excess nitrogen with rank growth, and dense planting with poor ventilation, favor it [W577.q05]. In trials on Seolhyang the incidence and the nitrogen content in soil culture were higher with
+  nitrogen fertilization than in the untreated control [W464.q11], and in hydroponics the incidence rose with the EC of the
+  nutrient solution [W464.q10] over the tested levels of 0.5 to 1.5 dS/m [W464.q12].
+
+Signs:
+
+- On the fruit a water-soaked light brown lesion comes first, then the fruit softens, rots and carries much gray mold
+  [W577.q07].
+- On leaves the infection starts mostly at the margin or where a fallen petal sticks, as a brown or dark brown lesion [W577.q08].
+- In the annual production of North Carolina a crown rot form occurs sporadically from winter into early spring under
+  cool, wet conditions [W589.q06]. It is favored by frost-killed blooms, dense growth and winter-killed tissue [W589.q01], and
+  also develops under floating row covers [W589.q02]. Most infections appear to start from inoculum on leaves and crowns that
+  moves with the transplants [W589.q03]; spores move by splash and wind at 18 to
+  24 °C with damp weather [W589.q04].
+
+Measures:
+
+- Dry, old and diseased leaves and diseased fruit are removed as soon as they are seen [W577.q09]; diseased fruit is bagged and
+  buried or burned, and the field is cleaned after harvest [W233.q08].
+- The house is ventilated to lower the humidity while the warmth is kept [W576.q06].
+- Dusts, smoke generators and aerosol formulations have the advantage that they do not raise the humidity [W233.q10].
+- Registered materials of different modes of action are alternated [W577.q11] [W233.q11], and the effect on pollen germination
+  and on the bees is weighed in the choice [W577.q10].
+- Excess nitrogen gives dense plants that are more susceptible [W589.q05].
+
+Protected table-top culture:
+
+- The spores infect through the stigma of the flower [W585.q03].
+- On table-tops under cover, which hold the crop well above the soil, the incidence appears to have declined [W585.q01].
+- Trials of 2018 and 2019 on everbearers in bags found little benefit of sprays aimed at gray mold alone [W585.q02].
+- The authors rely on cover and cool-chain management against latent infection showing after harvest [W585.q05].
 
 ## Source images
 
@@ -118,3 +166,5 @@ The diagnostic images of the source pages that this unit cites. The store and th
 - **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
   under their ground ids.
 - **Images of PDF1 p51**: the images PDF1-p051-01, PDF1-p051-02 and PDF1-p051-04 do not show symptoms specific to gray mold.
+- The statement that protected table-top crops need little fungicide against gray mold [W585.q02] comes from British trials and stands beside the Korean advice of preventive control in the flowering period [PDF1.p022.q02]; no source read tests it in a Korean house.
+- No source read states a humidity in percent or a wetness duration measured in a Korean greenhouse.

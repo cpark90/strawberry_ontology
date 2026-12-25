@@ -4,15 +4,18 @@ type: knowledge
 title: "Nighttime temperature"
 status: draft
 domain: environment
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W320, W323, W324, W333, W626, W837, W839, W846]
+agreement: [PDF1, W626]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, jp]
+relations:
+  related_to: [ENV_TARGETS_AIR_TEMPERATURE_BY_STAGE, ENV_TEMP_DAY, ENV_TEMP_LIMIT, ENV_CONTROL_HEATING_SET_POINTS_AND_CROWN_HEATING, ENV_CONTROL_HEAT_PUMP_HEATING_AND_DEHUMIDIFICATION]
 ---
 # Nighttime temperature
 
@@ -60,9 +63,35 @@ night the pollen loses its ability to fertilize [PDF1.p036.q02].
 - **Condition grounded by this unit**: low nighttime temperature read on `FT_NIGHTTEMP`.
 - **Control**: the insulation control `FT_CURTAIN` and the heating `FT_FCU_FAN`.
 
+## Second sources
+
+| source | night temperature | ground |
+|---|---|---|
+| national table of Korea for forcing culture | 10 to 13 °C in growth promotion, 8 to 10 °C at bud emergence, 5 to 8 °C in flowering, 5 to 7 °C in enlargement, 5 °C in harvest | [W323.q01] |
+| the same, hydroponic culture | lowest 8 °C or above | [W323.q03] |
+| the same agency, start of insulation | below 13 °C | [W323.q02] |
+| the same agency, cold wave | 5 °C or above | [W324.q01] |
+| the same agency, table for winter | optimum 5 to 10 °C | [W626.q01] |
+| Korean research article citing the agency | 7 °C or above | [W333.q12] |
+| extension resource of the United States | 10 to 12 °C | [W320.q05] |
+| Tochigi Prefecture, Japan, with a heater | lowest 8 °C | [W837.q01] |
+| Chiba Prefecture, Japan, Tochiotome | 12 °C for 3 hours after sunset, then 5 °C | [W846.q01] |
+
+- **5 against 8 °C in one trial**: with warm afternoons and long dosing of carbon dioxide, Tochiotome gave 1,293 g per plant at a night of 5 °C and
+  1,341 g at 8 °C [W839.q01] [W839.q03] [W839.q04]. The usual house at 8 °C gave 1,150 g [W839.q02] [W839.q05].
+- **Warm evening**: the heat after sunset [W846.q01] agrees with the standard of 13 °C for the evening of the first source [PDF1.p008.q10].
+- **Agreement**: the range of 5 to 10 °C [PDF1.p016.q12] and the minimum of 5 °C [PDF1.p016.q14] stand in the Korean sources
+  too [W626.q01] [W324.q01].
+- **Difference**: the United States hold the night warmer and accept less than 10 °C only when the day makes up for it,
+  because a low 24-hour mean reduces growth [W320.q05].
+- **Warm nights**: above 16 to 18 °C the acid of the fruit rises and the ratio of sugar to acid falls [W320.q06]. The first
+  source names poor roots [PDF1.p014.q18] and runners [PDF1.p048.q01] for warm nights.
+
 ## Limits
 
 - The statement on a high night temperature with no day-night difference has no ground id; it is cited by its page
   (PDF1 p36).
 - The night criteria differ between sections of the source (8 to 10 °C, 5 to 10 °C, a minimum of 8 °C, a minimum of 10 °C in
   the early insulation period); no unified criterion is chosen.
+- The minimum of the night in harvest differs by system in Korea: 5 °C in the table [W323.q01] and 8 °C in hydroponic
+  culture [W323.q03].

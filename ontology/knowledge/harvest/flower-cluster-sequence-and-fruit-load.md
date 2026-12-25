@@ -4,7 +4,7 @@ type: knowledge
 title: "Sequence of flower clusters over the harvest season and fruit load per cluster"
 status: draft
 domain: harvest
-sources: [W251, W252]
+sources: [W251, W252, W170]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic]
@@ -79,3 +79,5 @@ plant [W251.q19]; the control was not thinned and bore 55 fruit per plant [W251.
   cluster were not measured.
 - The report of the numbers per cluster [W251.q03] was read only as the trial cites it, not in the original.
 - No source read states the dates of the clusters for the semi-forcing type, the open field or the summer crop.
+- The operating manual of the Rural Development Administration leaves 7 flowers on the first cluster, 5 on the second and 3 from the third on, adjusted to the vigor of the plant
+  [W170.q32]; the report cited by the trial sets 9 to 10, 6, 4 and 3 fruit [W251.q03]. The values differ most on the first cluster and stand side by side.

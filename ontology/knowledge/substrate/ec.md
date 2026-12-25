@@ -4,7 +4,7 @@ type: knowledge
 title: "Substrate EC"
 status: draft
 domain: substrate
-sources: [PDF1, PDF2, PDF3]
+sources: [PDF1, PDF2, PDF3, W180, W181, W188, W490, W492, W493, W494, W496, W500, W501, W509]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,7 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us, all, nl]
+relations:
+  related_to: [SUB_SALT_TOLERANCE, SUB_EC_METHODS_AND_CONVERSION, SUB_SALT_INJURY, CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_SALT_ACCUMULATION, SUB_DRAINAGE_EC_TARGETS_AND_CORRECTION]
 ---
 # Substrate EC
 
@@ -166,6 +168,31 @@ The statements stand in the section on the soluble salt concentration of the sub
 - **`FT_RWC`**: the substrate water content is coupled with the osmotic and the matric potential (PDF2 p13) and interacts with
   the drainage rate and with double irrigation (PDF2 p33, PDF2 p40).
 
+## Second sources
+
+- **Threshold of the strawberry**: in the saturated paste extract of soil the yield falls above 1.0 dS/m, by 33 % for each
+  further dS/m [W490.q04]. The interpretation table of PDF3 p16 calls 2.00 to 3.49 dS/m by the saturated extract suitable for
+  most crops. The table is general and for a mixed substrate, the threshold is for the strawberry in soil; the two differ in
+  number. The values by yield level are in [salt-tolerance.md](salt-tolerance.md).
+- **Upper limit in extension guides**: a guide for Oregon and Washington limits the EC of the saturated paste to 2 dS/m and
+  holds a value closer to 1 dS/m to be better [W500.q02] [W500.q03]. An article from California sees no big issue at 2 or 3 dS/m
+  by the same method [W494.q02]. The two contradict each other.
+- **Extraction ratio**: the interpretation table pairs 2.00 to 3.49 dS/m by the saturated extract with 0.35 to 0.64 dS/m by the
+  1:5 method, a ratio of 5.5 to 5.7 by arithmetic. The factor recommended for Korean soils is 6.44 in clay to 12.29 in sandy
+  soil [W501.q01]. The table is for a mixed substrate and the factor for mineral soil, so the two are no contradiction. See
+  [ec-methods-and-conversion.md](ec-methods-and-conversion.md).
+- **Korean optimum of soil**: the optimum for strawberry soil is an EC below 1.2 dS/m at a soil to water ratio of 1:5 [W496.q02]
+  [W496.q05]. The number equals the 1.2 of the supply solution in the schedule of [PDF1.p039.q02], but the two are different
+  quantities. A Korean report multiplies the 1:5 reading by 5 [W493.q02].
+- **Causes of a high EC**: in container media in general, more fertilizer than the plant requires, a high initial salt level of
+  the medium, too little leaching and salts of the water source [W509.q08]. This agrees with [PDF3.p018.q05] and with the rule
+  on the drainage rate [PDF2.p033.q03].
+- **Roots under a high EC**: in container plants in general the root tips die back, and plants can wilt although the medium is
+  moist [W509.q11]. This agrees with the root injury of [PDF2.p034.q01].
+- **Total against single ions**: irrigation water with 7.7 and 11.7 meq/L of chloride lowered the yield of the cultivar
+  Fronteras significantly, whereas water with a raised sodium adsorption ratio did not [W492.q03] [W492.q04] [W492.q08]. The EC
+  does not show which ion is raised, since it does not measure the single elements [PDF2.p033.q01].
+
 ## Limits
 
 - **No root-zone EC target for the strawberry**: the interpretation table of PDF3 p16 is a general criterion and is not specific
@@ -178,3 +205,16 @@ The statements stand in the section on the soluble salt concentration of the sub
 - **Ranges of the interpretation table**: the ranges stand as the stored text of PDF3 p16 gives them, including the shared
   bound 5.00 of the third and fourth rows of the saturated extract method and the overlap of 0.90–1.10 with > 1.00 in the 1:5
   method. The table is not yet compared with the original PDF.
+- **Strawberry threshold against the general table**: the threshold of 1.0 dS/m of W490 lies below the range that the table of
+  PDF3 p16 calls suitable for most crops. The table is not to be read as a target for the strawberry.
+- **Root-zone target after the second sources**: W490, W494 and W500 give values for soil by the saturated paste. A target for
+  the substrate of an elevated bench is not given in this unit; the ranges of the drainage and of the root zone stand in
+  [drainage-ec-targets-and-correction.md](drainage-ec-targets-and-correction.md).
+- **Supply EC in winter**: PDF1 holds 1.2 or below at flowering and fruit enlargement and 0.9 or below under fatigue in winter
+  [PDF1.p039.q02], and sees the roots brown from 1.2 upward [PDF1.p039.q01]. The Korean leaflet of 2024 gives 1.2 to 1.6 dS/m in
+  January and February [W181.q07]. The two contradict each other for the same way of growing.
+- **Drainage rate**: by the general rule for substrates salts accumulate at a drainage of 20 % or below [PDF2.p033.q03]; the Korean
+  scenario for the strawberry holds 20 % for most of the season [W180.q09]. A bench held at 20 % needs its drainage EC watched; this
+  is a conclusion of this unit.
+- **Upper limit**: PDF1 calls a supply of 1.5 or above dangerous [PDF1.p039.q02]; the Dutch target of the root zone of a recirculating
+  system is 2.0 [W188.q09]. The first is a supply and the second a root zone.

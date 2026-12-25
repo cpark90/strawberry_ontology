@@ -4,7 +4,7 @@ type: knowledge
 title: "Business risks of strawberry growing in Korea: price, weather and disease, labor, energy cost and spread of income"
 status: draft
 domain: market
-sources: [W280, W281, W282, W283, W285, W291, W293, W296]
+sources: [W280, W281, W282, W283, W285, W291, W293, W296, W763, W788, W790]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr]
 relations:
-  related_to: [MKT_WHOLESALE_PRICE_THROUGH_THE_SEASON, MKT_INCOME_AND_COST_PER_AREA, MKT_INCOME_BY_SCALE_AND_SPREAD, MKT_LABOR_HOURS_BY_WORK_STEP, PROP_NURSERY_ANTHRACNOSE, PROP_NURSERY_DISEASES_AND_PESTS, DIS_ANTHRAX, DIS_WILT, ENV_FAC_HEATING]
+  related_to: [MKT_WHOLESALE_PRICE_THROUGH_THE_SEASON, MKT_INCOME_AND_COST_PER_AREA, MKT_INCOME_BY_SCALE_AND_SPREAD, MKT_LABOR_HOURS_BY_WORK_STEP, PROP_NURSERY_ANTHRACNOSE, PROP_NURSERY_DISEASES_AND_PESTS, DIS_ANTHRAX, DIS_WILT, ENV_FAC_HEATING, CERT_CROP_DISASTER_INSURANCE, MKT_INVESTMENT_BREAK_EVEN_AND_START_UP_LOAN, MKT_FOREIGN_WORKERS_FOR_FARMS]
 ---
 # Business risks of strawberry growing in Korea: price, weather and disease, labor, energy cost and spread of income
 
@@ -75,6 +75,13 @@ more than twice the mean. The unit gathers the statements with their years.
 - The lower fifth of the hydroponic farms earns 420,882 won per 10 a at an operating cost of 26,076,359 won, beside a mean
   income of 16,416,729 won. [W285.q67]
 - In soil culture the lower fifth earns 1,820,114 won per 10 a and the upper fifth 28,584,852 won. [W285.q65]
+
+## What insurance and reserve cover
+
+- Strawberry in houses is an insured crop of the crop disaster insurance [W763.q01], against natural disaster and wild animals [W763.q09]; the conditions stand in `CERT_CROP_DISASTER_INSURANCE`.
+- Strawberry seedlings cannot be insured. The ministry stated in August 2026 that it studies a new scheme for such losses [W788.q03], so the loss of nursery plants named above stays with the farm.
+- Of the insurable area of all crops 50.8 percent was insured at the end of July 2026 [W788.q01]; the yearly rate rose from 45.0 percent in 2020 to 57.7 percent in 2025 [W788.q02].
+- Fifteen smart farms in Chungnam reach the break-even point at 1,139 kg per 10 a without the value of family labor [W790.q03], at a mean price of 8,704 won per kg [W790.q04]. The distance to the yield of the farm shows how large a fall of yield or price it bears.
 
 ## Limits
 

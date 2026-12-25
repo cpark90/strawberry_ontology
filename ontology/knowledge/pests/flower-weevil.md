@@ -4,15 +4,17 @@ type: knowledge
 title: "Flower weevil"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W613]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [PEST_EXPORT_QUARANTINE_PESTS]
 ---
 # Flower weevil
 
@@ -51,6 +53,16 @@ on p99 (see Limits).
 - **Adults**: a foliar spray is applied at the beginning of adult occurrence [PDF1.p100.q11].
 - **Registration**: no product is registered, so control follows conventional practice [PDF1.p100.q12].
 
+## Second sources
+
+The statements of this section speak of the strawberry clipper weevil of North America, Anthonomus signatus, which cuts flower buds. It is another species than the pest of PDF1 p100.
+
+- Its hosts are strawberry, blackberry, raspberry, dewberry and redbud; the female lays a single egg in a developing flower bud and the larva feeds inside it [W613.q01].
+- Thresholds recommended in Virginia and New York are 0.6 clipped buds per foot and 2 clipped buds per metre [W613.q02].
+- In matted rows of New York all tested cultivars compensated well for early-season damage to primary and secondary buds; only damage to later (tertiary) buds lowered the yield significantly [W613.q03].
+- Insecticides are not applied while bees forage in the day; necessary applications are made in the evening [W613.q04].
+- No organically acceptable insecticide has been shown effective against the clipper weevil [W613.q05].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -78,3 +90,5 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 - The text of PDF1 p100 (strawberry flower weevil) is the same as the text of p99 (strawberry leaf beetle). The source gives no
   description that separates the species, or the repetition is an OCR duplication; the original PDF needs to be checked again.
   The note on this repetition is in [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md).
+- The description of PDF1 p100 (roots and leaves damaged, deep yellow adult) does not match a bud-cutting weevil. No Korean source read describes a bud-cutting weevil on strawberry; the Canadian export notice names Anthonomus bisignifer, held in PEST_EXPORT_QUARANTINE_PESTS.
+- The thresholds are stated in clipped buds per foot and per metre for North America and are no thresholds for Korea.

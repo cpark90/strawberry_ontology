@@ -4,7 +4,7 @@ type: knowledge
 title: "Hazard management under GAP and the microbial hazards measured on strawberry farms"
 status: draft
 domain: certification
-sources: [W203, W204, W213, W214]
+sources: [W203, W204, W213, W214, W769]
 confidence: moderate
 applies_to:
   system: [all]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [all]
   stage: [harvest, postharvest]
   cultivar: [all]
-  region: [kr]
+  region: [kr, us]
 relations:
-  related_to: [CERT_GAP_CERTIFICATION, CERT_PESTICIDE_SAFE_USE, CERT_FARM_RECORDS]
+  related_to: [CERT_GAP_CERTIFICATION, CERT_PESTICIDE_SAFE_USE, CERT_FARM_RECORDS, CERT_WORKER_HEAT_SAFETY]
 ---
 # Hazard management under GAP and the microbial hazards measured on strawberry farms
 
@@ -92,6 +92,24 @@ the ordinary kind, with severity 2 [W204.q19], is therefore present from a mediu
   later step removes what the harvest adds; the plan of a strawberry farm therefore places its biological control at the
   harvest itself.
 
+## Second sources
+
+A risk model from the United States puts figures on the handwashing that the Korean study asks for [W213.q05], [W213.q06]. It simulated norovirus
+on lettuce, tomatoes and raspberries [W769.q01]; for the raspberry it assumes that the picker lays the fruit into the sales box and
+nobody handles it again [W769.q07]. Strawberry picked straight into the sales box is handled in the same way; that is a reading and no
+result of the model.
+
+| measure in the model | state of the workers | result against the risk threshold of 0.032 infections per serving | source |
+|---|---|---|---|
+| every worker washes the hands, with a 1,000-fold removal of the virus (3 log10) | infected as often as the community [W769.q09] | below it, 0.02 on average | [W769.q06] |
+| every worker wears gloves and nothing else is done | infected as often as the community | above it, 0.045 on average | [W769.q04] |
+| every worker washes the hands, with a 100,000-fold removal (5 log10) | picker and packer both infected [W769.q08] | needed to come below it | [W769.q02] |
+
+- A 1,000-fold removal is reached by washing at least 20 seconds with soap [W769.q05].
+- With picker and packer both infected [W769.q08], no single measure brought the virus on the produce below the infectious dose
+  [W769.q03]. The sick worker therefore stays away from the harvest, as
+  the GAP standard demands [W203.q27], and washing comes on top.
+
 ## Limits
 
 - The method of the plan holds for every way of growing. The first study compares soil culture with nutrient-solution culture; the
@@ -102,7 +120,8 @@ the ordinary kind, with severity 2 [W204.q19], is therefore present from a mediu
   units (per gram, per millilitre, per hand, per 100 square centimetres). Of the second study only the abstract was read; the
   abstract does not say what its sampling sites A to E are.
 - Both studies recommend measures and test none; no source read states by how much hand washing or clean containers lower the
-  counts on strawberry.
+  counts on strawberry. The model of the second source is a simulation of other crops and of a virus that the Korean studies did not
+  report.
 - Chemical hazards of the plan, the residues above all, stand in `CERT_PESTICIDE_SAFE_USE` and
   `CERT_PREHARVEST_RESIDUE_LIMITS`.
 - The notice changes by amendment; the date of the version read stands in the summary.

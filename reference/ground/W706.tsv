@@ -1,0 +1,19 @@
+id	locator	quote
+W706.q01	Abstract	the reduction factor of seasonal heating load was 0.64 to 0.85, has been shown to decrease linearly with the increase in hours of sunshine.
+W706.q02	Methods	피복면적을 기준으로 한 평균난방부하계수의 개념을 도입한다.
+W706.q03	Methods	난방 degree-hour는 식 (3)과 같이 난방 설정온도와 외기온의 차이를 적산한 것으로
+W706.q04	Table 2, hours of sunshine, reduction factor, adjustment factor	3.0 0.84 3,020
+W706.q05	Table 2, the same columns	4.5 0.78 2,820
+W706.q06	Table 2, the same columns	6.0 0.73 2,620
+W706.q07	Table 2, the same columns	7.5 0.67 2,420
+W706.q08	Table 2, the same columns	9.0 0.62 2,220
+W706.q09	Results	연간 기간난방부하를 구할 경우에는 평균값인 0.75를 적용하여도 문제가 없을 것으로 판단된다.
+W706.q10	Results	온실의 기간난방부하는 1.2~5.0 %의 추정오차를 보이는 것으로 분석되었다.
+W706.q11	Results	부안의 계화도 간척지에 위치한 온실로 바람이 강하게 불어 난방부하가 다른 지역에 비하여 큰 지역인데
+W706.q12	Methods	실험온실에는 모두 토마토를 수경재배 하고 있으며, 난방은 모두 보일러를 이용한 온수난방 방식이었다.
+W706.q13	Table 3, January: sunshine, degree-hours total and heating, measured, estimated, error	January 4.5 11,800 9,138 479 484 1.2
+W706.q14	Table 3, total of January to March, the same columns	Total 6.0 28,399 21,416 1,122 1,083 -3.5
+W706.q15	Results	검증실험 온실의 평균 난방부하계수를 구한 결과는 3.42
+W706.q16	Results	야간의 평균 난방온도는 D1 온실 13.5℃, D2 온실 17.2℃, D3 온실15.8℃ 및 V1 온실16.5℃로 나타났다.
+W706.q17	Methods	D2와 V1은 알루미늄스크린 2층을 보온커튼으로 사용하고 있으며
+W706.q18	Methods	미국농공학회(Lindley and Whitaker, 1996)의 난방 degree-day와 연간 일조시간에 따른 조정계수를 이용하는 방법을 참고하여

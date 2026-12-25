@@ -4,7 +4,8 @@ type: knowledge
 title: "Release of predatory mites against the two-spotted spider mite"
 status: draft
 domain: ipm
-sources: [W220, W221, W222, W223, W225, W231, W232, W233]
+sources: [W220, W221, W222, W223, W225, W231, W232, W233, W755, W832, W831, W825, W830]
+agreement: [W220, W222]
 confidence: moderate
 applies_to:
   system: [open-field, soil-greenhouse, elevated-hydroponic]
@@ -12,9 +13,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr, us]
+  region: [kr, us, jp]
 relations:
-  related_to: [PEST_MITE, IPM_SEASONAL, IPM_MONITORING_AND_ACTION_THRESHOLDS, IPM_PESTICIDE_COMPATIBILITY_NATURAL_ENEMIES, IPM_PREVENTIVE_RELEASE_WITH_HABITAT_PLANTS, IPM_UV_LIGHT_POWDERY_MILDEW]
+  related_to: [PEST_MITE, IPM_SEASONAL, IPM_MONITORING_AND_ACTION_THRESHOLDS, IPM_PESTICIDE_COMPATIBILITY_NATURAL_ENEMIES, IPM_PREVENTIVE_RELEASE_WITH_HABITAT_PLANTS, IPM_UV_LIGHT_POWDERY_MILDEW, IPM_BIOLOGICAL_CONTROL_COST, IPM_TRANSPLANT_DISINFESTATION]
 ---
 # Release of predatory mites against the two-spotted spider mite
 
@@ -89,6 +90,23 @@ The page of the University of California states that research on the rates is la
 
 The authors of the Sacheon trial state that the cost of one pest alone does not carry a whole control strategy [W231.q08].
 
+## Second sources
+
+A Florida study found that spot release of Neoseiulus californicus cost 75.3% less than release over the whole plot
+[W755.q03], with no difference in marketable yield except in one field season [W755.q02].
+
+### Temperature and timing of releases in winter
+
+| natural enemy | temperature of activity or condition | source |
+|---|---|---|
+| Phytoseiulus persimilis | active from 12 °C | [W832.q02] |
+| Neoseiulus californicus | active from 15 °C | [W832.q01] |
+
+- In forced strawberry of Ibaraki, releases of Phytoseiulus persimilis in early November and from late January to early February
+  are effective [W831.q05].
+- In Yamaguchi one release of 5,000 Neoseiulus californicus per 10 a in late February on banker sheets held spider mites low
+  [W825.q01]. The mites are reduced by a spray first where they are already present [W825.q03].
+
 ## Limits
 
 - The two press releases of the Rural Development Administration differ. The release of 2023 starts Phytoseiulus persimilis at
@@ -106,3 +124,6 @@ The authors of the Sacheon trial state that the cost of one pest alone does not 
   Its cost comparison dates from 2016 and 2017.
 - In the Nonsan trial the low density of the spider mite cannot be ascribed to the predators alone, since lamps and miticides
   were used as well [W225.q21].
+- The temperatures of activity are product figures in a municipal manual (tier T3) [W832.q01], [W832.q02]; they are no trial of
+  the establishment in a Korean house in January, and no source read states whether a release is useless at a night temperature
+  below them.

@@ -14,7 +14,7 @@ applies_to:
   cultivar: [all]
   region: [kr, us]
 relations:
-  related_to: [MKT_CONSUMER_PREFERENCE_AND_PURCHASE, MKT_CONSUMPTION_TRADE_AND_PROCESSING, MKT_BUSINESS_RISKS, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CV_SEOLHYANG]
+  related_to: [MKT_CONSUMER_PREFERENCE_AND_PURCHASE, MKT_CONSUMPTION_TRADE_AND_PROCESSING, MKT_BUSINESS_RISKS, HARV_PICKING_METHOD_AND_FIELD_HANDLING, CV_SEOLHYANG, POST_JAM_ON_THE_FARM]
 ---
 # Pick-your-own experience farms, direct sales and processing as outlets that add value
 
@@ -92,4 +92,5 @@ flowers on farms of the United States.
 - The extension page gives no number for strawberry; its statements on liability and insurance follow the law of the United
   States.
 - No source read here measures the price premium of direct sales at the farm gate or online, or the return of on-farm
-  processing; the demand for processing support is a wish of farms and no result.
+  processing; the demand for processing support is a wish of farms and no result. The facility standard for making and selling jam in Korea stands in the
+  unit POST_JAM_ON_THE_FARM.

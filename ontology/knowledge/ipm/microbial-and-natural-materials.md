@@ -4,7 +4,7 @@ type: knowledge
 title: "Microbial, mineral and botanical materials: rated efficacy and cautions"
 status: draft
 domain: ipm
-sources: [W220]
+sources: [W220, W747, W822, W871, W834]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [us]
+  region: [us, br, kr, gb]
 relations:
-  related_to: [DIS_POWDERY, DIS_GRAY_MOLD, DIS_ANTHRAX, PEST_MITE, IPM_SPRAY_PRACTICE, IPM_PESTICIDE_COMPATIBILITY_NATURAL_ENEMIES, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION]
+  related_to: [DIS_POWDERY, DIS_GRAY_MOLD, DIS_ANTHRAX, PEST_MITE, IPM_SPRAY_PRACTICE, IPM_PESTICIDE_COMPATIBILITY_NATURAL_ENEMIES, IPM_RESISTANCE_MANAGEMENT_MODE_OF_ACTION, IPM_ENTOMOPATHOGENS, IPM_SULFUR_VAPORIZER]
 ---
 # Microbial, mineral and botanical materials: rated efficacy and cautions
 
@@ -68,13 +68,57 @@ erratic, 1 minimal and often ineffective, 0 ineffective; `not on label` and `no 
 - Copper is applied at low rates: repeated sprays caused reddening of older leaves, slow growth and a lower yield
   [W220.q75].
 
+## Second sources
+
+A field study in Brazil dipped strawberry roots in Metarhizium robertsii or Beauveria bassiana and counted fewer adults of the
+two-spotted spider mite than on untreated plants, at open-field sites and in low tunnels [W747.q03], [W747.q04]. This is a
+measured effect of Beauveria bassiana, which the guideline of California names without a rating [W220.q18]. The figures stand
+in [entomopathogens.md](entomopathogens.md).
+
+### Egg-yolk and cooking-oil mixture (Rural Development Administration of Korea)
+
+| point | statement | source |
+|---|---|---|
+| amount of cooking oil | 15 ml for 5 l of spray, 60 ml for 20 l, 1.5 l for 500 l | [W822.q01] |
+| interval | 10 to 15 days for prevention; 3 sprays at 5 to 7 days after a pest or disease has appeared | [W822.q02] |
+| coverage | the leaves are wetted thoroughly, since the mixture works by contact | [W822.q03] |
+| effect | not comparable with a pesticide; used before or at the start of an occurrence | [W822.q04] |
+| temperature | oils can injure crops at 5 °C or lower and at 35 °C or higher | [W822.q05] |
+| strawberry | spraying in winter has caused spots on the leaves | [W822.q06] |
+| concentration | 0.5% or less is recommended | [W822.q07] |
+| with sulfur against powdery mildew | 4 g of water-soluble sulfur per 20 l added to the mixture, at a low dose because of the risk of injury | [W822.q08], [W822.q09] |
+
+A Korean trial report cites that the sunflower-oil mixture controlled the spider mite on roses and left spot injury on
+strawberry leaves, which limits its use [W871.q12].
+
+### A Korean nursery trial of a programme without synthetic pesticides
+
+In the nursery of Seolhyang in 2012 and 2013 a calendar of permitted materials and biological agents was compared with a
+chemical calendar [W871.q01].
+
+- Against anthracnose, Bacillus velezensis NSB-1 and sodium silicate were sprayed, and Trichoderma harzianum YC459 was mixed
+  into the substrate before planting [W871.q03], [W871.q04]; with 11 to 14 foliar sprays at 10 days the control was similar to
+  the chemical calendar [W871.q07]. The incidence of anthracnose and powdery mildew was similar under both calendars [W871.q02].
+- Microbial materials and sulfur against powdery mildew from early May had a low effect [W871.q08].
+- Canola oil diluted 400-fold and paraffin oil diluted 1,000-fold were used against the spider mite [W871.q06]; the effect was
+  low in 2012 and similar to the chemical calendar in 2013 [W871.q13].
+
+### Potassium bicarbonate and silicon (United Kingdom)
+
+Potassium bicarbonate controlled established powdery mildew well [W834.q02] but gives no lasting protection and kills only the
+mycelium it touches [W834.q03]. Silicon by spray or drip line showed promise in delaying powdery mildew [W834.q04].
+
 ## Limits
 
-- The unit rests on one source, the guidelines of California for the open field. The ratings concern products registered there;
+- The ratings rest on one source, the guidelines of California for the open field. The ratings concern products registered there;
   the registration of a material for strawberry in Korea and its listing as an organic material are regulated facts of the
   Korean authorities and are not stated by this source.
 - The table rates Bacillus, Streptomyces, Aureobasidium and Pseudomonas products; it does not rate a Trichoderma product. No
   source read states the efficacy of Trichoderma in strawberry.
 - The guideline names Beauveria bassiana against mites, thrips and whiteflies and gives no rating of its efficacy.
-- No source read states rates, water volumes or intervals for these materials under Korean greenhouse conditions.
+- No source read states rates, water volumes or intervals for the materials of the rating table under Korean greenhouse
+  conditions.
 - The ratings are stated per active ingredient or strain; a rating of one strain does not carry to another.
+- The dilutions and intervals of the Korean sources cover the egg-yolk mixture and a nursery programme. No source read states
+  them for a fruiting house in winter, and none states a rate for potassium bicarbonate on strawberry in Korea.
+- The nursery trial used Trichoderma as part of a programme [W871.q04], so its own effect is not measured.

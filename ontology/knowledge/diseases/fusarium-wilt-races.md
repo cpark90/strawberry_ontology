@@ -4,7 +4,7 @@ type: knowledge
 title: "Fusarium wilt: races of the pathogen, routes of infection and management"
 status: draft
 domain: diseases
-sources: [W317, W318, W300, PDF1]
+sources: [W317, W318, W300, PDF1, W567, W568, W162, W187]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic, soil-greenhouse, nursery, open-field]
@@ -12,7 +12,7 @@ applies_to:
   cropping_type: [undetermined]
   stage: [mother-plant, runner-propagation, transplanting, establishment, vegetative, fruiting]
   cultivar: [CV_SEOLHYANG, CV_MAEHYANG, CV_ARIHYANG]
-  region: [kr, us]
+  region: [kr, us, jp]
 relations:
   related_to: [DIS_WILT, DIS_CHARCOAL_ROT, DIS_VERTICILLIUM_WILT, PEST_FUNGUS_GNAT, CROP_SOIL_DISINFESTATION, PROP_CERTIFIED_PLANTS]
 ---
@@ -87,6 +87,15 @@ thiophanate-methyl [W317.q24], copper hydroxide, copper oxychloride with copper 
 pentahydrate, dazomet, metam sodium and dimethyl disulfide [W317.q28]. Its timings run from 4 weeks
 before transplanting to 2 days before harvesting [W317.q25].
 
+## Second sources
+
+- In the nurseries of Tochigi the disease appears in the hot season and increases toward the end of the nursery period [W568.q01].
+- A yellow, small, deformed new leaf with one or two affected leaflets is the sign [W568.q08]; the fungus moves from a latently
+  infected mother plant through the vessels of the runner [W568.q09].
+- Roots damaged by drying during the nursery period are a frequent way of entry [W568.q10].
+- Nursery materials with soil are washed before disinfection, or replaced [W568.q11].
+- Aichi gives solarization from mid July to early August as a measure without pesticides [W567.q01].
+
 ## Limits
 
 - The host range is stated two ways: the guideline of California states that the fungus attacks only strawberry and causes no
@@ -101,3 +110,7 @@ before transplanting to 2 days before harvesting [W317.q25].
   on Portola [W317.q05]. The list of resistant cultivars does not hold for race 2.
 - The reaction of Korean cultivars to race 2 is not stated in a source read; of the survey of California only the abstract was
   read.
+- The month of solarization differs: June and July [W317.q18] against July and August [W317.q12] in the same review, July and
+  August for 30 days or more in CROP_SOIL_DISINFESTATION [W162.q01].
+- The pH of 6 to 6.5 against the disease [W317.q16] lies above the range of 5.5 to 6.0 for the nutrient solution in the unit on
+  pH and drainage monitoring [W187.q06].

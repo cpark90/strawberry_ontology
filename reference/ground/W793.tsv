@@ -1,0 +1,18 @@
+id	locator	quote
+W793.q01	Assumptions, farm	This study assumes a farm operation size of 50 contiguous acres of rented land. Strawberries are planted on 45 acres
+W793.q02	Yields and returns	This study assumes a yield of 9,000 trays containing eight 1- pound clamshells per acre
+W793.q03	Yields and returns, price	The estimated unit price to growers is $11 based on the 2021 to 2023 Salinas-Watsonville shipping point prices
+W793.q04	Table 1, cultural	TOTAL CULTURAL COSTS 251.59 6,720 489 190 9,020 5,845 22,264
+W793.q05	Table 1, harvest	TOTAL HARVEST COSTS 49.75 1,571 184 88 17,325 60,120 79,288
+W793.q06	Table 1, operating	TOTAL OPERATING COSTS/ACRE 301 8,291 674 277 26,345 65,965 105,809
+W793.q07	Table 1, total	TOTAL COSTS/ACRE 112,694
+W793.q08	Table 4, above total costs at 9,000 trays, 11 dollars	11.00 -19,660 -17,672 -15,682 -13,694 -11,705 -9,716 -7,727
+W793.q09	Table 4, above total costs, 12 dollars	12.00 -13,660 -10,672 -7,682 -4,694 -1,705 1,284 4,273
+W793.q10	Table 4, above total costs, 14 dollars	14.00 -1,660 3,328 8,318 13,306 18,295 23,284 28,273
+W793.q11	Yields and returns, range of price	Prices range from a low of $7 to a high of $18 depending on market conditions
+W793.q12	Harvest, rate	Harvest rate per person ranges from three to eight trays per
+W793.q13	Harvest, cost	hand and field sorted/packed into eight 1-pound clamshell containers per tray at an average seasonal cost of $4.80 per tray
+W793.q14	Table 1, fumigation	Fumigate (Flat - TIF Tarped) 0.00 0 0 0 0 5,028 5,028
+W793.q15	Yields and returns, range of yield	Average yield for fresh market fruit ranges from 7,000 to 12,000 trays per acre
+W793.q16	Labor	Labor rates are estimated at $29.60 per hour for machine operators and $24.42 for field labor, which includes overhead of 48 percent
+W793.q17	Table 1, plants	Plant (Includes 5% Replant) 40.00 977 0 0 3,659 0 4,636

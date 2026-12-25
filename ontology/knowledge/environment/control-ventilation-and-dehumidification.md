@@ -4,7 +4,7 @@ type: knowledge
 title: "Ventilation and dehumidification in the season of low temperature and low sunshine"
 status: draft
 domain: environment
-sources: [W320, W323, W324, W325, W327, W336, W337, W339]
+sources: [W320, W323, W324, W325, W327, W336, W337, W339, W435, W436, W448, W837, W838]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [vegetative, flowering, fruiting, harvest]
   cultivar: [undetermined]
-  region: [kr, jp, us]
+  region: [kr, jp, us, nl]
 relations:
-  related_to: [ENV_FAC_VENTILATION, ENV_RH, DIS_GRAY_MOLD, DIS_POWDERY, PHY_TIP_BURN, ENV_TARGETS_HUMIDITY_AND_VAPOUR_PRESSURE_DEFICIT, ENV_CONTROL_SUMMER_HOUSE_COOLING]
+  related_to: [ENV_FAC_VENTILATION, ENV_RH, DIS_GRAY_MOLD, DIS_POWDERY, PHY_TIP_BURN, ENV_TARGETS_HUMIDITY_AND_VAPOUR_PRESSURE_DEFICIT, ENV_CONTROL_SUMMER_HOUSE_COOLING, ENV_CONTROL_HEAT_PUMP_HEATING_AND_DEHUMIDIFICATION]
 ---
 # Ventilation and dehumidification in the season of low temperature and low sunshine
 
@@ -63,11 +63,23 @@ A mist system that humidified by the vapour pressure deficit worked from transpl
 [W337.q01]: with a high temperature, a low relative humidity and fully open side vents it did not humidify effectively
 [W337.q09].
 
+## Second sources
+
+1. **Active dehumidification in the Netherlands**: a strawberry house dried its air by condensation on a cold surface, and the unit worked better in
+   a warmer night [W436.q25]. At the low night temperatures of strawberry the drying is hard, because cold air holds little water
+   [W448.q17]. The heating followed the temperature and the dehumidifier the humidity deficit [W435.q27].
+2. **When the drying fails**: before an outbreak of powdery mildew the plant stood near or below the dew point [W448.q32]; the report names a wider gap
+   in the energy screen or a warmer night [W448.q33].
+3. **Heating before sunrise in Japan**: the set point rises by 2 to 3 °C per hour from 3 to 4 hours before sunrise and reaches 14 to 18 °C at
+   sunrise [W838.q05]. This agrees with the heating of early morning in Korea [W324.q05].
+4. **Heater out of use**: a house whose heater stops turns humid and disease rises, so Tochigi Prefecture advises a preventive fungicide
+   [W837.q10].
+
 ## Limits
 
 - The measures of the Korean pages are stated without a trial and without a target value of the relative humidity; the fall
   of 5 to 10% is the only number, and its page states it for protected crops in general, not for strawberry alone [W327.q11].
-- No source read reports a trial of a mechanical dehumidifier or of dehumidification by a heat pump in a strawberry house,
-  and none gives a ventilation set point by growth stage for Korea.
+- The Dutch reports ran a dehumidifier in a strawberry house and print no set point at which it starts, no gain in yield and no cost. No source
+  read reports a dehumidifier in a Korean strawberry house, and none gives a ventilation set point by growth stage for Korea.
 - The ventilation rate is that of a page on greenhouses in summer in general, not of strawberry [W325.q05].
 - The unit ENV_FAC_VENTILATION holds the statements of the first source on ventilation.

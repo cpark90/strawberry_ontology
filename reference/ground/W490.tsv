@@ -1,0 +1,6 @@
+id	locator	quote
+W490.q01	Annex 1, Crop yield response functions	The point at which the two lines intersect designates the threshold, i.e. the maximum soil salinity that does not reduce yield below that obtained under non-saline conditions.
+W490.q02	Annex 1, Crop yield response functions	ECe is the traditional soil salinity measurement with units of decisiemens per metre (1 dS/m = 1 mmho/cm).
+W490.q03	Annex 1, equation 1	Yr = 100 - b(ECe - a)
+W490.q04	Table A1.1, row Strawberry; columns crop, botanical name, tolerance based on, threshold ECe in dS/m, slope in % per dS/m, rating	Strawberry | Fragaria x Ananassa Duch. | Fruit yield | 1.0 | 33 | S
+W490.q05	Annex 1, soil salinity at field capacity	It is further assumed that the soluble salt concentration in the soil water at field capacity is twice that of the saturated-soil extract.

@@ -4,7 +4,8 @@ type: knowledge
 title: "Root weevils and other root beetles"
 status: draft
 domain: pests
-sources: [W301]
+sources: [W301, W611]
+agreement: [W301, W611]
 confidence: moderate
 applies_to:
   system: [open-field]
@@ -54,10 +55,23 @@ life cycle, the damage, the diagnosis and the management, as the guideline of Ca
 | chemical | liquid diazinon through the drip system is fairly effective, and a second application gives almost 100% control; it is highly toxic to bees | [W301.q67] |
 | biological | parasitic nematodes are sold; preliminary research showed no success against beetle larvae in strawberry roots | [W301.q63] |
 
+## Second sources
+
+The statements of this section speak for New England.
+
+- The larvae of several kinds of root weevils can seriously damage strawberry roots and lower the yield [W611.q07].
+- Adult root weevils emerge and feed from May through August and lay eggs as late as October; these hatch and overwinter as larvae [W611.q01].
+- A spray against the adults may be warranted when more than 50 of 100 leaves sampled across the field show notching [W611.q02].
+- The nematode Heterorhabditis bacteriophora appears the best candidate against the larvae when the soil temperature is above 60 °F, about 16 °C by conversion [W611.q03].
+- Beneficial nematodes are not applied in early or mid summer, when few larvae are present [W611.q04].
+- Root weevils cannot fly and reach new plantings by walking [W611.q05].
+- Research in Connecticut, New Jersey and elsewhere showed that the appropriate nematode species, properly applied, infect and suppress weevil populations [W611.q06].
+
 ## Limits
 
-- The unit rests on one source of California for the open field. No source read states root weevils on strawberry in Korea, a
+- The statements before the second sources rest on one source of California for the open field, and the second source is a fact sheet of Vermont dated July 2002. No source read states root weevils on strawberry in Korea, a
   threshold, or a material registered in Korea.
 - Diazinon is a registration of California on the date of the guideline (text updated in July 2018) and no statement about
   another country.
 - The unit PEST_FLOWER_WEEVIL holds the weevil that cuts flower buds; it is another pest.
+- The sources differ on insect-parasitic nematodes: the guideline of California reports no success in preliminary research [W301.q63], the fact sheet of Vermont reports suppression [W611.q06]. The climates and the timing differ.

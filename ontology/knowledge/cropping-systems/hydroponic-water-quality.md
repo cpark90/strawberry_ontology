@@ -4,7 +4,7 @@ type: knowledge
 title: "Quality of the raw water for hydroponic strawberry: EC, sodium, chloride, bicarbonate and iron"
 status: draft
 domain: cropping-systems
-sources: [W180, W181, W183, W188, W189, W196, W197, W198]
+sources: [W180, W181, W183, W188, W189, W196, W197, W198, W691, W692, W693, W885]
 confidence: moderate
 applies_to:
   system: [elevated-hydroponic, nursery]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [forcing]
   stage: [mother-plant, runner-propagation, establishment, vegetative, flowering, fruiting, harvest]
   cultivar: [CV_SEOLHYANG]
-  region: [kr, nl]
+  region: [kr, nl, us]
 relations:
-  related_to: [CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_RECIRCULATION_AND_DRAINAGE_DISINFECTION, CROP_HYDROPONIC_FERTIGATION_FAULTS, ENV_WATER, NUT_NA, NUT_CL, NUT_FE, NUT_K, SUB_PH]
+  related_to: [CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING, CROP_HYDROPONIC_RECIRCULATION_AND_DRAINAGE_DISINFECTION, CROP_HYDROPONIC_FERTIGATION_FAULTS, ENV_WATER, NUT_NA, NUT_CL, NUT_FE, NUT_K, SUB_PH, CROP_HYDROPONIC_ACID_CORRECTION_OF_RAW_WATER, CROP_HYDROPONIC_DRIP_HARDWARE_AND_UNIFORMITY, CROP_HYDROPONIC_TANK_SHEETS_KOREA, NUT_B]
 ---
 # Quality of the raw water for hydroponic strawberry: EC, sodium, chloride, bicarbonate and iron
 
@@ -88,10 +88,17 @@ Groundwater of Korean farms that had a water problem exceeded the standard in mo
 2. To prevent the blocking of drip irrigation the total Fe of the water is to stay below 5 µmol/L [W188.q08].
 3. The Korean standard sets Fe below 0.5 mg/L [W198.q02].
 
+## Second sources
+
+1. Iron is removed by aeration: the water of the well is sprayed into the air over a pond or tank, and the iron oxidizes and settles before the water enters the system [W693.q11]. A Dutch handbook gives the same method and accepts no dissolved iron in the water for drip irrigation [W691.q02], except 10 to 20 µmol/L where the water holds organic matter [W691.q68]. That stands stricter than the 5 µmol/L of the Dutch brochure and the 0.5 mg/L of the Korean standard [W188.q08] [W198.q02]; the three limits stand side by side.
+2. An American guide rates the risk of clogging as moderate from 0.1 to 1.5 ppm of iron and as severe above [W693.q04]. The unit on drip hardware holds its table for hardness, manganese and hydrogen sulfide.
+3. The Dutch handbook leaves about 0.5 to 0.75 mmol/L of bicarbonate in the water as a buffer [W691.q22], about 30 to 46 mg/L by the factor of 61 [W692.q01], computed here. The Korean range of 60 to 90 mg/L lies higher [W197.q11]; the two were not tested against each other.
+4. Boron: the target of the solution is 0.5 mg/L, and a well at Hwaseong held 0.803 [W885.q05]. One part of it with about two parts of rain or tap water comes to 0.27 mg/L [W885.q06]; reverse osmosis for 1,000 plants needs 1,500 to 1,700 L per day [W885.q07].
+
 ## Limits
 
 - The two sodium statements of the Rural Development Administration, 80 ppm in 2019 and 30 mg/L in 2024, disagree; neither page gives its ground. The later value equals the general standard. Both stand as stated [W180.q02] [W196.q03].
 - The Korean standard is cited at second hand and holds for nutrient-solution culture of all crops; whether the authority has revised it since 2012 was not checked [W198.q01].
 - The bicarbonate experiment used mother plants in propagation and a Hoagland solution, so its thresholds are not measured for fruiting plants [W197.q08].
 - The Dutch limits are of 2003 and for Dutch glasshouse crops in general, in mmol/L; this unit does not convert them to mg/L [W188.q05].
-- No source read states a limit for chloride that is specific to strawberry apart from the Dutch target in the root environment, and no source read states how a grower removes iron from the water.
+- No source read states a limit for chloride that is specific to strawberry apart from the Dutch target in the root environment. The removal of iron by aeration is a general rule of an American and a Dutch guide and names no dose or time.

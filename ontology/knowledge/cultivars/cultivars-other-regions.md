@@ -4,7 +4,7 @@ type: knowledge
 title: "Main strawberry cultivars of California and Japan as context"
 status: draft
 domain: cultivars
-sources: [W125, W126, W130, W131, W138, W139]
+sources: [W125, W126, W130, W131, W138, W139, W401, W403, W650, W651, W652, W653, W655, W656, W657, W658, W659]
 confidence: moderate
 applies_to:
   system: [undetermined]
@@ -12,9 +12,9 @@ applies_to:
   cropping_type: [undetermined]
   stage: [all]
   cultivar: [all]
-  region: [us, jp]
+  region: [us, jp, pl, ca]
 relations:
-  related_to: [CV_ALTAKING, CV_ARIHYANG, CV_SUMMER_CULTIVARS, CV_AKIHIME_AND_RED_PEARL]
+  related_to: [CV_ALTAKING, CV_ARIHYANG, CV_SUMMER_CULTIVARS, CV_AKIHIME_AND_RED_PEARL, CV_TOCHIOTOME, CV_TOCHIAIKA, CV_BENIHOPPE, CV_KIRAPIKA, CV_AMAOU, CV_ALBION, CV_MONTEREY, CV_SAN_ANDREAS, CV_SONATA]
 ---
 # Main strawberry cultivars of California and Japan as context
 
@@ -71,12 +71,45 @@ disease resistance, and to differentiate flower buds reliably under the hot autu
 | Elsinore | Italy | pollen parent of the ever-bearing cultivar Jangha | [W130.q13] [W130.q14] |
 | Flamenco, also written Flamengo | United Kingdom | first cultivar of the summer export district of Daegwallyeong, 2003 | [W131.q04] |
 
+## Second sources
+
+### Pedigrees
+
+| cultivar | country | parentage | source statement |
+|---|---|---|---|
+| [Tochiotome](tochiotome.md) | Japan | Kurume No. 49 x Tochinomine | [W401.q42] [W652.q32] |
+| [Tochiaika](tochiaika.md) | Japan | Tochigi 32 go x 09-48-5 | [W650.q01] |
+| [Benihoppe](benihoppe.md) | Japan | Akihime x Sachinoka | [W403.q30] [W652.q05] |
+| [Kirapika](kirapika.md) | Japan | 05-2-5 x Shizuoka 13 go | [W651.q01] |
+| [Amaou](amaou.md) | Japan | Kurume 53 x 92-46 | [W652.q03] |
+| Akihime | Japan | Kunowase x Nyoho | [W652.q01] |
+| Redpearl | Japan | Aiberry x Toyonoka | [W652.q22] |
+| Sachinoka | Japan | Toyonoka x Aiberry | [W652.q23] |
+| [Albion](albion.md) | United States | Diamante x Cal 94.16-1 | [W656.q01] [W652.q02] |
+| [Monterey](monterey.md) | United States | Albion x Cal 97.85-6 | [W657.q01] |
+| [San Andreas](san-andreas.md) | United States | Albion x Cal 97.86-1 | [W658.q01] |
+| Camarosa | United States | Douglas x Cal 85.218-605 | [W652.q06] |
+| [Sonata](sonata.md) | Netherlands | Elsanta x Polka | [W659.q01] |
+
+### What sets the cultivars apart
+
+- Two newer cultivars of Japan start earlier than the older one of their prefecture: Tochiaika differentiates its
+  flower buds about 10 days before Tochiotome [W650.q03], and Kirapika is first picked on November 29 against December 19 of
+  Benihoppe [W651.q04] [W651.q05].
+- Fukuoka S6 go, which is Amaou, starts later than its check Toyonoka and yields more [W653.q01] [W653.q04] [W653.q05].
+- In California Monterey and San Andreas yielded about a third more than Albion in one trial [W657.q04] [W658.q03] [W658.q04].
+- In a greenhouse trial in Poland Sonata yielded best after 500 to 800 h and Albion after about
+  200 to 350 h [W655.q01] [W655.q02].
+
 ## Limits
 
 - The unit renders four rows of the table of California; the table rates further cultivars, public and private.
-- The table of California gives no fruit trait, no yield and no share of the area; no source read states them.
+- The table of California gives no fruit trait, no yield and no share of the area; fruit traits and yields of Albion, Monterey and
+  San Andreas stand in their units, and no source read states the share of the area.
 - The Japanese source gives the leading cultivar of a prefecture from an inquiry of the editors, not from a statistic of areas,
-  and it gives no national share, breeder or year for Tochiotome, Amaou or Akihime.
-- No source was read for Florida (for example Florida Brilliance) or for Europe (for example Elsanta) that entered this unit; an
-  abstract of the University of Florida on Florida Brilliance was read in the survey and is not a source unit.
+  and it gives no national share, breeder or year for Tochiotome, Amaou or Akihime. The section on second sources adds the
+  pedigrees; no national share was found.
+- No source was read for Florida (for example Florida Brilliance) that entered this unit; of the cultivars of Europe the unit
+  holds only Sonata; an abstract of the University of Florida on Florida Brilliance was read in the survey and is not a source
+  unit.
 - The romanized names of the Japanese cultivars are transliterations of the Japanese spelling of the source.

@@ -4,15 +4,18 @@ type: knowledge
 title: "Slug"
 status: draft
 domain: pests
-sources: [PDF1]
-confidence: low
+sources: [PDF1, W301, W238, W608, W609]
+agreement: [PDF1, W301]
+confidence: moderate
 applies_to:
   system: [undetermined]
   practice: [undetermined]
   cropping_type: [undetermined]
   stage: [undetermined]
   cultivar: [undetermined]
-  region: [kr]
+  region: [kr, us]
+relations:
+  related_to: [PEST_EARWIG, PEST_SAP_BEETLE]
 ---
 # Slug
 
@@ -54,6 +57,32 @@ This section covers the vectoring of disease.
 - **Natural enemy**: entomopathogenic nematodes are used as a natural enemy [PDF1.p104.q13].
 - **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
+## Second sources
+
+### Korea: occurrence and form
+
+- In greenhouses of Jeju the grey field slug (Deroceras reticulatum) was graded at the second of five steps for occurrence and at the fourth for damage to leaves, flowers and fruit [W238.q10]; the fourth step stands for a large effect on growth or a severe loss of marketability [W238.q11].
+- A field slug of the genus Deroceras occurs in greenhouses mainly from late January to late May and from late October to late December, with peaks in mid to late April and mid to late November [W608.q01].
+- Its optimum temperature is 15 to 25 °C, and it is more active the higher the humidity [W608.q02].
+- The eggs are about 2 mm across, laid in clumps of about 15, about 200 a year [W608.q03].
+- Slugs leave shiny slime tracks and thin, winding black excrement [W608.q04].
+
+### Korea: measures
+
+- Slugs lured by wet cardboard, cabbage leaves or rinds of melon and watermelon are removed [W608.q05].
+- The portal of the Rural Development Administration of Korea (page undated, read 2026-12-25) states that metaldehyde bait granules are spread evenly on the soil surface in the evening rather than at midday [W608.q06]; the registration of a product is checked in the pesticide register.
+- A trap of a buried cup holds 50 to 100 mL of beer mixed with the tobacco of one cigarette [W609.q01]. The cups are set 2 to 5 m apart over the field, with the rim 2 to 3 units above the soil, for which the source prints no unit of length [W609.q02], and are emptied and refilled about every 2 days [W609.q03].
+- In houses of organic lettuce such traps gave 68.4 % control of the damage compared with the untreated plot [W609.q04].
+- Slug damage was greatest on fields with poultry manure compost and least with pig manure compost; the source names no crop for this statement [W609.q05].
+
+### Open field of California
+
+- Slugs sit on the plant at night and in the early morning and under the mulch by day [W301.q75]; egg laying peaks from late September to early November [W301.q76].
+- They rasp rough holes into ripe fruit, which is then unmarketable [W301.q77].
+- Removing hiding places such as stones, weeds, logs and boards reduces the numbers [W301.q78].
+- Baits are applied in fall and spring, when slugs move most on the surface [W301.q79]; cool wet weather can lower the effect of metaldehyde bait [W301.q80].
+- Metaldehyde bait has little effect on other organisms in the field and is kept off the fruit [W301.q81]. Iron phosphate bait is applied to wetted soil and renewed as it is eaten or at least every 2 weeks [W301.q82].
+
 ## Source images
 
 The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
@@ -80,3 +109,5 @@ The source images of the PDF pages that this unit cites. Storage and naming: `as
 
 - The image `PDF1-p104-03` shows a leaf that looks like a lettuce-type leaf; the host is not confirmed as strawberry.
 - The product name of PDF1 p104 is not reproduced in this unit; the ground record holds the original wording.
+- The trap trial is of lettuce and not of strawberry; tobacco is a home-made additive whose standing under organic certification no source read states.
+- No source read states an action threshold for slugs on strawberry.

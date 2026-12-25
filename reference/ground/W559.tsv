@@ -1,0 +1,19 @@
+id	locator	quote
+W559.q01	2.1 Data collection	a smart strawberry greenhouse in Nonsan, Chungcheongnam-do, Republic of Korea, from 21 September 2023 to 26 April 2024
+W559.q02	2.1 Data collection	The greenhouse microclimate dataset included hourly measurements of internal temperature, internal relative humidity, and CO2 concentration.
+W559.q03	2.2 Preprocessing	The pre-processed and computed data were integrated into a time-series dataset consisting of 45 features
+W559.q04	3.1 Prediction performance	The trained model achieved R2 values of 0.95, 0.94, and 0.92, and RMSE values of 1.4 °C, 2.73%, and 43.54 ppm for internal temperature, relative humidity, and CO2 concentration, respectively.
+W559.q05	1 Introduction	predicting greenhouse microclimate, including internal temperature, relative humidity, and CO2 concentration, three hours later, using a probabilistic deep learning model
+W559.q06	3.1 Prediction performance	0.914, 0.892, and 0.898 for the respective variables, internal temperature, internal relative humidity, and CO2 concentration
+W559.q07	3.1 Prediction performance	The optimal time series length for model input was 24 h
+W559.q08	2.2 Preprocessing	Residuals obtained after removing trend and seasonality were considered outliers when they deviated from the mean by more than five standard deviations
+W559.q09	2.2 Preprocessing	These outlier values were removed and subsequently interpolated using the “linear” method.
+W559.q10	4.4 Limitation	because it utilized data from a single cropping season in a specific region, generalization across seasonal variations, greenhouse structures, and crop types is limited
+W559.q11	4.2 Uncertainty	regions with lower data frequency tended to produce higher standard deviation values, indicating that the model recognized these regions as areas of greater uncertainty
+W559.q12	2.4 Evaluation	The Coverage@90% metric indicates the proportion of observed values that fall within the predicted 90% confidence interval
+W559.q13	3.1 Prediction performance	variations in the internal microclimate (e.g., temperature, humidity, and CO2) exhibited the highest contribution, followed by external weather variables and other control inputs
+W559.q14	2.2 Preprocessing	For the control data, an average of 3% of missing data was present, which occurred when the system was not activated and thus could not receive data.
+W559.q15	2.2 Preprocessing	Sensors occasionally recorded outlier values due to physical operational errors of the devices (for example, an internal CO2 concentration of 5 ppm).
+W559.q16	2.3 Data set	the random shuffling and partitioning in this study did not damage the overall time series structure and limited the risk of temporal leakage
+W559.q17	2.1 Data collection	The control dataset consisted of 1 min interval recordings of window and curtain opening statuses.
+W559.q18	2.4 Evaluation	value closer to 0.90 indicates that the predicted confidence intervals accurately reflect the actual data distribution

@@ -4,7 +4,7 @@ type: knowledge
 title: "Transplanting: time, spacing, depth, direction of the crown and establishment"
 status: draft
 domain: propagation
-sources: [W142, W143, W147, W158]
+sources: [W142, W143, W147, W158, W686, W876]
 confidence: moderate
 applies_to:
   system: [soil-greenhouse, elevated-hydroponic]
@@ -73,6 +73,28 @@ established. It adds what a review states on the planting of plug plants and of 
 - A plug needs very little overhead sprinkling, if any, after the first day [W158.q06].
 - Nearly 100 per cent of plug transplants survive transplanting [W158.q07].
 
+## Establishment in Florida
+
+- Bare-root transplants there carry 3 to 5 leaves [W686.q01] and need sprinkler irrigation in daylight for the first 8 to 12
+  days against wilting [W686.q02].
+- Sprinkler water spreads water-dispersed pathogens and promotes weeds in the furrows [W686.q03].
+- Intermittent sprinkling saves 50 to 75 per cent of the water against continuous sprinkling [W686.q04]; the interval follows
+  humidity and wind [W686.q05].
+- Plugs need 0 to 2 days of overhead irrigation [W686.q09], which agrees with W158.q06.
+- Plugs are started under mist and grown for 6 to 9 weeks [W686.q06]. Plugs produced in Florida yielded less early fruit than bare-root
+  and conditioned plugs from temperate regions [W686.q10].
+
+## Second sources
+
+A Korean trial planted Seolhyang transplants of 60 to 70 days on 7, 14 and 21 September and cut 25 or 50 per cent of the roots
+before planting [W876.q01].
+
+- The later the planting, the weaker the growth and the lower the yield [W876.q02].
+- Root pruning tended to lower growth and yield, more at 50 per cent than at 25 per cent [W876.q03].
+- Lifting and replanting the plant 20 days after planting advanced the differentiation of the second cluster by about 7 days
+  [W876.q04] but gave less yield than no treatment [W876.q05]; the English abstract of the same paper gives flower budding
+  6 days earlier [W876.q06].
+
 ## Limits
 
 - The ridge height is 40 to 50 cm in W143 and 30 to 40 cm in W147; the plant spacing is 18 cm and 18 to 20 cm. Both come from
@@ -83,3 +105,4 @@ established. It adds what a review states on the planting of plug plants and of 
 - The statements of W158 are for North American plasticulture with the cultivars of that region.
 - No source read states the amount of establishment irrigation in litres, the temperature of the root zone at planting, or the
   planting depth of a cutting transplant apart from the half-buried crown.
+- The trial on planting dates and root stress is one site and season; it agrees with the schedule of 5 to 10 September for pot plants [W147.q47] only in that the earliest date it tested gave the most.

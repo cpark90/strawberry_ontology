@@ -4,7 +4,7 @@ type: knowledge
 title: "Cropping types of strawberry in Korea"
 status: draft
 domain: cropping-systems
-sources: [W160, W161, W164, W165, W170]
+sources: [W160, W161, W164, W165, W170, W715, W891, W893, W894, W131, W124]
 confidence: moderate
 applies_to:
   system: [all]
@@ -14,7 +14,7 @@ applies_to:
   cultivar: [undetermined]
   region: [kr]
 relations:
-  related_to: [CROP_FORCING_CALENDAR, CROP_SEMI_FORCING, CROP_HIGHLAND_SUMMER, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_PLANTING_DENSITY]
+  related_to: [CROP_FORCING_CALENDAR, CROP_SEMI_FORCING, CROP_HIGHLAND_SUMMER, CROP_OPEN_FIELD_ANNUAL_HILL, CROP_PLANTING_DENSITY, CROP_JAPAN_CROPPING_RETARDING_AND_SUMMER_SHORT_DAY, CROP_OPEN_FIELD_KOREA]
 ---
 # Cropping types of strawberry in Korea
 
@@ -68,11 +68,33 @@ The strawberry is by origin an early-summer crop harvested in the open field in 
 3. The manual of 2011 assigns Yukbo (Red Pearl) to the semi-forcing type [W170.q03].
 4. Summer strawberry forms flowers also under high temperature and long days and is named ever-bearing [W165.q04]; its cultivars stand in `CROP_HIGHLAND_SUMMER`.
 
+## Second sources
+
+1. A paper of the National Institute of Crop Science of 2023 puts the forcing type at 95 % or more of the plantings, planted in mid September and harvested for about six months from late November to late May [W715.q01]. The magazine of the agency states about 90 % or more in 2020 [W161.q03]; neither names a statistic.
+2. The summer type, planted in March to April and harvested from June to November at 500 m or more, gives less than 0.3 % of the production [W715.q02].
+3. Retarding culture with cold-stored plants keeps plants in the cold from winter to spring, plants them in summer or autumn and harvests after about 45 days. It was tried in Korea and disappeared for lack of practical use [W715.q04]: the storage is long, the technique is exacting, and only the first flower cluster is harvested, so the yield is low [W715.q05].
+4. Production through the year with a day-neutral cultivar needs a temperature held at 8 to 25 °C at all times for good fruit [W715.q06].
+
+Calendar by type:
+
+| type | planting | start of heat retention | harvest | ground |
+|---|---|---|---|---|
+| ultra-forcing | late August | mid to late October | mid October to early May | [W891.q06] |
+| forcing | mid to late September | mid to late October | late November to early May | [W891.q05] |
+| semi-forcing, Jeju, 2007 | mid October | late November to December | February to mid June | [W893.q01] |
+| open field, trials of 2002 and 2003 | 20 September | none | May and June | [W893.q14] |
+| summer, Gangwon | late March to late April | n/a | May or late June to November or December | [W894.q16] |
+
 ## Limits
 
-- The sources give the months of harvest per type and no date of planting, no region by name and no yield per type; the calendars of forcing, semi-forcing and highland summer culture stand in their own units.
+- No source read compares the yield or the income of the types in one survey; the calendars of forcing, semi-forcing and highland summer culture stand in their own units.
 - The three statements on the harvest period of forcing culture differ at both ends: the start is November or late November, the end is March or May, May or June, or June. They stand side by side above.
-- Retarding culture and early-maturing culture are named by one source and described by none that was read.
+- Early-maturing culture is named by one source and described by none that was read; retarding culture is described under Second sources only.
 - The share of forcing culture, the area, the production and the share of elevated hydroponic culture are round figures of about 2020 from a magazine article of the agency; they change by year and carry no statistical source.
 - The assignment of cultivars to types is of 2011; the units on cultivars hold the present cultivars.
-- No source read describes open-field culture in Korea beyond its months of harvest; the units on open-field culture rest on sources of the United States.
+- Open-field culture in Korea stands in `CROP_OPEN_FIELD_KOREA`, on trials of 2002 and 2003; the other units on the open field rest on foreign sources.
+- The paper of 2023 is a conference abstract; its shares carry no statistical source.
+- **Harvest of highland culture**: June and July in one source [W160.q05], June to November in two others [W715.q02] [W131.q05]. The later sources describe ever-bearing cultivars.
+- **Cold-stored plants**: named as a technique that makes production in July and August possible [W160.q05], and as one that disappeared for lack of practical use [W715.q04].
+- **Use of summer fruit**: fresh and confectionery [W160.q07] against confectionery only [W715.q03].
+- **Days from flowering to harvest**: 60 to 70 days in winter and 30 to 45 in spring [W160.q02], against 26.7 to 29 days measured in late February for Maehyang, Seolhyang and Kuemsil [W124.q13].
