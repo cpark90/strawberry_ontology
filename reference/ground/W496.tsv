@@ -1,0 +1,9 @@
+id	locator	quote
+W496.q01	Abstract	soil chemical properties of 435 soil samples (232 for loam, 83 for sandy loam, and 120 for silt loam) in Chungnam Province from 2008 to 2009 were determined.
+W496.q02	Table 1, row Optimum level after NIAST 2006; columns pH (1:5), EC in dS m-1, OM in g kg-1, Av. P2O5 in mg kg-1, exchangeable K, Ca, Mg in cmolc kg-1	Optimum level | 6.0-6.5 | <1.2 | 20-30 | 350-450 | 0.7-0.8 | 5.0-6.0 | 1.5-2.0
+W496.q03	Table 1, row Total, Mean; columns as in the row of the optimum level, then Na	Mean | 6.5 | 2.28 | 26 | 910 | 1.09 | 8.3 | 2.5 | 0.58
+W496.q04	Abstract	The frequency distribution within optimum range of soil chemical properties was 30.6%, 35.4%, 37.0%, 5.3%, 8.5%, 8.5%, and 17.9%
+W496.q05	재료 및 방법	pH와 EC는 토양과 증류수의 비율을 1:5로 하여
+W496.q06	Table 2, EC mean in dS m-1 and number of samples by cultivar	Maehyang | 3.73a | 6 | Seolhyang | 2.39b | 230 | Redpearl | 2.11b | 179
+W496.q07	Abstract	EC values of soil samples were significantly positive correlatoin with all chemical properties except soil pH.
+W496.q08	재료 및 방법	농촌진흥청 농업과학기술원 토양 및 식물체 분석법 (NIAST, 2000)을 적용하여

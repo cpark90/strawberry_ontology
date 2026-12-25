@@ -1,68 +1,223 @@
 ---
 id: SUB_EC
 type: knowledge
-title: "배지 EC (substrate EC)"
+title: "Substrate EC"
 status: draft
+domain: substrate
+sources: [PDF1, PDF2, PDF3, W180, W181, W183, W188, W490, W492, W493, W494, W496, W500, W501, W509]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, all, nl]
+relations:
+  related_to: [SUB_SALT_TOLERANCE, SUB_EC_METHODS_AND_CONVERSION, SUB_SALT_INJURY, CROP_HYDROPONIC_SUPPLY_EC_BY_STAGE, CROP_SALT_ACCUMULATION, SUB_DRAINAGE_EC_TARGETS_AND_CORRECTION]
 ---
-# substrate/ec (draft)
+# Substrate EC
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## EC(가용성 염 농도)  [entity id: SUB_EC]
+The soluble salt concentration is the total concentration of the mineral nutrients dissolved in the root zone of the substrate,
+and it is expressed as electrical conductivity (EC) [PDF2.p018.q06]. The unit holds the causes, the symptoms and the correction of
+low and of high EC, the interpretation table of EC by method of measurement (PDF3 p16), the schedule of supply EC by period for
+elevated strawberry cultivation [PDF1.p039.q02], the mechanism of osmotic potential [PDF2.p013.q01], and the relation between the
+drainage rate and the salt concentration [PDF2.p033.q03].
 
-- **정의/기준**:
-  - PDF2 p18: "가용성 염 농도란 상토의 근권부에 용해되어 존재하는 무기양분의 총 농도를 말하며, 총 염 농도는 전기전도도(Electronical Conductivity, EC)로 표시한다."
-  - PDF2 p16: "근권부에 존재하는 무기원소의 총량은 전기전도도(Electrical conductivity, EC)를 측정하여 그 결과를 기준으로 대략적인 판단이 가능하다."
-  - EC로 측정되는 염류 — PDF3 p15: "질산(NO3), 암모늄(NH4), 인산(P), 칼륨(K), 칼슘(Ca) 및 마그네슘(Mg) 등 · 나트륨(Na)이나 염소(Cl)가 용해되어 있다면 이들도 측정 · 요소는 EC미터로 측정되지 않으므로 주의 · 염농도가 높아지면 전기전도도(EC)가 직선적으로 증가함."
-  - 한계: PDF2 p33: 상토의 전체 무기원소 농도는 EC로 측정 가능하나 "개별 원소의 농도를 측정하는 것도 불가능하다" — 개별 유효도는 EC 측정값을 기초로 판단한다(원문 OCR 일부 손상).
+## Definition
 
-- **문제/장해**:
-  - **EC 낮을 때 원인** — PDF3 p3: "관개수의 제염 처리를 과도하게 하여 너무 깨끗한 물을 관수 · 관수를 너무 자주 할 때 · 일회 관수량이 너무 많을 때"; PDF2 p33: "시비량이 지나치게 부족할 때 · 관수량이 많아서 많은 무기염이 물과 함께 배수공을 통해 용탈될 때."
-  - **EC 낮을 때 증상** — PDF3 p3: "하위엽이 황변하는 현상(질소결핍), 하위엽이 자색으로 변하는 현상(인산결핍), 하위엽에 엽맥 간 황화현상(마그네슘결핍)"; PDF2 p34/PDF3 p17: 질소 결핍(잎 황화)·인산 결핍(자주색+황화)·칼륨 결핍(잎 가장자리 반점형 괴사)·칼슘 결핍(선단부 갈변·괴사)·마그네슘 결핍(엽맥간 황화).
-  - **EC 높을 때 원인** — PDF3 p18: "시비량이 너무 많다 · 염분의 축적 · 관수량 부족으로 염분이 배수공을 통하여 용탈되지 못하고 상토에 집적될 때 · 시비량이 양분 요구량보다 지나치게 많다."; 해안 지역 — PDF3 p4: "관개용수의 염소농도가 과도하게 높아 뿌리에 피해를 유발하고 다른 원소의 흡수량이 저하되는 원인이 됨 · 철의 흡수량 저하가 대표적인 현상."
-  - **EC 높을 때 증상** — PDF3 p4: "초기에 하위엽의 가장자리가 갈변, 심하면 괴사하면서 엽전체가 탈락한다."; PDF2 p34: "토양 EC가 너무 높으면 새로운 뿌리의 발생 및 생장이 억제된다 … 선단부가 마르면서 갈변하고 점차 부패한다. 뿌리가 부패하면 각종 병원균이 상처를 통해 침입하여 어린 식물을 고사시킨다."; PDF3 p18: "지상부와 뿌리의 생육이 빈약하고 새로운 줄기나 잎의 생장이 억제됨 · 잎이 진한 녹색을 띄면서 잎 가장자리가 괴사함 · 상토가 건조하여 토양 용액이 농축되면 뿌리가 고사한다."
+- **Soluble salt concentration**: the soluble salt concentration is the total concentration of the mineral nutrients that exist
+  dissolved in the root zone of the substrate, and the total salt concentration is expressed as electrical conductivity (EC)
+  [PDF2.p018.q06].
+- **Approximate judgment**: the total amount of the mineral elements present in the root zone can be judged approximately on the
+  basis of a measurement of the electrical conductivity (EC) [PDF2.p016.q08].
+- **Salts that EC measures**: nitrate (NO3), ammonium (NH4), phosphate (P), potassium (K), calcium (Ca), magnesium (Mg) and
+  others are measured; when sodium (Na) or chlorine (Cl) is dissolved, these are measured as well; urea is not measured by an EC
+  meter, which requires attention; as the salt concentration rises, the electrical conductivity (EC) rises linearly (PDF3 p15).
+- **Limit of the measure**: the total concentration of the mineral elements of the substrate is measurable by EC (PDF2 p33), but
+  it is also impossible to measure the concentration of the individual elements [PDF2.p033.q01]. The availability of an individual
+  element is judged on the basis of the measured EC value (PDF2 p33).
 
-- **관리/교정**:
-  - **EC 낮을 때** — PDF3 p17: "시비량을 늘린다 · 시비 횟수를 늘린다"; PDF2 p39: "시비량이 적을 때: 관비 횟수를 늘림 · 시비농도를 높인다 · 맹물로 관수하여 … 용탈시키는 것을 중단한다 · 배수율을 줄여 … 용탈되는 비료의 양을 줄인다."
-  - **EC 높을 때** — PDF3 p18: "시비 농도를 낮춘다 · 시비 횟수를 줄인다 · 관개수의 양을 증가시켜 배수공을 통해 용탈시킨다."; PDF2 p41: "관비 횟수를 줄이고 관비 중간에는 물로 관수만 한다 · 시비농도를 낮춘다 · 맹물로 관수하여 배수공을 통해 비료성분을 용탈시킨다."
-  - **관개수 염분 과다 시** — PDF2 p39: "만일 염 농도가 과도하게 높을 경우 관개용수의 제염처리가 필요하다(예: 역삼투 처리 등)." EC 높은 구성재료(코코피트·사초피트 등)는 재배 전 EC 측정, "특히 삽목용 상토로 이용할 경우 EC가 높으면 사용하지 말아야 한다."
+## Disorders
 
-- **정량기준**:
-  - **결핍 발현 하한** — PDF3 p3: "작물을 재배하면서 상토의 EC가 0.30dS/m 이하일 때(포화추출법) 결핍증상 발현."
-  - **혼합상토 EC 해석표(dS/m)** — PDF3 p16, 측정법별 구간(일반 상토 재배 기준, **작물 비특이**):
-    | 포화추출법 | 1:2 방법 | 1:5 방법 | 상토 영양상태 |
-    |---|---|---|---|
-    | 0.75–1.99 | 0.25–0.49 | 0.13–0.34 | 유묘·비료요구량 낮은 작물에 적당 |
-    | 2.00–3.49 | 0.50–0.99 | 0.35–0.64 | 대부분의 재배작물에 적당(저요구·유묘는 생장 억제) |
-    | 3.50–5.00 | 1.00–1.49 | 0.65–0.89 | 약간 높음, 농도↑ 활력 상실, 고요구 작물엔 적절 |
-    | 5.00–6.00 | 1.50–1.99 | 0.90–1.10 | 위조현상·잎 가장자리 황화 |
-    | > 6.00 | > 2.00 | > 1.00 | 증상 심화, 위조·수확 불가 |
-  - **작물별 편차 명시** — PDF2 p33: "상토의 적정 염 농도는 작물별로 또 그 작물의 생육단계에 따라서도 다르다."
-  - **딸기 특이 급액 EC 시기별 스케줄(고설재배)** — PDF1 p39("고설재배 급액관리기술 / 시기별 EC관리"):
-    | 생육 시기 | 급액 EC |
-    |---|---|
-    | 정식후 4~10일 | 0.5로 낮게 유지 |
-    | 정식후 11~17일 | 0.6 기준 |
-    | 보온초기 | 0.7~0.8 |
-    | 출뢰기 | 약간 높이되 1.0 이하 |
-    | 개화·과실비대기 | 1.2 이하 |
-    | 월동기 포기피로시 | 0.9 이하 |
-    | (공통) | 생육에 따라 가감하지만 **1.5 이상은 위험** |
-    - 장해 발현 — PDF1 p39: "EC가 1.2이상되면서 서서히 뿌리가 갈변." 급액 온도가 낮으면 미량성분 흡수 저하(PDF1 p39).
-    - ⚠ **출처·축 구분(혼동 금지)**: 이 스케줄은 딸기 고설재배 실무(PDF1)에서 온 **급액(공급액) EC의 시기별 목표**다. §정량기준 상단의 PDF3 p16 해석표(혼합상토·측정법별·작물 비특이)와는 **별개 출처**이며, 급액 EC(공급)는 근권 측정 EC(`FT_REC`)와 동일 축이 아니다. PDF1 원문은 이 수치의 단위를 명시하지 않으나 급액 EC 문맥상 dS/m로 읽힌다(수치는 원문 그대로).
+- **Causes of low EC**: the irrigation water has been desalinated excessively and water that is too clean is applied; irrigation
+  is too frequent; the amount of water of one irrigation is too large [PDF3.p003.q03]. Further causes are an amount of fertilizer
+  that is far too small, and an amount of irrigation so large that many mineral salts leach with the water through the drainage
+  holes (PDF2 p33).
+- **Symptoms of low EC**: the lower leaves turn yellow (nitrogen deficiency), the lower leaves turn purple (phosphate deficiency),
+  and interveinal chlorosis appears on the lower leaves (magnesium deficiency) [PDF3.p003.q04]. The sources also list nitrogen
+  deficiency (yellowing of the leaves), phosphate deficiency (purple color with yellowing), potassium deficiency (necrosis of the
+  leaf margins in the form of spots), calcium deficiency (browning and necrosis of the tips) and magnesium deficiency
+  (interveinal chlorosis) (PDF2 p34, PDF3 p17).
+- **Causes of high EC**: the amount of fertilizer is too large; salts accumulate; because the amount of irrigation is
+  insufficient, the salts are not leached through the drainage holes and accumulate in the substrate; the amount of fertilizer
+  far exceeds the nutrient requirement [PDF3.p018.q05].
+- **Cause of high EC in coastal regions**: the chlorine concentration of the irrigation water is excessively high, which damages
+  the roots and becomes a cause of a lower uptake of other elements; a lower uptake of iron is the representative phenomenon
+  (PDF3 p4).
+- **Symptoms of high EC on the leaves**: at first the margins of the lower leaves brown; in a severe case they become necrotic
+  and the whole leaf drops [PDF3.p004.q08].
+- **Symptoms of high EC on the roots**: when the soil EC is too high, the emergence and the growth of new roots are suppressed;
+  the tips dry, brown and gradually rot. When the roots rot, various pathogens invade through the wounds and kill young plants
+  [PDF2.p034.q01].
+- **Symptoms of high EC on the whole plant**: the growth of the shoot and of the roots is poor and the growth of new stems and
+  leaves is suppressed; the leaves take a dark green color and the leaf margins become necrotic; when the substrate dries and the
+  soil solution is concentrated, the roots die [PDF3.p018.q06].
 
-- **삼투퍼텐셜 기전** — PDF2 p13(§"7. 상토의 가용성 염 농도(삼투퍼텐셜)"):
-  - "근권부의 시비농도가 과도하게 높아지므로써 삼투 포텐셜이 너무 낮아져 식물이 물을 흡수하기 어려운 경우이다."
-  - "시비하는 비료의 양이 너무 많아 근권부의 무기원소 농도가 너무 높으면 매트릭퍼텐셜과 삼투퍼텐셜이 낮아지며, 토양수분의 이용을 감소시켜 식물의 수분 흡수를 어렵게 만들고 식물 생장 저하의 원인이 된다."
-  - 생장 억제 두 경로 — PDF2 p13: ① 개별 원소 과잉장해("망간 및 붕소의 과잉증상이 용기재배 과정에서 빈번하게 발생"), ② 삼투퍼텐셜 저하로 수분흡수 곤란.
-  - 대기환경 상호작용 — PDF2 p13: "태양광 조사량이 많고, 온도가 높으며 또한 습도가 낮은 여름철 온실 조건에서는 식물의 증산량이 많다 … 높은 토양수분 스트레스로 인해 수분을 흡수하지 못할 때 생장 감소가 심해지며, 증산에 의한 수분손실이 적은 겨울철보다 피해가 더 클 것이다."
+## Correction
 
-- **배수율 ↔ 염농도** — PDF2 p33: "관수량이 많으면 배수공을 통과하는 물과 함께 무기염이 용탈되어 상토 내의 농도가 낮아지고, 관수량이 적으면 상토에 비료염이 집적된다. 일반적으로 전체 관수할 물의 양 중 30% 이상이 배수되면 무기염 농도가 낮아지고, 20% 이하의 배수율 조건에서 무기염이 집적된다."
+- **Low EC**: the amount of fertilizer is increased and the number of fertilizer applications is increased [PDF3.p017.q09]. When
+  the amount of fertilizer is small: the number of fertigations is increased; the fertilizer concentration is raised; leaching by
+  irrigation with plain water is stopped; the drainage rate is reduced so that less fertilizer is leached [PDF2.p039.q01].
+- **High EC**: the fertilizer concentration is lowered; the number of fertilizer applications is reduced; the amount of
+  irrigation water is increased so that the salts are leached through the drainage holes [PDF3.p018.q07]. The number of
+  fertigations is reduced and only water is applied between fertigations; the fertilizer concentration is lowered; plain water is
+  applied so that the fertilizer components are leached through the drainage holes (PDF2 p41).
+- **Excess salt in the irrigation water**: when the salt concentration is excessively high, the irrigation water requires
+  desalination, for example by reverse osmosis [PDF2.p039.q02].
+- **Components with high EC**: the EC of components with high EC, such as coco peat and sedge peat, is measured before
+  cultivation (PDF2 p39); in particular, a component with high EC must not be used as a substrate for cuttings
+  [PDF2.p039.q03].
 
-- **이중관수(EC 저감·용탈)** — PDF2 p40/p41: "맹물로 관수하여 배수공을 통해 비료성분을 용탈시킨다(통상적으로 20%~30% 정도 배수되도록 관수량을 조절하며, 관수 후 동일한 방법으로 다시 관수한다(이를 이중관수라 함). 다음 상토를 충분히 건조시킨 후 다음 관수를 한다)." "추가로 상토를 용탈시킬 필요가 있으면 상토가 충분히 건조된 후 이중관수를 반복한다."
+## Quantitative criteria
 
-- **feature/label 연관**:
-  - `FT_REC`(배지 EC, zone 평균)·`FT_REC_MAX`(zone 최대) — 이 지식이 의미·인과를 부여하는 대상 수치.
-  - `LB_ROOT_EC_LOW`(배지 EC 낮음) ← EC 낮을 때 원인·증상·교정(PDF3 p3, PDF2 p33/p34, PDF3 p17).
-  - `LB_ROOT_ECHIGH`(배지 EC 높음) ← EC 높을 때 원인·증상·교정 + 삼투퍼텐셜 기전(PDF3 p4/p18, PDF2 p13/p34).
-  - `FT_RWC`(배지 함수율) — 삼투·매트릭퍼텐셜 결합(PDF2 p13) 및 배수율/이중관수(PDF2 p33/p40)와 상호작용.
+- **Lower limit at which deficiency appears**: deficiency symptoms appear when the EC of the substrate during cultivation is
+  0.30 dS/m or below by the saturated extract method (PDF3 p3).
+- **Variation by crop**: the adequate salt concentration of the substrate differs by crop and also by the growth stage of that
+  crop [PDF2.p033.q02].
+
+### Interpretation table of the EC of a mixed substrate
+
+The table gives the ranges in dS/m by method of measurement (PDF3 p16). It is a general criterion for cultivation in substrate
+and is not specific to a crop.
+
+| Saturated extract method | 1:2 method | 1:5 method | Nutritional status of the substrate |
+|---|---|---|---|
+| 0.75–1.99 | 0.25–0.49 | 0.13–0.34 | Suitable for young seedlings and for crops with a low fertilizer requirement |
+| 2.00–3.49 | 0.50–0.99 | 0.35–0.64 | Suitable for most cultivated crops; the growth of crops with a low requirement and of young seedlings is suppressed |
+| 3.50–5.00 | 1.00–1.49 | 0.65–0.89 | Slightly high; vigor is lost as the concentration rises; adequate for crops with a high requirement |
+| 5.00–6.00 | 1.50–1.99 | 0.90–1.10 | Wilting, and yellowing of the leaf margins |
+| > 6.00 | > 2.00 | > 1.00 | The symptoms become severe; wilting, and harvest is impossible |
+
+### Schedule of supply EC by period for the strawberry in elevated cultivation
+
+The schedule stands under the heading of the technique of nutrient solution supply in elevated cultivation, EC management by
+period [PDF1.p039.q02].
+
+| Period of growth | Supply EC |
+|---|---|
+| 4 to 10 days after transplanting | Kept low at 0.5 |
+| 11 to 17 days after transplanting | 0.6 as the standard |
+| Early phase of insulation | 0.7 to 0.8 |
+| Flower bud emergence | Raised slightly, but 1.0 or below |
+| Flowering and fruit enlargement | 1.2 or below |
+| Plant fatigue in the overwintering period | 0.9 or below |
+| All periods | Raised or lowered according to growth, but 1.5 or above is dangerous |
+
+- **Appearance of the disorder**: as the EC reaches 1.2 or above, the roots brown gradually (PDF1 p39).
+- **Temperature of the supply solution**: when the temperature of the supply solution is low, the uptake of trace components
+  falls (PDF1 p39).
+- **Source and axis of the schedule**: the schedule comes from the practice of elevated strawberry cultivation (PDF1) and gives
+  the target of the EC of the supplied solution by period. Its source is separate from the interpretation table of PDF3 p16
+  (mixed substrate, by method of measurement, not specific to a crop), and the EC of the supplied solution is not on the same
+  axis as the EC measured in the root zone (`FT_REC`). The two are not to be confused.
+
+## Osmotic potential
+
+The statements stand in the section on the soluble salt concentration of the substrate (osmotic potential) [PDF2.p013.q01].
+
+- **Difficulty of water uptake**: this is the case in which the fertilizer concentration of the root zone becomes excessively
+  high, the osmotic potential becomes too low, and the plant has difficulty in taking up water (PDF2 p13).
+- **Matric and osmotic potential**: when the amount of fertilizer applied is too large and the concentration of mineral elements
+  in the root zone is too high, the matric potential and the osmotic potential fall; this reduces the availability of the soil
+  water, makes the water uptake of the plant difficult and becomes a cause of reduced plant growth (PDF2 p13).
+- **Two paths of growth suppression**: the first is the excess injury of an individual element; excess symptoms of manganese and
+  boron occur frequently in container cultivation [PDF2.p013.q02]. The second is the difficulty of water uptake caused by the
+  lowered osmotic potential (PDF2 p13).
+- **Interaction with the aerial environment**: under the conditions of a greenhouse in summer, with much solar radiation, high
+  temperature and low humidity, the transpiration of the plant is large; the reduction of growth becomes severe when the plant
+  cannot take up water because of high soil water stress, and the damage is expected to be greater than in winter, when the
+  loss of water by transpiration is small [PDF2.p013.q03].
+
+## Drainage rate and salt concentration
+
+- **Leaching and accumulation**: when the amount of irrigation is large, the mineral salts leach with the water that passes
+  through the drainage holes and the concentration in the substrate falls; when the amount of irrigation is small, fertilizer
+  salts accumulate in the substrate. In general, the concentration of mineral salts falls when 30% or more of the total
+  irrigation water drains, and mineral salts accumulate under a drainage rate of 20% or below [PDF2.p033.q03].
+
+## Double irrigation
+
+- **Procedure**: plain water is applied so that the fertilizer components are leached through the drainage holes. The amount of
+  irrigation is normally adjusted so that about 20% to 30% drains, and after the irrigation the substrate is irrigated once more
+  in the same way; this is called double irrigation. The substrate is then dried sufficiently before the next irrigation
+  (PDF2 p40, p41).
+- **Repetition**: when the substrate needs further leaching, the double irrigation is repeated after the substrate has dried
+  sufficiently [PDF2.p041.q01].
+
+## Related features
+
+- **`FT_REC` and `FT_REC_MAX`**: `FT_REC` is the substrate EC as the zone mean and `FT_REC_MAX` is the zone maximum. These are
+  the numbers to which this unit gives meaning and causation.
+- **Low substrate EC (`FT_REC`)**: the causes, the symptoms and the correction of low EC apply (PDF3 p3, PDF2 p33, PDF2 p34,
+  PDF3 p17).
+- **High substrate EC (`FT_REC`, `FT_REC_MAX`)**: the causes, the symptoms and the correction of high EC apply, together with the
+  mechanism of osmotic potential (PDF3 p4, PDF3 p18, PDF2 p13, PDF2 p34).
+- **`FT_RWC`**: the substrate water content is coupled with the osmotic and the matric potential (PDF2 p13) and interacts with
+  the drainage rate and with double irrigation (PDF2 p33, PDF2 p40).
+
+## Second sources
+
+- **Threshold of the strawberry**: in the saturated paste extract of soil the yield falls above 1.0 dS/m, by 33 % for each
+  further dS/m [W490.q04]. The interpretation table of PDF3 p16 calls 2.00 to 3.49 dS/m by the saturated extract suitable for
+  most crops. The table is general and for a mixed substrate, the threshold is for the strawberry in soil; the two differ in
+  number. The values by yield level are in [salt-tolerance.md](salt-tolerance.md).
+- **Upper limit in extension guides**: a guide for Oregon and Washington limits the EC of the saturated paste to 2 dS/m and
+  holds a value closer to 1 dS/m to be better [W500.q02] [W500.q03]. An article from California sees no big issue at 2 or 3 dS/m
+  by the same method [W494.q02]. The two contradict each other.
+- **Extraction ratio**: the interpretation table pairs 2.00 to 3.49 dS/m by the saturated extract with 0.35 to 0.64 dS/m by the
+  1:5 method, a ratio of 5.5 to 5.7 by arithmetic. The factor recommended for Korean soils is 6.44 in clay to 12.29 in sandy
+  soil [W501.q01]. The table is for a mixed substrate and the factor for mineral soil, so the two are no contradiction. See
+  [ec-methods-and-conversion.md](ec-methods-and-conversion.md).
+- **Korean optimum of soil**: the optimum for strawberry soil is an EC below 1.2 dS/m at a soil to water ratio of 1:5 [W496.q02]
+  [W496.q05]. The number equals the 1.2 of the supply solution in the schedule of [PDF1.p039.q02], but the two are different
+  quantities. A Korean report multiplies the 1:5 reading by 5 [W493.q02].
+- **Causes of a high EC**: in container media in general, more fertilizer than the plant requires, a high initial salt level of
+  the medium, too little leaching and salts of the water source [W509.q08]. This agrees with [PDF3.p018.q05] and with the rule
+  on the drainage rate [PDF2.p033.q03].
+- **Roots under a high EC**: in container plants in general the root tips die back, and plants can wilt although the medium is
+  moist [W509.q11]. This agrees with the root injury of [PDF2.p034.q01].
+- **Total against single ions**: irrigation water with 7.7 and 11.7 meq/L of chloride lowered the yield of the cultivar
+  Fronteras significantly, whereas water with a raised sodium adsorption ratio did not [W492.q03] [W492.q04] [W492.q08]. The EC
+  does not show which ion is raised, since it does not measure the single elements [PDF2.p033.q01].
+
+## Limits
+
+- **No root-zone EC target for the strawberry**: the interpretation table of PDF3 p16 is a general criterion and is not specific
+  to a crop; PDF2 and PDF3 give no target of root-zone EC in dS/m for the strawberry.
+- **Unit of the supply EC schedule**: PDF1 does not state the unit of the numbers of the schedule of PDF1 p39; in the context of
+  supply EC they are read as dS/m. The numbers are those of the source.
+- **OCR damage**: the passage of PDF2 p33 on the measurement of the total and of the individual element concentrations is partly
+  damaged by OCR.
+- **Spelling of the source**: PDF2 p18 expands EC as Electronical Conductivity and PDF2 p16 as Electrical conductivity.
+- **Ranges of the interpretation table**: the ranges stand as the stored text of PDF3 p16 gives them, including the shared
+  bound 5.00 of the third and fourth rows of the saturated extract method and the overlap of 0.90–1.10 with > 1.00 in the 1:5
+  method. The table is not yet compared with the original PDF.
+- **Strawberry threshold against the general table**: the threshold of 1.0 dS/m of W490 lies below the range that the table of
+  PDF3 p16 calls suitable for most crops. The table is not to be read as a target for the strawberry.
+- **Root-zone target after the second sources**: W490, W494 and W500 give values for soil by the saturated paste. A target for
+  the substrate of an elevated bench is not given in this unit; the ranges of the drainage and of the root zone stand in
+  [drainage-ec-targets-and-correction.md](drainage-ec-targets-and-correction.md).
+- **Supply EC in winter**: PDF1 holds 1.2 or below at flowering and fruit enlargement and 0.9 or below under fatigue in winter
+  [PDF1.p039.q02], and sees the roots brown from 1.2 upward [PDF1.p039.q01]. The Korean leaflet of 2024 gives 1.2 to 1.6 dS/m in
+  January and February [W181.q07]. The two contradict each other for the same way of growing. A third Korean value stands beside
+  them: the standard supply of 'Seolhyang' by stage is 0.68, 1.0, 1.2 and 1.0 dS/m [W183.q19], which agrees with PDF1 and not with
+  the leaflet. The three are set side by side with the measured drainage in
+  [`drainage-ec-targets-and-correction.md`](./drainage-ec-targets-and-correction.md); no source read decides between them.
+- **Drainage rate**: by the general rule for substrates salts accumulate at a drainage of 20 % or below [PDF2.p033.q03]; the Korean
+  scenario for the strawberry holds 20 % for most of the season [W180.q09]. A bench held at 20 % needs its drainage EC watched; this
+  is a conclusion of this unit.
+- **Upper limit**: PDF1 calls a supply of 1.5 or above dangerous [PDF1.p039.q02]; the Dutch target of the root zone of a recirculating
+  system is 2.0 [W188.q09]. The first is a supply and the second a root zone.

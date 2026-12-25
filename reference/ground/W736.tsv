@@ -1,0 +1,19 @@
+id	locator	quote
+W736.q01	body, on the effect of flooding	모종이 물에 잠기면 새잎이 제대로 자라지 못하고 뿌리 발육이 멈추며, 탄저병 등 병해충에도 약해진다.
+W736.q02	body, on the time of flooding	48시간 동안 물에 잠긴 모종은 정상 모종보다 모종의 키와 잎 면적, 지상부(윗부분) 무게가 각각 13%, 37%, 25% 줄었다.
+W736.q03	body, on the time of flooding	뿌리 수도 30% 적고 굵기도 25% 가늘었다.
+W736.q04	body, on the control	물을 뺀 뒤, 2∼3일 간격으로 10차례 병해충을 방제한 모종은 생존율이 83%에 달했다.
+W736.q05	body, on the control	생존율도 39%에 그쳤다(배수 29일 후 조사).
+W736.q06	body, on the prevention	집중호우 예보 시 온실 주변 물길을 먼저 정비하고 탄저병, 시들음병, 작은뿌리파리 등의 예방 약제를 살포해야 한다.
+W736.q07	body, on the first steps	온실 내부가 잠겼다면 감전 예방을 위해 전기를 차단한 뒤 신속히 물을 빼내야 한다. 물이 빠진 후에는 양액기와 난방기 등 장비가 정상적으로 작동하는지 점검한다.
+W736.q08	body, on the first steps	모종에 묻은 흙이나 오물 등을 깨끗한 물로 씻어내고, 약제 작용 방식(기작)이 겹치지 않도록 번갈아 방제한다.
+W736.q09	annex 1, chart of the survival by hours of flooding	침수 시간별 방제(좌), 무방제(우) 시 딸기 모종 생존율
+W736.q10	annex 2, row heavy rain and flooding, measures	침수 토양·배지·고설베드 소독
+W736.q11	annex 2, row typhoon and strong wind, measures	비닐을 찢어 시설물 피해 최소화
+W736.q12	annex 2, row typhoon and strong wind, measures	서까래 간격 조정 등 구조 보강
+W736.q13	annex 2, row heat, effects	고온 환경 시 팁번 현상 다발생
+W736.q14	annex 2, row heat, measures	양수분 관리(근권 과습·과건조 주의) 철저
+W736.q15	annex 2, row heat, measures	차광막·환풍기 설치→ 온도 저감
+W736.q16	annex 2, row typhoon and strong wind, measures	시설 결속, 임시 보강물 설치 등
+W736.q17	annex 2, row typhoon and strong wind, measures	내재해형 규격 온실 설계
+W736.q18	annex 2, row typhoon and strong wind, effects	강풍으로 인한 시설재배 온실 파손

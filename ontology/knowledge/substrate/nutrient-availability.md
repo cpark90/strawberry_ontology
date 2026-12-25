@@ -1,36 +1,123 @@
 ---
 id: SUB_NUTRIENT_AVAIL
 type: knowledge
-title: "양분 유효성 (nutrient availability)"
+title: "Nutrient availability"
 status: draft
+domain: substrate
+sources: [PDF2, PDF3, W498, W499, W500, W508, W509]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, jp]
+relations:
+  related_to: [SUB_PH, SUB_LIMING_SULFUR_AND_ORGANIC_MATTER, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION]
 ---
-# substrate/nutrient-availability (draft)
+# Nutrient availability
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 양분 유효성  [entity id: SUB_NUTRIENT_AVAIL]
+The cation exchange capacity (CEC) or the anion exchange capacity (AEC) is defined as the sum of the exchangeable cations or of
+the exchangeable anions, and it is expressed in me·100g^-1 [PDF2.p007.q08]. The unit holds the exchange capacities of the
+substrate and of its components, the loss of availability by leaching and by insolubilization, the antagonism between elements
+with the optimum ratios [PDF3.p005.q04], and the lime requirement and the buffering capacity of a mixed substrate
+[PDF2.p012.q01].
 
-- **정의/기준(양이온·음이온 교환용량)**:
-  - PDF2 p7: "양이온교환용량(CEC) 또는 음이온교환용량(AEC) … 교환성 양이온 또는 교환성 음이온의 합으로 정의하고, 보통 100g 토양이 흡착할 수 있는 양으로 나타내는데 표기는 me·100g^-1 이다."
-  - 흡착 강도 순 — PDF2 p7: "양이온들을 점토입자에 흡착이 강한 순으로 나열하면 Ca2+, Mg2+, K+, NH4+ … 나트륨이나 암모늄은 칼슘이나 마그네슘보다 약하게 흡착한다."
-  - PDF2 p7: "딸기를 토경재배하거나 양액재배할 때 양이온교환용량(CEC)은 높을수록 작물 생육에 유리하다 … 관비방법으로 시비하므로 양이온교환용량이 낮은 상토에서도 식물들이 잘 자라고 관리가 더 쉽다."
-  - **정량(구성재료 CEC, me·100g^-1)** — PDF2 p8, 표 2-1: 버미큘라이트 150, 몬트모릴로나이트 100, 카올리나이트 10, 식토 55~83, 미사토 3~7, 피트모스(스패그넘) 100~120 등.
+## Exchange capacity
 
-- **문제/장해(용탈·불용화)**:
-  - 인(P) 유효성과 pH — PDF2 p8: "강산성 조건하에서 인은 알루미늄이나 철과 강하게 결합하거나, 불용성인 인산알루미늄 또는 인산제2철의 형태로 침전되어 식물이 흡수할 수 없게 된다." 피트는 "음이온치환용량이 매우 낮을 뿐만 아니라 철과 알루미늄을 거의 함유하지 않"아 인이 수용성으로 존재하나 "관수량이 많으면 배수공을 통해 쉽게 용탈"된다.
-  - 피트 pH별 수용성 인산(%) — PDF2 p8: pH 4.9 → 7%, pH 5.8 → 67%, pH 6.3 → 56%.
-  - 상토 종류별 가용성 비율 — PDF2 p9, 표 2-2(물/추출용액): 피트+모래 혼합상토에서 P가 물 56%·약산 66%로, 사양토 포함 상토(물 9%·약산 16%)보다 월등히 높음.
-  - **용탈에 의한 유실** — PDF2 p9~10: "베드에서 양액재배하는 작물에서 관수를 자주 해야 하며 … 물과 양분도 함께 배출되어 상토 내의 양분 농도가 낮아진다." 표 2-3(피트+모래 / 피트+버미큘라이트, 용탈 회수 %): NH4-N 81/33, NO3-N 87/75, P 60/43, K 70/45 — "모래보다 버미큘라이트의 양이온치환용량이 높아 K과 NH4 등 양이온을 많이 흡착시키므로 초기 용탈량이 낮아졌다."
+- **Definition**: the cation exchange capacity (CEC) or the anion exchange capacity (AEC) is defined as the sum of the
+  exchangeable cations or of the exchangeable anions; it is usually given as the amount that 100 g of soil can adsorb, and it is
+  written in me·100g^-1 [PDF2.p007.q08].
+- **Order of adsorption strength**: the cations, listed in the order of the strength of their adsorption on clay particles, are
+  Ca2+, Mg2+, K+, NH4+; sodium and ammonium are adsorbed more weakly than calcium and magnesium [PDF2.p007.q09].
+- **CEC and the strawberry**: when the strawberry is grown in soil or in nutrient solution culture, a higher cation exchange
+  capacity (CEC) is more favorable to the growth of the crop; because fertilizer is applied by fertigation, plants also grow well
+  in a substrate with a low cation exchange capacity, and management is easier [PDF2.p007.q10].
+- **CEC of components in me·100g^-1**: vermiculite 150, montmorillonite 100, kaolinite 10, clay soil 55 to 83, silt soil 3 to 7,
+  peat moss (sphagnum) 100 to 120, and others (PDF2 p8, table 2-1).
 
-- **관리/교정(길항·상조, 최적 비율)**:
-  - PDF2 p10: "질소 및 인의 시비량 증가로 생장량이 증가하면서 마그네슘의 필요성이 증가하거나, 흡수과정에서 마그네슘과 칼륨 사이에 길항작용이 발생 … 칼륨의 흡수량이 증가하면 마그네슘의 흡수량이 감소한다." 음이온 간에도 "NO3-의 시비량이 증가하여 흡수량이 증가하면 SO4^2- 이온의 흡수량이 감소한다."
-  - 최적 비율 — PDF3 p5: 질소:칼륨 "1N : 1K의 비율이 추천됨"; "다량원소인 양이온간 길항작용: 최적 비율은 4K : 2Ca : 1Mg"; "인산과 미량금속원소: 근권부의 인 농도가 높아지면 아연, 철 또는 구리 결핍." (원예작물 최적 비율 46:208:108 — PDF2 p18, OCR 문맥 일부 손상.)
+## Leaching and insolubilization
 
-- **정량기준(석회 요구량·완충능)**:
-  - PDF2 p12: "완충능이 높은 혼합상토는 pH를 높이기 위하여 비교적 많은 양의 석회를 필요로" 한다. 상토 구성재료(피트모스 채취지·사초피트)에 따라 석회요구량이 크게 다름(PDF2 p12, 그림 2-7).
-  - PDF2 p13, 표 2-4(pH를 1단위 상승시키는 데 필요한 석회요구량): 핀란드산 피트모스 75%+모래 25% ≈ 0.9×10^0, 영국산 사초피트 75%+모래 25% ≈ 2.0×10^0 (일부 값 OCR 손상).
-  - PDF2 p12: 기비(특히 산성비료 과인산염) 혼합 시 "pH가 약 0.5단위 정도 낮아질 수 있다."
+- **Phosphorus and pH**: under strongly acid conditions phosphorus binds strongly to aluminium or iron, or precipitates in the
+  form of insoluble aluminium phosphate or ferric phosphate, and the plant cannot take it up [PDF2.p008.q01].
+- **Phosphorus in peat**: peat has a very low anion exchange capacity and contains almost no iron and aluminium
+  [PDF2.p008.q02], so phosphorus exists in the water-soluble form; with a large amount of irrigation, however, it leaches easily
+  through the drainage holes [PDF2.p008.q03].
+- **Water-soluble phosphate of peat by pH**: 7% at pH 4.9, 67% at pH 5.8 and 56% at pH 6.3 (PDF2 p8).
+- **Proportion of availability by kind of substrate**: in a mixed substrate of peat and sand, P is 56% in water and 66% in weak
+  acid, far higher than in a substrate that contains sandy loam, with 9% in water and 16% in weak acid (PDF2 p9, table 2-2,
+  water and extracting solution).
+- **Loss by leaching**: a crop grown in nutrient solution culture on a bed requires frequent irrigation; water and nutrients are
+  discharged together and the nutrient concentration in the substrate falls [PDF2.p009.q01].
+- **Nutrients recovered in the leachate, table 2-3**: the values in % for peat with sand and for peat with vermiculite are
+  NH4-N 81 and 33, NO3-N 87 and 75, P 60 and 43, and K 70 and 45. Because the cation exchange capacity of vermiculite is higher
+  than that of sand, vermiculite adsorbs more cations such as K and NH4, and the initial amount leached is lower
+  (PDF2 p9, p10).
 
-- **feature/label 연관**:
-  - 근권 무기원소 유효도의 인과 배경 — `FT_REC`·`LB_ROOT_EC*`(총 염)와 개별 원소 결핍 라벨(`LB_*`, nutrients_macro/micro) 사이의 기전 계층.
-  - `NUT_P`·`NUT_FE`·`NUT_ZN`·`NUT_CU` 결핍 ← 인 과다·pH·불용화 인과(PDF2 p8/p18, PDF3 p5).
+## Antagonism and optimum ratios
+
+- **Magnesium and potassium**: as growth increases with a higher application of nitrogen and phosphorus, the need for magnesium
+  increases, or an antagonism arises between magnesium and potassium in the process of uptake; when the uptake of potassium
+  increases, the uptake of magnesium decreases [PDF2.p010.q07].
+- **Between anions**: when the application of NO3- increases and its uptake increases, the uptake of the SO4^2- ion decreases
+  [PDF2.p010.q03].
+- **Nitrogen and potassium**: a ratio of 1N : 1K is recommended [PDF3.p005.q02].
+- **Macronutrient cations**: for the antagonism between the cations that are macronutrients, the optimum ratio is
+  4K : 2Ca : 1Mg [PDF3.p005.q04].
+- **Phosphate and trace metal elements**: when the phosphorus concentration of the root zone rises, zinc, iron or copper
+  deficiency follows [PDF3.p005.q07].
+- **Optimum ratio of horticultural crops**: an optimum ratio of 46:208:108 for horticultural crops stands on PDF2 p18.
+
+## Lime requirement and buffering capacity
+
+- **Buffering capacity**: a mixed substrate with a high buffering capacity requires a comparatively large amount of lime to
+  raise its pH [PDF2.p012.q01].
+- **Components**: the lime requirement differs widely with the components of the substrate, namely the place of extraction of
+  the peat moss and sedge peat (PDF2 p12, figure 2-7).
+- **Lime requirement to raise the pH by 1 unit**: about 0.9×10^0 for 75% Finnish peat moss with 25% sand, and about 2.0×10^0
+  for 75% British sedge peat with 25% sand (PDF2 p13, table 2-4).
+- **Base fertilizer**: when a base fertilizer is mixed in, in particular the acid fertilizer superphosphate, the pH can fall by
+  about 0.5 unit (PDF2 p12).
+
+## Related features
+
+- **`FT_REC`**: this unit is the layer of mechanism between the substrate EC, which is the total of the salts, and the deficiency
+  of the individual elements; it gives the causal background of the availability of the mineral elements of the root zone.
+- **`NUT_P`, `NUT_FE`, `NUT_ZN`, `NUT_CU`**: the deficiency of these elements follows from an excess of phosphorus, from the pH
+  and from insolubilization (PDF2 p8, PDF2 p18, PDF3 p5).
+
+## Second sources
+
+- **Phosphorus**: clay soils fix more phosphorus than sandy soils [W500.q15]. The mechanism of [PDF2.p008.q01] is the binding to
+  aluminium and iron in acid soil; the second source adds the texture and does not contradict it.
+- **Potassium, calcium and magnesium**: a high soil content of calcium and magnesium can lower the availability of potassium
+  [W500.q14]. This agrees with the antagonism of magnesium and potassium of [PDF2.p010.q07], in the reverse direction.
+- **Ratio of the cations**: the standard of Aichi for strawberry soil sets magnesium to potassium at 2.0 to 4.0 and calcium to
+  magnesium at 3.0 to 6.0 [W498.q01] [W498.q02]. The ratio 4K : 2Ca : 1Mg of [PDF3.p005.q04] places potassium above calcium and
+  magnesium. The standard is for the exchangeable cations of soil; the basis of the ratio of PDF3 is not stated in this unit.
+  The two are not on the same axis.
+- **Iron**: iron becomes more available as the soil pH falls, and too much lime can induce its deficiency [W500.q16]. This
+  agrees with the statements on pH in [ph.md](ph.md).
+- **Low and high pH**: in container media the nutrients dissolve so far below a pH of about 5.0 that they can become toxic to
+  most plants [W509.q05]; phosphorus, iron, manganese, zinc and boron are less available at a high pH [W509.q06].
+- **Leaf content and pH**: a low calcium content of strawberry leaves is often associated with acid soil and a low iron content
+  with a high pH [W499.q07].
+- **Exchange capacity and amendments**: the rate of sulfur for one and the same change of pH doubles from an exchange capacity
+  of 5 to one of 10 meq/100 g and again to one of 20 [W508.q03] [W508.q07]. This agrees with the buffering of [PDF2.p012.q01],
+  for the opposite direction of the pH.
+- **Lime requirement**: table 2-4 of PDF2 is damaged. Oregon and Washington give 1 to 5 tons of lime per acre by the buffer
+  value of the soil [W500.q07]; these numbers are for field soil and do not repair the table for peat.
+
+## Limits
+
+- **OCR damage in the optimum ratio**: the context of the ratio 46:208:108 of PDF2 p18 is partly damaged by OCR; the elements to
+  which the three numbers belong are undetermined.
+- **OCR damage in table 2-4**: some values of the table of the lime requirement of PDF2 p13 are damaged by OCR; the unit of the
+  two values kept here is undetermined.
+- **Order of adsorption**: the ground record of the order of adsorption (PDF2 p7) omits a passage after NH4+.
+- **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
+- **Lime requirement of peat**: no second source gives the lime requirement of a peat substrate, so the unit of the values of
+  table 2-4 stays undetermined.

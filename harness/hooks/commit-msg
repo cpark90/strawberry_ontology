@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# The commit-msg hook of this repository: gate doc-commit of harness/scripts/doc_check.py (a subject line, no Hangul; the history is
+# English). The run scripts set `core.hooksPath` to this directory. `git commit --no-verify` passes over it only with the approval of
+# the user (R-05).
+set -euo pipefail
+ROOT="$(git rev-parse --show-toplevel)"
+exec python3 -I "$ROOT/harness/scripts/doc_check.py" commit --root "$ROOT" --file "$1"

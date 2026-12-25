@@ -1,0 +1,9 @@
+id	locator	quote
+W138.q01	Table of cultivars, header	Variety | Day Length | Planting season | Verticillium | Phytophthora | Fusarium* | Macrophomina | Powdery Mildew
+W138.q02	Table of cultivars	Albion | Neutral | Fall | M | M | S | S | M
+W138.q03	Table of cultivars	San Andreas | Neutral | Fall | M | M | R | S | M
+W138.q04	Table of cultivars	Monterey | Neutral | Fall/summer in south districts | M | M | S | S | S
+W138.q05	Table of cultivars	Camarosa | Short | Fall | S | S | S | S | S
+W138.q06	Key of the table	KEY: R = Resistant M = Moderately Resistant S = Susceptible — = Information not available
+W138.q07	Note of the table	* Fusarium resistance in this table applies only to Fusarim oxysporum f.sp. fragariae race 1
+W138.q08	Introduction	Resistance level is dependent on environmental conditions; the more favorable conditions are for growth of the pathogen, the less cultivar resistance can be relied upon.

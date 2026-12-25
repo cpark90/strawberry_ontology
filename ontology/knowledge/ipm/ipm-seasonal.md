@@ -1,60 +1,161 @@
 ---
 id: IPM_SEASONAL
 type: knowledge
-title: "종합 방제·시기별 처방 (IPM seasonal)"
+title: "IPM seasonal"
 status: draft
+domain: ipm
+sources: [PDF1, W147, W142]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
+relations:
+  related_to: [IPM_SPRAY_PRACTICE, IPM_TRANSPLANT_DISINFESTATION, IPM_CULTURAL_AND_PHYSICAL_CONTROL, IPM_MONITORING_AND_ACTION_THRESHOLDS]
 ---
+# IPM seasonal
 
-# ipm/ipm-seasonal (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
-> 주: 원본의 말미 "종합 방제(IPM)·시기별 처방 (참고)" 섹션. 병해·해충을 함께 다루는 cross-cutting 참고 자료로, diseases/ 아래 두되 pests/README.md에서도 링크한다.
+## Summary
 
-# 종합 방제(IPM)·시기별 처방 (참고)
+The unit holds integrated pest management and the prescriptions by period as a reference that cuts across diseases and pests.
+Gray mold increases under low temperature with high humidity [PDF1.p021.q03], the damage by anthracnose increases under
+mid-to-high temperature with humid conditions [PDF1.p021.q04], and the damage by powdery mildew spreads under high temperature
+with dryness [PDF1.p021.q05]. The unit gives the flow of priority control by period of PDF1 p112, the mixtures prescribed by
+period of PDF1 p116, and the other agents and materials of PDF1 p115.
 
-- PDF1 p110: "설향품종은 생육이 빨라 탄저병,시들음병,잿빛곰팡이병 발생이 많다", "고온관리시 응애,진딧물,총채벌레의 피해가 많아진다".
-- PDF1 p7(병충해방제): "저온과습 상태에서 잿빛곰팡이병 집중 방제함", "고온건조 상태에서는 흰가루병 초기방제함", "진딧물, 총채벌레, 나방류 발견즉시 방제함".
-- PDF1 p21(온도·습도→병해): "저온+다습시 잿빛곰팡이병 많아짐", "중고온+다습조건에서 탄저병 피해 증가함", "고온+건조시 흰가루병 피해가 확산됨".
-- PDF1 p116(시기별 처방): "보온 초기에 잿빛곰팡이병,역병,아고병,진딧물,응애약제 종합방제 실시", "과비대기 잿빛곰팡이병,흰가루병+응애약+마그네슘제 처방 실시", "고온기에는 흰가루병약제+살충제에 과실비대제 혼용하여 처방함".
+## General statements
 
-## 시기별 중점방제 흐름 (PDF1 p112)
+- **Seolhyang**: the cultivar Seolhyang grows fast, so anthracnose, wilt and gray mold occur often [PDF1.p110.q14].
+- **High-temperature management**: under management at high temperature the damage by mites, aphids and thrips increases
+  [PDF1.p110.q15].
+- **Gray mold**: under low temperature with excessive humidity gray mold is controlled intensively [PDF1.p007.q02].
+- **Powdery mildew**: under high temperature with dryness powdery mildew is controlled at the early stage [PDF1.p007.q03].
+- **Insects**: aphids, thrips and moths are controlled as soon as they are found [PDF1.p007.q04].
+- **Low temperature with high humidity**: gray mold increases under low temperature with high humidity [PDF1.p021.q03].
+- **Mid-to-high temperature with high humidity**: the damage by anthracnose increases under mid-to-high temperature with humid
+  conditions [PDF1.p021.q04].
+- **High temperature with dryness**: the damage by powdery mildew spreads under high temperature with dryness
+  [PDF1.p021.q05].
+- **Prescriptions by period**: in the early phase of insulation, integrated control is carried out with agents for gray
+  mold, phytophthora, crown rot, aphids and mites [PDF1.p116.q01]; in the period of fruit enlargement, agents for gray mold and
+  powdery mildew are prescribed with a miticide and a magnesium agent [PDF1.p116.q02]; in the hot season, a fruit enlargement
+  agent is mixed with the powdery mildew agent and an insecticide [PDF1.p116.q03].
 
-- PDF1 p112: "자묘가 우거지면 탄저병과 역병,응애,진딧물,거세미나방유충 방제함" (육묘기 자묘 방제).
-- PDF1 p112: "정식전후에 시들음병,탄저병,작은뿌리 방제용 약제 관주처리 실시함" (정식 전후 관주).
-- PDF1 p112: "정식포장에서는 흰가루병과 진딧물 응애 발생시 초기 대응함".
-- PDF1 p112: "개화후부터 잿빛곰팡이병을 중점 방제하되 꽃가루 발아에 안전해야함" (개화 후 잿빛 중점, 꽃가루 안전).
-- PDF1 p112: "꿀벌방사후 부터는 꿀벌 독성이 적은 살충제를 안전 사용함" (꿀벌 저독성 살충제).
-- PDF1 p112: "2월부터는 잿빛곰팡이병,흰가루병,응애,총채벌레,진딧물 중점 방제함".
-- PDF1 p112: "미생물약제,친환경약제,천적,성페로몬,끈끈이트랩,유인포획기 이용함".
+## Flow of priority control by period
 
-## 시기별 혼용 처방 (PDF1 p116)
+The statements are those of PDF1 p112.
 
-- PDF1 p116: "안전사용 기준을 준수하고 살균제+살충제+영양제 1종씩 사용한다" (살균제+살충제+영양제 각 1종).
-- PDF1 p116: "정식전후 뿌리발근제+살충제 엽면살포와 관주실시".
-- PDF1 p116: "활착초기 탄저병과 시들음병, 흡즙해충을 중점방제 실시" (활착초기: 탄저+시들음+흡즙해충).
-- PDF1 p116: "바이러스 경감제를 혼용하여 피해를 최소화함".
-- PDF1 p116: "보온 초기에 잿빛곰팡이병,역병,아고병,진딧물,응애약제 종합방제 실시".
-- PDF1 p116: "과비대기 잿빛곰팡이병,흰가루병+응애약+마그네슘제 처방 실시".
-- PDF1 p116: "월동기 연속수확시기는 잿빛곰팡이병약제+발근제(칼슘제) 처방함" (월동기: 잿빛+발근제(칼슘)).
-- PDF1 p116: "월동기 주피로 시기는 광합성촉진제와 미량성분제를 혼용하여 처방함" (주피로: 광합성촉진제+미량성분).
-- PDF1 p116: "월동후 도색억제제 혼용하여 잿빛곰팡이병,총채벌레,거세미유충 중점 방제" (월동후: 도색억제제+잿빛+총채).
-- PDF1 p116: "고온기에는 흰가루병약제+살충제에 과실비대제 혼용하여 처방함".
+- **Nursery period, daughter plants**: when the daughter plants grow dense, anthracnose and phytophthora, mites, aphids and
+  cutworm larvae are controlled [PDF1.p112.q01].
+- **Before and after transplanting**: agents for the control of wilt, anthracnose and the fungus gnat are applied as a drench
+  before and after transplanting [PDF1.p112.q02].
+- **Field after transplanting**: in the field after transplanting, an early response is made when powdery mildew, aphids and
+  mites occur [PDF1.p112.q03].
+- **After flowering**: from after flowering, gray mold is the priority of control, and the agent must be safe for the germination
+  of pollen [PDF1.p112.q04].
+- **After the release of honeybees**: from the release of the honeybees onward, insecticides of low toxicity to honeybees are
+  used safely [PDF1.p112.q05].
+- **From February**: from February, gray mold, powdery mildew, mites, thrips and aphids are the priority of control
+  [PDF1.p112.q06].
+- **Other means**: microbial agents, eco-friendly agents, natural enemies, sex pheromones, sticky traps and lure-and-capture
+  traps are used [PDF1.p112.q07].
 
-## 기타 약제·자재 (PDF1 p115)
+## Mixtures prescribed by period
 
-- 잡초 발아억제(제초제) — PDF1 p115: "등록약제: 아리알라,라쏘,데브리놀,와쏘,나가초,풀나지마,아리펜디,데드라인,스톰프,바테풀아그로텍팬디", "사용자재: 멀칭용 부직포,절단볏짚 피복함".
-- 생육기 경엽처리제 — PDF1 p115: "등록약제: 나브,셀렉트".
-- 비선택성 전멸제 — PDF1 p115: "등록약제: 플펀치,아리제스타,바스타,빨간풀,삭술이,크락숀,신스타,위드스타,큐스타,이비엠원,풀섬,밭다매,바로타".
-- 생장촉진제 — PDF1 p115: "등록약제: 지베렐린,이비엠더커,아이에이피지베렐린", "미등록약제: 아토닉".
-- 고설상토소독제 — PDF1 p115: "유통약제: 소일킹,페로산 등이 많이 사용된다".
-- 토양훈증소독제 — PDF1 p115: "유통약제: 밧사미드,소일킹등이 사용됨", "친환경약제: 일반토양은 바실러스성 미생물제 사용함".
-- 전지가위소독제 — PDF1 p115: "유통약제: 탈지분유,락스", "친환경약제: 탈지분유".
+The statements are those of PDF1 p116.
 
-> 방제 실무 절차(희석액 조제 순서·살포 시간대·이병엽 제거·약제보관)는 `spray-practice.md`(IPM_SPRAY_PRACTICE, PDF1 p108~109) 참조.
+- **One of each**: the standards of safe use are observed, and one fungicide, one insecticide and one nutrient agent are used
+  together [PDF1.p116.q04].
+- **Before and after transplanting**: a rooting agent with an insecticide is applied as a foliar spray and as a drench before
+  and after transplanting [PDF1.p116.q05].
+- **Early establishment**: at early establishment, anthracnose, wilt and sucking pests are the priority of control
+  [PDF1.p116.q06].
+- **Virus**: an agent that reduces virus damage is mixed in to minimize the damage [PDF1.p116.q07].
+- **Early phase of insulation**: integrated control is carried out with agents for gray mold, phytophthora, crown rot,
+  aphids and mites [PDF1.p116.q01].
+- **Fruit enlargement**: agents for gray mold and powdery mildew are prescribed with a miticide and a magnesium agent
+  [PDF1.p116.q02].
+- **Overwintering period, continuous harvest**: in the period of continuous harvest during overwintering, a gray mold agent is
+  prescribed with a rooting agent (calcium agent) [PDF1.p116.q08].
+- **Overwintering period, plant fatigue**: in the period of plant fatigue during overwintering, a photosynthesis promoter and an
+  agent of trace components are mixed and prescribed [PDF1.p116.q09].
+- **After overwintering**: after overwintering, a coloring inhibitor is mixed in, and gray mold, thrips and cutworm larvae are
+  the priority of control [PDF1.p116.q10].
+- **Hot season**: a fruit enlargement agent is mixed with the powdery mildew agent and an insecticide [PDF1.p116.q03].
 
-> 미해결/재확인 필요(vnv): (1) 딸기잎벌레·딸기꽃바구미·애검은거위벌레 p99~101 본문 중복 — 원본 PDF 대조. (2) 시들음병 p30 "세균성" vs p84 "후막포자 곰팡이성" 표현 불일치 — 원본 대조. (3) 역병 요약표 생육온도 "28~20" 표기 확인.
+## Other agents and materials
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+The statements are those of PDF1 p115. A product name is a regulated fact and is checked against the pesticide register of the
+country before use.
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Suppression of weed germination (herbicides)**: the source lists registered products by name [PDF1.p115.q02]. The materials
+  used are nonwoven fabric for mulching and a cover of cut rice straw [PDF1.p115.q03].
+- **Foliage-applied agents in the growing period**: the source lists two registered products by name [PDF1.p115.q04].
+- **Non-selective total herbicides**: the source lists registered products by name [PDF1.p115.q05].
+- **Growth promoters**: the source lists gibberellin and two further product names as registered products [PDF1.p115.q06], and
+  one product name as an unregistered product [PDF1.p115.q07].
+- **Disinfectants for the substrate of elevated beds**: as products on the market, the source names two products and states
+  that these and others are widely used [PDF1.p115.q08].
+- **Fumigant disinfectants for soil**: as products on the market, the source names two products and states that these and
+  others are used [PDF1.p115.q09]. As an eco-friendly agent, a Bacillus-based microbial agent is used for ordinary soil
+  [PDF1.p115.q10].
+- **Disinfectants for pruning shears**: as products on the market, the source names skim milk powder and bleach
+  [PDF1.p115.q11]; as an eco-friendly agent, it names skim milk powder [PDF1.p115.q12].
 
-- `PDF1-p112-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p112-01.jpg) — **관찰**: 멀칭 베드에 딸기 화방·과실이 다수 달린 결실기 포장 전경 — 붉게 익어가는 소과와 별모양 꽃받침이 많음, 특정 병징(반점·곰팡이·시들음)은 보이지 않음. **근거**: p112 "개화후부터 잿빛곰팡이병을 중점 방제", "2월부터는 …중점 방제함" 등 시기별 중점방제 흐름의 결실기 스테이지 (PDF1 p112). **진단 활용**: 병 진단용 병징 이미지가 아님 — 개화·결실기라는 생육 스테이지 정황(시기별 방제 시점)으로만 활용.
+## Related units
+
+- **Spray practice**: the procedure of control in practice, namely the order of preparation of the dilution, the time of day of
+  spraying, the removal of diseased leaves and the storage of pesticides, is in [spray-practice.md](spray-practice.md)
+  (`IPM_SPRAY_PRACTICE`, PDF1 p108 and p109).
+
+## Second sources
+
+The work calendar and farm checks of the Rural Development Administration manual of 2011 and its page on summer
+nursery management place the measures as follows.
+
+| time | measure | ground |
+|---|---|---|
+| mother plant bed | soil that carried strawberry is disinfested before use | [W147.q66] |
+| nursery | dead mother plants are removed and anthracnose is controlled | [W147.q67] |
+| pot receiving | a chemical treatment follows the work, in the season of frequent anthracnose and Fusarium wilt | [W147.q35] |
+| after leaf removal or runner cutting | anthracnose is controlled | [W147.q18] |
+| before planting | a field under repeated strawberry is solarized | [W147.q68] |
+| after planting | wilting plants are removed at once, and dead plants are isolated or burnt as likely sources of anthracnose | [W147.q69], [W147.q28] |
+| harvest season in winter | ventilation and temperature are managed against gray mold | [W147.q70] |
+
+The page on summer nursery management states that the crown and the root zone are treated against anthracnose and Fusarium wilt
+on the very day of leaf removal or runner work [W142.q23]. It agrees with the manual on the time of the wound.
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p112-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p112-01.jpg))
+  - **Observation**: a view of a field in the fruiting period, with many flower clusters and fruits on a mulched bed; there are
+    many small fruits ripening red and star-shaped calyxes, and no specific disease symptom (spot, mold, wilting) is visible.
+  - **Ground**: the fruiting stage of the flow of priority control by period of PDF1 p112: from after flowering, gray mold is
+    the priority of control [PDF1.p112.q08], and from February the listed diseases and pests are the priority of control
+    [PDF1.p112.q09].
+  - **Use for diagnosis**: the image is not a symptom image for the diagnosis of a disease; it is used only as the circumstance
+    of the growth stage of flowering and fruiting, that is, the time of control by period.
+
+## Limits
+
+- **Product names**: the trade names that the source gives on PDF1 p115 are not transcribed in this unit; they stand in the
+  ground records under their ground ids. The source word read as bleach is a common name derived from a trade name.
+- **Fungus gnat**: in the statement on the drench before and after transplanting (PDF1 p112) the source writes a shortened name
+  that reads literally as small root; it is read as the fungus gnat.
+- **Coloring inhibitor**: the agent mixed in after overwintering (PDF1 p116) is read literally as a coloring inhibitor; what
+  class of product the source means is undetermined.
+- **Duplicated body text of three pests**: the body text of the strawberry leaf beetle, the strawberry flower weevil and a third
+  beetle, whose Korean name reads literally as the small black leaf-rolling weevil, is duplicated on PDF1 p99 to p101; a
+  comparison with the original PDF is required.
+- **Wilt, bacterial or fungal**: PDF1 p30 calls wilt bacterial and PDF1 p84 describes a fungus with chlamydospores; the wording
+  conflicts, and a comparison with the original PDF is required.
+- **Growth temperature of phytophthora**: the summary table of the source writes the growth temperature of phytophthora as
+  28~20; the notation requires confirmation.
+- **Manual of 2011**: it precedes the positive list system; a named material is checked against the present register. No source
+  read in this unit states a full plan of a pesticide-free or organic farm by month.

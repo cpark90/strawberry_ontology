@@ -1,25 +1,84 @@
 ---
 id: PHY_OVERGROWTH
 type: knowledge
-title: "웃자람/도장 (overgrowth)"
+title: "Overgrowth"
 status: draft
+domain: physiological
+sources: [PDF1, W108, W170, W403, W473, W478, W483]
+agreement: [PDF1, W108]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, jp]
 ---
-# physiological/overgrowth (draft)
+# Overgrowth
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 웃자람 / 도장 (영양생장 과다)  [PHY_OVERGROWTH]
-- **증상 (PDF1 p42)**: `딸기는 한번 웃자라면 계속 위로만 큰다` · `웃자라면 상부에서 하단으로 영양분배 불량함`. (PDF1 p48 런너과다) `런너가 많다는 것은 고온에서 영양이 과다하다는 것을 말하며 정상적인 결실관리를 위해 불필요함`. (PDF1 p11 습도) `고온, 일조 부족시 습도 높으면 연약하여 도장이 심하고 장해 다발생함`.
-- **발생원인 (PDF1 p42 웃자람 원인)**: `주야간 온도편차 없으면 결실이 나빠진다` · `양분공급이 급속도로 늘어나면 웃자란다` · `착과량이 적을때도 영양이 잎으로만 간다` · `양분이동에 관여하는 붕소의 흡수량이 적을때` · `환기가 적고 과습조건을 만들었을때` · `흐린날 야간온도 높으면 웃자람 심해진다` · `2-3중 비닐을 계속 덮어두면 심해진다`. (PDF1 p42 상단) `2월 하순경 대보름을 지나면서 온도가 높아지고 일장이 길어진다` · `토양과 상토의 영양분이 축척되어 있어 급격히 생장이 빨라진다`.
-- **관리/대책 (PDF1 p42 웃자람 방지)**: `해가뜨고 온도가 오르면 2~3중을 최대한 올림` · `내부 환기팬을 돌려 공기유동을 시킨다` · `고랑관수는 피하고 결실용으로 추비시용한다` · `타이포나 규산제를 뿌려 엽병을 튼튼히함`. (엽면살포제) `웃자람 예상시 도장억제제 5일간격 2회살포`. (PDF1 p45) `도장억제용 부리오, 순자바, 키스톱등을 5일간격 2회 살포한다` · `온도 온도 또 온도를 최대한 낮추도록 관리한다`.
-- **관련 수치 (PDF1 p42)**: `적정 초장은 25센치를 기준으로 한다`. (PDF1 p16) `웃자람이 많을때는 8도로 약간 낮춘다`(야간온도). (PDF1 p48 런너과다) `밤온도 17도이상에서 생육촉진 관리시 다발생함`.
+Overgrowth is excessive vegetative growth. Once a strawberry has overgrown, it keeps growing upward only (PDF1 p42). The plant overgrows when the supply of nutrients rises rapidly (PDF1 p42). The standard of the proper plant height is 25 cm (PDF1 p42).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Upward growth**: once a strawberry has overgrown, it keeps growing upward only (PDF1 p42).
+- **Distribution of nutrients**: when the plant has overgrown, the distribution of nutrients from the upper part to the lower part is poor (PDF1 p42).
+- **Excess runners**: many runners mean that nutrition is in excess at high temperature, and they are unnecessary for normal management of fruiting (PDF1 p48).
+- **Humidity**: under high temperature and insufficient sunshine, high humidity makes the plant soft, overgrowth is severe and disorders occur frequently (PDF1 p11).
 
-- `PDF1-p042-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p042-01.jpg) — **관찰**: 아래에서 올려본 딸기, 잎자루(petiole)가 길고 곧게 위로 신장하며 잎이 위로 뻗음. **근거**: `딸기는 한번 웃자라면 계속 위로만 큰다`·`적정 초장은 25센치를 기준으로 한다` (PDF1 p42). **진단 활용**: 도장(웃자람) — 엽병 신장·초장 과다 신호.
-- `PDF1-p042-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p042-02.jpg) — **관찰**: 꽃잎이 탈락한 화기와 녹색 어린 과실에 물방울(이슬·일액)이 다수 맺힌 과습 정황. **근거**: `환기가 적고 과습조건을 만들었을때`·(p11) `습도 높으면 연약하여 도장이 심하고` (PDF1 p42). **진단 활용**: 과습 환경 = 도장 유발 조건(잎 자체의 웃자람 증상보다 환경 신호, 다소 ambiguous).
-- `PDF1-p042-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p042-03.jpg) — **관찰**: 초장이 큰 군락, 잎자루가 곧게 서고 잎이 크며 밀생. **근거**: 웃자람 군락·`적정 초장 25센치` 초과 (PDF1 p42). **진단 활용**: 영양생장 과다 도장 군락 신호.
-- `PDF1-p048-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p048-01.jpg) — **관찰**: 관부를 위에서 본 장면, 관부에서 다수의 녹색 줄기·런너가 방사상으로 뻗음. **근거**: `런너가 많다는 것은 고온에서 영양이 과다하다는 것을 말하며` (PDF1 p48). **진단 활용**: 영양과다에 의한 런너과다 신호.
-- `PDF1-p048-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p048-02.jpg) — **관찰**: 굵은 관부에 다수의 잎자루가 나고 관부 기부가 붉으며 세력이 왕성. **근거**: `밤온도 17도이상에서 생육촉진 관리시 다발생함`(런너과다) (PDF1 p48). **진단 활용**: 과번무·영양생장 과다.
+## Causes
+
+- **Day and night temperature**: without a difference between day and night temperature, fruiting becomes poor (PDF1 p42).
+- **Nutrient supply**: the plant overgrows when the supply of nutrients rises rapidly (PDF1 p42).
+- **Fruit load**: when the fruit load is small, too, the nutrition goes to the leaves only (PDF1 p42).
+- **Boron**: overgrowth occurs when little boron, which takes part in the translocation of nutrients, is absorbed (PDF1 p42).
+- **Ventilation and humidity**: overgrowth occurs when ventilation is slight and conditions of excess humidity were created (PDF1 p42).
+- **Cloudy days**: on cloudy days a high night temperature makes overgrowth more severe (PDF1 p42).
+- **Film layers**: overgrowth becomes more severe when the second and third film layers are kept on as a cover (PDF1 p42).
+- **Season**: from about late February, after the first full moon of the lunar year, the temperature rises and the day length grows (PDF1 p42).
+- **Accumulated nutrients**: nutrients are accumulated in the soil and the substrate, and growth accelerates sharply (PDF1 p42).
+
+## Management
+
+- **Film layers**: when the sun rises and the temperature climbs, the second and third layers are raised as far as possible (PDF1 p42).
+- **Air movement**: the internal ventilation fans are run to move the air (PDF1 p42).
+- **Irrigation and topdressing**: furrow irrigation is avoided, and topdressing for fruiting is applied (PDF1 p42).
+- **Petioles**: a product that the source names by trade name, or a silicate product, is sprayed to make the petioles sturdy (PDF1 p42).
+- **Foliar products**: when overgrowth is expected, an overgrowth suppressant is sprayed twice at an interval of 5 days (PDF1 p42).
+- **Overgrowth suppressants**: the source lists three products, among others, for the suppression of overgrowth, which are sprayed twice at an interval of 5 days (PDF1 p45); a product name is a regulated fact and is checked against the register of the country before use.
+- **Temperature**: temperature, temperature and again temperature is managed so that it is as low as possible (PDF1 p45).
+
+## Quantitative criteria
+
+- **Plant height**: the standard of the proper plant height is 25 cm (PDF1 p42).
+- **Night temperature under overgrowth**: when overgrowth is strong, the night temperature is lowered slightly, to 8 °C (PDF1 p16).
+- **Excess runners**: they occur frequently under management that promotes growth at a night temperature of 17 °C or above (PDF1 p48).
+
+## Second sources
+
+- **Little sunshine**: fewer hours of sunshine let the strawberry overgrow, and the tips of new leaves and sepals dry at the same time [W108.q10]. This agrees with low sunshine in PDF1 p11.
+- **Fertilizer and water**: the right amount of fertilizer prevents overgrowth [W108.q14]. In long periods of low temperature and little light the supply of water and nutrients to the soil is reduced [W170.q36]. PDF1 p42 names excess humidity.
+- **Spring**: as the temperature rises in spring, new leaves appear fast, and the excess of leaves makes the stand too dense [W473.q05].
+- **Heat**: plants in a tunnel closed throughout grew extremely soft and drawn, with few and small flowers [W478.q03].
+- **Air**: the ventilation fan and the circulation fan run together, and the ventilation is slow so that the temperature does not jump [W108.q12].
+- **Consequence for the flower bud**: too vigorous growth by excess fertilizer or gibberellin suppresses the movement of boron and calcium to the flower bud [W483.q04]. In early autumn rich nitrogen and high temperature suppress the floral transition, and in Ai-Berry the inflorescence becomes fasciated [W483.q01].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p042-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p042-01.jpg)): Observation: a strawberry seen from below; the petioles elongate long and straight upward and the leaves stretch upward. Ground: once a strawberry has overgrown, it keeps growing upward only; the standard of the proper plant height is 25 cm (PDF1 p42). Use for diagnosis: overgrowth; a signal of elongated petioles and excessive plant height.
+- **`PDF1-p042-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p042-02.jpg)): Observation: circumstances of excess humidity, with many water drops (dew or guttation) on floral organs that have lost their petals and on green young fruit. Ground: overgrowth occurs when ventilation is slight and conditions of excess humidity were created (PDF1 p42); high humidity makes the plant soft and overgrowth is severe (PDF1 p11). Use for diagnosis: an environment of excess humidity is a condition that induces overgrowth; it is a signal of the environment more than a symptom of overgrowth of the leaves themselves (somewhat ambiguous).
+- **`PDF1-p042-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p042-03.jpg)): Observation: a stand of great plant height; the petioles stand straight, and the leaves are large and dense. Ground: an overgrown stand, above the proper plant height of 25 cm (PDF1 p42). Use for diagnosis: a signal of an overgrown stand with excessive vegetative growth.
+- **`PDF1-p048-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p048-01.jpg)): Observation: a crown seen from above; many green stems and runners stretch radially from the crown. Ground: many runners mean that nutrition is in excess at high temperature (PDF1 p48). Use for diagnosis: a signal of excess runners through excess nutrition.
+- **`PDF1-p048-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p048-02.jpg)): Observation: many petioles emerge from a thick crown; the base of the crown is red and the vigor is strong. Ground: excess runners occur frequently under management that promotes growth at a night temperature of 17 °C or above (PDF1 p48). Use for diagnosis: an overly dense canopy and excessive vegetative growth.
+
+## Limits
+
+- The source names by trade name one product for sturdy petioles (PDF1 p42) and three products, among others, for the suppression of overgrowth (PDF1 p45); the trade names are not rendered in this unit.
+- The use for diagnosis of the image `PDF1-p042-02` is marked somewhat ambiguous.
+- The statements carry a page and no ground id.
+- No second source gives a plant height as a limit of overgrowth; the standard of 25 cm stands on PDF1 p42 alone.
+- The 25 cm name no cultivar and no stage. A Japanese method for Benihoppe and Kirapika aims at about 35 cm at the start of harvest [W403.q17], so a plant of 30 cm is overgrown by the first and short by the second.

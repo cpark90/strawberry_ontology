@@ -1,52 +1,116 @@
 ---
 id: ENV_FLOWER_CALENDAR
 type: knowledge
-title: "화방 출현 캘린더 (flower cluster calendar)"
+title: "Flower cluster calendar"
 status: draft
+domain: environment
+sources: [PDF1, W142, W147, W170, W251, W323, W628]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [flower-induction, flowering, fruiting]
+  cultivar: [undetermined]
+  region: [kr, jp]
+relations:
+  related_to: [HARV_FLOWER_CLUSTER_SEQUENCE_AND_FRUIT_LOAD, ENV_STAGE, ENV_FLOWER_INDUCTION, ENV_RIPENING_TIME_AND_FRUIT_WEIGHT_BY_TEMPERATURE]
 ---
+# Flower cluster calendar
 
-# environment/flower-cluster-calendar (draft)
+## Summary
 
-> 출처: PDF1 p35 "화방출현"·"2화방지연"·"3화방지연"·"연속화방관리".
-> 규칙: grounding-first — 모든 서술 뒤에 `PDF1 pN: "직접 인용"`. 시기·수치·EC값은 원문 유지.
+This unit holds four blocks of PDF1 p35: the emergence of the flower clusters [PDF1.p035.q01], the delay of the second flower
+cluster [PDF1.p035.q02], the delay of the third flower cluster [PDF1.p035.q03] and the management of successive flower
+clusters [PDF1.p035.q04]. The first flower cluster elongates and flowers from about mid-October [PDF1.p035.q05], and the
+second emerges from about mid-November [PDF1.p035.q06]. The first and the second flower cluster arise under separate periods
+of low temperature and short days [PDF1.p035.q13].
 
-## 화방 출현 시기  [ENV_FLOWER_CALENDAR]
+## Time of emergence of the flower clusters
 
-- PDF1 p35: `"1화방은 10월 중순경부터 신장하여 개화한다"` (1화방 10월 중순)
-- PDF1 p35: `"2화방은 11월 중순경부터 출현하여 발육한다"` (2화방 11월 중순)
-- PDF1 p35: `"3화방은 1월 중순경부터 서서히 발생한다"` (3화방 1월 중순)
-- PDF1 p35: `"4화방은 3월 상순경에 발생한다"` (4화방 3월 상순)
-- PDF1 p35: `"5화방은 4월 중순경에 발생하여 성숙이 빨라짐"` (5화방 4월 중순)
-- PDF1 p35: `"6-7화방 발생은 재배관리에 따라 차이가 많다"` (6~7화방 관리 의존)
-- PDF1 p35: `"육묘시 화아분화 촉진관리를 제대로만 하면 1화방은 자동으로 나온다"`
-- PDF1 p35: `"정식후 고온관리시 2화방이 문제시 되고 3화방부터는 제대로 나온다"`
+- **First flower cluster**: it elongates and flowers from about mid-October [PDF1.p035.q05].
+- **Second flower cluster**: it emerges and develops from about mid-November [PDF1.p035.q06].
+- **Third flower cluster**: it arises slowly from about mid-January [PDF1.p035.q07].
+- **Fourth flower cluster**: it arises in early March [PDF1.p035.q08].
+- **Fifth flower cluster**: it arises about mid-April and matures faster [PDF1.p035.q09].
+- **Sixth and seventh flower clusters**: their occurrence differs widely with the cultivation management [PDF1.p035.q10].
+- **Condition for the first flower cluster**: when the management that promotes flower bud differentiation is done properly
+  during seedling raising, the first flower cluster comes out by itself [PDF1.p035.q11].
+- **High temperature after transplanting**: under high-temperature management after transplanting the second flower cluster
+  becomes the problem, and from the third flower cluster on the clusters come out properly [PDF1.p035.q12].
 
-## 1·2화방은 별개의 저온단일
+## Separate low temperature and short days for the first and second flower clusters
 
-- PDF1 p35: `"1화방과 2화방은 별개의 저온과 단일로 발생함"` (1·2화방 별개 저온단일)
-- PDF1 p35: `"2화방 분화지연은 고온에서 조기정식,질소과다"`
-- PDF1 p35: `"노엽과 병든엽 적엽이 늦고 방치하면 늦어진다"`
-- PDF1 p35: `"2화방 분화지연은 1-2화방간 휴식기간이 길어짐"`
-- PDF1 p35: `"액아의 잎수가 많아지면 연속분화가 늦어진다"`
+- **Separate induction**: the first and the second flower cluster arise under separate low temperature and short days
+  [PDF1.p035.q13].
+- **Causes of delay**: the delay of differentiation of the second flower cluster comes from early transplanting at high
+  temperature and from excess nitrogen [PDF1.p035.q14].
+- **Leaf removal**: the differentiation is delayed when the removal of old and diseased leaves is late and the leaves are left
+  in place [PDF1.p035.q15].
+- **Rest period**: a delay of differentiation of the second flower cluster lengthens the rest period between the first and the
+  second flower cluster [PDF1.p035.q16].
+- **Leaves of the axillary bud**: when the number of leaves of the axillary bud increases, successive differentiation is
+  delayed [PDF1.p035.q17].
 
-## 3화방 지연 요인
+## Factors that delay the third flower cluster
 
-- PDF1 p35: `"1화방 과실을 너무 많이 달면 세력이 저하된다"`
-- PDF1 p35: `"1-2화방의 착과 부담이 커지면서 발생함"`
-- PDF1 p35: `"재배환경이 12월중에 저온과 약광으로 변함"`
-- PDF1 p35: `"필요양분보다 광합성량이 적어지면서 지연됨"`
-- PDF1 p35: `"뿌리괴사와 뿌리세근량이 적고 생육 저조해짐"`
+- **Fruit load of the first flower cluster**: when the first flower cluster carries too many fruits, the vigor declines
+  [PDF1.p035.q18].
+- **Fruit load of the first and second flower clusters**: the delay arises as the fruit load of the first and second flower
+  clusters grows [PDF1.p035.q19].
+- **Environment in December**: during December the growing environment changes to low temperature and weak light
+  [PDF1.p035.q20].
+- **Photosynthesis**: the cluster is delayed as the amount of photosynthesis falls below the nutrients needed
+  [PDF1.p035.q21].
+- **Roots**: the roots show necrosis, the quantity of fine roots is small, and growth becomes poor [PDF1.p035.q22].
 
-## 연속화방 관리 (EC·미량요소·활력근)
+## Management of successive flower clusters
 
-- PDF1 p35: `"신엽 출현이 늦어지면서 포기가 노화되어 발생"`
-- PDF1 p35: `"1화방에서 너무 오래 머물면 포기가 노화된다"`
-- PDF1 p35: `"농가에서 액비공급시 EC를 1.0-1.2정도로 한다"` (연속화방 EC 1.0~1.2)
-- PDF1 p35: `"마그네슘과 칼슘,붕소,철분을 추가 공급을 한다"` (마그네슘·칼슘·붕소·철분 추가)
-- PDF1 p35: `"뿌리활력 증진을 위해 활력근,미붕탄 관주함"` (활력근 관주)
+- **Aging of the plant**: the problem arises as the emergence of new leaves slows and the plant ages [PDF1.p035.q23].
+- **Stay at the first flower cluster**: when the plant stays too long at the first flower cluster, it ages [PDF1.p035.q24].
+- **EC of the liquid fertilizer**: when farms supply liquid fertilizer, the EC is set at about 1.0 to 1.2 [PDF1.p035.q25].
+- **Additional elements**: magnesium, calcium, boron and iron are supplied in addition [PDF1.p035.q26].
+- **Root vigor**: to increase root vigor, two products named by the source are applied as a drench [PDF1.p035.q27]; the
+  product names are not reproduced here.
 
-## core 온톨로지 연관
+## Related units
 
-- 화방 출현·분화는 생육 Δ `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH`, 단계 판정 `growth-stages.md`(ENV_STAGE)와 교차.
-- 육묘기 화아분화 촉진 일정은 `nursery-schedule.md`(ENV_NURSERY, 8/1 인산질 시비) 참조.
-- EC·미량요소 관주는 `../substrate/`(SUB_EC) 및 `../nutrients/`(Mg·Ca·B·Fe) 교차.
+- **Features and stages**: the emergence and the differentiation of the flower clusters are cross-linked with the growth
+  deltas `FT_DCROWN`, `FT_DLEAF` and `FT_LASTH`, and with the determination of the stage in
+  [growth-stages.md](growth-stages.md) (`ENV_STAGE`).
+- **Nursery**: the schedule that promotes flower bud differentiation in the nursery period is in
+  [nursery-schedule.md](nursery-schedule.md) (`ENV_NURSERY`, phosphate fertilization on August 1).
+- **EC and micronutrients**: the EC and the drench of micronutrients are cross-linked with [../substrate/](../substrate/)
+  (`SUB_EC`) and [../nutrients/](../nutrients/) (Mg, Ca, B, Fe).
+
+## Second sources
+
+- **First cluster**: the first cluster emerges after early October, when the mulch is laid just before it [W323.q11], and
+  the harvest starts in November to December [W142.q02]. Flowering from about mid-October [PDF1.p035.q05] fits between the
+  two.
+- **Second cluster**: in a Korean trial the harvest of the first cluster began on 12 December [W251.q14] and that of the
+  second on 19 January at the lowest fruit load, about 10 days before the control [W251.q15].
+- **Fruit load**: many fruits on one cluster weaken the next, delay its emergence and lower its yield [W251.q17]. The manual
+  of the agency names the same cause for the gap in harvest [W170.q30] [W170.q31]. Both agree with the first source
+  [PDF1.p035.q18].
+- **Number of flowers left**: 7 on the first cluster, 5 on the second and 3 from the third on, adjusted to the vigor of the
+  plant [W170.q32]. The first source gives no number. An article cites for Seolhyang 9 to 10
+  fruits on the first cluster, 6 on the second, 4 on the third and 3 on the fourth [W251.q03].
+- **Heat after transplanting**: at the start of insulation the day stays below 30 °C and the night below 13 °C while the
+  second cluster differentiates [W323.q02]. This agrees with the first source [PDF1.p035.q12].
+- **Leaves**: about four leaves until insulation promote the differentiation of the second cluster [W147.q52].
+- **From flower to harvest**: the time shortens as the season warms, from 52 days for flowers of late December to 21 days
+  for flowers of May in a Japanese cultivar [W628.q02]. This agrees with the faster ripening of the fifth cluster
+  [PDF1.p035.q09].
+
+## Limits
+
+- The source gives the EC of the liquid fertilizer (1.0 to 1.2) without a unit [PDF1.p035.q25].
+- The two drench products of [PDF1.p035.q27] are trade names; a product name is a regulated fact and is checked against the
+  register of the country before use. The ground record holds the original wording.
+- The source wording of [PDF1.p035.q24] reads literally as staying too long at the first flower cluster; the source does not
+  state what stays.
+- The load of the first cluster conflicts: 7 flowers [W170.q32] against 9 to 10 fruits [W251.q03]. The first names no cultivar, the second is for
+  Seolhyang.
+- The dates of the trial W251 hold for one season and its house; the days to harvest of W628 are those of the Japanese
+  cultivar Sagahonoka.

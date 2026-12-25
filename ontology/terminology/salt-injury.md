@@ -1,16 +1,24 @@
 ---
 type: term
-title: "염류장해 (salt injury)"
-category: "병리·장해(disorder)"
-summary: "근권 염류 집적으로 뿌리·지상부가 피해를 입는 장해"
+title: "Salt injury"
+category: "disorder"
+summary: "The disorder in which the accumulation of salts in the root zone damages the roots and the shoot"
 order: 8
 ---
+# Salt injury
 
-# 염류장해 (salt injury)
+## Definition
 
-염류장해(salt injury)는 근권에 염류가 집적되어(고EC) 뿌리 발생·생장이 억제되고 선단부가 갈변·부패
-하며 지상부 생육이 빈약해지는 장해다.
+Salt injury is the disorder in which salts accumulate in the root zone (high EC), the emergence and the growth of roots are
+suppressed, the tips turn brown and rot, and the growth of the shoot becomes poor.
 
-- 관련: EC(`SUB_EC`)·라벨 `LB_ROOT_ECHIGH`, 진단 `DX_ROOT_POOR`·`DX_CA_DEF`.
-- 사용처: `knowledge/substrate/salt-injury.md`, `knowledge/substrate/ec.md`.
-- 근거: 고EC 시 신근 발생·생장 억제·선단부 갈변 부패(PDF2 p34, PDF3 p18).
+## Use
+
+- **Related**: EC (`SUB_EC`) and the condition of high substrate EC, read from `FT_REC`.
+- **Related diagnoses**: `DX_ROOT_POOR` and `DX_CA_DEF`.
+- **Used in**: [`../knowledge/substrate/salt-injury.md`](../knowledge/substrate/salt-injury.md) and
+  [`../knowledge/substrate/ec.md`](../knowledge/substrate/ec.md).
+
+## Sources
+
+- Under high EC the emergence and the growth of new roots are suppressed, and the tips turn brown and rot (PDF2 p34, PDF3 p18).

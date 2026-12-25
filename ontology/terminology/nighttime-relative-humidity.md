@@ -1,15 +1,24 @@
 ---
 type: term
-title: "야간 상대습도 (nighttime relative humidity)"
-category: "feature(관측 지표)"
-summary: "18~6시 상대습도 평균(%), 주야 병해 설명용 파생 지표"
+title: "Nighttime relative humidity"
+category: "feature"
+summary: "The mean relative humidity (%) from 18:00 to 06:00, a derived feature that explains diseases by day and night"
 order: 5
 ---
+# Nighttime relative humidity
 
-# 야간 상대습도 (nighttime relative humidity)
+## Definition
 
-야간 상대습도(nighttime relative humidity)는 시각 18~6시의 상대습도 평균(%)으로, 주야 분해
-(diurnal) 파생 feature다. 낮 저습·밤 고습형 병해 설명에 쓰인다.
+The nighttime relative humidity is the mean relative humidity (%) from 18:00 to 06:00, a feature derived by the split into day
+and night (diurnal). It serves to explain the diseases of the pattern of low humidity by day and high humidity by night.
 
-- 정규 id: `FT_NIGHT_RH` · 계산: `inside_humidity_pct` 평균(`18<=hour or hour<6`) — `entities/features.md` §2.1.
-- 사용처: `rules/diurnal-conditions.md`. 결정론 분류기는 미사용.
+## Use
+
+- **Canonical id**: `FT_NIGHT_RH`.
+- **Computation**: the mean of `inside_humidity_pct` where `18 <= hour or hour < 6`, stated in section 2.1 of
+  [`../entities/features.md`](../entities/features.md).
+- **Used in**: [`../rules/diurnal-conditions.md`](../rules/diurnal-conditions.md). The deterministic classifier does not use it.
+
+## Sources
+
+none

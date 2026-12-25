@@ -1,0 +1,15 @@
+id	locator	quote
+W854.q01	result 2	かん水開始点を土壌 pF1.8、2.1（慣行）及び2.4のいず | れに設定しても、収穫開始日及び株当たりの月別可販収量は、慣行栽培と同等である
+W854.q02	result 1	暖地園芸研究所（館山市、第三系粘質土）
+W854.q03	table 2, continuous ridge pF 1.8: yield by month December to April and total in g per plant, kg per 10 a	67       169 148 167 155             705     5,737
+W854.q04	table 2, continuous ridge pF 2.1	74       186  95 163 131             648     5,244
+W854.q05	table 2, continuous ridge pF 2.4	76       181 133 168  99             656     5,333
+W854.q06	table 3, water in mL per plant: October, November, December, January, February, March, April	100        78        50    50    50   100   150
+W854.q07	table 3, dilution of the liquid fertilizer, October to April	3,000     1,500     1,000 1,000 1,000 2,000 3,000
+W854.q08	table 3, note 3	施肥量 N:P2O5:K20=11.2:9.6:16.0(kg/10a)、株当たり窒素施用量1.4g
+W854.q09	result 3	pF値で制御しなくても、概ね pF1.8～ 2.4に制御できる
+W854.q10	table 4, ridge untilled with liquid fertilizer only: yield by month and total in g per plant, kg per 10 a	49     220       164       198 162                          793   6,147
+W854.q11	table 4, usual practice	47     215       177       160 170                          769   5,961
+W854.q12	points to note	土壌の乾燥程度や圃場の排水性に応 | じてかん水量を調整する。
+W854.q13	result 3	かん水及び液肥の設定を表３のとおりとし、タイマー制御による自動かん水を行う
+W854.q14	table 2, note 1	収穫開始日及び月別可販収量は６株の平均値

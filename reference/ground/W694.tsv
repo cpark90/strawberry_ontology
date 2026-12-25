@@ -1,0 +1,11 @@
+id	locator	quote
+W694.q01	Uniformity Test	Use at least sixteen containers placed either randomly throughout the system or within a specific block area.
+W694.q02	Uniformity Test	Turn the irrigation on for a set amount of time.
+W694.q03	Uniformity Test	if you have 16 containers, take the four (25%) with the lowest volumes and average those volumes. Divide the average of the lowest volumes by the average of all the volumes.
+W694.q04	Uniformity Test	If that divided value is less than 80%, then your “lowest quarter uniformity” is too low and your system is not functioning as efficiently as it should.
+W694.q05	Uniformity Test	You are probably overwatering too many of your plants just to get other plants irrigated.
+W694.q06	Fertilizer Injector Calibration	you can then verify that rate by measuring the volume of your irrigation application and the volume of concentrated fertilizer solution being taken up by the injector. The ratio between the two volumes is your rate.
+W694.q07	Watering Using an Irrigation System	An improper operating pressure due to pump wear, too small diameter pipeline (high friction and pressure loss), and worn or clogged emitters will cause water application to decrease.
+W694.q08	Watering Using an Irrigation System	Check your pressures throughout the system by installing fittings where you can place pressure gauges, either permanently or temporarily.
+W694.q09	Watering Methods	A hydrophobic substrate takes over twice the volume of water for rewetting
+W694.q10	Uniformity Test	Draw a schematic of your bed or field, mapping where you placed your containers.

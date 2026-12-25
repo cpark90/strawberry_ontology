@@ -1,25 +1,72 @@
 ---
 id: PHY_LOW_SUGAR
 type: knowledge
-title: "당도저하 (low sugar)"
+title: "Low sugar"
 status: draft
+domain: physiological
+sources: [PDF1, W170, W251, W333, W473, W479, W480, W482, W488]
+agreement: [PDF1, W333, W482]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [fruiting, harvest]
+  cultivar: [undetermined]
+  region: [kr, us, au, jp]
 ---
-# physiological/low-sugar (draft)
+# Low sugar
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 당도저하  [PHY_LOW_SUGAR]
-- **증상·발생원인 (PDF1 p50 당도저하)**: `3-5월 기온이 높아져서 과실성숙과 수확이 빨라진 상태에서 제대로 성숙되기전 수확하기 때문임` · `뿌리가 노화된 상태에서 착과부담을 느끼고 결실에 필요한 여러 성분의 부족증상으로 생긴다` · `토양완충력 저하, 상토의 물리력 저하로 관수시 수분이 과다할 때 급속도로 당도가 저하됨`. (PDF1 p44) `산미가 강해지면서 단맛이 적어진다` · `수확이 늦어지면 과실이 금방 물러진다`.
-- **관리/대책 (PDF1 p50)**: `당도증진제와 결실용 영양제를 엽면살포함`. (PDF1 p44) `당함량 높인 결실용 미량성분 영양제살포` · `과실로 양분 이동형 붕산제품 살포함`. (PDF1 p46) `아미노산액비로 품질향상에 힘쓴다`.
-- **관련 수치 (PDF1 p6)**: `당도는 10-11브릭스로 겨울철에는 산도가 낮고 과즙이 많아 맛이 좋다`(설향). (PDF1 p44) `80% 착색된것을 수확하는 것이 유리하다`.
+Low sugar arises because, from March to May, the temperature rises, the maturation and the harvest of the fruit come earlier, and the fruit is harvested before it has matured properly (PDF1 p50). The sugar content falls rapidly when water is in excess at irrigation (PDF1 p50). Harvesting fruit that is 80% colored is advantageous (PDF1 p44).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms and causes
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Early harvest**: from March to May the temperature rises and the maturation and the harvest of the fruit come earlier; the cause is that the fruit is harvested in this state before it has matured properly (PDF1 p50).
+- **Aged roots and fruit load**: the disorder arises as a symptom of the shortage of several components needed for fruiting, when the plant bears the load of fruit set with aged roots (PDF1 p50).
+- **Excess water**: the sugar content falls rapidly when water is in excess at irrigation through a reduced buffering capacity of the soil and reduced physical properties of the substrate (PDF1 p50).
+- **Taste**: the sourness becomes strong and the sweetness becomes less (PDF1 p44).
+- **Late harvest**: when the harvest is late, the fruit softens soon (PDF1 p44).
 
-- `PDF1-p044-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg) — **관찰**: 화방에 착색이 진행 중인 과실(적색 1개, 녹백색 다수)과 꽃이 섞여 달림. **근거**: `80% 착색된것을 수확하는 것이 유리하다` — 착색·수확 적기 (PDF1 p44). **진단 활용**: 미착색·조기 수확 시 당도저하 판단 기준.
-- `PDF1-p044-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg) — **관찰**: 흰 딸기꽃 3개에 꿀벌 1마리가 화심에서 수분, 하부에 녹색 어린 과실. **근거**: p44 결실·품질관리 맥락(수정·착색) (PDF1 p44). **진단 활용**: 수분·결실 품질 배경 — 당도 형성의 전제(직접 당도 증상은 아님, ambiguous).
-- `PDF1-p050-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg) — **관찰**: 화방에 소형 녹황색 미숙과 다수, 아직 착색 전. **근거**: `제대로 성숙되기전 수확하기 때문임` (PDF1 p50). **진단 활용**: 미성숙 상태 — 조기 수확 시 당도저하.
-- `PDF1-p050-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg) — **관찰**: 붉게 착색된 수확과를 도구로 든 모습, 꽃받침 쪽 어깨가 담색으로 미착색. **근거**: `제대로 성숙되기전 수확`(cf p44 80% 착색) (PDF1 p50). **진단 활용**: 어깨 미착색 = 미완숙 수확 → 당도·산미 저하.
-- `PDF1-p050-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg) — **관찰**: 하부는 적색, 어깨부는 백색으로 착색이 불균일한 과실. **근거**: `성숙되기전 수확` 상태 (PDF1 p50). **진단 활용**: 착색 불균 — 미성숙 당도저하 신호.
-- `PDF1-p050-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg) — **관찰**: 검은 멀칭 위 거의 백색인 미숙과 1개와 녹색 과실 1개. **근거**: `제대로 성숙되기전 수확하기 때문임` (PDF1 p50). **진단 활용**: 백색 미성숙과 — 당도 낮은 조기 수확 대상.
+## Management
+
+- **Foliar spray**: a sugar-enhancing product and a nutrient product for fruiting are applied as a foliar spray (PDF1 p50).
+- **Trace-component product**: a trace-component nutrient product for fruiting that raises the sugar content is sprayed (PDF1 p44).
+- **Boric acid product**: a boric acid product of the kind that moves nutrients to the fruit is sprayed (PDF1 p44).
+- **Amino acid liquid fertilizer**: quality is improved with amino acid liquid fertilizer (PDF1 p46).
+
+## Quantitative criteria
+
+- **Sugar content of Seolhyang**: the sugar content is 10 to 11 °Brix, and in winter the acidity is low and the juice is abundant, so the taste is good (PDF1 p6).
+- **Harvest stage**: harvesting fruit that is 80% colored is advantageous (PDF1 p44).
+
+## Second sources
+
+- **Temperature before harvest**: in five cultivars in pots in Queensland [W479.q02] the soluble solids fell from 8.6 to 6.8% as the daily mean of the eight days before harvest rose from 14.5 to 19.5 °C [W479.q01]. Seolhyang in a Korean greenhouse shows the same direction with the growing degree days [W333.q09].
+- **Temperature by stage**: in day-neutral strawberry 16 to 23 °C early in the development of the fruit went with more sugar [W480.q02], 7 to 15 °C in the last 15 days raised it further, and above 24 °C at any stage lowered it [W480.q01].
+- **Constant temperature**: Seolhyang held 7.4 °Brix at 20 °C [W488.q02], 6.5 °Brix at 22.5 °C [W488.q03] and 7.2 °Brix at 25 °C [W488.q04]; Maehyang showed no significant difference [W488.q05]. The values are below the 10 to 11 °Brix of PDF1 p6 for Seolhyang; the plants stood in pots.
+- **Mechanism in spring**: the fruit colors and ripens before the sugar has risen [W333.q13]. This agrees with PDF1 p50. The Japanese ministry gives the same cause, a short ripening period in heat, for light fruit with little sugar [W482.q06].
+- **Light**: under low temperature and little sunshine the sugar falls by 2 to 3 °Bx through weak photosynthesis [W170.q34]. Shading of 30 and 50% lowered sugar and fruit size [W333.q02].
+- **Leaf area**: in Seolhyang with half of the leaves removed, 4 leaves left [W473.q04], the fruit held 5.7 °Brix, 2.1 °Brix less than without removal [W473.q03], and the number of fruits per plant was 8.2 against 13.8 [W473.q01].
+- **Fruit load**: in elevated hydroponics in January the first cluster of Seolhyang held 11.56 °Brix at 20 fruits per plant and 10.96 °Brix without thinning [W251.q13]. PDF1 p50 names the fruit load without a number.
+- **Measure**: evaporative cooling, reflective covers of low tunnels or shade cloth shorten the time above 24 °C [W480.q03]. Shade against heat and the loss of sugar through shade stand against each other; no source gives the point of balance.
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p044-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p044-01.jpg)): Observation: a flower cluster that carries fruits in the course of coloring (one red, many greenish white) mixed with flowers. Ground: harvesting fruit that is 80% colored is advantageous; coloring and the proper time of harvest (PDF1 p44). Use for diagnosis: the criterion for judging low sugar when fruit is uncolored or harvested early.
+- **`PDF1-p044-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p044-03.jpg)): Observation: three white strawberry flowers with one honeybee pollinating at the center of a flower, and green young fruit below. Ground: the context of fruiting and quality management on the page (fertilization, coloring) (PDF1 p44). Use for diagnosis: the background of pollination and fruiting quality, a precondition of sugar formation; it is not a direct symptom of sugar content (ambiguous).
+- **`PDF1-p050-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-01.jpg)): Observation: many small, greenish yellow immature fruits on a flower cluster, not yet colored. Ground: the fruit is harvested before it has matured properly (PDF1 p50). Use for diagnosis: an immature state; low sugar when harvested early.
+- **`PDF1-p050-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-02.jpg)): Observation: a harvested fruit colored red, held with a tool; the shoulder at the calyx is pale and uncolored. Ground: harvest before proper maturation (PDF1 p50; compare the 80% coloring of PDF1 p44). Use for diagnosis: an uncolored shoulder means harvest before full ripeness, which leads to lower sugar and stronger sourness.
+- **`PDF1-p050-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-03.jpg)): Observation: a fruit with uneven coloring, red in the lower part and white at the shoulder. Ground: the state of harvest before maturation (PDF1 p50). Use for diagnosis: uneven coloring; a signal of low sugar through immaturity.
+- **`PDF1-p050-04`** ([image](../../../assets/pdf_images/PDF1/PDF1-p050-04.jpg)): Observation: one nearly white immature fruit and one green fruit on black mulch. Ground: the fruit is harvested before it has matured properly (PDF1 p50). Use for diagnosis: a white immature fruit; fruit of low sugar that is subject to early harvest.
+
+## Limits
+
+- The sugar content of 10 to 11 °Brix concerns the cultivar Seolhyang (PDF1 p6); the unit gives no sugar content for other cultivars.
+- The use for diagnosis of the image `PDF1-p044-03` is marked ambiguous.
+- The statements carry a page and no ground id.
+- The effect of temperature on Seolhyang is not uniform: W333 found a fall with the degree days, and W488 found the lowest value at 22.5 °C and not at 25 °C.
+- W479 gives soluble solids in per cent and the Korean sources in °Brix.

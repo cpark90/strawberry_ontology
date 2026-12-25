@@ -1,0 +1,24 @@
+id	locator	quote
+W385.q01	box on the treatment	イチゴの苗を13～15℃の冷蔵庫で3～4日間冷蔵し，昼前に同数の苗と入れ替え自然条件に戻す処理を2～3回繰り返すと，花芽が分化する．
+W385.q02	box on the merits	暗黒の連続低温処理（株冷）より効果的で夜冷処理並みの効果．腋花房の開花も早い．果実予冷用冷蔵庫を利用して収納限界の2倍の苗を処理可能．
+W385.q03	box on the merits	1坪の冷蔵庫で9cmポット苗約3500株，35穴トレイ苗約5000株
+W385.q04	points	安定した効果を得るには3日/3日3回処理
+W385.q05	points	省力性を求めるなら4日/4日または3日/3日2回処理も有効(効果はやや不安定）
+W385.q06	points	定植時期の前進化は1週間が限界
+W385.q07	points	極端な早期処理は逆効果，特に高温年
+W385.q08	points	早朝の出し入れは避ける
+W385.q09	points	遮光は晴天日日中のみ(曇雨天時は逆効果）
+W385.q10	points	充実した苗が必要＝若い小苗は効果が劣る
+W385.q11	points	苗の窒素は過剰/欠乏のいずれでも効果が劣る
+W385.q12	table of cultivars, start of the treatment	8月20～22日 8月25日頃 8月30日～
+W385.q13	table of cultivars, limit of planting	9月8～10日 9月11～13日 9月18～20日
+W385.q14	table of cultivars, earlier than Nyoho	女峰より早い 女峰並 女峰より遅い
+W385.q15	effect of the storage temperature	冷蔵温度は15℃が最適
+W385.q16	effect of the storage temperature, mean of three starts at 11, 13 and 15 °C	22.7 c 48.7 b 60.3 a 43.9
+W385.q17	effect of the storage temperature, start August 19	8月19日 9月 7日 10.5 44.4 62.5 39.2 b
+W385.q18	effect of the storage temperature, start August 25	8月25日 9月13日 39.3 58.3 74.1 57.2 a
+W385.q19	the treatment in practice	挿し苗後40日，鉢受け後30日以上
+W385.q20	carbohydrate table, stored without a break for 15 days (leaves)	15日連続 496 c 2.07 c 0.08 b 2.14 c
+W385.q21	carbohydrate table, untreated (leaves)	無処理 994 a 6.41 a 0.75 a 7.16 a
+W385.q22	carbohydrate table, three days in and three days out (leaves)	3日/3日 726 b 4.98 b 0.10 b 5.08 b
+W385.q23	effect of the storage temperature, note Z	欠株を除き,開花した株のうち10月中に開花した株の割合

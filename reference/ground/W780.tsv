@@ -1,0 +1,5 @@
+id	locator	quote
+W780.q01	Abstract	4개의 램프로 시료를 직접 조명하는 경우 $r_{SEP}$ = 0.603, SEP = 0.502
+W780.q02	Abstract	광 화이버로 빛을 유인하여 국부적으로 시료에 점 조명한 경우(광 화이버 3개 사용)에는 $r_{SEP}$ = 0.715, SEP = 0.433
+W780.q03	Abstract	The best results in validation of PLSR model were $r_{SEP}$ = 0.891 and SEP = 0.443 Brix under OSC preprocessing
+W780.q04	Abstract	A low-cost commercially available VIS/NIR spectrometer was used for estimation of total soluble solids content (Brix).

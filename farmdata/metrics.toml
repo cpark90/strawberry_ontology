@@ -1,0 +1,308 @@
+# Seed metric registry for farmdata.
+#
+# `farmdata init` loads this file into the `metric` table. Each `[[metric]]`
+# entry describes one column that a wide CSV may carry, or one `metric` value
+# of a long CSV.
+#
+#   id           unique metric id; equals the CSV column name
+#   category     environment | weather | rootzone | actuator | fertigation | growth | other
+#   kind         measurement | control | observation
+#   unit         display unit; empty when the source data does not state one
+#   description  one English sentence
+#   feature_ids  ontology feature ids (FT_*) computed from this column, see
+#                ontology/entities/features.md; empty when none is registered
+#
+# Add a metric with `farmdata metrics add` or `farmdata metrics import <toml>`;
+# a new sensor needs no code change.
+
+# --- Environment (greenhouse air): E_environment/*.csv ---------------------
+
+[[metric]]
+id = "inside_temp_c"
+category = "environment"
+kind = "measurement"
+unit = "°C"
+description = "Air temperature inside the greenhouse."
+feature_ids = ["FT_DAYTEMP", "FT_NIGHTTEMP"]
+
+[[metric]]
+id = "inside_humidity_pct"
+category = "environment"
+kind = "measurement"
+unit = "%"
+description = "Relative humidity inside the greenhouse."
+feature_ids = ["FT_RH", "FT_DAY_RH", "FT_NIGHT_RH"]
+
+[[metric]]
+id = "co2_ppm"
+category = "environment"
+kind = "measurement"
+unit = "ppm"
+description = "CO2 concentration inside the greenhouse."
+feature_ids = ["FT_CO2"]
+
+# --- Weather (outside): E_environment/*.csv --------------------------------
+
+[[metric]]
+id = "outside_temp_c"
+category = "weather"
+kind = "measurement"
+unit = "°C"
+description = "Outside air temperature."
+feature_ids = ["FT_OUTTEMP"]
+
+[[metric]]
+id = "outside_humidity_pct"
+category = "weather"
+kind = "measurement"
+unit = "%"
+description = "Outside relative humidity."
+feature_ids = ["FT_OUTRH"]
+
+[[metric]]
+id = "outside_solar_radiation"
+category = "weather"
+kind = "measurement"
+unit = ""
+description = "Outside solar radiation; the source data does not state the unit."
+feature_ids = ["FT_SOLAR"]
+
+[[metric]]
+id = "wind_direction_deg"
+category = "weather"
+kind = "measurement"
+unit = "deg"
+description = "Wind direction in degrees."
+feature_ids = ["FT_WINDDIR"]
+
+[[metric]]
+id = "wind_speed_m_s"
+category = "weather"
+kind = "measurement"
+unit = "m/s"
+description = "Wind speed."
+feature_ids = ["FT_WIND"]
+
+[[metric]]
+id = "rain_detected"
+category = "weather"
+kind = "measurement"
+unit = "ratio"
+description = "Rain detection flag from 0 to 1; the reference set holds fractional values per logging interval."
+feature_ids = ["FT_RAIN"]
+
+# --- Root zone (substrate): R_rootzone/root_data.csv -----------------------
+
+[[metric]]
+id = "substrate_temp_c"
+category = "rootzone"
+kind = "measurement"
+unit = "°C"
+description = "Substrate temperature."
+feature_ids = ["FT_RT"]
+
+[[metric]]
+id = "substrate_water_content_pct"
+category = "rootzone"
+kind = "measurement"
+unit = "%"
+description = "Substrate volumetric water content."
+feature_ids = ["FT_RWC"]
+
+[[metric]]
+id = "substrate_ec_ds_m"
+category = "rootzone"
+kind = "measurement"
+unit = "dS/m"
+description = "Substrate electrical conductivity; distinct from the supply EC in ec_sensor."
+feature_ids = ["FT_REC", "FT_REC_MAX"]
+
+# --- Actuators (environment control log): A_actuator/*.csv -----------------
+
+[[metric]]
+id = "fcu_fan"
+category = "actuator"
+kind = "control"
+unit = "raw"
+description = "Fan coil unit fan state; the raw value is 0 (off) or 201 (on), and on-ratio % = mean / 201 * 100."
+feature_ids = ["FT_FCU_FAN"]
+
+[[metric]]
+id = "fcu_pump"
+category = "actuator"
+kind = "control"
+unit = "raw"
+description = "Fan coil unit pump state; the raw value is 0 (off) or 201 (on), and on-ratio % = mean / 201 * 100."
+feature_ids = ["FT_FCU_PUMP"]
+
+[[metric]]
+id = "circulation_fan"
+category = "actuator"
+kind = "control"
+unit = "raw"
+description = "Circulation fan state; the raw value is 0 (off) or 201 (on), and on-ratio % = mean / 201 * 100."
+feature_ids = ["FT_CIRC_FAN"]
+
+[[metric]]
+id = "co2_supply"
+category = "actuator"
+kind = "control"
+unit = "raw"
+description = "CO2 supply state; the raw value is 0 (off) or 201 (on), and on-ratio % = mean / 201 * 100."
+feature_ids = ["FT_CO2_SUPPLY"]
+
+[[metric]]
+id = "tube_rail"
+category = "actuator"
+kind = "control"
+unit = "raw"
+description = "Tube rail control state as logged; the reference set holds only 0."
+feature_ids = []
+
+[[metric]]
+id = "roof_vent_left"
+category = "actuator"
+kind = "control"
+unit = "%"
+description = "Left roof vent position as logged; the value ranges from 0 to 100 in the reference set."
+feature_ids = []
+
+[[metric]]
+id = "roof_vent_right"
+category = "actuator"
+kind = "control"
+unit = "%"
+description = "Right roof vent position as logged; the value ranges from 0 to 100 in the reference set."
+feature_ids = []
+
+[[metric]]
+id = "shade_screen"
+category = "actuator"
+kind = "control"
+unit = "%"
+description = "Shade screen position in percent, 0 to 100."
+feature_ids = ["FT_SHADE"]
+
+[[metric]]
+id = "thermal_curtain"
+category = "actuator"
+kind = "control"
+unit = "%"
+description = "Thermal curtain position in percent, 0 to 100."
+feature_ids = ["FT_CURTAIN"]
+
+# --- Fertigation (supply side): A_actuator/*.csv ---------------------------
+
+[[metric]]
+id = "ec_sensor"
+category = "fertigation"
+kind = "measurement"
+unit = "dS/m"
+description = "Supply nutrient solution EC; distinct from the substrate EC in substrate_ec_ds_m."
+feature_ids = ["FT_EC_SUPPLY"]
+
+[[metric]]
+id = "ph_sensor"
+category = "fertigation"
+kind = "measurement"
+unit = "pH"
+description = "Supply nutrient solution pH; not the substrate pH."
+feature_ids = ["FT_PH"]
+
+[[metric]]
+id = "total_flow_rate"
+category = "fertigation"
+kind = "measurement"
+unit = ""
+description = "Total nutrient solution flow; the source data does not state the unit."
+feature_ids = []
+
+[[metric]]
+id = "line_flow_rate"
+category = "fertigation"
+kind = "measurement"
+unit = ""
+description = "Nutrient solution flow of the zone line; the source data does not state the unit."
+feature_ids = []
+
+[[metric]]
+id = "nutrient_solution_system"
+category = "fertigation"
+kind = "control"
+unit = "raw"
+description = "Nutrient solution system state as logged; the raw value ranges from 0 to 402 in the reference set and the source data does not state the scale."
+feature_ids = ["FT_NUTRIENT"]
+
+# --- Growth observations: G_growth/growth_data.csv -------------------------
+
+[[metric]]
+id = "plant_height_cm"
+category = "growth"
+kind = "observation"
+unit = "cm"
+description = "Plant height."
+feature_ids = ["FT_DH", "FT_LASTH"]
+
+[[metric]]
+id = "leaf_length_cm"
+category = "growth"
+kind = "observation"
+unit = "cm"
+description = "Leaf length."
+feature_ids = []
+
+[[metric]]
+id = "leaf_width_cm"
+category = "growth"
+kind = "observation"
+unit = "cm"
+description = "Leaf width."
+feature_ids = []
+
+[[metric]]
+id = "petiole_length_cm"
+category = "growth"
+kind = "observation"
+unit = "cm"
+description = "Petiole length."
+feature_ids = []
+
+[[metric]]
+id = "leaf_count"
+category = "growth"
+kind = "observation"
+unit = "count"
+description = "Number of leaves."
+feature_ids = ["FT_DLEAF"]
+
+[[metric]]
+id = "crown_diameter_mm"
+category = "growth"
+kind = "observation"
+unit = "mm"
+description = "Crown diameter."
+feature_ids = ["FT_DCROWN"]
+
+[[metric]]
+id = "flower_truss_order"
+category = "growth"
+kind = "observation"
+unit = "order"
+description = "Order of the flower truss under observation."
+feature_ids = []
+
+[[metric]]
+id = "opened_flower_count"
+category = "growth"
+kind = "observation"
+unit = "count"
+description = "Number of opened flowers on the observed truss."
+feature_ids = []
+
+[[metric]]
+id = "unopened_flower_count"
+category = "growth"
+kind = "observation"
+unit = "count"
+description = "Number of unopened flowers on the observed truss."
+feature_ids = []

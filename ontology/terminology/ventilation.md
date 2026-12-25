@@ -1,15 +1,23 @@
 ---
 type: term
-title: "환기 (ventilation)"
-category: "환경(environment)"
-summary: "공기 교환으로 습도·온도·CO2를 조절하는 관리"
+title: "Ventilation"
+category: "environment"
+summary: "The management that regulates humidity, temperature and CO2 by air exchange"
 order: 10
 ---
+# Ventilation
 
-# 환기 (ventilation)
+## Definition
 
-환기(ventilation)는 공기 교환(air exchange)으로 습도·온도·CO2를 조절하는 관리다. 과습에 의한 병해
-위험을 낮추는 핵심 수단이다.
+Ventilation is the management that regulates humidity, temperature and CO2 by air exchange. It is the key means of lowering the
+risk of disease from excess humidity.
 
-- 관련 feature: 습도 `FT_RH`, 병해 진단 `DX_ANTHRAX`·`DX_POWDERY`·`DX_GRAY_MOLD`.
-- 사용처: `knowledge/environment/facilities/ventilation.md`.
+## Use
+
+- **Related feature**: humidity, `FT_RH`.
+- **Related diagnoses**: the disease diagnoses `DX_ANTHRAX`, `DX_POWDERY` and `DX_GRAY_MOLD`.
+- **Used in**: [`../knowledge/environment/facilities/ventilation.md`](../knowledge/environment/facilities/ventilation.md).
+
+## Sources
+
+none

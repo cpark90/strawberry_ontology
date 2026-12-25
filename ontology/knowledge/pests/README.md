@@ -1,44 +1,62 @@
 ---
 type: index
-title: "해충 (Pest)"
+title: "Pest"
 ---
+# Pest
 
-# pests/ — 해충 (Pest) 대항목
+Status: draft. The source of every unit in this directory is PDF1; the text of the sources is under `reference/text/`. Every
+citation keeps the page number of PDF1. Every statement carries its ground id or its page; temperatures, numbers and pest names
+are those of the source, and nothing is estimated or invented.
 
-> 상태: draft
-> 소스: `scratchpad/ref_text/pdf1_clean.txt` (원본 PDF1 = `reference/`의 딸기 재배 지식 PDF). 모든 인용은 PDF1의 페이지 번호 그대로 표기한다.
-> 규칙: grounding-first — 모든 서술 뒤에 `PDF1 pN: "직접 인용"`. 근거 없으면 "근거 없음". 온도·수치·약제명·해충명은 원문 유지, 추정·창작 금지.
-> 출처: `../(원본 diseases/·pests/, 분할 후 제거)`의 "2부. 해충(Pest)" 분할.
+## Scope
 
-## 대항목 설명
+This directory holds one unit per pest. Each unit keeps four axes: conditions of occurrence, symptoms, spread (vectoring) and
+management.
 
-원본 `(원본 diseases/·pests/, 분할 후 제거)`의 **해충(Pest)** 부문을 해충별 개별 문서로 분해한 디렉토리다.
-각 문서는 발생조건/증상/전염(매개)/방제 4축과 `PDF1 pN: "인용"`·"근거 없음" 표기를 원문 그대로 보존한다.
+Some pests are linked to diseases in their statements: the aphid and the whitefly are vectors of the virus disease
+(`DIS_VIRUS`), and the fungus gnat and the slug induce or vector diseases (see each unit).
 
-단, 진딧물·담배가루이는 바이러스병(DIS_VIRUS) 매개충으로, 작은뿌리파리·민달팽이는 병해 유발/매개로
-서술상 병해와 연결된다(각 문서 참조).
+## Units
 
-## 하위 해충 목록
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `PEST_APHID` | [aphid.md](aphid.md) | Aphid | draft |
+| `PEST_BIRDS` | [birds.md](birds.md) | Birds on ripening strawberry fruit | draft |
+| `PEST_BROAD_MITE` | [broad-mite.md](broad-mite.md) | Broad mite (Polyphagotarsonemus latus) | draft |
+| `PEST_CYCLAMEN_MITE` | [cyclamen-mite.md](cyclamen-mite.md) | Cyclamen mite (Phytonemus pallidus) | draft |
+| `PEST_EARWIG` | [earwig.md](earwig.md) | European earwig | draft |
+| `PEST_EXPORT_QUARANTINE_PESTS` | [export-quarantine-pests.md](export-quarantine-pests.md) | Quarantine pests and field measures for the export of Korean strawberry fruit | draft |
+| `PEST_FLOWER_WEEVIL` | [flower-weevil.md](flower-weevil.md) | Flower weevil | draft |
+| `PEST_FUNGUS_GNAT` | [fungus-gnat.md](fungus-gnat.md) | Fungus gnat | draft |
+| `PEST_GARDEN_SYMPHYLAN` | [garden-symphylan.md](garden-symphylan.md) | Garden symphylan | draft |
+| `PEST_LEAF_NEMATODE` | [leaf-nematode.md](leaf-nematode.md) | Leaf nematode | draft |
+| `PEST_LESSER_STRAWBERRY_APHID` | [lesser-strawberry-aphid.md](lesser-strawberry-aphid.md) | Lesser strawberry aphid (Chaetosiphon minus) | draft |
+| `PEST_LYGUS_BUG` | [lygus-bug.md](lygus-bug.md) | Lygus bug (western tarnished plant bug, Lygus hesperus) | draft |
+| `PEST_MITE` | [mite.md](mite.md) | Mite | draft |
+| `PEST_MOTH` | [moth.md](moth.md) | Moth | draft |
+| `PEST_ROOT_KNOT_NEMATODE` | [root-knot-nematode.md](root-knot-nematode.md) | Root-knot nematodes | draft |
+| `PEST_ROOT_LESION_NEMATODE` | [root-lesion-nematode.md](root-lesion-nematode.md) | Root-lesion nematode | draft |
+| `PEST_ROOT_MITE` | [root-mite.md](root-mite.md) | Root mite | draft |
+| `PEST_ROOT_WEEVIL` | [root-weevil.md](root-weevil.md) | Root weevils and other root beetles | draft |
+| `PEST_SAP_BEETLE` | [sap-beetle.md](sap-beetle.md) | Sap beetles (Nitidulidae) | draft |
+| `PEST_SLUG` | [slug.md](slug.md) | Slug | draft |
+| `PEST_SPOTTED_WING_DROSOPHILA` | [spotted-wing-drosophila.md](spotted-wing-drosophila.md) | Spotted wing drosophila (Drosophila suzukii) | draft |
+| `PEST_LEAF_BEETLE` | [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md) | Strawberry leaf beetle | draft |
+| `PEST_THRIPS` | [thrips.md](thrips.md) | Thrips | draft |
+| `PEST_VERTEBRATE_MAMMALS` | [vertebrate-mammals.md](vertebrate-mammals.md) | Mammals in strawberry fields: voles, gophers, squirrels, moles and deer | draft |
+| `PEST_WHITEFLY` | [whitefly.md](whitefly.md) | Whitefly | draft |
+<!-- /generated -->
 
-| 문서 | 해충 | entity id |
-|---|---|---|
-| [aphid.md](aphid.md) | 진딧물류 — 고온기 번식, 목화진딧물, 바이러스 매개 | PEST_APHID |
-| [thrips.md](thrips.md) | 총채벌레류 — 연 20세대 급속증식, 기형과 | PEST_THRIPS |
-| [mite.md](mite.md) | 응애류 — 고온건조 다발, 점박이·차먼지·시크라멘 | PEST_MITE |
-| [fungus-gnat.md](fungus-gnat.md) | 작은뿌리파리 — 관부·뿌리 손상, 근부탄저 유사 | PEST_FUNGUS_GNAT |
-| [whitefly.md](whitefly.md) | 담배가루이 — 고온건조 급속증식, 바이러스 매개 | PEST_WHITEFLY |
-| [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md) | 딸기잎벌레 — 뿌리·잎 가해, 7~8월 최대 | PEST_LEAF_BEETLE |
-| [flower-weevil.md](flower-weevil.md) | 딸기꽃바구미 — (p99와 동일 원문, OCR 주의) | PEST_FLOWER_WEEVIL |
-| [moth.md](moth.md) | 나방류(담배거세미·파밤나방) — 폭식성, 화방·과실 가해 | PEST_MOTH |
-| [root-mite.md](root-mite.md) | 뿌리응애 — 파속작물·구근류 다발, 뿌리 흡즙 | PEST_ROOT_MITE |
-| [slug.md](slug.md) | 민달팽이류 — 야간활동, 식흔, 잿빛곰팡이 매개 | PEST_SLUG |
-| [leaf-nematode.md](leaf-nematode.md) | 잎선충 — 육묘상 감염, 뿌리 혹, 잎 황화 | PEST_LEAF_NEMATODE |
-| [root-lesion-nematode.md](root-lesion-nematode.md) | 뿌리썩이선충 — 연작지 급속번식, 뿌리 혹 | PEST_ROOT_LESION_NEMATODE |
+## Related units
 
-## 참고 문서
+- [../ipm/ipm-seasonal.md](../ipm/ipm-seasonal.md): integrated pest management (IPM) and seasonal prescriptions, a cross-cutting
+  reference for diseases and pests.
 
-- [../ipm/ipm-seasonal.md](../ipm/ipm-seasonal.md) — 종합 방제(IPM)·시기별 처방 (병해·해충 cross-cutting 참고)
+## Limits
 
-## vnv 미해결/재확인 (원본 말미에서 승계)
-
-- (1) 딸기잎벌레(p99)·딸기꽃바구미(p100)·애검은거위벌레(p101) 세 항목 본문이 원문에서 동일 문자열로 반복 — 종별 구분 서술이 원문에 없거나 OCR 중복 가능성. 원본 PDF 재확인 필요. (애검은거위벌레는 원본에 개별 `##` 섹션이 없어 별도 문서 미생성; strawberry-leaf-beetle.md·flower-weevil.md에 OCR 주의 인라인 보존.)
+- The body text of three entries of the source, the strawberry leaf beetle (p99), the strawberry flower weevil (p100) and a third
+  beetle (p101, whose Korean name reads literally as the small black leaf-rolling weevil), is repeated as the same string. The
+  source gives no description that separates the species, or the repetition is an OCR duplication; the original PDF needs to be
+  checked again. No separate unit exists for the third beetle of p101; the OCR caution is kept in
+  [strawberry-leaf-beetle.md](strawberry-leaf-beetle.md) and [flower-weevil.md](flower-weevil.md).

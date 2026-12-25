@@ -1,15 +1,38 @@
 ---
+id: METHOD_WHOLE_SHOOT
 type: knowledge
-title: "지상부 전체 증상 (whole-shoot symptoms)"
+title: "Whole-shoot symptoms"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Whole-shoot symptoms
 
-# 지상부 전체 증상 (whole-shoot symptoms)
+## Summary
 
-출처: `reference/about_strawberry2.pdf` p22 `<표 4-1>`.
+This unit holds the rows of table 4-1 of the source on the symptoms that show on the whole above-ground part of the plant
+(PDF2 p22). Each row lists the candidate causes of one symptom; the candidates are narrowed by exclusion
+([README.md](README.md)).
 
-| 증상 (symptom) | 원인 후보 (cause) |
+## Symptoms and candidate causes
+
+The rows are from PDF2 p22, table 4-1. The candidate causes of a row are separated by semicolons.
+
+| Symptom | Candidate causes |
 |---|---|
-| 지상부 전체 불규칙 황화 또는 불에 타는 듯한 큰 반점형 괴사 | … Mn 또는 Zn 결핍; 온도 너무 높게 관리; 수분 부족 건조 스트레스; 농약 고농도 살포 독성; 에틸렌 피해; 제초제 피해 |
-| 지상부 전체 반점형 괴사 | 농약 고농도 살포 독성; 식물 병 발생(바이러스 또는 녹병) |
-| 지상부 전체 잎이 고리 형태로 꼬임 | N·P·K·S·Ca 또는 B 결핍; 상토 EC 너무 높음; 상토 EC 너무 낮음; 뿌리 손상; 토양 통기성 불량; 식물 생장 조절제 처리 농도 너무 높음 |
+| Irregular yellowing over the whole above-ground part, or large spot necrosis that looks burnt | Mn or Zn deficiency, with a passage before it that is not legible in the source; temperature managed too high; drought stress from a shortage of water; toxicity from a pesticide sprayed at high concentration; ethylene injury; herbicide injury |
+| Spot necrosis over the whole above-ground part | Toxicity from a pesticide sprayed at high concentration; occurrence of a plant disease (a virus or rust) |
+| Leaves of the whole above-ground part that curl into the form of a ring | N, P, K, S, Ca or B deficiency; substrate EC too high; substrate EC too low; damage to the roots; poor aeration of the soil; concentration of the treatment with a plant growth regulator too high |
+
+## Limits
+
+- Table 4-1 of the source is heavily damaged by OCR; the unit holds only the legible items.
+- In the first row, the passage before the deficiency of Mn or Zn is not legible in the source.

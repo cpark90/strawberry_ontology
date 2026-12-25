@@ -1,15 +1,23 @@
 ---
 type: term
-title: "CO2 농도 (CO2 concentration)"
-category: "feature(관측 지표)"
-summary: "기간 전체 시설 내부 CO2 평균(ppm)"
+title: "CO2 concentration"
+category: "feature"
+summary: "The mean CO2 inside the facility over the whole period, in ppm"
 order: 6
 ---
+# CO2 concentration
 
-# CO2 농도 (CO2 concentration)
+## Definition
 
-CO2 농도(CO2 concentration)는 기간 전체 시설 내부 CO2 평균(ppm)이다. 대부분 farm에서 낮게 나와
-`CO2 부족` 라벨이 공통으로 붙는다.
+CO2 concentration is the mean CO2 inside the facility over the whole period, in ppm.
 
-- 정규 id: `FT_CO2` · 계산: `co2_ppm` 전체 평균 — `entities/features.md` §2.1.
-- 사용처: `rules/decision-tree.md`(영양생장 부족 축), 라벨 `LB_ENV_CO2_LOW`.
+## Use
+
+- **Canonical id**: `FT_CO2`.
+- **Computation**: the mean of `co2_ppm` over the whole period, in section 2.1 of [the feature registry](../entities/features.md).
+- **Used in**: [the decision tree](../rules/decision-tree.md), on the axis of insufficient vegetative growth. A low value of
+  `FT_CO2` is the condition of CO2 shortage.
+
+## Sources
+
+none

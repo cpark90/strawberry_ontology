@@ -1,16 +1,24 @@
 ---
 type: term
-title: "삼투퍼텐셜 (osmotic potential)"
-category: "근권·상토(root zone)"
-summary: "염 농도가 높을수록 낮아져 뿌리 수분 흡수를 어렵게 하는 퍼텐셜"
+title: "Osmotic potential"
+category: "root zone"
+summary: "The potential that falls as the salt concentration rises and that makes the uptake of water by the roots difficult"
 order: 5
 ---
+# Osmotic potential
 
-# 삼투퍼텐셜 (osmotic potential)
+## Definition
 
-삼투퍼텐셜(osmotic potential)은 근권 용액의 염 농도가 높을수록 낮아지는 퍼텐셜로, 낮아지면 뿌리가
-물을 흡수하기 어려워 생장이 저하된다. 고EC 뿌리 피해의 기전 축이다.
+The osmotic potential is a potential that falls as the salt concentration of the root-zone solution rises; when it falls, the
+roots take up water with difficulty and growth declines. It is the axis of the mechanism of root damage under high EC.
 
-- 관련: EC(`SUB_EC`)·함수율(`FT_RWC`, 매트릭퍼텐셜 결합).
-- 사용처: `knowledge/substrate/ec.md`, `grounding/DX_ROOT_POOR.md`.
-- 근거: 고농도 시비로 삼투퍼텐셜 저하·수분흡수 곤란(PDF2 p13), 고농도 염류 삼투압 피해(PDF1 p49).
+## Use
+
+- **Related**: EC (`SUB_EC`) and water content (`FT_RWC`, combined with the matric potential).
+- **Used in**: [`../knowledge/substrate/ec.md`](../knowledge/substrate/ec.md) and
+  [`../diagnoses/root-development-failure.md`](../diagnoses/root-development-failure.md).
+
+## Sources
+
+- Fertilization at a high concentration lowers the osmotic potential and makes the uptake of water difficult (PDF2 p13).
+- Salts at a high concentration cause damage by osmotic pressure (PDF1 p49).

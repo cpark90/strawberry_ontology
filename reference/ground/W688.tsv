@@ -1,0 +1,22 @@
+id	locator	quote
+W688.q01	2.3.1 Substrate system	99.5 × 19.5 × 12.5 cm (L × W × H) troughs with a volume of 18 L
+W688.q02	2.3.1 Substrate system	The solution was delivered via drip irrigation with four 2.3 L·hr-1 emitters
+W688.q03	2.3.1 Substrate system	Regular fertigation was manually controlled with a target of 20-30% leachate per event.
+W688.q04	2.3.2 Nutrient film technique system	a small length of polyvinyl chloride (PVC) pipe (4 cm) was fitted to the inner side of the bulkhead to maintain a continuous level of solution in the channel so that the bottoms of the net cups were always in contact with the solution.
+W688.q05	2.3.3 Vertical system	ran for 5 minutes on and 45 minutes off throughout the experiment.
+W688.q06	2.4 Fertilization	77 total N with 74 nitrate-nitrogen (NO3-N) and 3 ammoniacal-nitrogen (NH4-N), 15 phosphorous (P), 120 potassium (K), 52 calcium (Ca), 12 magnesium (Mg), 17 sulfur (S)
+W688.q07	2.5 Fertilizer solution measurements	adjusted to maintain between 5.5 and 6.5 pH and 0.75 and 1.25 dS·m-1, respectively.
+W688.q08	3.1 Solution pH and EC	The NFT system had the reservoir most often out of range at too acidic pH, requiring regular pH adjustment upwards.
+W688.q09	3.1 Solution pH and EC	The EC of the vertical system was most often out of range above the 1.25 dS·m-1 upper limit.
+W688.q10	3.2 Total and marketable fruit yield	the substrate system resulted in a 144% increase in yield compared to the three water culture systems, and the vertical system yield was also 71% higher than the NFT system yield
+W688.q11	3.2 Total and marketable fruit yield	the substrate system yield was 613% higher than the NFT system yield
+W688.q12	3.2 Total and marketable fruit yield	the substrate system resulted in 488% and 1,160% higher marketable yield, respectively, compared to the NFT system.
+W688.q13	4 Discussion	However, marketable yield was low in all systems, with no system yielding more than an average of 60 g per plant. This was primarily due to a potential lack of thorough pollination inside the greenhouse.
+W688.q14	notes to Tables 1 and 2	Values for the NFT system were excluded from analysis due to high mortality and low sample count
+W688.q15	4 Discussion, water use	The average ET per plant in the substrate system was 17.21 L; in the NFT system, it was 4.70 L; in the aeroponic system, it was 8.10 L; and in the vertical system, it was 12.48 L.
+W688.q16	4 Discussion, energy use	The average energy consumption per plant was 3.483 kWh in the NFT system, 0.413 kWh in the vertical system, 0.232 kWh in the aeroponic system, and 0.048 kWh in the substrate system.
+W688.q17	4 Discussion, area use	The vertical system had 64.3 plants per meter, the substrate system 27.4 plants per meter, the NFT system 25.8 plants per meter, and the aeroponic system 15.3 plants per meter.
+W688.q18	4 Discussion, area use	The vertical and substrate systems for both cultivars had AUE values between 3 and 6.5 kilograms per square meter (kg·m-2)
+W688.q19	2.8 System measurements	the AUE calculation does not consider the spacing between systems needed to implement these systems at scale effectively but instead represents an ideal maximum AUE.
+W688.q20	4 Discussion, energy use	In water culture systems, a pump must run for plants to access water and nutrients. In a substrate system, the substrate retains water and nutrients provided during fertigation events that plants can then uptake over time.
+W688.q21	4 Discussion	We could not use biotic pollinators for this study

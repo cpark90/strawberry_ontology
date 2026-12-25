@@ -1,15 +1,25 @@
 ---
 type: term
-title: "잿빛곰팡이병 발생 위험 (gray mold risk)"
-category: "진단(diagnosis)"
-summary: "저온다습 조건에서 잿빛곰팡이병 위험이 높은 국소성 진단"
+title: "Gray mold risk"
+category: "diagnosis"
+summary: "The localized diagnosis of a high risk of gray mold under low temperature and high humidity"
 order: 9
 ---
+# Gray mold risk
 
-# 잿빛곰팡이병 발생 위험 (gray mold risk)
+## Definition
 
-잿빛곰팡이병 발생 위험(gray mold risk)은 저온다습(low temperature, high humidity) 조건에서
-잿빛곰팡이병(gray mold, Botrytis) 위험이 높다고 판정하는 국소성 진단이다.
+Gray mold risk is the localized diagnosis that judges the risk of gray mold (Botrytis) to be high under conditions of low
+temperature and high humidity.
 
-- 정규 id: `DX_GRAY_MOLD` · scope: 국소성 · 조건: 저온 + 고습(`FT_RH`).
-- 사용처: `entities/diagnoses.md`, `grounding/DX_GRAY_MOLD.md`, `knowledge/diseases/gray-mold.md`.
+## Use
+
+- **Canonical id**: `DX_GRAY_MOLD`.
+- **Scope**: localized.
+- **Conditions**: low temperature together with high humidity (`FT_RH`).
+- **Used in**: [the index of the diagnoses](../diagnoses/README.md), the diagnosis [gray mold risk](../diagnoses/gray-mold.md) and
+  the unit [gray mold](../knowledge/diseases/gray-mold.md).
+
+## Sources
+
+none

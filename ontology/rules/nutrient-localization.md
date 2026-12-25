@@ -1,83 +1,109 @@
 ---
 type: rule
-title: "이동성·pH 국소화 필터 (mobility · pH localization filter)"
+title: "Mobility and pH localization filter"
 status: draft
 relations:
   consumes: [features]
   related_to: [rules/decision-tree, extended-diagnosis-branches]
 ---
+# Mobility and pH localization filter
 
-# rules/nutrient-localization (draft)
+The features are referred to by their ids, which are defined in the registry
+[`../entities/features.md`](../entities/features.md). The ground of this rule is the units under
+[`../knowledge/diagnosis-method/inspection-protocol/`](../knowledge/diagnosis-method/inspection-protocol/README.md) (PDF3 p6),
+the units under `../knowledge/nutrients/` and [`../knowledge/substrate/ph.md`](../knowledge/substrate/ph.md) (PDF2 p12)
+(PDF1 p39). The rule consumes `OBS_SYMPTOM_PART` and `FT_PH`.
 
-> 표기: 정규화 표현 + 한글(영어) 병기 (CLAUDE.md)
-> feature 참조는 entity id로 — 정의는 `../entities/features.md`(SSOT). 진단 id는 **산문에서만** 참조.
-> 근거: `../knowledge/diagnosis-method/inspection-protocol/**`(PDF3 p6) + `../knowledge/nutrients/**` + `../knowledge/substrate/ph.md`(PDF2 p12, PDF1 p39).
-> 설계 입력: `../../scratchpad/diagnosis-logic-design.md` §4B + §3F.
+## 0. Role
 
+This rule is a filter that narrows the candidates; it does not confirm. It narrows the set of candidate deficiencies and excesses
+of elements that [`symptom-cause-mapping.md`](symptom-cause-mapping.md) made, by half each time, with the mobility of the part
+where the symptom appears and with the pH of the substrate and of the supplied solution. It reduces the candidates and hands them
+to the downstream differential gate ([`differential-exclusion.md`](differential-exclusion.md)); the priors by growth stage and
+season ([`stage-season-prior.md`](stage-season-prior.md)) act on the base rate of each candidate in the graded evidence. It is the first localization rule of the diagnoses of deficiency and excess
+of the elements (`DX_*_DEF`, `DX_*_TOX`).
 
-> **소비 feature(consumed)**: `OBS_SYMPTOM_PART`·`FT_PH`. (frontmatter `consumes: [features]`는 registry 참조 — 개별 feature는 노드 아님이라 여기 명시.)
+## 1. Input features
 
-## 0. 역할 (role) — 후보 축소 필터, 확정 아님
+- **`OBS_SYMPTOM_PART`**: the part where the symptom appears (old and lower leaves; new leaves, upper leaves and the growing
+  point). It is defined in the section on observation items of [`../entities/features.md`](../entities/features.md).
+- **`FT_PH`**: the pH of the supplied nutrient solution, the mean per zone of `ph_sensor` of `A_actuator`. It is defined in the
+  section on fertigation sensors of [`../entities/features.md`](../entities/features.md). A feature for the pH of the substrate
+  is not registered there ([`../knowledge/substrate/ph.md`](../knowledge/substrate/ph.md), on the related features); the pH of
+  the supplied solution is used as a proxy.
+- **`OBS_TISSUE`** (observation): the tissue content from a leaf analysis. Where it is not judged automatically, the item is
+  marked "requires observation".
 
-`symptom-cause-mapping.md`가 만든 원소 결핍/과잉 후보 집합을 **발현 부위 이동성(mobility)**과
-**배지·급액 pH**로 절반씩 좁히는 필터다. 확정하지 않는다 — 후보를 줄여 하류 감별 게이트
-(`differential-exclusion.md`)·prior 가중(`stage-season-prior.md`)에 넘긴다. 원소 결핍/과잉 진단
-(`DX_*_DEF`·`DX_*_TOX`)의 1차 국소화 규칙이다.
+## 2. Mobility localization
 
-## 1. 입력 feature (consumed)
+The core principle: the deficiency of a mobile element appears from the old leaves, and the deficiency of an immobile element
+from the new leaves
+([`inspection-protocol/whole-plant-inspection.md`](../knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md))
+(PDF3 p6).
 
-- `OBS_SYMPTOM_PART` — 발현 부위(노엽·하위엽 / 신엽·상위엽·생장점). `../entities/features.md` §2.7.
-- `FT_PH` — 급액 pH(nutrient solution pH), `A_actuator` `ph_sensor` zone 평균. `../entities/features.md` §2.6.
-  (배지 pH 전용 feature는 `../entities/features.md`에 미등재 — `../knowledge/substrate/ph.md` §feature 연관. 급액 pH를 대리지표로 사용.)
-- (관측) `OBS_TISSUE` — 잎 분석 조직 함량. 자동 판정 불가 시 "관측 필요(requires observation)"로 표기.
-
-## 2. 이동성 국소화 (mobility localization)
-
-핵심 원칙: 이동성 원소는 노엽부터, 비이동성 원소는 신엽부터 결핍이 발현한다
-([`inspection-protocol/whole-plant-inspection.md`](../knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md), PDF3 p6).
-
-| IF `OBS_SYMPTOM_PART` | THEN 후보 원소(부위 이동성) | 후보 진단(산문 id) | 근거 |
+| IF `OBS_SYMPTOM_PART` | THEN candidate elements (mobility by part) | Candidate diagnoses | Ground |
 |---|---|---|---|
-| 노엽·하위엽에서 시작 | **mobile: N·P·K·Mg** | `DX_N_DEF`·`DX_P_DEF`·`DX_K_DEF`·`DX_MG_DEF` (+ `DX_MO_DEF` mobile) | [`whole-plant-inspection.md`](../knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md) (PDF3 p6) |
-| 신엽·상위엽·생장점에서 시작 | **immobile: Ca·B·Fe·Mn** (+ Zn·Cu) | `DX_CA_DEF`·`DX_B_DEF`·`DX_FE_DEF`·`DX_MN_DEF`·`DX_ZN_DEF`·`DX_CU_DEF` | [`whole-plant-inspection.md`](../knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md) (PDF3 p6) |
+| The symptom starts on the old and lower leaves | Mobile: N, P, K, Mg | `DX_N_DEF`, `DX_P_DEF`, `DX_K_DEF`, `DX_MG_DEF` (and `DX_MO_DEF`, mobile) | [`whole-plant-inspection.md`](../knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md) (PDF3 p6) |
+| The symptom starts on the new leaves, the upper leaves or the growing point | Immobile: Ca, B, Fe, Mn (and Zn, Cu) | `DX_CA_DEF`, `DX_B_DEF`, `DX_FE_DEF`, `DX_MN_DEF`, `DX_ZN_DEF`, `DX_CU_DEF` | [`whole-plant-inspection.md`](../knowledge/diagnosis-method/inspection-protocol/whole-plant-inspection.md) (PDF3 p6) |
 
-**세부 감별(노엽 mobile 내부 분리)** — 근거 [`nutrient-vs-disease/nitrogen-vs-similar-deficiency.md`](../knowledge/diagnosis-method/nutrient-vs-disease/nitrogen-vs-similar-deficiency.md) (PDF2 p60), [`leaf-symptom-differential.md`](../knowledge/diagnosis-method/nutrient-vs-disease/leaf-symptom-differential.md) (PDF2 p56~57):
+The table below gives the detailed differentiation: the separation inside the group of the mobile elements on the old leaves.
+Its ground is
+[`nutrient-vs-disease/nitrogen-vs-similar-deficiency.md`](../knowledge/diagnosis-method/nutrient-vs-disease/nitrogen-vs-similar-deficiency.md)
+(PDF2 p60) and
+[`leaf-symptom-differential.md`](../knowledge/diagnosis-method/nutrient-vs-disease/leaf-symptom-differential.md) (PDF2 p56 to
+p57).
 
-| 부위·양상 세부 | 1차 의심(원문) | 후보 진단(산문 id) |
+| Detail of part and pattern | First suspicion (wording of the source) | Candidate diagnoses |
 |---|---|---|
-| 노엽 엽맥·엽신 모두 황화(전체 황화) | 질소(N) 결핍 | `DX_N_DEF` |
-| 하엽 엽맥은 녹색, 엽신만 황화 | 마그네슘(Mg) 결핍 | `DX_MG_DEF` |
-| 신장 억제 + 진한 녹색(심하면 노엽 자주색) | 인산(P) 결핍 초기 | `DX_P_DEF` |
-| 노엽 갈색 반점형 괴사 | 칼륨(K) 결핍 | `DX_K_DEF` |
-| 노엽 가장자리 회색 마름·괴사 | 염류(EC) 과잉 | `DX_SALT_INJURY` |
-| 신엽 극단적 황화·백화(엽맥간) | 철(Fe) 결핍(신엽) | `DX_FE_DEF` |
-| 생장점·신엽 끝 황화·괴사·기형 | 칼슘(Ca)·붕소(B) 결핍(진행으로 분리: Ca 생장점 탈락, B 기형 심화) | `DX_CA_DEF`·`DX_B_DEF` |
+| Both the veins and the blade of the old leaves yellow (yellowing of the whole leaf) | Nitrogen (N) deficiency | `DX_N_DEF` |
+| The veins of the lower leaves stay green and only the blade yellows | Magnesium (Mg) deficiency | `DX_MG_DEF` |
+| Suppressed elongation with a dark green color (purple old leaves when severe) | Early phosphorus (P) deficiency | `DX_P_DEF` |
+| Necrosis in the form of brown spots on the old leaves | Potassium (K) deficiency | `DX_K_DEF` |
+| Gray drying and necrosis of the margins of the old leaves | Excess of salts (EC) | `DX_SALT_INJURY` |
+| Extreme yellowing and whitening of the new leaves (interveinal) | Iron (Fe) deficiency (new leaves) | `DX_FE_DEF` |
+| Yellowing, necrosis and deformation of the growing point and the tips of the new leaves | Calcium (Ca) or boron (B) deficiency, separated by the progress: with Ca the growing point drops off, with B the deformation deepens | `DX_CA_DEF`, `DX_B_DEF` |
 
-## 3. pH 국소화 (pH direction filter)
+## 3. pH localization
 
-배지·급액 pH가 원소 유효성을 좌우한다: pH 상승 시 인·철·망간·붕소 가용성이 급감하고, 몰리브덴은
-반대로 산성에서 결핍된다 ([`../knowledge/substrate/ph.md`](../knowledge/substrate/ph.md), PDF2 p12·PDF1 p39;
-방향의 진단 활용은 [`stage-disorder-matrix/micronutrient-deficiency-principle.md`](../knowledge/diagnosis-method/stage-disorder-matrix/micronutrient-deficiency-principle.md) PDF2 p58과 정합). 원소별 결핍 유발 pH:
+The pH of the substrate and of the supplied solution governs the availability of the elements: when the pH rises, the
+availability of phosphorus, iron, manganese and boron drops sharply, and molybdenum, on the contrary, becomes deficient under
+acid conditions ([`../knowledge/substrate/ph.md`](../knowledge/substrate/ph.md)) (PDF2 p12) (PDF1 p39). The diagnostic use of the
+direction agrees with
+[`stage-disorder-matrix/micronutrient-deficiency-principle.md`](../knowledge/diagnosis-method/stage-disorder-matrix/micronutrient-deficiency-principle.md)
+(PDF2 p58). The table gives the pH that induces the deficiency of each element.
 
-| IF `FT_PH`(급액) 또는 배지 pH | THEN 유효성 급감 → 결핍 후보 | 후보 진단(산문 id) | 근거 |
+| IF `FT_PH` (supplied solution) or the pH of the substrate | THEN the availability drops sharply: candidate deficiency | Candidate diagnoses | Ground |
 |---|---|---|---|
-| pH > 6.6 | 철(Fe) 흡수 장해 | `DX_FE_DEF` | [`../knowledge/nutrients/micro/Fe.md`](../knowledge/nutrients/micro/Fe.md) (PDF1 p62), `ph.md` (PDF2 p12) |
-| pH ≥ 7.0 | 망간·아연·구리·붕소 가용성 급감 | `DX_MN_DEF`·`DX_ZN_DEF`·`DX_CU_DEF`·`DX_B_DEF` | [`Mn.md`](../knowledge/nutrients/micro/Mn.md)·[`Zn.md`](../knowledge/nutrients/micro/Zn.md)·[`Cu.md`](../knowledge/nutrients/micro/Cu.md)·[`B.md`](../knowledge/nutrients/micro/B.md) (PDF3 p40/p38/p43/p48), `ph.md`(PDF1 p39: pH≥7 급속 장해·pH≥8 Mn·인산 부족) |
-| pH ≤ 5.4 (산성, 거동 반대) | 몰리브덴(Mo) 결핍 | `DX_MO_DEF` | [`Mo.md`](../knowledge/nutrients/micro/Mo.md) (PDF2 p54), `ph.md`(PDF2 p4~5: Mo는 산성서 결핍) |
-| pH ≤ 5.5 | 칼슘·마그네슘 흡수 저하(축엽 동반) | `DX_CA_DEF`·`DX_MG_DEF`·`DX_LEAF_CURL` | [`../knowledge/substrate/ph.md`](../knowledge/substrate/ph.md) (PDF2 p32) |
+| pH > 6.6 | Uptake disorder of iron (Fe) | `DX_FE_DEF` | [`../knowledge/nutrients/micro/Fe.md`](../knowledge/nutrients/micro/Fe.md) (PDF1 p62); `ph.md` (PDF2 p12) |
+| pH ≥ 7.0 | The availability of manganese, zinc, copper and boron drops sharply | `DX_MN_DEF`, `DX_ZN_DEF`, `DX_CU_DEF`, `DX_B_DEF` | [`Mn.md`](../knowledge/nutrients/micro/Mn.md), [`Zn.md`](../knowledge/nutrients/micro/Zn.md), [`Cu.md`](../knowledge/nutrients/micro/Cu.md), [`B.md`](../knowledge/nutrients/micro/B.md) (PDF3 p40) (PDF3 p38) (PDF3 p43) (PDF3 p48); `ph.md`: a rapid disorder at pH ≥ 7 and a shortage of manganese and phosphate at pH ≥ 8 (PDF1 p39) |
+| pH ≤ 5.4 (acid; the behavior is the opposite) | Molybdenum (Mo) deficiency | `DX_MO_DEF` | [`Mo.md`](../knowledge/nutrients/micro/Mo.md) (PDF2 p54); `ph.md`: molybdenum is deficient under acid conditions (PDF2 p4 to p5) |
+| pH ≤ 5.5 | Reduced uptake of calcium and magnesium (accompanied by leaf curl) | `DX_CA_DEF`, `DX_MG_DEF`, `DX_LEAF_CURL` | [`../knowledge/substrate/ph.md`](../knowledge/substrate/ph.md) (PDF2 p32) |
 
-**미량원소 결핍 원인 원칙(길항 우선)**: 미량원소(특히 Fe) 결핍이 관측되면 "시비 부족"으로 단정하지 말고
-**길항원소(Mn·Cu·Zn 중금속) 과다 시비**를 우선 의심한다 — 원소 과잉 진단(`DX_MN_TOX`·`DX_CU_TOX`·`DX_ZN_TOX`)을
-병렬 후보로 유지한다. 근거: [`stage-disorder-matrix/micronutrient-deficiency-principle.md`](../knowledge/diagnosis-method/stage-disorder-matrix/micronutrient-deficiency-principle.md) (PDF2 p58).
+The principle on the cause of a micronutrient deficiency puts the antagonist first: when a deficiency of a micronutrient (Fe above
+all) is observed, it is not concluded to be a shortage of fertilization; an excessive fertilization with the antagonistic
+elements (the heavy metals Mn, Cu and Zn) is suspected first. The excess diagnoses of the elements (`DX_MN_TOX`, `DX_CU_TOX`,
+`DX_ZN_TOX`) stay as parallel candidates. The ground is
+[`stage-disorder-matrix/micronutrient-deficiency-principle.md`](../knowledge/diagnosis-method/stage-disorder-matrix/micronutrient-deficiency-principle.md)
+(PDF2 p58).
 
-## 4. 하류 처리 (downstream)
+## 4. Downstream
 
-- 좁혀진 후보는 `differential-exclusion.md` 게이트가 비영양 원인(약해·저온·병해)을 배제·감별한다.
-- `stage-season-prior.md`가 생육단계·계절로 후보 순위를 가중한다. non-exclusive(열린 집합) — `diagnosis-pipeline.md`.
+- **Differential gate**: the gate of [`differential-exclusion.md`](differential-exclusion.md) excludes and differentiates the
+  non-nutrient causes (chemical injury, low temperature, disease) for the narrowed candidates.
+- **Priors**: a prior by growth stage or by season is a level on the base rate of a diagnosis
+  ([`stage-season-prior.md`](stage-season-prior.md)); it orders the candidates in the graded evidence
+  ([`graded-evidence.md`](graded-evidence.md)) and confirms none. The evaluation is non-exclusive and the set is open
+  ([`diagnosis-pipeline.md`](diagnosis-pipeline.md)).
 
-## OPEN 항목 (rule)
+## Limits
 
-- **OPEN-NL-1**: `FT_PH`는 급액(공급단) pH라 배지 실측 pH와 다를 수 있다(`../entities/features.md` §2.6). 원소별
-  결핍 유발 pH 임계(6.6/7.0/5.4)는 배지 pH 기준이므로, 급액 pH를 대리지표로 쓸 때 오차를 vnv가 정답셋에서 확인 필요.
-- **OPEN-NL-2**: 원소별 결핍 유발 pH 임계(Fe>6.6 등)의 정량 근거는 `../knowledge/nutrients/micro/*`·PDF에 소급하되,
-  vnv가 각 micro 문서에 해당 임계 원문이 실재하는지 대조 필요(브리프 §3F 인용 vet).
+- `FT_PH` is the pH of the supplied solution, at the supply end, and can differ from the measured pH of the substrate (the
+  section on fertigation sensors of [`../entities/features.md`](../entities/features.md)). The pH thresholds that induce the
+  deficiency of each element (6.6, 7.0, 5.4) are stated for the pH of the substrate; the error of the pH of the supplied solution
+  as a proxy is undetermined.
+- The quantitative ground of the pH threshold of each element (Fe > 6.6 and the others) is traced to the units under
+  `../knowledge/nutrients/micro/` and to the PDF. Whether each of those units holds the source wording of its threshold has not
+  been compared; the thresholds are unverified until then.
+- In the row pH ≥ 7.0, the four pages of PDF3 stand as one group after the four units, as the Korean original of this rule
+  lists them; which page grounds which unit is undetermined. The units `Zn.md` and `B.md` state alkaline soil as a cause of
+  deficiency on other pages (PDF3 p37) (PDF3 p46).

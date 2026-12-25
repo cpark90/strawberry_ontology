@@ -1,0 +1,37 @@
+id	locator	quote
+W520.q01	abstract in Korean	본 논문은 실험을 수반하지 않는 표준 분석 및 개념적 아키텍처 연구로
+W520.q02	I. Introduction	기기 간 통신 프로토콜과 물리적 연결 규격이 제조사마다 달라
+W520.q03	I. Introduction	이는 농가의 시스템 유지보수 비용을 증가시키고
+W520.q04	abstract in Korean	현행 검정 및 보급사업 요건이 물리·통신 계층의 표준만을 대상으로 함에 따라
+W520.q05	I. Introduction	실증은 누적 159호이며
+W520.q06	3.1.1 Actuator interface (KS X 3265)	KS X 3265는 스마트 온실에서 사용되는 구동기 9종
+W520.q07	table 3	Terminal block (mandatory)
+W520.q08	3.1.1 Actuator interface (KS X 3265)	동력선 전원은 직류 DC 5/12/24/48 V 또는 교류 AC 220 V 단상·삼상, 380 V 삼상까지 허용한다.
+W520.q09	3.1.1 Actuator interface (KS X 3265)	천창·측창·보온커튼·차광막 4종은 '정방향/OFF/역방향'의 스위치 작동방향 제어를
+W520.q10	3.1.1 Actuator interface (KS X 3265)	브·냉난방기 5종은 'ON/OFF'의 스위치 작동모드 제어를 강제사항으로 규정한다.
+W520.q11	3.1.2 Sensor interface (KS X 3266)	KS X 3266은 온도, 습도, CO2, 일사, 풍향, 풍속, 감우, 광양자, 토양 함수율, 토양 수분 장력, EC, pH, 지온 등 13종 센서에 대한 연결 규격을 정의한다.
+W520.q12	table 3	M13 4-pin circular connector (mandatory)
+W520.q13	table 3	Analog 1–5 V (rain sensor: contact output)
+W520.q14	3.1.2 Sensor interface (KS X 3266)	CO2 0~3,000 ppm, 일사 0~2,000 W/m2, EC 0~10 dS/m)를 규정하며
+W520.q15	3.2.1 Sensor and actuator node communication (KS X 3267)	KS X 3267은 온실 통합제어기와 센서·구동기 노드 간 RS-485 기반 모드버스 RTU 인터페이스를 규정하는
+W520.q16	3.2.1 Sensor and actuator node communication (KS X 3267)	본 통신속도 9,600 bit/s, 모드버스 주소 1~247
+W520.q17	abstract in Korean	통합제어기는 디폴트 레지스터 맵에 의존하게 되며
+W520.q18	3.2.2 Nutrient solution supplier node communication (KS X 3288)	KS X 3288은 KS X 3267의 프레임워크를 양액기 노드로 확장한 표준으로, 양액기를 기능 지원 수준에 따라 레벨 0~3(디바이스 코드 201~204)으로 분류하고
+W520.q19	3.2.2 Nutrient solution supplier node communication (KS X 3288)	LOCAL(노드 자체 제어), REMOTE(원격 제어), MANUAL(수동 제어)의 3원 체계로
+W520.q20	3.2.3 Modbus TCP extension (KS B 7958)	2024년 제정된 KS B 7958은 RS-485 시리얼 통신의 속도·확장성 제약을 해소하기 위해 KS X 3267 및 KS X 3288의 인터페이스를 인터넷 환경의 모드버스 TCP로 확장한 표준이다.
+W520.q21	3.3.1 Sensor metadata (KS X 3269)	소모품 교체 요망(NEED_REPLACE), 교정 요망(NEED_CALIBRATION) 수준까지 세분화하였다.
+W520.q22	3.3.2 Actuator metadata (KS X 3268)	레벨 2에서 개방위치(Position, 0~100 %)로 개방도를 지정한다.
+W520.q23	3.4.2 Control information and data collection requirements (KS B 7955)	저장 기간을 1년 이상으로 의무화한 점
+W520.q24	3.4.2 Control information and data collection requirements (KS B 7955)	센서 정확도(pH ±0.5, EC ±0.1 dS/m 이내)를 명시한 점은
+W520.q25	3.4.2 Control information and data collection requirements (KS B 7955)	EC 센서의 자기장 차폐 및 온도 센서 병설 보정, pH 센서의 진동 회피 설치
+W520.q26	4.4 Discussion	둘째, 노드 주소 설정이다. 노드의 모드버스 주소가 딥 스위치 등 수동 방식으로 사전 지정됨을 가정하므로, 주소 중복 설정과 같은 인적 오류의 여지가 남는다.
+W520.q27	4.4 Discussion	현재까지 국가 차원의 공인 규격 저장소는 공개되어 있지 않고
+W520.q28	4.3 Criteria-matching analysis of P&P scenarios	P&P는 통신 계층까지만 실현된다.
+W520.q29	4.3 Criteria-matching analysis of P&P scenarios	다르므로, 두 시나리오 모두 동일 제조사의 제품으로 교체하거나 통합제어기의 결선과 통신 설정을 다시 구성
+W520.q30	4.4 Discussion	노드 수가 늘어날수록 각 노드의 데이터 갱신 주기가 길어진다.
+W520.q31	4.4 Discussion	보안 측면에서 모드버스 프로토콜은 인증·암호화 기능을 갖지 않으며
+W520.q32	4.4 Discussion	KS X 3269의 상태 코드와 KS B 7955의 경보 메시지는 장애를 탐지하는 수단을 규정하나, 탐지 이후의 대체 노드 전환, 재등록, 데이터 결손 처리 절차는 규정되어 있지 않다.
+W520.q33	4.4 Discussion	장비 교체 시점에 표준 기자재를 우선 적용하는 단계적 방식으로 추진하는 것이 현실적이다.
+W520.q34	4.4 Discussion	노드에서 수집된 측정값이 플랫폼의 데이터 엘리먼트로 변환되는 매핑 규칙이 표준화되어 있지 않다.
+W520.q35	4.2.1 Register address map (KS X 3286)	KS X 3286은 문서로 제공되던 레지스터 맵을 기계 판독이 가능한 규격으로 기술하도록 규정하며
+W520.q36	3.4.2 Control information and data collection requirements (KS B 7955)	2022년 제정된 KS B 7955는 혼합탱크를 갖춘 양액공급기를 대상으로, 수집 데이터의 항목·단위·측정범위와 설치 요구사항을 규정한다.

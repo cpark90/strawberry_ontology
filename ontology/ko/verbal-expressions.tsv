@@ -1,0 +1,27 @@
+expression	level	kind	origin	english
+항상	decisive	frequency	anchor	always
+반드시	decisive	frequency	anchor	without fail
+대부분	strong	frequency	anchor	in most cases
+빈번히	strong	frequency	anchor	frequently
+주로	strong	frequency	assumed	mainly
+일반적으로	strong	frequency	assumed	generally
+대체로	strong	frequency	assumed	on the whole
+자주	strong	frequency	assumed	often
+흔히	strong	frequency	assumed	often
+아마	moderate	frequency	anchor	presumably
+보통	moderate	frequency	anchor	ordinarily, about half
+때때로	weak	frequency	anchor	at times
+간혹	weak	frequency	anchor	occasionally
+가끔	weak	frequency	assumed	sometimes
+드물게	slight	frequency	anchor	rarely
+희박	slight	frequency	anchor	hardly
+다발	strong	intensity	assumed	occurs heavily
+많이 발생	strong	intensity	assumed	occurs much
+심하게	strong	intensity	assumed	severely
+급격히	strong	intensity	assumed	sharply, rapidly
+급증	strong	intensity	assumed	increases sharply
+증가	moderate	intensity	assumed	increases
+조장	moderate	intensity	assumed	is promoted
+촉진	moderate	intensity	assumed	is promoted
+다소	weak	intensity	assumed	slightly
+약간	weak	intensity	assumed	slightly

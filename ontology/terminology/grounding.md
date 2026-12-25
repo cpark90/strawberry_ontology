@@ -1,15 +1,25 @@
 ---
 type: term
-title: "근거 링크 (grounding)"
-category: "온톨로지 체계(system)"
-summary: "모든 진단·인과·처방을 reference PDF의 구체 위치로 소급하는 연결"
+title: "Grounding"
+category: "system"
+summary: "The link that traces every statement about a diagnosis, a cause or a measure back to a concrete place in a source"
 order: 1
 ---
+# Grounding
 
-# 근거 링크 (grounding)
+## Definition
 
-근거 링크(grounding)는 모든 진단·인과·처방 서술을 `reference/` PDF의 구체 위치(page/절)로 소급하는
-연결이다. 근거 없는 일반화·추정은 넣지 않는다(grounding-first).
+Grounding is the link that traces every statement about a diagnosis, a cause or a measure back to a concrete place, a page or a
+section, in a source under `reference/`. A generalization or an estimate without a ground is not stored.
 
-- 관련 관계: `grounds`(grounding-topic·diagnosis → diagnosis·registry).
-- 사용처: `grounding/`, `ONTOLOGY.md`(관계 정의).
+## Use
+
+- **Form**: a statement ends with the ground id of the source statement it renders, or with a page reference in parentheses; the
+  wording of the source stands in a ground record under [`reference/ground/`](../../reference/ground/).
+- **Related relation**: `grounded_in`, from a diagnosis or a rule to a unit of knowledge.
+- **Used in**: the diagnoses under [`diagnoses/`](../diagnoses/) and the schema [`ONTOLOGY.md`](../ONTOLOGY.md), which defines
+  the relations.
+
+## Sources
+
+none

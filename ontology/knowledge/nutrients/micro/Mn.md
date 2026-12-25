@@ -1,37 +1,132 @@
 ---
 id: NUT_MN
 type: knowledge
-title: "망간 (Mn)"
+title: "Manganese (Mn)"
 status: draft
+domain: nutrients
+sources: [PDF2, PDF3, W450, W451, W454, W455, W462, W463]
+agreement: [PDF2, W455]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_FE, NUT_CU]
 ---
+# Manganese (Mn)
 
-# nutrients/micro/Mn (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Manganese is taken up mainly as the Mn2+ ion and activates several kinds of enzyme action [PDF2.p004.q20]; it is essential to the photosystem in which the photolysis of water takes place [PDF2.p004.q21]. Its deficiency shows as interveinal chlorosis of the young leaves [PDF2.p004.q22]. In excess, the margins and tips of the lower leaves turn brown, in the cultivar Maehyang from the 2.0 mM treatment on [PDF2.p084.q04]. A deficiency is corrected with a soil drench of a 10 ppm solution of manganese sulfate [PDF2.p053.q03].
 
-## 망간 (Mn)  [entity id: NUT_MN]
+## Role
 
-- **역할/기능**: PDF2 p4: "식물은 주로 Mn2+ 이온으로 흡수하여 무기이온 또는 효소단백과 결합한 상태로 존재하며 여러 종류의 효소작용을 활성화 시킨다."; PDF2 p4: "망간이 식물체 잎 중의 60%는 엽록체 중에 Mn단백질로 존재하며, 광합성 작용의 전자 전달계에 있어서 산화, 환원과정과 관련이 있어 물의 광분해가 일어나는 광 반응계에 필수적이다."
-- **결핍증상**: PDF2 p4: "망간이 결핍되면 어린 잎에 증상이 나타나는 것이 마그네슘과는 대조적이다. 그 잎이 녹색을 유지하고, 엽맥 사이는 황색으로 변하는 엽맥간 황화현상이다. 쌍자엽 식물에는 잎에 작은 황색반점이 나타나는 경우도 있다."; PDF3 p41: "신생엽(최근에 완전히 전개된)에서 초기증상 발생 · 엽맥간 황화 현상 (상, 하층부로 전이) · 심화되면 황화된 부위가 괴사"; PDF3 p41: "조직은 작고 세포벽이 두꺼우며 표피조직이 오그러 든다."
-- **과잉증상**: PDF2 p4: "망간의 과다흡수에 의해 식물체 내의 옥신함량이 줄어 이상 낙엽증상이 생기고, 망간과다증이 나타난다.", "기관에 갈색반점이 나타나고 엽록소의 분포가 고르지 않으며" (OCR상 일부 구절 불명확).; PDF2 p84('설향'): "0.25mM과 0.5mM 시비구에서는 과잉 증상이 나타나지 않았으며 1.0mM 시비구부터 하위엽 … 잎 가장자리에 변하는 증상이 나타남 … '설향' 딸기는 4.0mM 시비구에서 잎 가장자리가 갈변하는 증상이 나타남."; PDF2 p84('매향'): "0.25mM부터 1.0mM 시비구까지는 특별한 증상이 나타나지 않았지만 2.0mM 시비구부터 하위엽 선단에 갈변 현상이 나타남. 4.0mM 시비구는 엽 선단부의 가장자리가 갈색으로 괴사하는 증상이 나타남."
-- **발생원인**: PDF3 p40: "시비량 부족 · 토양 산도가 7.0 이상의 알칼리성일때 (석회질 비료 과다 시용) · 관개수 속에 CaCO3의 농도가 너무 높을때 · 인산 시비량이 너무 많을때 · 철 및 구리 등의 과다시비 · 유기물 과다 시비(유기물과 복합체 형성)."; PDF2 p53(과잉 원인): "상토를 증기소독할 때 Mn 가용성을 증가시킨다 … 상토의 P 농도가 높아지면 Mn 흡수가 촉진된다."; PDF2 p53(결핍 원인): "상토의 Ca 농도가 너무 높을 때 Mn 흡수가 억제된다 … 상토의 Mg 농도가 너무 높을 때 Mn 흡수가 억제된다 … 상토의 Cu, Fe 또는 Zn 농도가 높아지면 Mn의 흡수가 억제된다."
-- **교정/관리**: PDF3 p42: "MnSO4를 500g/100L로 용해 후 75-105L/ha로 엽면 살포 · 기비로 MnSO4를 0.5kg/300m로 토양에 살포 · 토양산도 교정: 약 6.5 이하 · 질산태질소를 암모늄태로 전환 · 철, 칼슘, 마그네슘 비료의 과다시비 금지 (길항작용 회피)."; PDF2 p53(결핍 교정): "황산망간(28% Mn)을 물 100L에 3.7g을 용해시키면 10ppm 용액이 되며 이 용액을 토양에 관주처리한다."; PDF2 p53(과잉 방지): "상토를 소독할 때 증기소독 시간을 너무 길게 하지 않는다. 또한 증기 처리량을 조절하여 상토 온도를 약 71℃ 정도로 조절한 상태에서 소독한다."
-- **정량기준**: 시비 — MnSO4 500g/100L 엽면 75-105L/ha, 기비 MnSO4 0.5kg/300m, 토양 pH 6.5 이하 (PDF3 p42); 관주 황산망간(28% Mn) 3.7g/100L(=10ppm, PDF2 p53); 증기소독 상토온도 약 71℃(PDF2 p53). (조직 함량 기준 근거 없음)
-- **길항/상조**: PDF3 p40: "철 및 구리 등의 과다시비 … 결핍 유발"; PDF3 p34(철): "망간 과다시용: 결핍 유발"(Mn 과다가 Fe 결핍 유발 — 상호 길항); PDF3 p5: "철과 망간:" (항목만).; PDF2 p53: "상토의 P 농도가 높아지면 Mn 흡수가 촉진된다 … 상토의 Ca 농도가 너무 높을 때 Mn 흡수가 억제된다 … 상토의 Mg 농도가 너무 높을 때 Mn 흡수가 억제된다 … 상토의 Cu, Fe 또는 Zn 농도가 높아지면 Mn의 흡수가 억제된다."
+- **Uptake and enzymes**: plants take manganese up mainly as the Mn2+ ion; it exists as an inorganic ion or bound to enzyme proteins and activates several kinds of enzyme action [PDF2.p004.q20].
+- **Photosynthesis**: 60% of the manganese in the leaves of the plant exists in the chloroplasts as Mn protein; it is related to the processes of oxidation and reduction in the electron transport system of photosynthesis and is essential to the photosystem in which the photolysis of water takes place [PDF2.p004.q21].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Site and pattern**: when manganese is deficient, the symptom appears on the young leaves, which contrasts with magnesium. The leaf keeps its green and the areas between the veins turn yellow, which is interveinal chlorosis. In dicotyledonous plants small yellow spots sometimes appear on the leaves [PDF2.p004.q22].
+- **Course**: the first symptoms occur on the newly emerged leaves (those most recently fully expanded); interveinal chlorosis appears and moves to the upper and the lower parts; as it worsens, the yellowed parts become necrotic [PDF3.p041.q01].
+- **Tissue**: the tissue is small, the cell walls are thick and the epidermal tissue shrivels (PDF3 p41).
 
-- `PDF2-p084-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-01.jpg) — **관찰**: `Mn 6.0`·`1.0`·`5.0`·`0.5`·`4.0`·`0.25`(mM) 라벨의 화분 6개 상면 비교. 고농도(6.0·5.0·4.0mM) 개체는 잎 수가 적고 왜소하며, 저농도(1.0·0.5·0.25mM) 개체는 크고 무성한 녹색이다. **근거**: "망간 과다흡수로 이상 낙엽·망간과다증"이 생기는 Mn 과잉의 생육 억제 서술(PDF2 p4·p84). **진단 활용**: Mn 시비 농도↑에 따른 개체 왜소·생육 억제 → Mn 과잉. 용량반응 정황의 기준 이미지.
-- `PDF2-p084-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-02.jpg) — **관찰**: `Mn 3.0`·`0.01`·`2.0`·대조 라벨 화분 비교. 고농도(3.0·2.0mM) 개체가 저농도·대조보다 작고 잎이 적어 생육 격차가 뚜렷하다. **근거**: Mn 과잉의 생육 억제 서술(PDF2 p84). **진단 활용**: 고Mn 처리의 왜소화 정황 참고. 잎 특이 소견은 아래 낱장 패널로 확정.
-- `PDF2-p084-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-03.jpg) — **관찰**: 개체 전경, 잎이 대체로 짙은 녹색으로 뚜렷한 변색·괴사가 적다. **근거**: 저~중농도 Mn 처리 개체의 정상~경미 상태 사진(PDF2 p84). **진단 활용**: Mn 처리 개체의 정상 기준선 참고.
-- `PDF2-p084-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-04.jpg) — **관찰**: 개체 전경. 녹색 바탕에 일부 잎이 옅은 황록색으로 바래 있다. **근거**: Mn 과잉·불균형 시 나타나는 잎 퇴록 경향(PDF2 p84; "엽록소 분포가 고르지 않음" 서술 PDF2 p4). **진단 활용**: 개체 내 잎 색 불균일(부분 퇴록) → Mn 과잉 정황 참고.
-- `PDF2-p084-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-05.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 삼출엽 2×2 패널. 고농도(4.0·3.0mM) 잎의 톱니 가장자리·선단이 적갈색으로 괴사하고, 저농도(1.0·0.5mM)는 녹색. **근거**: "'설향'은 4.0mM에서 잎 가장자리가 갈변"한다는 Mn 과잉 서술의 예시(PDF2 p84). **진단 활용**: 가장자리·선단 국한 적갈색 괴사 → Mn 과잉. 발현 부위(가장자리)가 핵심.
-- `PDF2-p084-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-06.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM 녹색 정상, 2.0mM는 톱니 선단에 경미한 갈변점이 산재한다. **근거**: "'매향'은 2.0mM부터 하위엽 선단에 갈변"한다는 서술의 초기 예시(PDF2 p84). **진단 활용**: 선단 갈변점 개시 → Mn 과잉 초기. 품종별 발현 농도 차 참고.
-- `PDF2-p084-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-07.jpg) — **관찰**: 개체 전경. 여러 잎의 가장자리·엽면이 황색으로 바래며 색이 고르지 않다. **근거**: Mn 과잉 시 "엽록소 분포가 고르지 않음"·이상 낙엽 서술(PDF2 p4·p84). **진단 활용**: 잎 색 불균일·가장자리 황변 → Mn 과잉 정황. 개체 수준 퇴록 참고.
-- `PDF2-p084-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-08.jpg) — **관찰**: 개체 전경으로 잎 전반이 옅은 황록색을 띠어 퇴록 경향이 있다. **근거**: Mn 과잉·불균형의 잎 퇴록 서술(PDF2 p84). **진단 활용**: 전신 퇴록 → Mn 과잉 정황 참고(비특이적, 다른 결핍과 병행 감별).
-- `PDF2-p084-09` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-09.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 4.0mM 잎은 선단이 갈색 괴사하며 컵 모양으로 오그라들고(변형), 3.0mM 잎도 짙은 녹색으로 오그라들며 갈색 반점을 보인다. **근거**: "엽 선단부 가장자리가 갈색으로 괴사"·"조직이 작고 표피조직이 오그라듦" 서술의 예시(PDF2 p84; PDF3 p41). **진단 활용**: 선단 갈변 괴사 + 잎 오그라듦(변형) → Mn 과잉 심화. 괴사와 변형 동반이 감별 신호.
-- `PDF2-p084-10` [열기](../../../../assets/pdf_images/PDF2/PDF2-p084-10.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM 녹색 정상, 2.0mM 잎은 짙은 녹색으로 오그라들며 선단에 갈색 괴사점이 있다. **근거**: Mn 과잉의 선단 갈변 + 조직 위축 서술의 예시(PDF2 p84; PDF3 p41). **진단 활용**: 잎 위축·컵화 + 선단 갈변 → Mn 과잉. 저농도 대조와 대비해 변형 정도로 판정.
+## Excess
+
+- **Physiology**: through excessive uptake of manganese the auxin content of the plant falls, abnormal leaf drop occurs and manganese excess appears [PDF2.p004.q23]; brown spots appear on the organs and the distribution of chlorophyll is uneven [PDF2.p004.q24].
+- **Cultivar Seolhyang**: no excess symptom appeared in the 0.25 mM and 0.5 mM treatments; from the 1.0 mM treatment on, a symptom of change appeared at the leaf margins of the lower leaves; in the Seolhyang strawberry the leaf margins turned brown in the 4.0 mM treatment [PDF2.p084.q03].
+- **Cultivar Maehyang**: no particular symptom appeared from the 0.25 mM to the 1.0 mM treatment, but from the 2.0 mM treatment on browning appeared at the tips of the lower leaves. In the 4.0 mM treatment the margins of the leaf tips became necrotic and brown [PDF2.p084.q04].
+
+## Causes
+
+- **Causes of deficiency (PDF3 p40)**: an insufficient amount of fertilizer; alkaline soil with a soil pH of 7.0 or above (excessive application of lime fertilizers); too high a concentration of CaCO3 in the irrigation water; too large an amount of phosphate fertilizer; excessive fertilization with iron, copper and the like; excessive application of organic matter (formation of complexes with the organic matter) (PDF3 p40).
+- **Causes of excess (PDF2 p53)**: steam sterilization of the substrate increases the availability of Mn; Mn uptake is promoted when the P concentration of the substrate rises (PDF2 p53).
+- **Causes of deficiency (PDF2 p53)**: Mn uptake is inhibited when the Ca concentration of the substrate is too high; Mn uptake is inhibited when the Mg concentration of the substrate is too high; the uptake of Mn is inhibited when the Cu, Fe or Zn concentration of the substrate rises (PDF2 p53).
+
+## Correction
+
+- **Fertilization and soil (PDF3 p42)**: MnSO4 is dissolved at 500 g/100 L and sprayed on the leaves at 75 to 105 L/ha; as a basal fertilizer MnSO4 is applied to the soil at 0.5 kg/300m; the soil acidity is corrected to about 6.5 or below; nitrate nitrogen is changed to the ammonium form; excessive fertilization with iron, calcium and magnesium fertilizers is avoided, to avoid antagonism (PDF3 p42).
+- **Correction of deficiency**: 3.7 g of manganese sulfate (28% Mn) dissolved in 100 L of water gives a 10 ppm solution, and this solution is applied to the soil as a drench [PDF2.p053.q03].
+- **Prevention of excess**: when the substrate is sterilized, the steam sterilization time is not made too long. The amount of steam is also regulated so that the substrate is sterilized at a substrate temperature of about 71 °C [PDF2.p053.q04].
+
+## Quantitative criteria
+
+- **Fertilization**: MnSO4 500 g/100 L as a foliar spray at 75 to 105 L/ha; basal MnSO4 0.5 kg/300m; soil pH 6.5 or below (PDF3 p42).
+- **Drench**: manganese sulfate (28% Mn) 3.7 g/100 L, equal to 10 ppm (PDF2 p53).
+- **Steam sterilization**: a substrate temperature of about 71 °C (PDF2 p53).
+- **Tissue content**: no source.
+
+## Interactions
+
+- **Iron and copper**: excessive fertilization with iron, copper and the like induces manganese deficiency (PDF3 p40).
+- **Manganese against iron**: excessive application of manganese induces iron deficiency [PDF3.p034.q05]; Mn excess induces Fe deficiency, a mutual antagonism.
+- **Iron and manganese**: the source lists the pair iron and manganese among the antagonisms [PDF3.p005.q09]; only the heading of the item exists.
+- **Substrate (PDF2 p53)**: Mn uptake is promoted when the P concentration of the substrate rises; Mn uptake is inhibited when the Ca concentration is too high, when the Mg concentration is too high, and when the Cu, Fe or Zn concentration rises (PDF2 p53).
+
+## Second sources
+
+- **Leaf blade range**: 75 to 600 ppm before harvest [W451.q11] and 65 to 320 ppm in the main harvest [W451.q22] in Albion, 30 to 300 ppm in North Carolina [W450.q13], and 20 to 200 ppm in Ontario [W454.q03]. PDF2 and PDF3 give no criterion, so these ranges fill the gap that the section Quantitative criteria names.
+- **Symptom and position**: young leaves, pale green, with interveinal chlorosis, white netted spots and later necrosis; fruit and plant stay small [W455.q08]. This agrees with [PDF2.p004.q22] and [PDF3.p041.q01].
+- **pH**: the acid fertilizer gave more manganese in the shoot of Seolhyang than the neutral and basic ones [W463.q03], in line with the shortage on alkaline soil (PDF3 p40).
+- **Phosphorus**: manganese in the shoot of Seolhyang tended to fall as the phosphorus of the solution rose [W462.q03]. PDF2 p53 states the opposite, that a higher phosphorus of the substrate promotes the uptake of manganese.
+- **Correction**: one application of 0.125 lb manganese per acre at a low leaf value [W450.q39].
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF2-p084-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-01.jpg)
+  - **Observation**: a top view comparing six pots labelled `Mn 6.0`, `1.0`, `5.0`, `0.5`, `4.0` and `0.25` (mM). The plants at high concentration (6.0, 5.0, 4.0 mM) have few leaves and are dwarfed, and the plants at low concentration (1.0, 0.5, 0.25 mM) are large, lush and green.
+  - **Ground**: the statement on growth inhibition under Mn excess, in which excessive uptake of manganese causes abnormal leaf drop and manganese excess (PDF2 p4, p84).
+  - **Use for diagnosis**: dwarfing and growth inhibition of the plant with a rising Mn fertilization concentration indicate Mn excess. The image is the reference for the dose-response context.
+- `PDF2-p084-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-02.jpg)
+  - **Observation**: a comparison of pots labelled `Mn 3.0`, `0.01`, `2.0` and control. The plants at high concentration (3.0, 2.0 mM) are smaller and have fewer leaves than the low-concentration and control plants, so that the growth gap is clear.
+  - **Ground**: the statement on growth inhibition under Mn excess (PDF2 p84).
+  - **Use for diagnosis**: a reference for the dwarfing under high Mn treatment. The specific leaf findings are confirmed by the single-leaf panels below.
+- `PDF2-p084-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-03.jpg)
+  - **Observation**: a whole plant; the leaves are mostly dark green, with little clear discoloration or necrosis.
+  - **Ground**: a photograph of the normal to slight state of a plant under low to medium Mn treatment (PDF2 p84).
+  - **Use for diagnosis**: a reference for the normal baseline of plants under Mn treatment.
+- `PDF2-p084-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-04.jpg)
+  - **Observation**: a whole plant. On a green ground some leaves have faded to pale yellowish green.
+  - **Ground**: the tendency to leaf chlorosis that appears under Mn excess and imbalance (PDF2 p84; the statement that the distribution of chlorophyll is uneven, PDF2 p4).
+  - **Use for diagnosis**: uneven leaf colour within the plant (partial chlorosis) is a reference for the context of Mn excess.
+- `PDF2-p084-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-05.jpg)
+  - **Observation**: a 2 by 2 panel of trifoliate leaves at 1.0, 4.0, 0.5 and 3.0 mM. The serrated margins and tips of the leaves at high concentration (4.0, 3.0 mM) are necrotic and reddish brown, and the leaves at low concentration (1.0, 0.5 mM) are green.
+  - **Ground**: an example of the statement on Mn excess that in Seolhyang the leaf margins turn brown at 4.0 mM (PDF2 p84).
+  - **Use for diagnosis**: reddish-brown necrosis confined to the margins and tips indicates Mn excess. The site of expression (the margin) is the key.
+- `PDF2-p084-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-06.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is green and normal; the 2.0 mM leaf has slight brown points scattered on the tips of the serrations.
+  - **Ground**: an early example of the statement that in Maehyang browning appears at the tips of the lower leaves from 2.0 mM on (PDF2 p84).
+  - **Use for diagnosis**: the onset of brown points at the tips indicates the early stage of Mn excess. The image is a reference for the difference between cultivars in the concentration of expression.
+- `PDF2-p084-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-07.jpg)
+  - **Observation**: a whole plant. The margins and the surfaces of several leaves fade to yellow and the colour is uneven.
+  - **Ground**: the statements that under Mn excess the distribution of chlorophyll is uneven and that abnormal leaf drop occurs (PDF2 p4, p84).
+  - **Use for diagnosis**: uneven leaf colour and marginal yellowing are context for Mn excess. The image is a reference for chlorosis at plant level.
+- `PDF2-p084-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-08.jpg)
+  - **Observation**: a whole plant whose leaves are pale yellowish green overall, with a tendency to chlorosis.
+  - **Ground**: the statement on leaf chlorosis under Mn excess and imbalance (PDF2 p84).
+  - **Use for diagnosis**: chlorosis of the whole plant is a reference for the context of Mn excess; it is non-specific and is differentiated together with other deficiencies.
+- `PDF2-p084-09` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-09.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. The 4.0 mM leaf has brown necrotic tips and is shrivelled into a cup shape (deformation); the 3.0 mM leaf is also shrivelled, dark green, and shows brown spots.
+  - **Ground**: an example of the statements that the margins of the leaf tips become necrotic and brown and that the tissue is small and the epidermal tissue shrivels (PDF2 p84; PDF3 p41).
+  - **Use for diagnosis**: brown necrosis of the tips together with shrivelling (deformation) of the leaf indicates advanced Mn excess. The combination of necrosis and deformation is the differentiating sign.
+- `PDF2-p084-10` [open](../../../../assets/pdf_images/PDF2/PDF2-p084-10.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is green and normal; the 2.0 mM leaf is shrivelled, dark green, and has brown necrotic points at the tips.
+  - **Ground**: an example of the statements on tip browning and tissue shrinkage under Mn excess (PDF2 p84; PDF3 p41).
+  - **Use for diagnosis**: shrinkage and cupping of the leaf together with tip browning indicate Mn excess. The judgement rests on the degree of deformation against the low-concentration control.
+
+## Limits
+
+- Some phrases of the passage on manganese excess [PDF2.p004.q23] [PDF2.p004.q24] are unclear in the OCR text.
+- In the statement on the cultivar Seolhyang [PDF2.p084.q03] the word that names the change at the leaf margins from the 1.0 mM treatment on is missing in the source text; the statement is translated literally and the passage is abridged.
+- The deficiency statement [PDF2.p004.q22] reads literally that the leaf keeps its green while the areas between the veins turn yellow; it is translated as written.
+- The basal rate of MnSO4 reads 0.5 kg/300m in the source text; the unit of area is kept as written.
+- The entry on iron and manganese [PDF3.p005.q09] is only the heading of an item.
+- No source for a criterion of tissue content of manganese.
+- The missing criterion of tissue content concerns PDF2 and PDF3; the section Second sources gives ranges from three independent services.
+- The new sources give a range of sufficiency for manganese and no content at which toxicity begins.
+- The effect of phosphorus on manganese is a conflict: promoted in PDF2 p53, falling in the abstract of W462, which comes from the family of PDF2.

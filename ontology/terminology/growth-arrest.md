@@ -1,15 +1,23 @@
 ---
 type: term
-title: "순멎이 (growth arrest)"
-category: "병리·장해(disorder)"
-summary: "저온·양분부족 등으로 생장점 발달이 멎는 장해"
+title: "Growth arrest"
+category: "disorder"
+summary: "The disorder in which the development of the growing point stops because of low temperature, nutrient shortage or a similar cause"
 order: 6
 ---
+# Growth arrest
 
-# 순멎이 (growth arrest)
+## Definition
 
-순멎이(growth arrest)는 저온·양분부족·근권 장해 등으로 생장점(growing point) 발달이 멎는 장해다.
-영양생장 부족·뿌리 발육 부진과 연결된다.
+Growth arrest is the disorder in which the development of the growing point stops because of low temperature, nutrient shortage, a
+disorder of the root zone or a similar cause. It is connected with insufficient vegetative growth and with root development
+failure.
 
-- 관련 진단: `DX_VEG_UNDER`·`DX_ROOT_POOR`.
-- 사용처: `knowledge/physiological/growth-arrest.md`.
+## Use
+
+- **Related diagnoses**: `DX_VEG_UNDER` and `DX_ROOT_POOR`.
+- **Used in**: the unit [growth arrest](../knowledge/physiological/growth-arrest.md).
+
+## Sources
+
+none

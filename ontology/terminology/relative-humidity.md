@@ -1,15 +1,26 @@
 ---
 type: term
-title: "상대습도 (relative humidity)"
-category: "feature(관측 지표)"
-summary: "기간 전체 시설 내부 상대습도 평균(%)"
+title: "Relative humidity"
+category: "feature"
+summary: "The mean relative humidity (%) inside the facility over the whole period"
 order: 3
 ---
+# Relative humidity
 
-# 상대습도 (relative humidity)
+## Definition
 
-상대습도(relative humidity)는 기간 전체 시설 내부 상대습도의 평균(%)이다. 현재 결정론 분류기는
-병해 판정에 이 전기간 평균값만 사용한다.
+Relative humidity is the mean (%) of the relative humidity inside the facility over the whole period. At present the deterministic
+classifier uses only this mean of the whole period for the judgement of diseases.
 
-- 정규 id: `FT_RH` · 계산: `inside_humidity_pct` 전체 평균 — `entities/features.md` §2.1.
-- 사용처: `rules/decision-tree.md`(탄저·흰가루·잿빛곰팡이 습도 축), 라벨 `LB_ENV_HUMID`(고습).
+## Use
+
+- **Canonical id**: `FT_RH`.
+- **Computation**: the mean of `inside_humidity_pct` over the whole period, stated in section 2.1 of
+  [`../entities/features.md`](../entities/features.md).
+- **Used in**: [`../rules/decision-tree.md`](../rules/decision-tree.md), as the humidity axis of anthracnose, powdery mildew and
+  gray mold.
+- **Condition**: high humidity is read from `FT_RH`.
+
+## Sources
+
+none

@@ -1,0 +1,22 @@
+id	locator	quote
+W553.q01	4 Model Predictive Control	Once the optimization problem is solved, the first control input is applied to the system, and the optimization problem is solved again at the next time step.
+W553.q02	2.2 Optimization Problem	which is determined by subtracting the heating and CO2 costs from the total earnings
+W553.q03	2.2 Optimization Problem, equation 3	EPI = r x1(tf) − Σ (k = 0 to tf) (c1 u1(k) + c3 u3(k)) Δt
+W553.q04	2.2 Optimization Problem	Instead, they are treated as soft constraints by incorporating three penalty terms into the objective function to account for any violations.
+W553.q05	Table 3, state constraints	xmin 2 500, xmax 2 1600; xmin 3 10, xmax 3 20; xmin 4 0, xmax 4 80% (78%)*
+W553.q06	2.2 Optimization Problem	the absolute rate of change is limited to δumax,i = umax,i/10
+W553.q07	2.1 Greenhouse Model	with a sample period ∆t = 1800 s (30 minutes)
+W553.q08	Table 1, states	x1 dry weight (kg m−2); x2 indoor CO2 (ppm); x3 indoor temperature (◦C); x4 indoor humidity (%)
+W553.q09	6.1 Deterministic case	as the prediction horizon increases, the difference in cumulative rewards diminishes, and beyond four hours, both methods exhibit similar performance
+W553.q10	6.1 Deterministic case	the RL agent continues to perform significantly worse due to its difficulty in handling constraints effectively
+W553.q11	6.2 Stochastic case	Unlike the deterministic case, the RL agent surpasses both MPC and RL-Guided MPC in terms of EPI at short horizons.
+W553.q12	2.1 Greenhouse Model	The weather is assumed to be deterministic and known at each time step.
+W553.q13	2.1 Greenhouse Model	State estimation is not considered in this work. It is assumed that the state variable x(k) is always known.
+W553.q14	4 Model Predictive Control	This constraint tightening in the MPC formulation reduces the risk of violating the actual constraint at 80% in the stochastic simulation environment.
+W553.q15	7 Conclusions	Simulations in deterministic and stochastic environments demonstrated that RL-Guided MPC outperforms standalone RL and MPC with shorter prediction horizons.
+W553.q16	1 Introduction	steady-state tracking is not desirable as optimal economic operation requires dynamically adjusting the temperature, humidity, and CO2 levels in the greenhouse
+W553.q17	2.1 Greenhouse Model	This dataset spans a 40-day growing period with a time step of 30 minutes, resulting in a total of 1920 time steps.
+W553.q18	2.2 Optimization Problem	r the revenue coefficient from lettuce sales
+W553.q19	3 Reinforcement Learning	In a real-world greenhouse setting, expert growers do not have direct access to the current dry weight of the lettuce crop.
+W553.q20	7 Conclusions	the RL policy trained in this study did not perform as well as expected, with the cumulative reward being lower than that of the other methods, for every prediction horizon
+W553.q21	Abstract	where a RL policy is trained and then used to construct a terminal cost and terminal region constraint for the MPC optimization problem

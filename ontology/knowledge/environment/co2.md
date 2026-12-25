@@ -1,28 +1,102 @@
 ---
 id: ENV_CO2
 type: knowledge
-title: "탄산가스 (CO2)"
+title: "CO2"
 status: draft
+domain: environment
+sources: [PDF1, W320, W332, W411, W618, W623]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, jp, us, au]
+relations:
+  related_to: [ENV_TARGETS_CO2_ENRICHMENT, CTL_METHOD_CARBON_DIOXIDE_DOSING, ENV_PHOTOSYNTHESIS_BY_LIGHT_TEMPERATURE_AND_CO2, ENV_FAC_VENTILATION]
 ---
+# CO2
 
-# environment/co2 (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+CO2 applied at 900 to 1,200 ppm in the morning improves growth, promotes fruit enlargement and raises quality
+[PDF1.p011.q04]. Application starts with the emergence of the second flower cluster, about 70 days after transplanting
+[PDF1.p024.q04], and stops during ventilation at high temperature [PDF1.p024.q07]. Over the growing period the total yield
+rises by 15% [PDF1.p024.q10] and the rate of marketable fruit is 18% higher [PDF1.p024.q11].
 
-## 탄산가스(CO2)  [ENV_CO2]
+## Criteria
 
-- **적정/기준(시용 농도·시기)**:
-  - PDF1 p11: `"오전중 900~1,200ppm시용시 생육이 양호해지고 과실의 비대촉진, 품질향상"`
-  - PDF1 p24(생육초기): `"맑은날 1000ppm, 흐린날 500ppm농도로 시용함"` / `"정식후 70일경 2화방 출현기부터 시용을 시작함"`
-  - PDF1 p24(생육중기): `"해가뜬후 30분후부터 본격환기전 2~3시간 시용"` / `"환기를 적게 할 때 3~4시간 시용한다"`
-  - PDF1 p24(생육후기): `"1일 2시간 내외로 시용하며 고온환기시 중단한다"`
-  - PDF1 p24(활착기): `"12-2월 과실비대와 생육을 촉진한다"` / `"특히 겨울철 밀폐된 환경에서 시용효과 높다"`
-- **효과(정량)**:
-  - PDF1 p24: `"딸기 개당 평균과중은 20g으로 3% 증가한다"` / `"재배기간동안 총수량은 15% 증가한다"` / `"상품과율은 무려 18%가 높아진다"`
-- **한계/장해**:
-  - PDF1 p24(활착기): `"정식후 환기시는 탄산가스 시용효과가 적은편이다"` / `"보온직후에 시용시 줄기가 과번무되므로 생략함"`
-  - PDF1 p23: `"볏짚유기물 시용시 토양에서 자연 발생하여 비대가 잘된다"`
-- **관리방법**:
-  - PDF1 p24(생육중기): `"환기팬으로 하우스내 농도와 온도를 균일하게 함"`
-  - PDF1 p41(월동기): `"아침일찍 가온하고 탄산가스를 시용함"` / `"열풍기나 온풍기 가스장해를 막는다"`
-- **feature 연관**: `FT_CO2`(농도 ppm)·`FT_CO2_SUPPLY`(공급 %). 라벨 `LB_ENV_CO2_LOW`(CO2 부족)·`LB_CTRL_CO2_LOW`(공급 낮음)의 근거층. 환기(`FT_CIRC_FAN`)와 상충(환기 시 효과↓·중단).
+- **Concentration in the morning**: application at 900 to 1,200 ppm in the morning improves growth, promotes fruit enlargement
+  and raises quality [PDF1.p011.q04].
+- **Concentration by weather (early growth period)**: CO2 is applied at 1000 ppm on clear days and at 500 ppm on cloudy days
+  [PDF1.p024.q03].
+- **Start (early growth period)**: application starts at the emergence of the second flower cluster, about 70 days after
+  transplanting [PDF1.p024.q04].
+- **Duration (middle growth period)**: CO2 is applied for 2 to 3 hours, from 30 minutes after sunrise until full ventilation
+  begins [PDF1.p024.q05]. When ventilation is kept low, it is applied for 3 to 4 hours [PDF1.p024.q06].
+- **Duration (late growth period)**: CO2 is applied for about 2 hours a day and is stopped during ventilation at high
+  temperature [PDF1.p024.q07].
+- **Season (under the heading of the establishment period)**: from December to February the application promotes fruit
+  enlargement and growth [PDF1.p024.q08]. The effect of application is high especially in the closed environment of winter
+  [PDF1.p024.q09].
+
+## Effect
+
+- **Fruit weight**: the mean weight per fruit is 20 g, an increase of 3% (PDF1 p24).
+- **Yield**: the total yield over the growing period rises by 15% [PDF1.p024.q10].
+- **Marketable fruit**: the rate of marketable fruit is 18% higher [PDF1.p024.q11].
+
+## Constraints and disorders
+
+- **Ventilation after transplanting (establishment period)**: when the house is ventilated after transplanting, the effect of
+  CO2 application is rather small [PDF1.p024.q12].
+- **Right after the start of insulation (establishment period)**: application right after the start of insulation makes the
+  stems overly luxuriant, so it is omitted [PDF1.p024.q13].
+- **Natural source**: when rice-straw organic matter is applied, CO2 arises naturally from the soil and fruit enlargement goes
+  well [PDF1.p023.q01].
+
+## Management
+
+- **Uniformity (middle growth period)**: ventilation fans make the concentration and the temperature uniform inside the house
+  [PDF1.p024.q14].
+- **Overwintering period**: the house is heated early in the morning and CO2 is applied [PDF1.p041.q04]. Gas injury from
+  hot-air blowers and warm-air heaters is prevented [PDF1.p041.q05].
+
+## Related features
+
+- **Features**: `FT_CO2` (concentration in ppm) and `FT_CO2_SUPPLY` (supply in %).
+- **Conditions grounded by this unit**: a low CO2 concentration read on `FT_CO2` and a low CO2 supply read on `FT_CO2_SUPPLY`.
+- **Conflict with ventilation**: CO2 application conflicts with ventilation (`FT_CIRC_FAN`); during ventilation the effect falls
+  and the application is stopped.
+
+## Second sources
+
+- **Concentration in the closed house**: in a Korean winter trial with Seolhyang the house without enrichment held 200 to
+  600 ppm between 06 and 11 h and the enriched house 800 to 1,100 ppm [W623.q01]. After sunrise the concentration fell to
+  210 ppm [W623.q09]. This supports the application from after sunrise [PDF1.p024.q05].
+- **Yield**: the total yield rose by 17% [W623.q04], close to the 15% of the first source [PDF1.p024.q10]. The burner also
+  warmed the air by 2 to 3 °C from 06 to 10 h [W623.q02], so the gain is not that of the gas alone.
+- **Growth**: plant height, leaf size and weight did not differ between the two houses [W623.q03]; the first source names
+  better growth [PDF1.p011.q04].
+- **Fruit weight**: the mean fruit weight of 21.3 g against 20.5 g did not differ significantly, and the number of fruits
+  did [W623.q05].
+- **Target**: another Korean trial found 1,000 ppm best when the cost is weighed [W332.q15]; an extension resource of the
+  United States names 1,000 to 1,500 ppm as the usual range [W320.q21]; a Japanese manual recommends 700 ppm by day
+  [W411.q02]. The first source gives 900 to 1,200 ppm [PDF1.p011.q04]. A pooled review sets saturation at a mean of 869 ppm
+  [W618.q02].
+- **Cold house**: at 18 °C the leaf saturated at 600 ppm and at 29 °C at 800 ppm [W618.q07]; the review gives a
+  physiological ground for warming the house before the application [PDF1.p041.q04].
+- **Stop at ventilation**: the trial set ventilation at 25 °C [W623.q07]. The stop during ventilation agrees with the first
+  source [PDF1.p024.q07]; during ventilation the Japanese manual holds the 400 ppm of the outside air [W411.q02].
+- **Gas from a burner**: one hour of burning liquefied petroleum gas without a break raised the concentration to 3,390 ppm
+  [W623.q06], and incomplete burning can produce harmful gas [W623.q08]. This agrees with the caution on gas injury of the
+  first source [PDF1.p041.q05].
+
+## Limits
+
+- The statement on the mean fruit weight (20 g, an increase of 3%) has no ground id; it is cited by its page.
+- The statements on December to February and on the closed environment of winter stand under the heading of the establishment
+  period in the Korean file; the attribution to that heading is kept as given.
+- The targets of the sources run from 700 ppm [W411.q02] to 1,500 ppm [W320.q21]; the countries, the houses and the weighing
+  of the cost differ, and no single target is chosen.

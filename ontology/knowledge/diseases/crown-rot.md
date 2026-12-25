@@ -1,23 +1,108 @@
 ---
 id: DIS_CROWN_ROT
 type: knowledge
-title: "아고병 (crown rot)"
+title: "Crown rot"
 status: draft
+domain: diseases
+sources: [PDF1, W563, W569, W570, W571, W573]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us]
+relations:
+  related_to: [DIS_ROOT_CROWN_DIFFERENTIAL, DIS_NEOPESTALOTIOPSIS, DIS_PHYTOPHTHORA, DIS_FUSARIUM_WILT_RACES]
 ---
+# Crown rot
 
-# diseases/crown-rot (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 아고병(크라운 갈변)  [DIS_CROWN_ROT]
-- **발병조건/발생특성**: 초기 저온·과습, 새순에 물방울 낙하시 발생, 25℃ 이하 다습. 토양전염성 곰팡이 병해. PDF1 p85: "초기 저온과 과습상태에서 새순에 찬 물방울이 떨어질 때 생김", "25℃이하의 다습환경에서 발생", "토양전염성 곰팡이 병해임".
-- **증상/피해**: PDF1 p85: "생장점 부근의 연약한잎과 크라운이 갈변하기 시작함", "새순이 제대로 생장을 못한다", "점차 크라운 상단이 흑갈색으로 변하며 말라죽는다", "과습조건에서 발생이 급진전되어 결주의 원인이 된다".
-- **전염/전파**: PDF1 p85: "새순이 나오는 크라운 부위에 천정에서 물방울이 떨어져서 생김", "흐린날 과다관수로 포화상태 될때".
-- **방제/관리**: PDF1 p85: "채광조건 개선 및 야간보온관리", "관수후 환기로 과습 방지", "치료용 카브리오에이 살포함", "보온개시후 몬세렌, 몬카트, 사파이어 리조렉스 예방적 살포함". 약제(PDF1 p113): "등록약제: 장타,금수레,갈무리,몬세렌,크린문,사파이어,몬카트 / 미등록약제: 카브리오에이,리조렉스 / 친환경약제: 참빛,엔에이디시".
+Crown rot (crown browning) forms under early low temperature and over-wet conditions when cold water drops fall on the new
+shoots [PDF1.p085.q02]. It occurs in a humid environment at 25 °C or below [PDF1.p085.q03] and is a soil-borne fungal disease
+[PDF1.p085.q04]. The unit holds the conditions, symptoms, spread and management that the source gives, with the source images
+of PDF1 p85.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Low temperature, over-wetting and water drops**: the disease forms when cold water drops fall on the new shoots under early
+  low temperature and over-wet conditions [PDF1.p085.q02].
+- **Temperature and humidity**: it occurs in a humid environment at 25 °C or below [PDF1.p085.q03].
+- **Pathogen**: it is a soil-borne fungal disease [PDF1.p085.q04].
 
-- `PDF1-p085-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p085-01.jpg) — **관찰**: 붉은 엽병들이 방사상으로 뻗은 관부(crown) 중심의 생장점(growing point)이 작고 갈흑색으로 변해 손상돼 있음, 잔털 많은 엽병. **근거**: "생장점 부근의 연약한잎과 크라운이 갈변하기 시작함", "새순이 제대로 생장을 못한다" (PDF1 p85). **진단 활용**: 생장점·크라운 갈변 → 아고병(크라운 갈변) 핵심 병징.
-- `PDF1-p085-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p085-02.jpg) — **관찰**: 어두운 배경에 놓인 한 포기 — 붉은 엽병 아래 관부 밑동이 황갈색을 띠며 일부 갈변, 새순은 작고 창백하게 위축돼 생육 부진. **근거**: "생장점 부근의 연약한잎과 크라운이 갈변하기 시작함", "새순이 제대로 생장을 못한다" (PDF1 p85). **진단 활용**: 관부 밑동 갈변 + 신초 위축 → 아고병 결주 전조.
-- `PDF1-p085-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p085-03.jpg) — **관찰**: 관부를 갈라 본 절단면 — 크라운 상단 조직이 흑갈색으로 변색돼 두 생장점으로 갈라지고 아래는 뿌리·상토. **근거**: "점차 크라운 상단이 흑갈색으로 변하며 말라죽는다" (PDF1 p85). **진단 활용**: 크라운 상단 내부 흑갈색 변색 → 아고병 진전(고사) 확진 신호.
+## Symptoms
+
+- **Onset**: the tender leaves near the growing point and the crown start to brown [PDF1.p085.q05].
+- **New shoots**: the new shoots do not grow properly [PDF1.p085.q06].
+- **Progress**: the top of the crown gradually turns blackish brown and dries to death [PDF1.p085.q07].
+- **Over-wet conditions**: under over-wet conditions the disease advances rapidly and causes missing plants [PDF1.p085.q08].
+
+## Spread
+
+- **Water drops from the roof**: the disease forms when water drops fall from the ceiling on the part of the crown from which
+  the new shoots emerge [PDF1.p085.q01].
+- **Saturation**: it forms when over-irrigation on a cloudy day leads to a saturated state [PDF1.p085.q14].
+
+## Management
+
+- **Light and night temperature**: the light conditions are improved and heat retention at night is managed [PDF1.p085.q09].
+- **Ventilation**: ventilation after irrigation prevents over-wetting [PDF1.p085.q10].
+- **Products named in the text**: the source names one product for curative spraying [PDF1.p085.q11], and a group of named
+  products for preventive spraying after the start of heat retention [PDF1.p085.q12].
+- **Product lists**: the source lists 7 registered products, 2 unregistered products and 2 eco-friendly products for crown rot
+  [PDF1.p113.q02]. A product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+### Pathogens found in Korean outbreaks
+
+A browning of the crown is a sign shared by several pathogens, and Korean studies report different ones for outbreaks.
+
+| place and time | finding | source |
+|---|---|---|
+| Sancheong and Hamyang, nursery greenhouses, June 2019 | crown and root rot with browning of the inner crown, delayed growth and poor rooting | [W569.q01] [W569.q02] |
+| the same outbreak | caused by Neopestalotiopsis clavispora | [W569.q03] |
+| Sangju, greenhouse, August 2020 | severe crown and root rot | [W571.q01] |
+| the same outbreak | Fusarium oxysporum f. sp. fragariae, F. solani and Plectosphaerella cucumerina | [W571.q02] |
+| Gyeongbuk, vinyl houses, from October 1997 | wilt and death by Phytophthora cactorum | [W570.q01] [W570.q02] |
+
+- The incidence in the fields of the 2019 outbreak was small, within 5 per cent [W569.q04].
+- A source of Wisconsin states that plants from cold storage are very susceptible to crown rot and can decline within a month of
+  planting [W573.q10], and that spores infect through wounds, so wounding at transplanting is kept low [W573.q11].
+- The management of crown rots differs with the pathogen, so a sample goes to a diagnostic clinic [W563.q03]; the signs that separate the
+  diseases stand in [root-and-crown-differential.md](root-and-crown-differential.md).
+
+## Source images
+
+The diagnostic images of the source pages that this unit cites. The store and the naming rule are in `assets/pdf_images/`.
+
+- `PDF1-p085-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p085-01.jpg))
+  - **Observation**: the growing point at the center of a crown, from which red petioles radiate, is small, turned brownish
+    black and damaged; the petioles carry many fine hairs.
+  - **Ground**: the tender leaves near the growing point and the crown start to brown [PDF1.p085.q05]; the new shoots do not
+    grow properly [PDF1.p085.q06] (PDF1 p85).
+  - **Use for diagnosis**: browning of the growing point and the crown is the key symptom of crown rot (crown browning).
+- `PDF1-p085-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p085-02.jpg))
+  - **Observation**: one plant on a dark background; below the red petioles the base of the crown is yellowish brown and partly
+    browned; the new shoots are small, pale and stunted, with poor growth.
+  - **Ground**: the tender leaves near the growing point and the crown start to brown [PDF1.p085.q05]; the new shoots do not
+    grow properly [PDF1.p085.q06] (PDF1 p85).
+  - **Use for diagnosis**: browning of the base of the crown together with stunted new shoots is the precursor of a missing
+    plant by crown rot.
+- `PDF1-p085-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p085-03.jpg))
+  - **Observation**: the cut surface of a crown split open; the tissue at the top of the crown is discolored blackish brown and
+    divides into two growing points; roots and potting medium are below.
+  - **Ground**: the top of the crown gradually turns blackish brown and dries to death [PDF1.p085.q07] (PDF1 p85).
+  - **Use for diagnosis**: a blackish-brown discoloration inside the top of the crown is the confirming sign of advanced crown
+    rot (death).
+
+## Limits
+
+- **Product names**: the trade names that the source gives are not transcribed in this unit; they stand in the ground records
+  under their ground ids.
+- **Count of products**: the statement of preventive spraying [PDF1.p085.q12] runs its product names together without full
+  punctuation, so the count of products in it is undetermined.
+- **Name**: the crown browning of PDF1, under cold water drops at 25 °C or below, is not identified with a named pathogen by that
+  source, and the studies of outbreaks do not describe it.

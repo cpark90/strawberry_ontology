@@ -1,0 +1,16 @@
+id	locator	quote
+W366.q01	page 171, introduction	우리나라에서도 딸기 품종육성 기관을 중심으로 조직배양묘를 만들어 기본묘, 원원묘 단계를 거쳐 우량묘를 양성하는 체계를 갖추는 중이다.
+W366.q02	page 171, introduction	병에 감염되지 않은 우량묘를 만들기 위해서는 생장점 배양 후 반드시 바이러스 검정을 해서 바이러스가 존재하지 않는 것을 확인해야 한다.
+W366.q03	page 171, introduction	딸기 우량묘를 만드는 것이 초기단계로, 바이러스를 검정하는 체계가 갖추어져 있지 않다.
+W366.q04	page 171, introduction	생장점 배양을 한 딸기묘는 바이러스가 존재하더라도 농도가 낮아서 진단 방법의 민감도가 높지 않으면 검출되지 않을 가능성이 높다.
+W366.q05	results, seasonal detection	SPaV를 포함한 대부분의 딸기 바이러스가 5월에서 10월까지는 잘 검출되었으나 11월부터 1월에는 상대적 바이러스 검출이 잘 되지 않았으며
+W366.q06	results, seasonal detection	조직배양묘의 경우 온실에서 키우면서 생육이 활발한 여름철을 지나면서 몇 차례 검정하는 것이 필요할 것으로 판단된다.
+W366.q07	results, plant part	5월부터 7월에 채취한 샘플에서는 성엽과 유엽, 모주와 런너에 상관없이 모든 부위에서 바이러스 검출이 잘 되었다
+W366.q08	results, RT-PCR conditions	플라스미드 DNA 1 ng/μl의 사용과 52°C의 결합온도 PCR 조건을 최적조건으로 설정하였다
+W366.q09	results, controls	유전자 진단을 수행할 때 검정 결과의 신뢰도를 높이기 위해서는 반드시 양성대조구와 음성대조구를 사용하는 것이 필요하다
+W366.q10	introduction, SMoV	딸기 생육과 과일 수확량을 30%까지 감소시킨다
+W366.q11	introduction, SMYEV	감염시 수확량 손실은 0–30%로 차이가 많다
+W366.q12	introduction, spread through runners	한번 감염되면 런너를 통해 지속적으로 바이러스를 보유하여 피해를 야기할 수 있다.
+W366.q13	introduction, meristem culture	생장점 배양을 통해서 조직배양묘를 만든다고 바이러스가 모두 제거되는 것은 아니기 때문에
+W366.q14	abstract	Based on the synthetic genes in each clone, primer sets for seven strawberry viruses were designed
+W366.q15	abstract	Total RNA was isolated from leaves of strawberry mottle virus (SMoV)-infected strawberry cultivar

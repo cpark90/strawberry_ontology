@@ -1,0 +1,18 @@
+id	locator	quote
+W266.q01	Body, paragraph 1	딸기는 선박으로 수출할 때 물러짐과 곰팡이 발생이 우려돼 열매가 50% 정도 익은 초록색 상태에서 수송한다.
+W266.q02	Body, paragraph 1	이 때문에 현지에 도착하면 열매의 빨간색이 일정하게 들지 않거나 지나치게 익어 열매가 무르는 등 상품성이 떨어지기도 한다.
+W266.q03	Body, paragraph 3	연구진은 80%가량 익은 ‘금실’ 딸기 1.3톤을 지난해 홍콩으로 선박 수출했다. 이때 시에이(CA) 컨테이너 수송 조건은 온도 3도(℃), 산소 농도 5%, 이산화탄소 농도 12%로 설정했다.
+W266.q04	Body, paragraph 4	수출 딸기를 선적 7일 후 홍콩 현지에서 확인한 결과, 익는 속도가 지연돼 열매의 붉은색이 수송 전처럼 일정했고, 단단함이 유지됐으며, 곰팡이 또한 전혀 발생하지 않았다.
+W266.q05	Body, paragraph 5	이 딸기는 홍콩 현지 마트에서 4일간 신선한 상태로 모든 물량이 판매돼
+W266.q06	Body, paragraph 7	한편, 딸기는 우리나라 신선 농산물 수출 3위 품목으로, 2023년 기준 5,120톤이 싱가포르, 홍콩, 태국 등으로 수출됐다.
+W266.q07	Attachment, outline of the technical information	- (숙도) 80%, (온도) 3~4℃, (습도) 85~90%, (가스환경) O2 5% + CO2 12%
+W266.q08	Attachment, outline of the technical information	- 가스 충진 처리(질소발생장치 이용) 후 선박 수출
+W266.q09	Attachment, background	○ 수출 물류비 지원 순차적 감축 : (‘21) 7% → (’23) 5 → (‘24) 0
+W266.q10	Attachment, results	* 숙도 50% : 현지 도착 후 착색 지연 또는 불균일로 상품성 매우 낮음
+W266.q11	Attachment, results	- 항공 대비 CA 선박 수출 딸기의 당도가 높은 경향을 보임
+W266.q12	Attachment, economic analysis, logistics cost by mode, 40 ft container, 20 pallets of strawberry, Hong Kong (columns: air, conventional reefer ship, CA ship; thousand KRW)	▸물류비(천원) 20,200 3,350 6,000
+W266.q13	Attachment, economic analysis, marketable share by mode (columns: air, conventional reefer ship, CA ship; freshness at departure = 100 %)	평균 93(90~95) 70(60~80) 93(90~95)
+W266.q14	Attachment, economic analysis	☞ CA 선박은 항공 대비 약 14%p, 기존 선박 대비 약 31%p 수익 증가
+W266.q15	Attachment, economic analysis, cost by marketable share	* 일반 컨테이너 물류비용 : 4,750천원
+W266.q16	Attachment, economic analysis, cost by marketable share	* CA 컨테이너 물류비용 : 7,650천원
+W266.q17	Attachment, economic analysis, cost by marketable share	* CA 컨테이너 상품성 평균 : 90%(85~95)

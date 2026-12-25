@@ -1,0 +1,18 @@
+id	locator	quote
+W521.q01	materials and methods, 1	의 단동 아치형 플라스틱온실로 폭 10m, 길이 100m, 측고 1.2m, 동고 3.6m의 규격이다.
+W521.q02	materials and methods, 2	성하여 45개의 WSN모듈을 배치했다.
+W521.q03	materials and methods, 3	2019년 6월 8일부터 23일
+W521.q04	introduction	부의 계측 지점에 따른 온도차는 최대 3.36℃, 습도는 13.27% 로 수평 및 수직적 위치에 따라 유의미한 편차가 존재한다고 보고하였다.
+W521.q05	results, 1 temperature	시설 내부 공간의 수직적인 방향에 비해 수평적인 방향의 온 도 변화 예측이 민감하고
+W521.q06	results, 5 position of the sensors	간영역(6월 기준 오전 8시와 오후 6시 구간)에서 상대적으로 더 많은 계측 노드가 소요된다고 판단할 수 있다.
+W521.q07	results, 2 humidity	따라서, 시설 내부의 정확한 습도 예측을 위해서 주간에는 1 개의 센서로 대응이 가능하나
+W521.q08	results, 5 position of the sensors	의 분포를 정밀하게 측정하기 위해서는 구간별 최소 2개 이상 의 센서가 필요할 것으로 예상된다.
+W521.q09	results, 2 humidity	작물의 상·하단부에 2개의 센서를 운용하는 방법을 고려할 수 있다.
+W521.q10	results, 3 CO2	실제 1분당 센서에서 계측한 값의 표준 편차가 166μ mol·mol-1 내외로 오차범위의 3배에 해당하였고 디지털 필터 링을 수행하지 않으면 사용하기 어렵다(Lee 등, 2019).
+W521.q11	results, 3 CO2	직 수평적인 보간에 의한 예측값과 실측값의 예측성능은 결정 계수가 0.3미만으로 신뢰 할 수 없다고 판단된다.
+W521.q12	results, 5 position of the sensors	므로 제외하고 상부에서 시설물의 간섭이 최소화 되는 곳을 적정위치로 선정하기 위한 연구가 요구된다.
+W521.q13	results, 5 position of the sensors	길이 30, 70m지점에 각 2개, 폭 기준 2, 8m 지점 총 4개의 센서 배치 가 효율적이라 판단된다.
+W521.q14	introduction	작물 재배시 다수의 센서를 설치할 경우 정밀한 계측은 가능 하지만 시설비용이 증가하는 단점이 발생한다.
+W521.q15	materials and methods, 3	작물이 재배중인 높이인 1.1m의 실제 데이터 측정값과
+W521.q16	results, 5 position of the sensors	온실의 종류, 크기, 재배기간 등에 따라 환경인자의 분포가 상이하므로 본 연구의 단동형 플라스틱온실의 최적의 계측 위치 및 데이터를 일반화 할 수 없다.
+W521.q17	results, 5 position of the sensors	온실 내부의 편차를 감소 할 수 있는 높이 1.1m

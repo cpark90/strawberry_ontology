@@ -1,15 +1,25 @@
 ---
 type: term
-title: "탄저병 발생 위험 (anthracnose risk)"
-category: "진단(diagnosis)"
-summary: "고온다습 조건에서 탄저병 발생 위험이 높은 국소성 진단"
+title: "Anthracnose risk"
+category: "diagnosis"
+summary: "The localized diagnosis of a high risk of anthracnose under high temperature and high humidity"
 order: 7
 ---
+# Anthracnose risk
 
-# 탄저병 발생 위험 (anthracnose risk)
+## Definition
 
-탄저병 발생 위험(anthracnose risk)은 고온다습(high temperature, high humidity) 조건에서
-탄저병(anthracnose) 발생 위험이 높다고 판정하는 국소성 진단이다.
+Anthracnose risk is the localized diagnosis that judges the risk of anthracnose to be high under conditions of high temperature
+and high humidity.
 
-- 정규 id: `DX_ANTHRAX` · scope: 국소성 · 조건: 고온 + 고습(`FT_RH`).
-- 사용처: `entities/diagnoses.md`, `grounding/DX_ANTHRAX.md`, `knowledge/diseases/anthracnose.md`.
+## Use
+
+- **Canonical id**: `DX_ANTHRAX`.
+- **Scope**: localized.
+- **Conditions**: high temperature together with high humidity (`FT_RH`).
+- **Used in**: [the index of the diagnoses](../diagnoses/README.md), the diagnosis
+  [anthracnose risk](../diagnoses/anthracnose.md) and the unit [anthracnose](../knowledge/diseases/anthracnose.md).
+
+## Sources
+
+none

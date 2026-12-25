@@ -1,57 +1,91 @@
 ---
 type: rule
-title: "주야 조건 표현 (diurnal condition representation)"
+title: "Diurnal condition representation"
 status: draft
 relations:
-  related_to: [DX_POWDERY, DX_ANTHRAX, DX_GRAY_MOLD]
+  consumes: [terms, features]
+  related_to: [DX_POWDERY, DX_ANTHRAX, DX_GRAY_MOLD, graded-evidence]
 ---
+# Diurnal condition representation
 
-# rules/diurnal-conditions (draft)
+This rule is a way of representation: a condition is decomposed into the phases of the day (day and night), and each clause of a
+condition names the phase in which it is read. Where the condition of a disease in a rule and in a source appear to contradict
+each other under one mean of the whole period, the decomposition reconciles the two.
 
-> 출처: X-0001 결정 반영 (`../../feedback/to_user/X-0001.md`), 2026-07-19.
-> 목적: 규칙과 reference가 **외견상 모순**되는 병해 조건을, **시간대(주야) 위상으로 분해**해
-> 정합시키는 표현 방법.
+## Background
 
-## 배경 — 왜 필요한가
+The crisp rule of powdery mildew fires under high humidity (`FT_RH > 79 %`), a threshold that was tuned on the answers of the
+benchmark and has the origin `assumed`, whereas the sources describe powdery mildew under hot and dry conditions with low
+humidity, an RH of 60 % or below (PDF1 p87) (PDF1 p86) (PDF1 p51) (PDF1 p21). Seen through the one mean humidity of the whole
+period, the two contradict each other.
 
-흰가루병 규칙은 **고습**(`rh > 79`)에서 발화하지만, reference는 흰가루병을 **고온건조·저습(RH<60%)**
-으로 서술한다(PDF1 p87·p86·p51·p21). 전기간 평균 습도 하나로만 보면 **모순**이다.
+The rule resolves this with the following reading, which is a judgement of the owner of this project
+([`../../docs/research/legacy-record.md`](../../docs/research/legacy-record.md)): powdery mildew occurs under days that are hot
+and dry together with nights that are humid, a state in which temperature and humidity swing widely between day and night. The
+two descriptions point at different times of the day and therefore do not contradict each other; the contradiction dissolves
+when the condition states day and night together. The source supports the reading: powdery mildew occurs when the difference of
+temperature between day and night is severe (PDF1 p87).
 
-user 판단(X-0001): 흰가루병은 실제로 **낮 동안 고온건조 + 밤 동안 고습**한 조건(온도교차·습도교차가
-큰 상태)에서 발생한다. 즉 두 서술은 **다른 시간대를 가리키므로 모순이 아니다** — 조건을 **주야로 함께
-명시**하면 해소된다. reference 자체가 이를 뒷받침한다: PDF1 p87 "**밤낮의 온도편차가 심할때**".
+## Form: the phase of a clause
 
-## 표현 방법 — phase-qualified condition
+A condition is a row of the table `Conditions` of a diagnosis, and its column `terms` holds clauses joined by ` & `
+([`../ONTOLOGY.md`](../ONTOLOGY.md), section Uncertainty). The phase is the first part of a clause over a measured quantity:
+`<phase>:<term id>`.
 
-조건을 시간대 위상(phase) 한정자로 분해하고, 필요한 병해는 **국면의 논리곱(AND)** 으로 기술한다.
+| phase | hours | when a clause takes it |
+|---|---|---|
+| `day` | 06 to 18 h | the source names the day, or a decision of the owner places the clause in the day |
+| `night` | 18 to 06 h | the source names the night, or a decision of the owner places the clause in the night |
+| `all` | the whole period | the quantity has only a feature of the whole period, or the source names the whole period |
+| `any` | each of day and night in turn | the source names no phase and the quantity has a feature by day and by night |
 
-- phase: `낮(day, 06–18)` / `밤(night, 18–06)` / `전기간(all)`.
-- 위상별 feature: `FT_DAY_RH`·`FT_NIGHT_RH`·`FT_DAYTEMP`·`FT_NIGHTTEMP`(`../entities/features.md`).
-- 조건 표기: `phase:지표 방향` 을 AND로 연결. 예)
-  `흰가루병 = 낮:(온도 고 ∧ RH 저) ∧ 밤:(RH 고) ∧ 온도교차 큼`.
+- **Features per phase**: the registry [`../entities/terms.md`](../entities/terms.md) names, for each quantity, the feature of
+  each phase: `FT_DAYTEMP` and `FT_NIGHTTEMP` for the air temperature, and `FT_DAY_RH`, `FT_NIGHT_RH` and `FT_RH` for the
+  relative humidity ([`../entities/features.md`](../entities/features.md)).
+- **One phase per conjunction**: the clauses of a row with the phase `any` are evaluated together in the day and together in the
+  night, and the row takes the larger result. A warm day and a humid night therefore never satisfy a condition that the source
+  states for one time ([`graded-evidence.md`](graded-evidence.md), step 3 of the computation).
+- **A condition that joins phases** names the phase of each clause, for example a clause of the day on the temperature and the
+  humidity together with a clause of the night on the humidity.
+- **Examples of the form**: the statement that gray mold increases sharply under excess humidity at night [PDF1.p002.q02] is
+  the clause `night:rh.excess`. The statement that gray mold occurs mainly at 15 to 20 °C under cool and humid conditions
+  [PDF1.p086.q06] names no phase and is the row `any:air-temp.gray-mold-range & any:rh.excess`.
+- **A term serves a phase by its statement**: a term whose statement names the day or the night is read only in that phase, and
+  a term whose statement names no phase serves both.
 
-### 결정론 분류기와의 관계 (중요)
+## Relation to the crisp classifier
 
-- **결정론 decision tree(`decision-tree.md` R5b, `rh>79`)는 이 노트에서 변경하지 않는다** —
-  diurnal 조건은 그 위에 얹는 **설명·근거 정합 계층**이다(수치 분류가 아니라 서술·grounding
-  정합용). 즉 "무엇으로 분류하나"(rule)는 그대로, "왜/어떤 조건인가"(설명·근거)를 주야로 정밀화한다.
-  트리 자체는 ANALYSIS 역설계 + 재배 지식 파생 규칙이며 지식 근거로 개선될 수 있다(reference answer는
-  참고자료).
-- 향후 `FT_DAY_RH`/`FT_NIGHT_RH`로 규칙을 정밀화할 여지는 열어두되, 채택은 vnv가 reference answer를
-  참고 벤치마크로 모사 충실도(fidelity)를 대조한 후.
+- **The crisp tree is not changed by this rule**: R5b of [`decision-tree.md`](decision-tree.md), `FT_RH > 79 %`, stays as it
+  is and reads the mean of the whole period. The tree is a regression benchmark on synthetic data, and its thresholds have the
+  origin `assumed`.
+- **The graded evidence reads the phases**: the rows of the diagnoses read `FT_DAY_RH`, `FT_NIGHT_RH`, `FT_DAYTEMP` and
+  `FT_NIGHTTEMP` through their terms. The mean of the whole period enters a row only where the source names the whole period.
 
-## 병해 3종의 phase 조건 (grounding 정합)
+## Phase conditions of three diseases
 
-| 진단 | 낮(day) | 밤(night) | 근거 |
+| diagnosis | day | night | ground |
 |---|---|---|---|
-| `DX_ANTHRAX` (탄저병) | 고온다습 | 고온다습 | 주야 공통 고온다습 — PDF1 p89 "28℃ 전후 고온다습" |
-| `DX_POWDERY` (흰가루병) | **고온건조**(`FT_DAYTEMP`↑, day_rh↓) | **고습**(night_rh↑) | 온도·습도 교차 — PDF1 p87 "밤낮 온도편차 심할때"·"실내습도 60%이하 낮을때" + 라벨 `고습`(야간/전기간) |
-| `DX_GRAY_MOLD` (잿빛곰팡이병) | 저온다습 | **고습(야간과습)** | PDF1 p2 "**야간과습**시 급증"·p86 "저온다습" |
+| `DX_ANTHRAX` (anthracnose) | hot and humid | hot and humid | Hot and humid in both phases: the disease occurs under hot and humid conditions around 28 °C (PDF1 p89). |
+| `DX_POWDERY` (powdery mildew) | hot and dry (`FT_DAYTEMP` high, `FT_DAY_RH` low) | humid (`FT_NIGHT_RH` high) | Temperature and humidity swing between day and night: the disease occurs when the difference of temperature between day and night is severe and when the humidity indoors is low, 60 % or below (PDF1 p87); the high humidity of the crisp rule applies to the night or to the whole period. |
+| `DX_GRAY_MOLD` (gray mold) | cool and humid | humid (excess humidity at night) | The disease increases sharply under excess humidity at night [PDF1.p002.q02] and occurs under cool and humid conditions [PDF1.p086.q19]. |
 
-- 이 표는 `DX_POWDERY`의 규칙(고습)↔reference(고온건조) 충돌을 해소한다: reference의 "고온건조"는
-  **낮** 국면, 규칙·라벨의 "고습"은 **밤/전기간** 국면 → 둘 다 참.
+The table resolves the conflict of `DX_POWDERY` between the crisp rule (high humidity) and the source (hot and dry): the hot and
+dry condition of the source is the phase of the day, and the high humidity of the rule is the phase of the night or the whole
+period. Both hold.
 
-## 일반화
+## Generalization
 
-동일 패턴(전기간 평균으로는 모순, 주야 분해로 해소)이 다른 진단·라벨에도 나타나면 이 phase 표기를
-적용한다. outlier·모호 케이스는 `../../feedback/to_user/`(X 채널)로 보고(무음 손실 금지).
+Where the same pattern appears in another diagnosis, that is, a contradiction under the mean of the whole period that the
+decomposition into day and night resolves, the phase of each clause is stated. An outlier or an ambiguous case is recorded and
+never dropped silently.
+
+## Limits
+
+- The humid night of powdery mildew is a judgement of the owner of this project; no source states it. The source states the severe
+  difference of temperature between day and night and the low humidity indoors (PDF1 p87), and it names no phase for the range of
+  temperature and for the low humidity. A clause that places them in the day rests on the same judgement, and the diagnosis that
+  holds such a clause says so in its section `Limits`.
+- The diurnal condition changes no threshold of the decision tree, which reads the mean humidity of the whole period.
+- The features hold the mean of a phase. A condition on the shortest or the longest value of a phase has no feature yet.
+- Apart from [PDF1.p002.q02], [PDF1.p086.q06] and [PDF1.p086.q19], the grounds are page references; no ground id is recorded
+  for them in this rule.

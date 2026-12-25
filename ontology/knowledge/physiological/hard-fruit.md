@@ -1,23 +1,65 @@
 ---
 id: PHY_HARD_FRUIT
 type: knowledge
-title: "딱딱한과 (hard fruit)"
+title: "Hard fruit"
 status: draft
+domain: physiological
+sources: [PDF1, W470, W482, W485]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [fruiting]
+  cultivar: [undetermined]
+  region: [kr, jp, us]
 ---
-# physiological/hard-fruit (draft)
+# Hard fruit
 
-> 출처: PDF1 p76 결실기 비대불량 장해 (`딱딱한과`). 원문 직접 인용으로 grounding.
+## Summary
 
-## 딱딱한과 (hard fruit)  [PHY_HARD_FRUIT]
-- **증상 (PDF1 p76 딱딱한과)**: `스립프스에 의한 피해과임` · `과실의 비대가 불량하여 황갈색의 단단한 과실이 된 상태임`. 즉 총채벌레(스립프스, thrips) 흡즙 피해로 비대(과실 비대)가 불량해지고 황갈색으로 단단하게 굳은 소과가 되는 장해다.
-- **발생원인 (PDF1 p76 딱딱한과)**: `봄철 시설내 고온으로 발생함` · `초세 약해지고 해충피해시 발생`. (동일 p76 상단 비대불량 장해증상) `초세저하와 시설내 환기불량시 다발생함`.
-- **관리/대책 (PDF1 p76 딱딱한과)**: `환기관리로 적온유지와 결실관리용 추비시용, 심한과는 제거함`. (동일 p76) `양분의 균형시비와 미량성분함유 비료의 관주처리함`.
-- **관련 수치**: 근거 없음 (딱딱한과 전용 온도·수치 기준 없음; 정성 조건 `봄철 시설내 고온`·`초세 약화`·`환기불량`만 서술 — PDF1 p76).
+Hard fruit is one of the disorders of poor enlargement in the fruiting period (PDF1 p76). It is fruit damaged by thrips: the fruit enlarges poorly and has become a hard, yellowish brown fruit (PDF1 p76). It occurs through high temperature inside the facility in spring (PDF1 p76).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Thrips damage**: it is fruit damaged by thrips (PDF1 p76).
+- **Fruit**: the enlargement of the fruit is poor, and the fruit has become a hard, yellowish brown fruit (PDF1 p76).
+- **Reading of the two statements**: it is a disorder in which the sucking damage of thrips makes the enlargement of the fruit poor, and the fruit becomes a small fruit that is hardened and yellowish brown (PDF1 p76).
 
-- `PDF1-p076-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg) — **관찰**: 검은 멀칭 위 황갈색으로 굳은 둔탁한 소과 2개, 표면에 담색 종자가 돌출하고 비대가 불량. **근거**: `과실의 비대가 불량하여 황갈색의 단단한 과실이 된 상태임` (PDF1 p76). **진단 활용**: 딱딱한과(hard fruit) — 총채벌레(스립프스) 흡즙에 의한 비대불량·황갈색 경화.
-- `PDF1-p076-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg) — **관찰**: 적색 과실 표면에 종자가 하얗게 돌출하며 비대가 고르지 않음. **근거**: `초세 약해지고 해충피해시 발생`·비대불량 (PDF1 p76). **진단 활용**: 초세저하·해충피해에 따른 비대불량 — 다만 황갈색 경화는 뚜렷하지 않음(다소 ambiguous).
-- `PDF1-p076-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg) — **관찰**: 과실 어깨·꽃받침 부위에 총채벌레(스립프스)로 보이는 가늘고 작은 벌레가 여러 마리 보이고 꽃받침이 들뜸. **근거**: `스립프스에 의한 피해과임` (PDF1 p76). **진단 활용**: 총채벌레 흡즙 = 딱딱한과의 직접 원인 신호.
+## Causes
+
+- **Spring heat**: it occurs through high temperature inside the facility in spring (PDF1 p76).
+- **Vigor and pests**: it occurs when the plant vigor weakens and pests cause damage (PDF1 p76).
+- **Disorders of poor enlargement in general**: they occur frequently with reduced plant vigor and poor ventilation inside the facility (PDF1 p76).
+
+## Management
+
+- **Ventilation, topdressing and removal**: a proper temperature is maintained by the management of ventilation, topdressing for the management of fruiting is applied, and severely affected fruit is removed (PDF1 p76).
+- **Fertilization**: nutrients are applied in balance, and fertilizer that contains trace components is drenched (PDF1 p76).
+
+## Quantitative criteria
+
+- **Numbers**: no source. PDF1 p76 gives no temperature or numeric criterion specific to hard fruit; it states only the qualitative conditions high temperature inside the facility in spring, weakened plant vigor and poor ventilation.
+
+## Second sources
+
+- **Thrips**: a review names a bronzing by the feeding of arthropods, most often the western flower thrips [W470.q20]. It forms a net-like russet between the achenes in patches on the neck and the body of the fruit [W470.q22]. This agrees with the thrips damage of PDF1 p76.
+- **Share**: this type is the least frequent bronzing, below 1% of the bronzed fruit [W470.q23]. A bronzed fruit is therefore no proof of thrips; see [bronzing.md](bronzing.md).
+- **Season**: in Japan thrips fly into the house from March, when the air in the house warms [W482.q04]. This agrees with the spring heat of PDF1 p76.
+- **Cyclamen mite**: it leaves shrunken fruit with protruding seeds and stunted, crumpled leaves [W485.q25]. The first source does not name it.
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p076-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-01.jpg)): Observation: two small, dull fruits hardened yellowish brown on black mulch; pale seeds protrude on the surface and the enlargement is poor. Ground: the enlargement of the fruit is poor, and the fruit has become a hard, yellowish brown fruit (PDF1 p76). Use for diagnosis: hard fruit; poor enlargement and yellowish brown hardening through the sucking of thrips.
+- **`PDF1-p076-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-02.jpg)): Observation: seeds protrude white on the surface of a red fruit, and the enlargement is uneven. Ground: it occurs when the plant vigor weakens and pests cause damage; poor enlargement (PDF1 p76). Use for diagnosis: poor enlargement that follows reduced plant vigor and pest damage; the yellowish brown hardening is not distinct (somewhat ambiguous).
+- **`PDF1-p076-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p076-03.jpg)): Observation: several thin, small insects that look like thrips are seen at the shoulder and the calyx of the fruit, and the calyx is lifted. Ground: it is fruit damaged by thrips (PDF1 p76). Use for diagnosis: the sucking of thrips is the signal of the direct cause of hard fruit.
+
+## Limits
+
+- The sources give no numeric criterion specific to hard fruit (PDF1 p76).
+- The use for diagnosis of the image `PDF1-p076-02` is marked somewhat ambiguous.
+- The observations of the images `PDF1-p076-01`, `PDF1-p076-02` and `PDF1-p076-03` in this unit differ from the observations of the same images in the unit [soft-fruit.md](soft-fruit.md); which observation matches each image is unverified.
+- The statements carry a page and no ground id.
+- No second source measures the firmness of a fruit damaged by thrips; the second sources speak of the russet surface and not of hardness.

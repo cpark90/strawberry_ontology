@@ -1,0 +1,13 @@
+id	locator	quote
+W536.q01	fig. 1, set points of ventilation, November to January, hours read from the figure	換気開始 | 28 | 27.5 | 25.5 | 26 | 27 | 28
+W536.q02	fig. 1, set points of heating, November to January, hours read from the figure	暖房開始 | 9 | 12 | 14 | 9
+W536.q03	fig. 1, carbon dioxide, about 7:30 to 17:30, hours read from the figure	800（25℃）~2000（15℃）
+W536.q04	features and effects	CO2 濃度の制御値はその時々の施設内の温度に追従して自動で変
+W536.q05	features and effects	これにより日中の換気が起こらない全時間帯における
+W536.q06	features and effects	タイマー制御などの従来の個別制御よりも、施設内の CO2 濃度が高い状態を長時間維持すること
+W536.q07	table 1, economic calculation, separate control, then combined control	反収（kg・10 a-1）* | 5,644 | 6,740
+W536.q08	notes	標準的な設定値を示したものですので、 | 気候に合わせて変更が必要です。
+W536.q09	fig. 1, outside the hours of enrichment	（補助暖房）
+W536.q10	fig. 1, title	冬季（11 月～1 月）における複合環境制御の設定例
+W536.q11	notes	CO2 施用を日中も多用する作型に対する増収効果は大きくはありません
+W536.q12	table 1, note on the fruit price	果実の単価 1,152 円/kg（紅ほっぺ想定）

@@ -1,14 +1,23 @@
 ---
 type: term
-title: "주간 온도 (daytime temperature)"
-category: "feature(관측 지표)"
-summary: "6~18시 시설 내부 기온 평균(℃)"
+title: "Daytime temperature"
+category: "feature"
+summary: "The mean air temperature inside the facility from 06:00 to 18:00, in °C"
 order: 1
 ---
+# Daytime temperature
 
-# 주간 온도 (daytime temperature)
+## Definition
 
-주간 온도(daytime temperature)는 시각 6~18시의 시설 내부 기온(inside air temperature) 평균(℃)이다.
+Daytime temperature is the mean air temperature inside the facility from 06:00 to 18:00, in °C.
 
-- 정규 id: `FT_DAYTEMP` · 계산: `inside_temp_c` 평균(`6<=hour<18`) — `entities/features.md` §2.1(SSOT).
-- 사용처: `rules/decision-tree.md`(진단 규칙 입력).
+## Use
+
+- **Canonical id**: `FT_DAYTEMP`.
+- **Computation**: the mean of `inside_temp_c` where `6<=hour<18`, in section 2.1 of
+  [the feature registry](../entities/features.md), which is the original of the definition.
+- **Used in**: [the decision tree](../rules/decision-tree.md), as an input of the diagnosis rules.
+
+## Sources
+
+none

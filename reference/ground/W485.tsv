@@ -1,0 +1,41 @@
+id	locator	quote
+W485.q01	Frost damage, additional information	Open flowers are most vulnerable. Critical temperatures are 30°F for open flowers, 28°F for fruit and 22-27°F for tight flowers.
+W485.q02	Frost damage, symptoms	Healthy flowers with darken dead centers, dead flowers, misshaped friut, dead fruit.
+W485.q03	Frost damage, additional information	Visible within 24 hours of frost/freeze event.
+W485.q04	Winter injury, symptoms	Leaf necrosis entire and/or margins, stunted plants, dead plants, internal discoloration.
+W485.q05	Winter injury, management	Avoid high nitrogen during fall/winter. Allow plants to acclimatize prior to cold weather. Protect plants from desiccation and extreme cold (< 10°F) with row covers, straw (matted row production) or snow to reduce damage.
+W485.q06	Drought injury, symptoms	Sunscald, small fruit and poor pollination may be observed.
+W485.q07	Fruit catfacing, additional information	Usually occurs during weather extremes or very early in spring during frost/freeze conditions as well as cold wet weather.
+W485.q08	Herbicide injury, 2,4-D, symptoms	Leaf and petiole distortion with twisting and bending. Fruit fasciation. Plant death.
+W485.q09	Herbicide injury, glyphosate	Minimal exposure can result in yellow streaking in deformed leaves several weeks after exposure.
+W485.q10	Herbicide injury, glyphosate, diagnostic tips	Plants affected will be near areas where weeds were sprayed with the herbicide resulting from drift or spotting during application.
+W485.q11	Herbicide injury, glyphosate, management	Avoid use of non-selective herbicide near strawberry field. Avoid pesticide application during wind. Use large droplet size and low pressure to avoid drift.
+W485.q12	Herbicide injury, terbacil	Pale green to yellow leaves turning brown and death, brown or red rust spots, marginal chlorosis, interveinal chlorosis.
+W485.q13	Herbicide injury, paraquat	Burning of foliage followed with browning. Contact kill of foliage.
+W485.q14	Fumigant injury	Damage can vary from death within days of planting to only slight stunting. Cool moist conditions do not favor fumigant dissipation.
+W485.q15	Fumigant injury, symptoms	Plant death shortly after planting, plant stunting, plant yellowing.
+W485.q16	Fumigant injury, management	Allow extra time between application and planting if conditions are cool and wet.
+W485.q17	Phytoplasma	strawberry fruit may grow leaves (phyllody; Figure SS-3), which may mimic the symptoms of samage from glyphosate applications
+W485.q18	Phytoplasma	Early symptoms include plant stunting and the development of multiple crowns
+W485.q19	Phytoplasma	Strawberry green petal disease is a minor disease caused by ‘Candidatus Phytoplasma asteris’-related strains. Phytoplasmas are bacteria-like microbes that are transmitted from plant to plant by leafhoppers and grow in the phloem.
+W485.q20	Phytoplasma, management	A rapid diagnostic test can be conducted by a diagnostic laboratory using Polymerase Chain Reaction (PCR).
+W485.q21	Black root rot	Black Root Rot (BRR) is a disease complex on strawberry, meaning that one or more organisms can be involved in the infection, including the fungi Pythium spp., Fusarium spp., Rhizoctonia spp., and several species of nematodes.
+W485.q22	Black root rot	Black root rot is enhanced by stresses like poor soil drainage, cold, drought, flooding, soil compaction and repeated freezing of roots.
+W485.q23	Black root rot, symptoms	With age the primary roots become woody and dark brown or black. A yellowish-white core is revealed when the dark tissue is scraped away. As long as the root system is active, the feeder roots should remain white.
+W485.q24	Black root rot, symptoms	Infected plants do not respond to fertilization or improved growing conditions
+W485.q25	Cyclamen mite, symptoms	Infested leaves will appear stunted and crumpled, flowers will wither, and fruit will be shrunken with protruding seeds.
+W485.q26	Drought injury, symptoms	Established plants will wilt during the afternoon when water demand is not met. Older leaves may die prematurely.
+W485.q27	Drought injury, diagnostic tips	Check soil moisture. You should be able compress the soil in your hand to form a round ball that will not fall apart if soil moisture is adequate.
+W485.q28	Drought injury, diagnostic tips	Check irrigation system for proper function and design. Check ends of trickle tape for adequate pressure.
+W485.q29	Drought injury, key words	Field Distribution Uniform, High areas, Localized
+W485.q30	Winter injury, key words	Field Distribution Uniform, Low areas
+W485.q31	Winter injury, additional information and diagnostic tips	Outer older leaves are more prone to injury along with stressed plants.
+W485.q32	Drought injury, similar problems	Anthracnose crown rot, Phythophora root rot, Fusarium and Verticillium wilt are a few pathogens that cause plant wilt.
+W485.q33	Hail, symptoms	Torn leaves, shot holes in leaves, broken petioles, bruised and damaged fruit, dark discolored areas on outer leaves.
+W485.q34	Hail, similar problems	Some insects and slugs will cause damage to leaves but fruit will not be bruised.
+W485.q35	Hail, corrective measures and management	Sanitation and botrytis control spray may be helpful.
+W485.q36	Wind, symptoms	Broken petioles, dark discolored areas on outer leaves, abrasion on leaves and fruit from windblown sand.
+W485.q37	Wind, diagnostic tips	When row covers are used damage is most severe on downwind areas where covers are loose and flapping
+W485.q38	Wind, corrective measures	Be sure row covers are secured to prevent flapping.
+W485.q39	Hail, diagnostic tips	Damage is usually observed throughout entire field.
+W485.q40	Drought injury, key words	Leaf Condition Tip burn, Distorted, Marginal necrosis, Complete necrosis Leaf Location Entire leaf, Young, Mature Fruit Size Small Fruit Texture Hard Roots Stunted

@@ -1,17 +1,52 @@
 ---
+id: METHOD_NITROGEN_VS_SIMILAR_DEFICIENCY
 type: knowledge
-title: "질소 결핍 vs 유사 결핍 원소 (nitrogen vs similar deficiency)"
+title: "Nitrogen deficiency versus similar deficiencies"
 status: draft
+domain: diagnosis-method
+sources: [PDF2, W455]
+agreement: [PDF2, W455]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us]
+relations:
+  related_to: [NUT_N, NUT_S, NUT_FE, NUT_MG]
 ---
+# Nitrogen deficiency versus similar deficiencies
 
-# 질소 결핍 vs 유사 결핍 원소 (nitrogen vs similar deficiency)
+## Summary
 
-질소(N) 장해 vs 병해 감별의 1-1 단계. 출처: `reference/about_strawberry2.pdf` p60.
+This unit holds step 1-1 of the differentiation of nitrogen (N) disorders from diseases (PDF2 p60). The elements whose
+deficiency appears similar to nitrogen deficiency are sulfur (S), iron (Fe) and magnesium (Mg) (PDF2 p60). The table states how
+each differs from nitrogen deficiency.
 
-원문 p60: 질소 결핍과 유사하게 나타나는 원소는 **황(S)·철(Fe)·마그네슘(Mg)**이다.
+## Differences from nitrogen deficiency
 
-| 구별 대상 | 질소 결핍과의 차이 (원문) |
+The rows are from PDF2 p60.
+
+| Deficiency to tell apart | Difference from nitrogen deficiency, as the source states it |
 |---|---|
-| 황(S) 결핍 | 녹색 남기지 않고 엽 전체 황화(질소와 유사). 단 S 이동성이 N보다 약해 신엽 황화도 잦음. 노엽이 약간 담녹색 정도(N은 하엽 전체가 완전히 노랗게 됨). 우리나라에서 드묾 → 노엽 황화 시 1차로 질소 결핍 의심 |
-| 철(Fe) 결핍 | 질소는 노엽(하위엽) 황화, 철은 **신생엽**이 극단적으로 황화·백화 |
-| 마그네슘(Mg) 결핍 | 질소는 노엽의 엽맥·엽신 모두 황화, Mg는 **하엽 엽맥이 녹색으로 남고 엽신만 황화** |
+| Sulfur (S) deficiency | The whole leaf yellows without any green left, as with nitrogen. The mobility of S is weaker than that of N, so yellowing of the new leaves is also frequent. The old leaves turn only slightly pale green, whereas with N the whole lower leaf turns completely yellow. S deficiency is rare in Korea, so nitrogen deficiency is suspected first when the old leaves yellow |
+| Iron (Fe) deficiency | Nitrogen deficiency yellows the old (lower) leaves; iron deficiency yellows or whitens the new leaves to an extreme degree |
+| Magnesium (Mg) deficiency | Nitrogen deficiency yellows both the veins and the blade of the old leaves; with Mg the veins of the lower leaves stay green and only the blade yellows |
+
+## Second sources
+
+The strawberry diagnostic key of North Carolina lists the signs by element.
+
+- **Nitrogen**: mature leaves turn pale green, orange red or wholly yellow, with a red calyx, small fruit and short, red
+  petioles [W455.q01]. The red petiole and calyx are not named by PDF2 p60.
+- **Sulfur**: pale green to complete yellowing on the entire leaf and on young leaves [W455.q06]. This agrees with the
+  frequent yellowing of the new leaves in PDF2 p60.
+- **Iron**: bleaching and yellowing between the veins on young leaves [W455.q07], in agreement.
+- **Magnesium**: yellowing between the veins with necrosis on mature leaves [W455.q05], in agreement.
+
+## Limits
+
+- The key lists signs with a fixed vocabulary and gives no concentration; a tissue analysis confirms the element
+  ([`NUT_TISSUE_AND_PETIOLE_SAP_TEST`](../../nutrients/tissue-and-petiole-sap-test.md)).

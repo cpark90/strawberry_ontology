@@ -1,0 +1,71 @@
+id	locator	quote
+W691.q01	ch. 1, sodium	irrigation water with a sodium level higher than 1.5 mmol/l is not suitable for recirculating the nutrient solution in hydroponic or aquaponic systems, since recirculation will increase its sodium level.
+W691.q02	ch. 1, Fe levels for drip irrigation	Therefore the only acceptable level of Fe in the irrigation water is 0 µmol/l. If well water does contain iron, then the water must be aerated first to precipitate the iron before the water enters the fertigation system.
+W691.q03	ch. 1, pH, CaCO3	the reaction of acid and bicarbonate should take place in open systems, e.g. in an open mixing tank.
+W691.q04	ch. 1, pH, CaCO3	Since these anion concentrations in the nutrient solutions will limit the quantity of acid that can be added, the quantity of HCO3- that can be neutralised is limited.
+W691.q05	ch. 2	the proportion of ammonium cations should be limited to 5-15% of the total nitrogen in the solution.
+W691.q06	ch. 2	When the pH is too low, reduce the ammonium input to 0-0.5 mmol/l (0 - 7 ppm N). When the pH is too high, increase NH4+ to a maximum of 1.5 mmol/l (21 ppm N). The pH should be checked daily.
+W691.q07	ch. 3, samples from the root zone	Collect water from at least 20 different sites distributed throughout the greenhouse, e.g. from 5 different plant rows and 4 different places in each row.
+W691.q08	ch. 3	Most laboratories need 200 ml of water.
+W691.q09	ch. 3	when the crop is undergoing rapid development (e.g. a high rate of vegetative growth, flowering, or fruit development), substantial changes may occur so quickly that weekly sampling for laboratory analysis is recommended.
+W691.q10	ch. 3, drainage water	either collect water at different times during the day or choose a specific time in the middle of the day. Whichever sampling time is chosen, be consistent for all samples taken.
+W691.q11	ch. 4	For organic material (potting soil, compost, peat, coco peat), the 1:1.5 volume extraction method with water is developed.
+W691.q12	ch. 5, formula 4	(Eq. cations + Eq. anions)/20 = EC (in mS/cm)
+W691.q13	ch. 5	in practice a small difference (less than 10%) is acceptable as this can result from analytical variation.
+W691.q14	ch. 5, reference EC	ECnutrients = ECanalysed – 0.1 (Naanalysed in mmol Na/litre)
+W691.q15	ch. 5, reference EC	Nutrient reference (mmol/l) = Nutrient analysed (mmol/l) * (ECreference / ECnutrients)
+W691.q16	ch. 5, reference EC	The reference EC is generally 0.3 mS/cm lower than the EC of the target values
+W691.q17	ch. 5, corrections	The first correction level indicates adding or subtracting 10-15% of the nutrients
+W691.q18	ch. 5, corrections	The second correction level indicates adding or subtracting 15-25% of the nutrients.
+W691.q19	ch. 5, corrections	are found to deviate 25% from the target values. The second correction level is implemented when there is a deviation of 50%.
+W691.q20	ch. 5, crop stage	Early in the growing season, crops consume relatively more Ca than K. At the start of flowering and fruit development they will consume relatively more K than Ca.
+W691.q21	ch. 6, step 5	The nutrients in the irrigation water are subtracted from the nutrient solution
+W691.q22	ch. 6, note	It is recommended to maintain about 0.5-0.75 mmol/l HCO3- in the irrigation water in order to buffer the pH to levels around 5.5-6.
+W691.q23	ch. 6, note	then the pH of the irrigation water will drop to undesirable acidic levels (below pH 5).
+W691.q24	ch. 7, Table 5	Nitric acid (60%) (liquid) HNO3 13.3 N 105 1.37
+W691.q25	ch. 7, Table 5	Nitric acid (38%) (liquid) HNO3 8.4 N 167 1.24
+W691.q26	ch. 7, Table 5	Monopotassium phosphate KH2PO4 22.7P; 28.7 K 136.1
+W691.q27	ch. 7, Table 5	Potassium nitrate KNO3 13.7 N; 38.6 K 101.1
+W691.q28	ch. 7, Table 5	Magnesium sulphate MgSO4.7H2O 9.7 Mg; 13 S 246.4
+W691.q29	ch. 7, Table 5	Monoammonium phosphate NH4H2PO4 12 N; 26.3 P 115
+W691.q30	ch. 8, step 1	Calculate the fertiliser recipe in the following order: H+, Cl, Ca, NH4, P, Mg, S, and K in mmol/l
+W691.q31	ch. 8, step 2	Calcium nitrate solid contains 5 mol of Ca. This leads to 1080/5=216 grams of calcium nitrate fertiliser per mol of Ca. To supply 3 mol of Ca one should add 3 * 216 = 648 grams of calcium nitrate solid.
+W691.q32	ch. 8, step 3	multiply the quantity of the micronutrient in µmol/l by the atomic weight of the micronutrient (gram/ mol = µg/µmol) (Table 8) and divide the outcome by the percentage of that specific micronutrient in the fertiliser.
+W691.q33	ch. 9	1m3 of stock solution can be used per 100,000 litres (100 m3) of irrigation water.
+W691.q34	ch. 9	This means putting calcium fertilisers into the A tank and sulphate and phosphate fertilisers into the B tank.
+W691.q35	ch. 9	Some fertilisers (potassium nitrate, magnesium nitrate, ammonium nitrate and nitric acid) can be dissolved in both the A and B tanks.
+W691.q36	ch. 9	at a pH of 3.5 or lower, the chelate structure will break down.
+W691.q37	ch. 9	the quantities of acids in the A tank must be limited to only a few litres per m³, while the remainder should be put in the B tank.
+W691.q38	ch. 9, filling the tanks	Fill the tanks three-quarters full with water. Dissolve the fertilisers by feeding them in at a slow, steady rate. Add one fertiliser after another following the instructions of the laboratory or the recipe provided by the calculation software. Stir continuously
+W691.q39	ch. 9, filling the tanks	The pH of the B tank should be pH<5 and the pH of the A tank should be pH 3.5- 5. Add the chelated micronutrients to the A tank and the non-chelated micronutrients to the B tank.
+W691.q40	ch. 11	If the pH in the root zone is kept below 6.5, a DTPA chelate will provide sufficient stability. If the pH rises to above 6.5, the use of Fe-EDDHA or Fe-HBED chelates is strongly recommended.
+W691.q41	ch. 11	because disinfecting drain water using UV or ozone will break down chelate structures to some extent, replacing the chelates should be done after disinfection.
+W691.q42	ch. 13, strawberry, inert substrate: EC target, EC solution	EC mS/cm 2 1.6
+W691.q43	ch. 13, strawberry, inert substrate: target, solution, start, fruit set	K 5 4.8 196 188 2 78
+W691.q44	ch. 13, strawberry, inert substrate: target, solution, start, fruit set	Ca 4.5 3.6 180 144 1 40
+W691.q45	ch. 13, strawberry, inert substrate: target, solution	Mg 2 1.5 49 36
+W691.q46	ch. 13, strawberry, inert substrate: target, solution	N-NO₃ mmol/l 12 12 ppm 168 168 1.75 25 1.5 21
+W691.q47	ch. 13, strawberry, inert substrate: target, solution	S 2.5 1.5 80 48
+W691.q48	ch. 13, strawberry, inert substrate: target, solution	P 0.7 1 22 31 0.25 8
+W691.q49	ch. 13, strawberry, inert substrate: target, solution	N-NH₄ mmol/l < 0.1 1 ppm <2 14 -0.5 -7
+W691.q50	ch. 13, strawberry, inert substrate, tank recipe	Calcium nitrate solid 78 kg Potassium nitrate 35 kg
+W691.q51	ch. 13, strawberry, inert substrate, tank recipe	Potassium nitrate 7 kg Monopotassium phosphate 10 kg
+W691.q52	ch. 13, strawberry, inert substrate, tank recipe	Iron DTPA 6% or EDDHA 6% or HBED 6% 2793 g Magnesium sulphate 16% MgO 37 kg
+W691.q53	ch. 13, strawberry, inert substrate, tank recipe	Manganese EDTA 12.8% 429 g Monoammonium phosphate 3 kg
+W691.q54	ch. 13, strawberry, inert substrate, tank recipe	Zinc EDTA 14.8% 309 g Borax 11.3% B 96 g
+W691.q55	ch. 13, strawberry, inert substrate, tank recipe	Copper EDTA 14.8% 32 g Sodium molybdate 39.6% 12 g
+W691.q56	ch. 13, strawberry, organic material, tank recipe	Calcium nitrate solid 81 kg Potassium nitrate 35 kg
+W691.q57	ch. 13, strawberry, organic material, tank recipe	Iron DTPA 6% or EDDHA 6% or HBED 6% 2793 g Monopotassium phosphate 14 kg
+W691.q58	ch. 13, strawberry, organic material: target, solution	EC mS/cm 1 1.6 mS/cm 1 1.6
+W691.q59	ch. 13, strawberry, organic material: target, solution	K 1.7 4.5 66 176 2 78
+W691.q60	ch. 13, strawberry, organic material: target, solution	Ca 1.7 3.75 68 150 1 40
+W691.q61	ch. 13, strawberry, organic material: target, solution	NO₃ mmol/l 3.8 11.75 ppm 53 165
+W691.q62	ch. 13, note	The adjustments for fruit set may vary from 0.25 to 2 mmol/l for K and 0.2 to 0.75 mmol/l for Ca.
+W691.q63	ch. 13, strawberry, inert substrate: Fe target, solution in µmol/l	Fe µmol/l 35 30
+W691.q64	ch. 13, strawberry, organic material: target, solution	NH₄ mmol/l < 0.4 0.75
+W691.q65	ch. 13, strawberry, organic material: target, solution	Mg 0.7 1.5 17 36
+W691.q66	ch. 13, strawberry, organic material: target, solution	S 1.25 1.5 40 48
+W691.q67	ch. 13, strawberry, organic material: target, solution	P 0.3 1 9 31
+W691.q68	ch. 1, Fe levels for drip irrigation	An exception can be made when the water contains organic matter. Then a level of 10-20 µmol/l (0.5-1 ppm) might be acceptable since the Fe will be adsorbed to the organic matter.
+W691.q69	ch. 1, iron	Fe in the irrigation water should never be brought into the equation.
+W691.q70	ch. 9	This is especially true for the EDDHA and HBED chelates.

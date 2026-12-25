@@ -1,0 +1,22 @@
+id	locator	quote
+W389.q01	summary	イチゴの超促成栽培では，第 1 花房収穫後に第 2 花房の分化遅延による収穫の中休みが生じるため，年内収量の向上が課題であった
+W389.q02	summary, item 1	短日処理を 60 日以上に延長することで第 2 花房の花成誘導が確認され，花芽分化苗が得られた．しかし，短日処理のみでは花成誘導効果が不安定である
+W389.q03	summary, item 2	追肥に用いる液肥の窒素濃度は 50～75mgN/L とし，毎日 1 回，1 株当たり 100mL 施用する
+W389.q04	summary, item 2	育苗培地の容量は 1 株当たり 360mL 以上が適し
+W389.q05	summary, item 3	夜冷短日処理中に 3 日以上高温長日条件に遭遇すると第 2 花房の花成誘導が強く抑制された
+W389.q06	summary, item 4	本試験地のように夏季冷涼な地域である本県の沿岸部では，夜冷短日処理中の夜冷温度は 22℃設定で良く，目標とした 80％以上の割合で処理有効株を得ることが可能であった
+W389.q07	summary, item 6	第 1，2 花房が連続的に発生するため，収穫期間の大きな中休みが無くなり，年内収量が増加した
+W389.q08	introduction	30 日程度の処理期間を設けて第1 花房の分化苗を得ている
+W389.q09	summary, item 6	夜冷短日処理（62日間程度）と追肥処理を行った苗を8月下旬に定植する
+W389.q10	chapter I, methods (treatment)	とし，暗期を 17 時 30 分から翌朝 8 時 30 分として暗黒下
+W389.q11	chapter II, methods 4, super-forcing with 62 days of treatment and top-dressing	養成苗を 6 月 24 日～8 月 25 日まで処理し，直ちに定植した
+W389.q12	chapter II, methods 4, super-forcing for harvest in October	養成苗は 6 月 24 日～8 月 5 日まで夜冷短日処理を行い，直ちに定植した
+W389.q13	chapter II, methods 4, super-forcing for harvest in December	養成苗は 7 月 24 日～8 月 25 日まで夜冷短日処理を行い，直ちに定植した
+W389.q14	chapter II, methods 4, forcing	9 月 5 日まで自然日長条件下で苗養成を行い，直ちに定植した
+W389.q15	chapter II, results 4	超促成（10 月どり）栽培区の収穫盛期は，10～11 月と翌 3 月以降にあり，12～翌 2 月までは大きな中休みを生じた
+W389.q16	chapter II, results 4	超促成（12 月どり）栽培区の収穫盛期は，11～12 月と翌 3 月以降にあり
+W389.q17	chapter II, results 4	促成栽培区の年内収穫は皆無で，2 月以降に収穫盛期となった
+W389.q18	chapter II, results 4	栽培区の収穫盛期は，10 月と 12～翌年 1 月，3 月以降の 3 回となり
+W389.q19	general discussion	従来の超促成栽培よりも年内収量はおおよそ 1.5 培に増加し
+W389.q20	chapter I, discussion	関東以南のような高温の影響を受けやすい地域では処理効果が劣るものと考えられた
+W389.q21	chapter I, discussion	今回の処理では「窒素中断」が，第 2 花房の分化に抑制的に作用した

@@ -1,14 +1,24 @@
 ---
 type: term
-title: "야간 온도 (nighttime temperature)"
-category: "feature(관측 지표)"
-summary: "18~6시 시설 내부 기온 평균(℃)"
+title: "Nighttime temperature"
+category: "feature"
+summary: "The mean air temperature (°C) inside the facility from 18:00 to 06:00"
 order: 2
 ---
+# Nighttime temperature
 
-# 야간 온도 (nighttime temperature)
+## Definition
 
-야간 온도(nighttime temperature)는 시각 18~6시의 시설 내부 기온 평균(℃)이다.
+The nighttime temperature is the mean air temperature (°C) inside the facility from 18:00 to 06:00.
 
-- 정규 id: `FT_NIGHTTEMP` · 계산: `inside_temp_c` 평균(`18<=hour or hour<6`) — `entities/features.md` §2.1.
-- 사용처: `rules/decision-tree.md`, 라벨 `LB_ENV_NIGHT_COLD`(야간 저온).
+## Use
+
+- **Canonical id**: `FT_NIGHTTEMP`.
+- **Computation**: the mean of `inside_temp_c` where `18 <= hour or hour < 6`, stated in section 2.1 of
+  [`../entities/features.md`](../entities/features.md).
+- **Used in**: [`../rules/decision-tree.md`](../rules/decision-tree.md).
+- **Condition**: night cold, a low nighttime temperature, is read from `FT_NIGHTTEMP`.
+
+## Sources
+
+none

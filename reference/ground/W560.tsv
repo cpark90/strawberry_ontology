@@ -1,0 +1,19 @@
+id	locator	quote
+W560.q01	2.3 Evapotranspiration models, equation 1, Stanghellini	λE = (δ·Rn + ((2·LAI·ρa·Cp)/re)(VPD)) / (γ·(1 + (δ/γ) + (ri/re)))
+W560.q02	2.3 Evapotranspiration models, equation 3, Penman-Monteith	λE = (δ·Rn + ((ρa·Cp)/re)(VPD)) / (δ + γ·(1 + (ri/re)))
+W560.q03	2.4 Internal crop resistance, equation 11	Rn = 0.86·(1 − exp(−0.7·LAI))·Is
+W560.q04	2 Materials and methods	bell pepper (cv. Triple Star) and from November 2009 to May 2010 with the tomato (cv. Rhapsody)
+W560.q05	2 Materials and methods	single span research greenhouse (PolyTex, USA) located at University of Arizona Controlled Environment Agriculture Center, Tucson, Arizona
+W560.q06	4 Conclusions	even though the Stanghellini model showed the highest overall accuracies, there are no statistically significant differences between the ET predictions of the three models
+W560.q07	4 Conclusions	There was a consistent overestimation of the ET by the Penman–Monteith model for all the cases evaluated in this study.
+W560.q08	4 Conclusions	may represent limitations because they are specific for the greenhouse settings and the crop grown
+W560.q09	3.2 External and internal crop resistances	varying from 40 s m−1 during the day to 8000 s m−1 at night according to the results of this study
+W560.q10	3.7 Tomato under natural ventilation	the prediction accuracy of the models was the lowest under low radiation levels (fall)
+W560.q11	3.2 External and internal crop resistances	using a constant internal crop resistance produced accurate results for some days under specific climatic conditions, but it resulted in erratic outputs when the greenhouse conditions, such as radiation and humidity, changed
+W560.q12	3.2 External and internal crop resistances	there is not much loss of accuracy in using a constant external resistance
+W560.q13	1 Introduction	The Penman–Monteith was primarily developed for predicting ET of crops grown in open field conditions while Stanghellini model was mainly used for greenhouse settings.
+W560.q14	1 Introduction	Transpiration modeling has been proven to be a reliable and effective tool for use in greenhouse ventilation design (Seginer, 2002), irrigation scheduling
+W560.q15	2.1 Variables measured	Transpiration from two sampled plants was measured by means of sap flow gauges
+W560.q16	2.3 Evapotranspiration models, equation 2, Takakura	λE = Rn − h(T − Tw)
+W560.q17	Table 5, mean of the daily root mean square errors analysed in Table 4	Penman–Monteith 54.36a; Takakura 46.34a; Stanghellini 36.77a
+W560.q18	4 Conclusions	The most practical model to estimate the ET and implement in a greenhouse control strategy seems to be the Takakura model. This model does not require the adjustments and measurements of internal and external crop resistances, or LAI.

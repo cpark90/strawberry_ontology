@@ -1,0 +1,13 @@
+id	locator	quote
+W323.q01	table of temperature management by growth stage in forcing culture	생육단계 생육촉진기 출뢰기 개화기 과실비대기 수확기 주간(℃) 28~30 25~26 23~25 20~23 20~23 야간(℃) 10~13 8~10 5~8 5~7 5
+W323.q02	note below the table of temperature management by growth stage	※ 보온개시 초기는 액화방이 분화하는 시기이므로 주간 30℃ 이상, 야간 13℃ 이상 되지 않도록 유의
+W323.q03	note below the table of temperature management by growth stage	※ 수경재배는 야간 최저기온이 8℃ 이상 유지 되도록 관리
+W323.q04	section on management after establishment	밤낮의 기온차가 클수록 야간은 최대한 저온으로 관리하고, 야간 온도가 10℃ 이하로 떨어지면 보온를 시작(중부지방 10월중순, 남부지방 10월하순)
+W323.q05	section on management after establishment	아주심기 후 낮 온도가 30℃를 넘지 않도록 차광이나 포그 냉방 실시
+W323.q06	section on management after establishment	첫 화방 수확 후 2화방을 연속 수확 하려면 저온 관리가 필요
+W323.q07	section on the preparation of transplanting, elevated hydroponics	히트펌프, 온수보일러, 지하수 등을 이용, 15℃(냉수), 35℃(온수) 냉·온수를 축열(냉)조에 저장, 냉·온수 배관 표면온도를 20℃로 유지하면서 생장부(관부, 근권부)를 집중 냉난방※ 냉난방 비용 13.5% 절감, 화방 출뢰율 33% 향상, 수량 22% 증수
+W323.q08	section on transplanting	냉방시설(포그냉방, 관부냉방 등)을 갖춘 하우스는 앞당겨 아주심기 가능
+W323.q09	section on the promotion of establishment	아주 심은 후 2주일간 차광막 설치(하우스 내 고온회피, 활착촉진, 꽃눈분화 촉진), 활착 할 때 까지는 적엽하지 않으며, 보온개시까지 잎을 4매 이상 유지
+W323.q10	section on management after establishment	아주심기 10~14일후 차광막과 비닐제거(고온피해 예상 될 때는 예외)
+W323.q11	section on management after establishment	멀칭은 1화방 출뢰직전(10월 상순)에 하되, 잎이 부러지지 않도록 주의하고, 멀칭 후 지온이 높지 않게 관리
+W323.q12	section on the control of diseases and pests	흰가루병은 보온 시작 직후 많이 발생하므로 예방 위주 방제

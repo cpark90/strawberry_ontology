@@ -1,0 +1,14 @@
+id	locator	quote
+W455.q01	Nitrogen Deficiency	Leaf Color Pale green, Orange red, Complete chlorosis Leaf Location Mature Fruit Condition Calyx red Fruit Size Small Roots Stunted Petioles Condition Short or stunted Petioles Color Red
+W455.q02	Phosphorus Deficiency	Leaf Color Dark dull green, Blackish/Purple Leaf Location Mature Fruit Condition Calyx red Fruit Color Light Roots Stunted Petioles Condition Short or stunted
+W455.q03	Potassium Deficiency	Marginal necrosis, Interveinal necrosis, Complete necrosis Leaf Color Interveinal chlorosis Leaf Location Mature Fruit Color Light Petioles Condition Death Petioles Color Darkens
+W455.q04	Calcium Deficiency	White netted spots, Tip burn, Distorted, Exudes sap, Marginal necrosis Leaf Color Marginal chlorosis Leaf Location Young Fruit Condition Deformed Fruit Size Small Fruit Texture Hard Roots Stunted
+W455.q05	Magnesium Deficiency	Marginal necrosis, Interveinal necrosis, Complete necrosis Leaf Color Interveinal chlorosis Leaf Location Mature Fruit Color Light Season Pre harvest
+W455.q06	Sulfur Deficiency	Interveinal necrosis Leaf Color Pale green, Complete chlorosis Leaf Location Entire leaf, Young Fruit Size Small Plant Size Stunted
+W455.q07	Iron Deficiency	Interveinal necrosis Leaf Color Bleached, Interveinal chlorosis, Complete chlorosis Leaf Location Young Roots Stunted
+W455.q08	Manganese Deficiency	White netted spots, Marginal necrosis, Interveinal necrosis Leaf Color Pale green, Interveinal chlorosis Leaf Location Young Fruit Size Small Plant Size Stunted
+W455.q09	Zinc Deficiency	Leaf Condition Distorted Leaf Color Interior red spots, Green margin halo Leaf Location Young
+W455.q10	Copper Deficiency	Leaf Color Pale green, Bleached, Interveinal chlorosis Leaf Location Young Season Pre harvest
+W455.q11	Boron Deficiency	White netted spots, Tip burn, Distorted, Marginal necrosis, Stunted Leaf Color Marginal chlorosis, Interveinal chlorosis Leaf Location Young Fruit Condition Deformed Fruit Size Small Fruit Texture Hard Roots Stunted Plant Size Stunted Flower Condition Distorted
+W455.q12	Molybdenum Deficiency	Distorted, Marginal necrosis, Interveinal necrosis, Complete necrosis Leaf Color Pale green Leaf Location Young Season Pre harvest
+W455.q13	Boron Toxicity	Leaf Condition Marginal necrosis, Complete necrosis Leaf Location Mature Roots Stunted Plant Size Stunted

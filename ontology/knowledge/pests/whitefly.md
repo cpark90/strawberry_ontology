@@ -1,23 +1,109 @@
 ---
 id: PEST_WHITEFLY
 type: knowledge
-title: "담배가루이 (whitefly)"
+title: "Whitefly"
 status: draft
+domain: pests
+sources: [PDF1, W592]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
+relations:
+  related_to: [IPM_WHITEFLY_MANAGEMENT]
 ---
+# Whitefly
 
-# pests/whitefly (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 담배가루이  [PEST_WHITEFLY]
-- **발생조건/발생특성**: 고온건조 시설내 급속증식, 발육최적온도 30℃ 전후. PDF1 p98: "고온건조한 시설내에서 급속증식하며 난방제 해충임", "발육최적온도는 30℃ 전후임", "40℃이상, 다습, 강풍, 저온시 밀도가 낮아진다", "성충 암컷의 수명은 30~40일 이며 100~200개를 산란한다".
-- **증상/피해**: PDF1 p98: "주로 어린잎에서 흡즙한다", "잎 뒷면에 무리지어 흡즙하여 퇴색되고 심하면 말라 죽는다", "감로를 배설하여 그을음발생".
-- **전염/전파(매개)**: PDF1 p98: "흡즙시 바이러스를 매개한다". (→ DIS_VIRUS)
-- **방제/관리**: PDF1 p98: "약제를 바꿔가며 초기 완전 방제한다", "시설내외 잡초는 빨리제거", "정식후 10일경 살충제를 평당 1g 비율로 관주처리함", "다발생기 4일 간격으로 3회 살포". 약제(온실가루이, PDF1 p114): "등록약제: 에스지블루밍 / 미등록약제: 토리치,팬텀 / 친환경약제: 참청,온실가루이좀벌,황온좀벌".
+This unit covers the tobacco whitefly. It multiplies rapidly inside a hot, dry facility [PDF1.p098.q02], and its optimum
+temperature for development is around 30 °C [PDF1.p098.q03]. It sucks in groups on the underside of the leaves
+[PDF1.p098.q06] and transmits viruses when it sucks [PDF1.p098.q08]; the virus disease it vectors is the unit `DIS_VIRUS`.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Environment**: the pest multiplies rapidly inside a hot, dry facility and is a pest that is hard to control [PDF1.p098.q02].
+- **Optimum temperature**: the optimum temperature for development is around 30 °C [PDF1.p098.q03].
+- **Decline of density**: the density falls at 40 °C or above, under high humidity, under strong wind and at low temperature
+  [PDF1.p098.q01].
+- **Lifespan and egg laying**: the adult female lives 30 to 40 days and lays 100 to 200 eggs [PDF1.p098.q04].
 
-- `PDF1-p098-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p098-01.jpg) — **관찰**: 4분할 도표(알·3령약충·번데기·성충). 성충은 흰 날개에 노란 몸통. 잎 조직 위 발육 단계별 표본. **근거**: p98의 "성충 암컷의 수명은 30~40일 이며 100~200개를 산란한다" — 발육 단계 도해 (PDF1 p98). **진단 활용**: 흰 날개·노란 몸의 성충 및 약충·번데기 = 담배가루이(whitefly) 생활사 동정 신호.
-- `PDF1-p098-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p098-02.jpg) — **관찰**: 잎 뒷면 위 흰 날개 성충 2마리와 약충/천적으로 보이는 개체. **근거**: p98의 "잎 뒷면에 무리지어 흡즙하여 퇴색되고 심하면 말라 죽는다" (PDF1 p98). **진단 활용**: 잎 뒷면 흰 성충 = 담배가루이 성충 직접 동정 신호.
-- `PDF1-p098-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p098-03.jpg) — **관찰**: 잎 뒷면에 흰 가루이 성충이 다수 무리진 사진. 캡션·잎 형태상 오이 잎으로 보여 딸기가 아님. **근거**: p98의 "잎 뒷면에 무리지어 흡즙" — 성충 군집 예시 (PDF1 p98). **진단 활용**: 잎 뒷면 흰 성충 군집 = 담배가루이 밀도 신호(기주는 딸기 아닌 오이 잎일 가능성 유의).
+## Symptoms
+
+- **Young leaves**: the pest sucks mainly on young leaves [PDF1.p098.q05].
+- **Underside of leaves**: it sucks in groups on the underside of the leaves, which fade and, in severe cases, dry out and die
+  [PDF1.p098.q06].
+- **Sooty mold**: it excretes honeydew, and sooty mold develops [PDF1.p098.q07].
+
+## Spread
+
+This section covers vectoring.
+
+- **Vector**: the pest transmits viruses when it sucks [PDF1.p098.q08]. The virus disease it vectors is the unit `DIS_VIRUS`.
+
+## Management
+
+- **Rotation of products**: the products are alternated and the pest is controlled completely at the early stage
+  [PDF1.p098.q09].
+- **Weeds**: weeds inside and outside the facility are removed quickly [PDF1.p098.q10].
+- **Drench**: about 10 days after transplanting, an insecticide is drenched at a rate of 1 g per pyeong [PDF1.p098.q11].
+- **Heavy occurrence**: in the period of heavy occurrence, the spray is applied 3 times at intervals of 4 days [PDF1.p098.q12].
+- **Products of the summary table**: the source lists, under the greenhouse whitefly, a registered product, unregistered products
+  and environment-friendly products [PDF1.p114.q09]; the environment-friendly list includes natural enemies (the greenhouse
+  whitefly parasitoid wasp and a second parasitoid wasp) next to a product name, which is not reproduced here.
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+The statements of Jeju concern the greenhouse whitefly (Trialeurodes vaporariorum) in raised-bed hydroponic strawberry
+[W592.q01], [W592.q10].
+
+- The greenhouse whitefly occurs in the nursery and on hosts outside the house, and moves into the house from September just
+  after planting [W592.q07]; it enters from outside more than it arises inside [W592.q08].
+- Farmers usually notice it only by sooty mould [W592.q09].
+- On yellow sticky traps the three flying pests of the trial show a clumped distribution [W592.q02]; an estimate of 4.0 insects
+  per trap takes at least 10 traps for the greenhouse whitefly [W592.q03].
+- One trap per 200 square metres just after planting is stated as reasonable [W592.q04], 10 cm above the plants and read every
+  7 days [W592.q05].
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p098-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p098-01.jpg), PDF1 p98)
+  - **Observation**: a chart of four panels (egg, third-instar nymph, pupa, adult). The adult has white wings and a yellow body.
+    The specimens of each stage of development are on leaf tissue.
+  - **Ground**: an illustration of the stages of development, in line with the statement of p98 that the adult female lives 30 to
+    40 days and lays 100 to 200 eggs [PDF1.p098.q04].
+  - **Use for diagnosis**: an adult with white wings and a yellow body, together with nymphs and pupae, is a sign for the
+    identification of the life cycle of the tobacco whitefly.
+- `PDF1-p098-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p098-02.jpg), PDF1 p98)
+  - **Observation**: two adults with white wings on the underside of a leaf, and individuals that appear to be nymphs or natural
+    enemies.
+  - **Ground**: the statement of p98 that the pest sucks in groups on the underside of the leaves, which fade and, in severe
+    cases, dry out and die [PDF1.p098.q06].
+  - **Use for diagnosis**: white adults on the underside of a leaf are a direct sign for the identification of the adult of the
+    tobacco whitefly.
+- `PDF1-p098-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p098-03.jpg), PDF1 p98)
+  - **Observation**: many white whitefly adults grouped on the underside of a leaf. By the caption and the leaf form the leaf
+    appears to be a cucumber leaf, not a strawberry leaf.
+  - **Ground**: an example of a colony of adults, in line with the statement of p98 that the pest sucks in groups on the underside
+    of the leaves [PDF1.p098.q13].
+  - **Use for diagnosis**: a colony of white adults on the underside of a leaf is a sign of the density of the tobacco whitefly;
+    the host leaf appears to be a cucumber leaf, not a strawberry leaf.
+
+## Limits
+
+- The product list of the summary table [PDF1.p114.q09] stands under the greenhouse whitefly in the source, while this unit
+  covers the tobacco whitefly.
+- The image `PDF1-p098-03` appears to show a cucumber leaf, not a strawberry leaf.
+- The area unit pyeong of [PDF1.p098.q11] is kept as the source gives it.
+- The product names of PDF1 p114 are not reproduced in this unit; the ground records hold the original wording.
+- The natural enemies of the summary table are named by their Korean common names in the source; the species are not resolved to
+  scientific names.
+- The second source concerns the greenhouse whitefly and not the tobacco whitefly of the first source. No source read states the
+  development time of the tobacco whitefly on strawberry.

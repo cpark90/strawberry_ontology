@@ -1,0 +1,23 @@
+id	locator	quote
+W549.q01	Abstract	Proportional-integral (PI) controllers with anti-windup are used, and an inverted decoupling scheme is adopted. The strategy was tested in simulation with real data.
+W549.q02	1 Introduction	In contrast, to control nighttime temperature, the vents should be closed to avoid the heat loss due to a lower outside temperature.
+W549.q03	1 Introduction	Although heating can be used to increase temperature and decrease relative humidity, without ventilation, the total amount of water vapor would remain enclosed inside the greenhouse
+W549.q04	2 Description of the greenhouse	A traditional Almería-type greenhouse has been used in this work
+W549.q05	2 Description of the greenhouse	It has an area of 877 m2
+W549.q06	3 System identification	in which the mean absolute error (MAE) is 0.91 ◦C for the temperature ARX, and 3% for humidity ARX.
+W549.q07	3 System identification	For the pipe heating system, a cascade control structure was working in the real system to regulate the opening of a three-way valve to achieve a desired temperature for the water inside the pipes.
+W549.q08	4 Multivariable control design	indicates that the recommended pairings are to control the air temperature with the pipe heating system and to control the air humidity with the dehumidification system
+W549.q09	4 Multivariable control design	the decoupling is obtained as a feedforward input to each controller
+W549.q10	4 Multivariable control design, equations 6 and 7	D12(s) = −G12(s)/G11(s); D21(s) = −G21(s)/G22(s)
+W549.q11	4 Multivariable control design	using the lambda method with λ = 0.3 τ, where τ is the open-loop time constant of each transfer function
+W549.q12	4 Multivariable control design	Kp1 = 24.39 ◦C/◦C, Ti1 = 720 s, Kp2 = −14.96 %/%, and Ti2 = 771.9 s
+W549.q13	4 Multivariable control design	anti-windup scheme to deal with the operating limitations of the actuators, setting Tt = √Ti as tracking constant
+W549.q14	4 Multivariable control design	feedforward controllers for measurable disturbances rejection were not considered in this study because the external weather variables normally present slow variations with less impact on the greenhouse dynamics during the nighttime
+W549.q15	5 Control results	the humidity setpoint starts at 80% and changes to 60% at 02:00, and the temperature setpoint starts at 14 ◦C and changes to 12 ◦C at 03:00
+W549.q16	Table 2, IAE of temperature, humidity and sum	Temperature 1.878·10^4 2.887·10^5 3.075·10^5; Humidity 1.558·10^5 3.429·10^5 4.987·10^5; Multivariable 2.193·10^4 1.375·10^5 1.594·10^5
+W549.q17	5 Control results	although saturation of the control signals prevents a perfect cancellation of the undesired interactions, the best overall performance is still obtained with multivariable control
+W549.q18	6 Conclusion	the models have to be identified periodically, since the climatic conditions in the greenhouse may change every few weeks, which would affect also to the controller parameters
+W549.q19	4 Multivariable control design, Table 1	Perfect cancellation of the interactions is achieved for PI+Decouplers. In comparison, if the filters for the decouplers are also included, the normalized IAE value increases but smoother control signals are obtained.
+W549.q20	3 System identification, equation 2	GT-PH(s) = 0.07455 e^(−180 s) / (720 s + 1)
+W549.q21	1 Introduction	ventilation to control nighttime humidity is only effective for certain external weather conditions
+W549.q22	5 Control results	IAE values in Table 2, calculated from 18:00 to 10:30, as a manner to compare the accumulated deviations from the setpoints

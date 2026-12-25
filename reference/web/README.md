@@ -1,5 +1,10 @@
 # reference/web/ — 웹 신규 조사 자료 (보조 근거, 원본 PDF와 구분)
 
+> **Note of 2026-12-25.** These are notes, in Korean, of a web survey of 2026-07-19 with the URL of each item. No unit of the
+> knowledge base cites them. A statement of these notes enters the knowledge base only through a source unit `ontology/sources/w<nnn>.md`
+> whose author read the page again, with a ground record (`docs/rules/authoring.md`). The path `ontology/grounding/` that the notes
+> name no longer exists; conflicts between sources stand in the units and in `ontology/open-items.md`.
+
 `reference/`(about_strawberry{1,2,3}.pdf)는 프로젝트 SSOT인 **읽기 전용 원본**이다.
 이 하위 디렉토리는 그와 **구분되는 보조 출처**로, 웹에서 신규 조사한 자료를 정리한다.
 

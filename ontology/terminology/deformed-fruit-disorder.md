@@ -1,15 +1,26 @@
 ---
 type: term
-title: "기형과 생리장해 (deformed fruit disorder)"
-category: "진단(diagnosis)"
-summary: "고EC와 고온·저함수율이 겹쳐 과실이 변형되는 국소성 생리장해"
+title: "Deformed fruit disorder"
+category: "diagnosis"
+summary: "The localized physiological disorder in which the fruit is deformed where high EC coincides with high temperature and low water content"
 order: 6
 ---
+# Deformed fruit disorder
 
-# 기형과 생리장해 (deformed fruit disorder)
+## Definition
 
-기형과 생리장해(deformed fruit disorder)는 고EC + 고온·저함수율(low water content)이 겹치는
-국소성 조건에서 과실이 변형되는 생리장해(physiological disorder)다.
+Deformed fruit disorder is the physiological disorder in which the fruit is deformed under the localized condition where high EC
+coincides with high temperature and low water content.
 
-- 정규 id: `DX_DEFORM` · scope: 국소성 · 관련 feature: `FT_REC_MAX`·`FT_RT`·`FT_RWC`.
-- 사용처: `entities/diagnoses.md`, `grounding/DX_DEFORM.md`, `knowledge/physiological/deformed-fruit.md`.
+## Use
+
+- **Canonical id**: `DX_DEFORM`.
+- **Scope**: localized.
+- **Related features**: `FT_REC_MAX`, `FT_RT` and `FT_RWC`.
+- **Used in**: [the index of the diagnoses](../diagnoses/README.md), the diagnosis
+  [deformed fruit disorder](../diagnoses/deformed-fruit.md) and the unit
+  [deformed fruit](../knowledge/physiological/deformed-fruit.md).
+
+## Sources
+
+none

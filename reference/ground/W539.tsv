@@ -1,0 +1,33 @@
+id	locator	quote
+W539.q01	page Glasshouse minimum pipe settings in practice	between midnight and 7am the pipe temperature averaged 60 o C, and the vents were also open for a significant proportion of the same period.
+W539.q02	page Glasshouse minimum pipe settings in practice	Humidity influences were being used which caused the heating and ventilation operational temperatures to converge when the relative humidity was increased.
+W539.q03	page Glasshouse minimum pipe settings in practice	Running an extra 25 o C of pipe temperature for 7 hours in a 1 Ha greenhouse led to the extra consumption of 7,650kWh of gas.
+W539.q04	page Glasshouse minimum pipe settings in practice	make sure that the ventilation temperature is always at least 0.2 o C above the heating temperature. This setting should be maintained all the time, even if the relative humidity is high.
+W539.q05	page Glasshouse minimum pipe settings in practice, table of minimum vent by relative humidity	Relative Humidity (%) | Minimum Vent (%) | 85 | 0 | 90 | 2
+W539.q06	page Glasshouse minimum pipe settings in practice	so that the opening reduces by half (i.e. a maximum opening of 1%) as the outside temperature falls from 12 o C to 8 o C.
+W539.q07	page How to stop unnecessary venting	it is quite common for growers to use a ventilation set-point which is only 0.5 o C above the heating value.
+W539.q08	page How to stop unnecessary venting	as the RH falls from 85% to 80% the ventilation set-point should be increased by at least 0.5 o C.
+W539.q09	page How to stop unnecessary venting	as big changes in the settings might lead to unstable control.
+W539.q10	page How to stop unnecessary venting	the screen should be gapped before the vents are opened. This is because screen gapping lets the cold air trapped above the screen fall into the greenhouse; and this has the same effect as opening the vents.
+W539.q11	page How to stop unnecessary venting	Regularly review your graphs to see what is really happening in your greenhouse
+W539.q12	page Good humidity control: initial climate control settings	we wanted the greenhouse temperature to fall naturally; rather than opening the vents at the last moment after we had heated the greenhouse all night. To do this we reduced the heating temperature before the ventilation temperature.
+W539.q13	page Good humidity control: initial climate control settings, area 2, 8:00	Here we needed to control the rate of temperature rise to avoid potential condensation problems. To do this we set the ventilation temperature 1oC above the heating temperature. These settings were used even when the humidity in the greenhouse was good.
+W539.q14	page Good humidity control: initial climate control settings, area 3, 10:00	To do this we used a humidity influence on the ventilation temperature. This meant that the vents only opened when humidity conditions were unacceptable.
+W539.q15	page Good humidity control: how to achieve better results, table of minimum pipe by relative humidity	RH % Minimum pipe temperature o C | 75 | 25 | 85 | 35 | 90 | 40 | 95 | 40
+W539.q16	page Avoiding condensation	‘Drop’ involves reducing the greenhouse temperature to as low as 12 o C before sunrise and is followed by an increase in the greenhouse temperature to the daytime set point within one hour after sunrise.
+W539.q17	page Avoiding condensation	The risk of condensation is greatest during the period when the greenhouse temperature is increased; if the plants do not warm up as quickly as the surrounding air, condensation can occur.
+W539.q18	page Avoiding condensation	Similar problems can occur with all crops, so the techniques described are universally applicable no matter what you grow.
+W539.q19	page Avoiding condensation: using plant temperature	we need to make sure that the plant temperature is never lower than the dew-point of the air.
+W539.q20	page Avoiding condensation: using plant temperature	An alternative to taking direct measurements from the plant is to use a computer model to predict the temperature. A number of the latest greenhouse control computers provide this facility
+W539.q21	page Avoiding condensation: identifying the risks	the calculated plant temperature was the same as the dew point temperature between 10:00 and 10:30; so at this time the risk of condensation on the plants was extremely high.
+W539.q22	page Avoiding condensation: identifying the risks	introduce higher ventilation temperatures more gradually. | This strategy avoids the use of any additional heat.
+W539.q23	page Avoiding condensation: identifying the risks	Lower the RH during the warm-up period by using more heat. | so energy costs will be higher.
+W539.q24	page What is the cost of humidity control	the greenhouse with humidity control had an average RH of 85% compared to 90% in the ‘no control’ greenhouse. However, to achieve this, the pipe temperature in the humidity control house was 10 o C hotter.
+W539.q25	page What is the cost of humidity control, table	With humidity control | 0.9kWh/m2 | No humidity control | 0.2kWh/m2
+W539.q26	page What is the cost of humidity control	This was a worst case night with mild temperatures; so humidity control was particularly difficult.
+W539.q27	page Minimum pipe heat: what does it cost	For every 10 o C difference between the pipe temperature and greenhouse temperature 300 kW of heat will be emitted per hectare.
+W539.q28	page Minimum pipe heat: what does it cost	used to force heat into a greenhouse even if it is not required to maintain the required greenhouse temperature. | Help with humidity control | Ensure heat stores are empty by sunrise to maximise CO 2 enrichment during the daytime
+W539.q29	page Minimum pipe heat: what does it cost	10 o C extra for 6 hours = 2,250 kWh of extra fuel
+W539.q30	page Avoiding condensation: using plant temperature	it was found that the measured temperature was affected by the stage of plant growth.
+W539.q31	page Glasshouse minimum pipe settings in practice, table of minimum vent by humidity deficit	Humidity Deficit (g/m3) | Minimum Vent (%) | 2.7 | 0 | 2.3 | 2
+W539.q32	page Glasshouse minimum pipe settings in practice	use these sparingly and reduce the amount of ventilation when it is cold outside.

@@ -1,52 +1,87 @@
 ---
 id: PHY_CHEMICAL_INJURY
 type: knowledge
-title: "약해 (chemical injury / phytotoxicity)"
+title: "Chemical injury (phytotoxicity)"
 status: draft
+domain: physiological
+sources: [PDF1, W470, W485, W486, W487, W737, W742]
+agreement: [PDF1, W470]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, ca]
 ---
+# Chemical injury (phytotoxicity)
 
-# 약해 (chemical injury / phytotoxicity)
+## Summary
 
-농약(살균제·살충제)·전착제 등 화학물질에 의한 비영양성 장해. 영양장해·병해와 혼동되기 쉬워
-감별진단(`../diagnosis-method/differential-checklist/README.md`)에서 배제 대상이다. 출처:
-`reference/about_strawberry1.pdf` p78.
+Chemical injury is a non-nutritional disorder caused by chemicals such as pesticides (fungicides, insecticides) and spreader-stickers (PDF1 p78). It is easily confused with nutrient disorders and diseases, and the differential diagnosis rules it out as a cause ([differential diagnosis checklist](../diagnosis-method/differential-checklist/README.md)). The source of this unit is PDF1 p78 (`reference/about_strawberry1.pdf`).
 
-## 살균제 약해 (fungicide injury)
+## Fungicide injury
 
-PDF1 p78:
-- 저온단일의 연약한 생육 시 주의. 고온건조 시 약액 농도가 높아져 발생.
-- 초기에 동제(구리제)의 관주 농도가 높을 때, 수차례 반복 관주 시 발생.
-- **스트로빌루린계 약제를 기능성 전착제와 혼용 살포** 시 장해 다발생.
-- 뿌리가 손상된 상태에서 살포 시 발생. 실바코·커튼·유파렌·캡탄 주의.
+- **Weak growth**: caution is required when growth is weak under low temperature and short days (PDF1 p78).
+- **High temperature and dryness**: the injury occurs under high temperature and dryness, when the concentration of the spray solution rises (PDF1 p78).
+- **Copper drench**: the injury occurs in the early period when the drench concentration of a copper product is high, and when the drench is repeated several times (PDF1 p78).
+- **Strobilurin with spreader-sticker**: injury occurs frequently when a strobilurin fungicide is sprayed in mixture with a functional spreader-sticker (PDF1 p78).
+- **Damaged roots**: the injury occurs when a product is sprayed while the roots are damaged (PDF1 p78).
+- **Products that require caution**: the source lists four fungicides that require caution, among them the active ingredient captan (PDF1 p78); a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
-## 살충제 약해 (insecticide injury)
+## Insecticide injury
 
-PDF1 p78:
-- 해충 방제를 위해 2~3종을 혼합 살포하는 경우 종종 발생.
-- 고온에서 살포 시 장해 유발. 조직이 약한 꽃잎이 많이 손상됨.
-- 야간 과습 상태로 냉해 유발. 꿀벌 독성으로 인한 장해 다발생.
+- **Mixtures**: the injury often occurs when two or three products are mixed and sprayed for pest control (PDF1 p78).
+- **High temperature**: spraying at high temperature induces injury; the petals, whose tissue is weak, are damaged heavily (PDF1 p78).
+- **Excess humidity at night**: a state of excess humidity at night induces cold injury (PDF1 p78).
+- **Honeybees**: injury through toxicity to honeybees occurs frequently (PDF1 p78).
 
-## 제초제 약해 (herbicide injury)
+## Herbicide injury
 
-PDF1 p78:
-- 하우스 주변 잡초 방제용 **식물전멸약제(비선택성 제초제)는 정식 전에 살포**한다.
-- **생육기 하우스 내부에서 사용 시 가스 피해**로 장해가 다발생한다.
-- 정식 전 두둑처리용으로 쓰는 **스톰프(stomp)는 포기 고사 증상이 심함**.
-- 생육기에는 **화본과 선택성 제초제인 나브(nabu)를 살포**한다.
+- **Non-selective herbicide**: a total-kill (non-selective) herbicide for the control of weeds around the greenhouse is sprayed before transplanting (PDF1 p78).
+- **Gas damage**: when such a herbicide is used inside the greenhouse during the growing period, injury occurs frequently through gas damage (PDF1 p78).
+- **Ridge treatment before transplanting**: the product that the source names stomp, used for the treatment of the ridges before transplanting, causes severe symptoms of plant death (PDF1 p78).
+- **Growing period**: during the growing period the grass-selective herbicide that the source names nabu is sprayed (PDF1 p78).
+- **Product names**: the two herbicide names above are trade names as the source gives them; a product name is a regulated fact and is checked against the pesticide register of the country before use.
 
-## 관리/대책
+## Management
 
-PDF1 p78: 침투력이 강한 약제에 고기능성 전착제를 넣어 살포하면 발생하므로, **적용약제를 선택해
-무리한 혼용을 피하고**, 적정 농도로 안전 사용한다.
+- **Choice of product and mixture**: the injury occurs when a product of strong penetration is sprayed with a high-performance spreader-sticker added; therefore a product registered for the use is chosen, forced mixtures are avoided, and the product is used safely at the proper concentration (PDF1 p78).
 
-## 온톨로지 연관
+## Related units
 
-- 감별진단(비영양 원인 배제): `../diagnosis-method/differential-checklist/README.md`(농약 살포이력 항목).
+- **Differential diagnosis (exclusion of non-nutritional causes)**: [differential diagnosis checklist](../diagnosis-method/differential-checklist/README.md), the item on the history of pesticide spraying.
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Second sources
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Sprays on the fruit**: injury of the surface is confined to the areas that the spray wets [W470.q24] and is most common with sulfur, other caustic ingredients or surfactants [W470.q25]. PDF1 p78 names a spreader as a cause; the two agree on the additive.
+- **Heat and dryness**: applications in hot, dry periods raise the phytotoxicity [W470.q30]. In a heat wave the extension service of South Carolina sprays from 5 to 8 in the morning and leaves out additional surfactants [W486.q07]. Both agree with high temperature and dryness in PDF1 p78.
+- **Glyphosate**: a small exposure gives yellow streaks in deformed leaves several weeks later [W485.q09]. Affected plants stand near the sprayed weeds [W485.q10]. Coarse droplets, low pressure and no spraying in wind limit the drift [W485.q11].
+- **2,4-D**: leaves and petioles twist and bend, and the fruit is fasciated [W485.q08]. Lines or folds along the fruit arise from drift at the time of flower bud initiation [W487.q10].
+- **2,4-D and dicamba by drift**: one spray of half the field rate on Albion at the stages bud, flower and fruit, in greenhouse pots, stunted the plants by up to 54% with 2,4-D and 36% with dicamba, 56 days later [W742.q02]. The full field rate was 1.09 kg/ha of 2,4-D and 0.8 kg/ha of dicamba [W742.q01]. At half the field rate, over both herbicides, the canopy was 18% smaller after 3 weeks and 36% smaller after 11 weeks [W742.q03]. At 1/20 and 1/200 of the field rate the canopy was similar to that of untreated plants [W742.q04].
+- **Course of the drift injury**: the leaf deformation by dicamba reached 26% at 56 days [W742.q05], while that by 2,4-D rose to 7% at 42 days and fell to 1% at 56 days [W742.q06]. All values are for half the field rate. There the plants bore 72% of the flowers of untreated plants [W742.q08], and the fruit can become narrower [W742.q09].
+- **Terbacil**: pale green to yellow leaves that turn brown, rust-colored spots, and chlorosis of the margins and between the veins [W485.q12].
+- **Paraquat**: burnt and browned foliage where the spray lands [W485.q13].
+- **Dip of transplants**: at Nonsan a dip in prochloraz-Mn for more than one hour suppressed the growth of the plants [W737.q01], clearly visible one month later [W737.q02]. A spray, or a dip of 10 minutes or less, had little effect [W737.q06]. The residue goes on acting when the dipped plants are stored cold [W737.q05].
+- **Triazoles**: by earlier work that the same article cites, a spray of tebuconazole on seedlings suppresses the growth strongly [W737.q03]. The fungicides that inhibit demethylation slow the shoot more than the root [W737.q04].
+- **Soil fumigants**: plants die within days of planting or are only slightly stunted; cool, moist soil delays the escape of the gas [W485.q14]. The time between fumigation and planting is then extended [W485.q16].
 
-- `PDF1-p078-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p078-01.jpg) — **관찰**: 꽃잎이 대부분 탈락한 딸기 꽃(어린 과실), 녹색 화탁(receptacle) 위 수술·꽃받침에 흑갈색 반점이 흩어져 있고 꽃받침 끝 일부가 갈변. **근거**: 살충제 약해 — `조직이 약한 꽃잎이 많이 손상됨`, 화기(꽃) 부위 약해 (PDF1 p78). **진단 활용**: 화기에 나타난 화학물질 약해(chemical injury) — 병반이 아닌 산발적 화기 손상 신호.
-- `PDF1-p078-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p078-02.jpg) — **관찰**: 흰 꽃잎 여러 장의 가장자리가 황갈색으로 그을린 듯 변색·괴사, 중앙 노란 수술은 남아 있음. **근거**: 살충제 약해로 `조직이 약한 꽃잎이 많이 손상됨` (PDF1 p78). **진단 활용**: 꽃잎 변연 괴사 = 약액 접촉 약해(고온·혼용 살포 정황).
-- `PDF1-p078-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p078-03.jpg) — **관찰**: 콘크리트 바닥에 눕혀 놓은 왜소한 딸기 묘 4포기, 뿌리가 적고 잎이 작음. **근거**: `뿌리가 손상된 상태에서 살포 시 발생` — 약해로 뿌리·포기가 약화된 상태 (PDF1 p78). **진단 활용**: 약해에 의한 생육 위축·포기 약화(교체 대상) — 근권 손상 연관 신호.
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p078-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p078-01.jpg)): Observation: a strawberry flower (young fruit) that has lost most of its petals; dark brown spots are scattered on the stamens and the sepals above the green receptacle, and the tips of some sepals are browned. Ground: insecticide injury, in which the petals, whose tissue is weak, are damaged heavily; chemical injury of the floral parts (PDF1 p78). Use for diagnosis: chemical injury that appears on the floral organs; a signal of scattered damage to the floral organs that is not a disease lesion.
+- **`PDF1-p078-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p078-02.jpg)): Observation: the margins of several white petals are discolored yellowish brown as if scorched and are necrotic; the yellow stamens in the center remain. Ground: insecticide injury, in which the petals, whose tissue is weak, are damaged heavily (PDF1 p78). Use for diagnosis: necrosis of the petal margin points to contact injury by the spray solution (circumstances of high temperature or of a mixed spray).
+- **`PDF1-p078-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p078-03.jpg)): Observation: four stunted strawberry seedlings laid on a concrete floor, with few roots and small leaves. Ground: the injury occurs when a product is sprayed while the roots are damaged; the roots and the plants are weakened by chemical injury (PDF1 p78). Use for diagnosis: stunted growth and weakened plants through chemical injury (plants to be replaced); a signal linked to damage of the root zone.
+
+## Limits
+
+- The source names three further fungicides by trade name beside captan (PDF1 p78); these trade names are not rendered in this unit.
+- The herbicide names stomp and nabu are kept in the Latin spelling of the Korean unit; their active ingredients are not given by the source.
+- The statement that a state of excess humidity at night induces cold injury stands under insecticide injury in the source and is translated literally (PDF1 p78); the source does not explain its relation to the spraying of insecticides.
+- The unit gives no numeric criterion (temperature, concentration or dilution rate) for chemical injury; the source states only qualitative conditions (PDF1 p78).
+- The statements carry a page and no ground id.
+- The second sources name herbicides and fumigants of the United States and Canada; they state no registration for Korea. Of them only W742 states a dose, for 2,4-D and dicamba.
+- W742 worked in pots in a greenhouse with one cultivar; it gives no yield of a field. W737 shows the suppression of growth in a photograph and gives no size. The dip and the spray are findings of trials; the use of a material in Korea follows its registration and its label.
+- No second source was found for the copper drench and for the mixtures that PDF1 p78 names.

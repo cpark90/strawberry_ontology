@@ -1,52 +1,125 @@
 ---
 id: NUT_CA
 type: knowledge
-title: "칼슘 (Ca)"
+title: "Calcium (Ca)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3, W450, W451, W454, W455, W456, W463, W464, W465, W467, W717, W728, W729]
+agreement: [PDF2, PDF3, W455, W456]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, ca, jp, pl]
 relations:
+  related_to: [NUT_FOLIAR_FEEDING, SUB_DRAINAGE_COMPOSITION_BY_SUBSTRATE]
   antagonizes: [NUT_K, NUT_MG]
 ---
+# Calcium (Ca)
 
-# nutrients/macro/Ca (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Calcium is a constituent of the cell wall and the plasma membrane [PDF2.p003.q03]. It moves upward with transpiration after the roots absorb it [PDF2.p016.q02], and it is not remobilized within the plant [PDF2.p016.q03]. Its deficiency shows as browning or necrosis of the plant apex [PDF3.p017.q03], and it occurs when transpiration falls under low light or high relative humidity [PDF2.p016.q05].
 
-## 칼슘 (Ca)  [NUT_CA]
+## Role
 
-- **역할/기능**:
-  - PDF2 p3: "칼슘은 세포벽 및 원형질막의 구성 성분으로 세포의 형태 지지와 막투과성에 관여한다. 각종 유기산의 중화작용을 하고, 체내의 이온 전류와 생리에 보조적인 역할을 하며, 질소 고정과 뿌리혹의 발달을 돕고 질산 환원효소에 영향을 준다."
-  - PDF2 p16: "칼슘은 세포 신장에 있어서 중요한 역할을 하고 세포벽의 중요한 구성원소인데 구조적으로 칼슘은 세포들을 묶어주는 접착제 역할을 한다."
-- **흡수형태 및 이동성**: PDF2 p3: "Ca2+의 형태로 흡수되며 ... 칼슘은 뿌리보다 잎, 어린잎보다 늙은 잎에 많으며, 필요 최대량은 밝혀지지 않았다." / PDF2 p16: "칼슘은 식물의 뿌리에서 흡수된 후 증산작용을 통해서 상층부로 이동한다." / PDF2 p16: "칼슘은 식물체 내에서 재이동되지 않는다. 즉, 하위엽 등 오래된 식물 조직으로부터 생장점으로 이동되지 않으며 ..."
-- **결핍증상**:
-  - PDF2 p3: "Ca이 부족하면 뿌리와 지상부 생육 및 꽃가루 발아가 나쁘다. 식물체 내에서 이동이 잘되지 않으므로 잎의 선단 부근이 황백색이 되고 신장이 정지되며 차차 갈색으로 변하면서 주변이 괴사한다. 과일은 조직의 일부가 괴사한다."
-  - PDF2 p16: "근권부의 Ca이 지속적으로 부족하여 Ca 결핍이 심화되면 신생엽 전체의 황화현상, 신생엽의 가장자리가 괴사하는 증상 등이 나타나며, 암술이나 수술 등 생식생장을 위한 화기가 형성되지 않는다."
-  - PDF3 p28: "유식물: 잎이 위쪽으로 구부러짐 / 신생엽의 세포발달 저하 신엽이 황화 후 괴사, 탈락 / 근단부 파괴 (파괴된 근단부 뒤쪽에서 새로이 발근) / 과일: 수과의 발생, 배꼽썩이병"
-  - PDF3 p17: "칼슘결핍(식물 선단부의 갈변 또는 괴사)"
-- **과잉증상**:
-  - PDF2 p3: "과잉증은 토양재배의 경우에는 잘 발생하지 않으며 직접적인 토양의 알칼리화 등에 의한 다른 양분 문제가 별로 일어나지 않는다."
-  - PDF1 p60 (딸기 칼슘질비료 과잉증상): "[주요증상] 마그네슘 흡수를 억제한다 / 오래된 잎 가장자리가 백변함 / 잎과 줄기생장이 나빠진다 / 열매가 딱딱해진다"
-- **발생원인**:
-  - PDF3 p27: "환경 조건: 통기불량(과습), 저온도 등 / 물관부 수액에서의 칼슘 이동: HH4 영양, 토양수분 부족, 토양염류 농도 등에 영향받음 / 2. 토양 산도(pH)가 강산성일때 / 3. 고토비료의 시비량이 너무 많을때 / 4. 시비량 부족"
-  - PDF2 p16: "광도가 너무 낮거나, 상대습도가 높은 환경조건에서 증산량이 감소하면 칼슘 결핍이 발생한다."
-  - PDF3 p1: "칼슘은 뿌리에서 흡수된 후 지상부로의 이동이 증산류에 영향을 받음. ... Ca이 생장점부위로 이동하지 못해 결핍증상이 발현됨." (관수량 부족 조건)
-  - PDF1 p31: "설향품종은 생육시 칼슘요구도가 높은 작물임" / "자묘발생이 많으면 칼슘 소요량이 많아진다"
-  - PDF1 p60 (과잉 발생원인): "생육초기 관수량 과다시 / 칼슘함유액비 과다시용 / 초기부터 다량관주시 발생"
-  - PDF2 p46 (Ca 흡수 저하 원인): "시설하우스 내의 상대습도가 너무 높을 경우 또는 겨울철 흐린 날씨에 의해 Ca 흡수량이 적어진다." / "관수 횟수가 많아 상토의 함수량이 높게 유지되면 Ca 흡수가 제한된다"
-- **교정/관리**:
-  - PDF3 p29: "석회질 비료 시비 / 토양산도 교정: 약 6.0 이상 (약산성) / 질소비료: 암모늄태를 질산태질소로 전환 / 칼륨, 마그네슘 비료의 과다시비 금지 (길항작용 회피) / 시설하우스 내: 적절한 환풍 / 적절한 관수"
-  - PDF3 p30 (설향·금향 교정): "Ca(OH)2 1.125 mM (4.17 g/50L), MgCl2 0.375 mM (1.79 g/50L), KCl 1.25 mM (4.66 g/50L) ... 2주일에 일회씩 관주."
-  - PDF1 p60 (과잉 개선대책): "볏짚, 토양개량제 시용 / 착과 적을시 사용량 줄임 / 마그네슘제 엽면살포함 / 착과량을 늘리고 결실관리"
-  - PDF2 p46 (고습·흐린날 Ca 흡수저하 교정): "Ca를 포함하는 비료를 시비한다. 정식 전 기비로 혼합되는 Ca 양을 증가시킨다. 염화칼슘 또는 질산칼슘을 엽면시비한다. 상대습도를 낮추거나 온도를 높이기 위한 조치를 취해 증산작용이 활발하게 이루어지도록 한다."
-- **정량기준**: PDF2 p3: "식물체 내에 0.5~3%가 들어 있고, 수확 한계농도는 0.7%이다." / PDF2 p7 (잎 분석 예): "칼슘 1~2%"
-- **길항/상조**: PDF3 p5: "다량원소인 양이온간 길항작용: 최적 비율은 4K : 2Ca : 1Mg" / PDF2 p3 (K 과다의 Ca 억제): "칼륨의 과다는 ... 질소, 칼슘, 마그네슘의 흡수를 억제시켜서 ..." / PDF2 p11 (상조): "NO3-가 흡수될 때 Ca2+ 또는 K+의 흡수량이 증가하는 현상" / PDF2 p46 (Ca 흡수억제 판정): "상토의 NH₄-N 농도가 높을 때 Ca 흡수가 억제된다 → 상토의 NH₄-N 농도는 30~40ppm이 허용범위이며 이 수준을 넘어선 고농도인지를 확인" / "상토의 Mg 농도가 높으면 ... 근권부의 Ca:Mg 비율이 2:1을 유지하도록 조절한다."
+- **Cell wall and membrane**: calcium is a constituent of the cell wall and the plasma membrane and takes part in the support of cell shape and in membrane permeability. It neutralizes various organic acids, plays an auxiliary part in the ion currents and the physiology of the plant body, helps nitrogen fixation and the development of root nodules, and affects nitrate reductase [PDF2.p003.q03].
+- **Cell elongation**: calcium plays an important part in cell elongation and is an important constituent element of the cell wall; structurally, calcium acts as the glue that binds the cells together [PDF2.p016.q01].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Uptake form and mobility
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Ion and distribution**: calcium is absorbed as Ca2+; there is more calcium in the leaves than in the roots and more in old leaves than in young leaves, and the maximum amount required is not established [PDF2.p003.q04].
+- **Transport**: after the roots of the plant absorb it, calcium moves to the upper part through transpiration [PDF2.p016.q02].
+- **No remobilization**: calcium is not remobilized within the plant; it does not move from old plant tissue, such as the lower leaves, to the growing point [PDF2.p016.q03].
 
-- `PDF1-p031-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg) — **관찰**: 딸기 생장점 부근 신엽(new leaf)에 작은 갈색 괴사 반점이 산재하고 일부 잎끝이 갈변하나 잎맥간 조직은 대체로 녹색 유지. **근거**: 칼슘은 재이동되지 않아 신생엽 선단·가장자리에 괴사가 발현됨(PDF2 p3; 본 이미지는 설향 Ca 요구도 페이지 PDF1 p31). **진단 활용**: 어린잎 우선 발현 괴사 → 칼슘(Ca, `NUT_CA`) 결핍.
-- `PDF1-p031-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg) — **관찰**: 짙은 녹색 딸기 개체와 뻗은 러너(자묘)가 보이며 뚜렷한 결핍 증상은 없음. **근거**: 자묘 발생이 많으면 칼슘 소요량이 증가함(PDF1 p31)을 예시하는 재배 맥락 이미지. **진단 활용**: 직접 진단 신호보다 Ca 수요 증가 조건(자묘 다발) 참고.
-- `PDF1-p031-03` [열기](../../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg) — **관찰**: 흰 배경 위 단일 삼출엽, 전체적으로 건전한 녹색(산재한 어두운 점은 오염으로 보임). 결핍 특징은 불명확. **근거**: 설향 정상 잎 대조 이미지(PDF1 p31); 결핍 증상 예시는 아님. **진단 활용**: 정상 잎 기준선(대조군)으로만 활용.
-- `PDF1-p031-04` [열기](../../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg) — **관찰**: 관부(crown) 종단면 두 개, 내부 조직이 갈색으로 괴사·변색. **근거**: 심한 Ca 결핍 시 신생엽 세포발달 저하·근단부 파괴 등 생장점부 조직 괴사(PDF3 p28; 본 이미지는 PDF1 p31). **진단 활용**: 관부·근단부 내부 괴사 → 칼슘(Ca, `NUT_CA`) 결핍 심화.
-- `PDF1-p060-01` [열기](../../../../assets/pdf_images/PDF1/PDF1-p060-01.jpg) — **관찰**: 콘크리트 위 딸기 개체가 러너를 뻗고 잎은 대체로 녹색으로, 뚜렷한 과잉 증상은 불명확. **근거**: 칼슘함유액비 과다·초기 다량관주 등 Ca 과잉 재배 맥락(PDF1 p60). **진단 활용**: Ca 과잉 유발 조건 참고, 단독 진단 신호는 약함.
-- `PDF1-p060-02` [열기](../../../../assets/pdf_images/PDF1/PDF1-p060-02.jpg) — **관찰**: "8.0 mM" 표기 고농도 처리 분화(pot) 개체, 잎이 회록색으로 탁하고 오래된 잎 가장자리가 희끗하게 변색. **근거**: Ca 과잉 시 오래된 잎 가장자리 백변·잎/줄기 생장 저하(PDF1 p60). **진단 활용**: 노엽 가장자리 백변 → 칼슘(Ca, `NUT_CA`) 과잉.
+## Deficiency
+
+- **Growth, leaf tip and fruit**: when Ca is short, the growth of the roots and of the shoot and the germination of pollen are poor. Because calcium moves poorly within the plant, the area near the tip of the leaf turns yellowish white, elongation stops, and the area turns gradually brown while its surroundings become necrotic. In the fruit, part of the tissue becomes necrotic [PDF2.p003.q05].
+- **Deepening deficiency**: when Ca stays short in the root zone and the deficiency deepens, the whole new leaf yellows, the margins of the new leaves become necrotic, and the floral organs for reproductive growth, such as pistils and stamens, are not formed [PDF2.p016.q04].
+- **List of symptoms**: in young plants the leaves bend upward; the cell development of the new leaves is reduced, and the new leaves yellow, become necrotic and drop; the root tips are destroyed, and new roots emerge behind the destroyed root tip; in the fruit, the source names the occurrence of a fruit disorder romanized here as sugwa, and blossom-end rot [PDF3.p028.q02].
+- **Short form**: calcium deficiency shows as browning or necrosis of the plant apex [PDF3.p017.q03].
+
+## Excess
+
+- **Soil culture**: the excess symptom rarely occurs in soil culture, and other nutrient problems through direct alkalinization of the soil and similar effects seldom arise [PDF2.p003.q06].
+- **Excess of calcium fertilizer in strawberry**: the main symptoms are that the uptake of magnesium is suppressed, the margins of the old leaves turn white, the growth of leaves and stems worsens, and the fruit becomes hard [PDF1.p060.q01].
+
+## Causes
+
+- **Conditions listed for the deficiency**: environmental conditions such as poor aeration (excess moisture) and low temperature; the movement of calcium in the xylem sap, which is affected by HH4 nutrition, a shortage of soil moisture, the salt concentration of the soil and other factors; a strongly acid soil pH; too high a rate of magnesia fertilizer; an insufficient fertilizer rate [PDF3.p027.q01].
+- **Reduced transpiration**: calcium deficiency occurs when the amount of transpiration falls under environmental conditions of too low a light intensity or of high relative humidity [PDF2.p016.q05].
+- **Insufficient irrigation**: after the roots absorb it, the movement of calcium to the shoot depends on the transpiration stream; under an insufficient amount of irrigation Ca does not reach the growing point and the deficiency symptom appears [PDF3.p001.q02].
+- **Cultivar and daughter plants**: the cultivar Seolhyang has a high calcium requirement during growth, and the amount of calcium needed rises when many daughter plants form (PDF1 p31).
+- **Excess in strawberry**: an excessive amount of irrigation in early growth; excessive application of liquid fertilizer that contains calcium; the excess occurs when large amounts are drenched from the start [PDF1.p060.q02].
+- **High humidity and cloudy weather**: the uptake of Ca falls when the relative humidity in the greenhouse is too high, or under cloudy weather in winter [PDF2.p046.q01].
+- **High water content of the substrate**: when frequent irrigation keeps the water content of the substrate high, the uptake of Ca is limited [PDF2.p046.q02].
+
+## Correction
+
+- **Deficiency**: lime fertilizer is applied; the soil pH is corrected to about 6.0 or above (slightly acid); the nitrogen fertilizer is changed from the ammonium form to nitrate nitrogen; excessive application of potassium and magnesium fertilizers is forbidden, to avoid antagonism; the greenhouse is ventilated properly; irrigation is proper [PDF3.p029.q03].
+- **Correction in Seolhyang and Keumhyang**: Ca(OH)2 at 1.125 mM (4.17 g per 50 L), MgCl2 at 0.375 mM (1.79 g per 50 L) and KCl at 1.25 mM (4.66 g per 50 L), drenched once every two weeks (PDF3 p30).
+- **Excess in strawberry**: rice straw and soil conditioner are applied; the amount used is reduced when fruit set is low; magnesium products are sprayed on the leaves; the fruit load is increased and fruiting is managed [PDF1.p060.q03].
+- **Reduced uptake under high humidity or cloudy days**: a fertilizer that contains Ca is applied; the amount of Ca mixed in as basal fertilizer before transplanting is increased; calcium chloride or calcium nitrate is applied to the leaves; measures are taken to lower the relative humidity or to raise the temperature so that transpiration is active [PDF2.p046.q03].
+
+## Quantitative criteria
+
+- **Normal content and critical level**: the plant holds 0.5 to 3% calcium, and the critical concentration for harvest is 0.7% [PDF2.p003.q07].
+- **Leaf analysis example**: calcium 1 to 2% [PDF2.p007.q01].
+
+## Antagonism and synergism
+
+- **Macronutrient cations**: the cations of the macronutrients are antagonistic to one another, and the optimal ratio is 4K : 2Ca : 1Mg [PDF3.p005.q04].
+- **Excess potassium**: excess potassium suppresses the uptake of nitrogen, calcium and magnesium [PDF2.p003.q08].
+- **Synergism with nitrate**: the uptake of Ca2+ or K+ increases when NO3- is absorbed [PDF2.p011.q01].
+- **Ammonium nitrogen**: the uptake of Ca is suppressed when the NH4-N concentration of the substrate is high; the allowable range of the NH4-N concentration of the substrate is 30 to 40 ppm, and it is checked whether the concentration lies above this level [PDF2.p046.q04].
+- **Magnesium**: when the Mg concentration of the substrate is high, the ratio of Ca to Mg in the root zone is adjusted so that it stays at 2:1 [PDF2.p046.q05].
+
+## Second sources
+
+- **Leaf blade range**: 0.6 to 1.3% before harvest [W451.q06] and 1.0 to 2.2% in the main harvest [W451.q17] in Albion, and 0.5 to 1.5% in Ontario [W454.q02]. They agree with the 0.5 to 3% of [PDF2.p003.q07] and with the example of 1 to 2% [PDF2.p007.q01]. North Carolina prints 0.1 to 1.5% [W450.q09], whose lower limit differs from all others.
+- **Course of the deficiency**: in Amaotome in water culture without calcium the roots began to rot 2 weeks after the start [W456.q11]; the report names blackened and rotten roots, browned tips of new leaves and calyx, and a brown sunken spot midway on the peduncle [W456.q01]. Healthy plants stood again about 1 month after calcium was supplied [W456.q12]. This agrees with the destroyed root tips and necrotic new leaves of [PDF3.p028.q02].
+- **Distribution**: calcium in old leaves and roots of the plants without calcium stood at 63 to 68% of the control [W456.q03], in new leaves at 11% and in flowers and fruit at 7% [W456.q13] [W456.q04]. The measurement supports the statement that calcium is not remobilized [PDF2.p016.q03].
+- **Position in the key**: young leaves with tip burn, distortion, exuded sap and necrotic margins, small hard deformed fruit and stunted roots [W455.q04]; this agrees with [PDF3.p017.q03].
+- **Tipburn and humidity**: the Ohio page calls tipburn a localized calcium deficiency of the fast growing shoot tip [W467.q01] and holds that suppressing the transpiration at night is more effective than raising the transpiration of the day [W467.q02], with misting to 95% relative humidity for at least 3 hours per night [W467.q03]. [PDF2.p016.q05] and [PDF2.p046.q01] name high relative humidity as a cause, and [PDF2.p046.q03] lowers it. The first sources speak of transpiration and name no time of day; the new source speaks of the night.
+- **Low night humidity in a Korean paper**: the station of Nonsan also names low night humidity among the causes of tipburn, from a cited trial of others [W464.q09].
+- **Guttation as an indicator**: plants that rarely show guttation typically show tipburn [W467.q06].
+- **Calcium in the root zone**: it is often sufficient, and a higher concentration in the solution does not solve tipburn [W467.q04]; the effect of foliar calcium is inconsistent [W467.q05]. This differs from the correction by fertilizer and by foliar calcium in [PDF2.p046.q03].
+- **Dry soil and transport**: a temporary drying of the soil easily causes the deficiency [W456.q05], in line with [PDF3.p001.q02]; growing points and fruit transpire little and depend on root pressure [W456.q06].
+- **Nitrogen fertilizer**: in soil culture of Seolhyang ammonium sulfate gave more tipburn than the other fertilizers [W464.q01]. Calcium nitrate tetrahydrate gave as little as the untreated control [W464.q02], and calcium nitrate decahydrate and a compound fertilizer gave much [W464.q07]. In a pot trial the acid fertilizer, half of whose nitrogen was ammonium, gave dried and deformed tips of new leaves, read as calcium deficiency [W463.q05]. Both agree with [PDF2.p046.q04]. In Akihime the uptake of calcium was not inhibited at 2.5 me/L ammonium nitrogen [W465.q02], which contradicts it.
+- **Soil pH**: low calcium in the leaf often goes with a low soil pH [W450.q17], in line with [PDF3.p027.q01].
+- **Calcium in the nursery of Seolhyang**: 4.6 of 10 mother plants without a calcium drench showed the deficiency [W728.q01]. A drench once a week
+  [W728.q03] of the mix of [W728.q04], which is the mix of PDF3 p30, or of a commercial calcium fertilizer clearly lowered the number
+  [W728.q08]; the commercial product did so more [W728.q02]. PDF3 p30 drenches once every two weeks.
+- **Runners**: the mix at an EC of 1.0 dS/m gave 170 cm of runners per mother plant against 117 cm in the untreated control [W728.q05]. An EC of 1.0 was
+  better than 0.6 [W728.q06].
+- **Acid root zone of Seolhyang**: in soil this cultivar often lowers the pH of its root zone below 5 within six weeks after planting [W728.q07],
+  which adds a cause to the low soil pH of [PDF3.p027.q01].
+- **Foliar calcium and firmness**: four sprays during ripening made the fruit of Sibilla about 66% firmer at 5 km/h [W729.q01] and had no
+  significant effect at 10 km/h [W729.q02]. The finding concerns the fruit and not tipburn, for which the effect is inconsistent [W467.q05]; see
+  [`foliar-feeding.md`](../foliar-feeding.md).
+- **Calcium in coir**: coir stores calcium during the crop, from 22 to 28 ppm when new to 130 to 159 ppm after it [W717.q11] [W717.q12].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p031-01`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p031-01.jpg)): Observation: small brown necrotic spots are scattered on the new leaves near the growing point of a strawberry and some leaf tips are browned, while the interveinal tissue mostly stays green. Ground: calcium is not remobilized, so necrosis appears at the tips and the margins of the new leaves (PDF2 p3; the image comes from the page on the calcium requirement of Seolhyang, PDF1 p31). Use for diagnosis: necrosis that appears first on the young leaves points to calcium (Ca, `NUT_CA`) deficiency.
+- **`PDF1-p031-02`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p031-02.jpg)): Observation: a dark green strawberry plant with extended runners (daughter plants); there is no distinct deficiency symptom. Ground: an image of the cultivation context that illustrates that the amount of calcium needed rises when many daughter plants form (PDF1 p31). Use for diagnosis: a reference for the condition of increased Ca demand (many daughter plants) more than a direct diagnostic signal.
+- **`PDF1-p031-03`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p031-03.jpg)): Observation: a single trifoliate leaf on a white background, a healthy green overall; the scattered dark dots appear to be contamination, and no feature of deficiency is clear. Ground: a control image of a normal leaf of Seolhyang (PDF1 p31); it is not an example of a deficiency symptom. Use for diagnosis: only as the baseline of a normal leaf (control).
+- **`PDF1-p031-04`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p031-04.jpg)): Observation: two longitudinal sections of a crown; the inner tissue is necrotic and discolored brown. Ground: under severe Ca deficiency the tissue of the growing point becomes necrotic, with reduced cell development of the new leaves and destruction of the root tips (PDF3 p28; the image comes from PDF1 p31). Use for diagnosis: necrosis inside the crown and the root tip points to deepened calcium (Ca, `NUT_CA`) deficiency.
+- **`PDF1-p060-01`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p060-01.jpg)): Observation: a strawberry plant on concrete extends runners; the leaves are mostly green and no distinct excess symptom is clear. Ground: the cultivation context of Ca excess, such as excessive liquid fertilizer that contains calcium and large drenches from the start (PDF1 p60). Use for diagnosis: a reference for the conditions that induce Ca excess; as a diagnostic signal on its own it is weak.
+- **`PDF1-p060-02`** ([image](../../../../assets/pdf_images/PDF1/PDF1-p060-02.jpg)): Observation: a potted plant of a high-concentration treatment marked "8.0 mM"; the leaves are a dull gray-green and the margins of the old leaves are discolored whitish. Ground: under Ca excess the margins of the old leaves turn white and the growth of leaves and stems falls (PDF1 p60). Use for diagnosis: whitening of the margins of the old leaves points to calcium (Ca, `NUT_CA`) excess.
+
+## Limits
+
+- The fruit symptom romanized as sugwa [PDF3.p028.q02] is not translated: the source word reads either as achene or as watery fruit, and the source does not tell which.
+- The token HH4 in the statement on the movement of calcium in the xylem sap [PDF3.p027.q01] is kept as the source text gives it; its reading is unverified.
+- The statements on the calcium requirement of Seolhyang (PDF1 p31) and on the correction in Seolhyang and Keumhyang (PDF3 p30) carry a page and no ground id.
+- The cited passage on the correction in Seolhyang and Keumhyang (PDF3 p30) is abridged between the three rates and the drench interval.
+- The uptake of calcium under ammonium is a conflict of sources: suppressed in [PDF2.p046.q04], not inhibited in Akihime [W465.q02]; see [`nitrogen-form-and-ammonium.md`](../nitrogen-form-and-ammonium.md).
+- The part of the relative humidity is stated in two directions: high humidity as a cause [PDF2.p046.q01] and humid nights as the remedy [W467.q03]. The time of day separates the two; no source of this unit measured both.
+- W728 belongs to the family of PDF2 and prints the mix of PDF3 p30, so it is no independent confirmation of either.
+- The text layer of W456 damages the value of 11% [W456.q04]; the printed figure settles it [W456.q13].

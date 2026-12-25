@@ -1,0 +1,14 @@
+id	locator	quote
+W491.q01	Introduction	Strawberry is highly sensitive to salinity with a low threshold of 1.0 dS m−1 for the electrical conductivity of the soil saturation extract
+W491.q02	Abstract	We evaluated five commercial cultivars under the ECiw of 0.7 (control), 1.0, 1.5, and 2.5 dS m−1, under field conditions for 240 days.
+W491.q03	Abstract	Increased ECiw increased Cl− in all tissues, while Na+ only increased in roots and petioles. Thus, toxic effects of salinity in leaves were attributed to Cl−, not Na+.
+W491.q04	Abstract	All cultivars had decreased fruit production, even when ECiw increased to 1.0 dS m−1.
+W491.q05	Table 6, mean fruit yield in Mg per ha; columns cultivar, ECiw 0.7, reduction at ECiw 2.5 in %, EC50 in dS/m of the irrigation water	‘Monterey’ | 45.2 | 59 | 1.90 | ‘Ventana’ | 44.4 | 62.6 | 1.68 | ‘Benicia’ | 41.9 | 54 | 2.09 | ‘San Andreas’ | 39.1 | 61 | 1.84 | ‘Albion’ | 29.6 | 38.2ns | 2.82
+W491.q06	Results and discussion, fruit production	the calculated ECe50 of our experiment corresponds to 3.04, 2.72, 3.36, and 4.48 dS m-1 for ‘Monterey’, ‘Ventana’, ‘San Andreas’, and ‘Albion’, respectively, and 5.42, 5.05, 5.74 and 7.0 dS m-1 using our measured ECe data.
+W491.q07	Abstract	can enable farmers to produce strawberries with irrigation water ECiw up to 1.5 dS m−1, although with some fruit yield loss.
+W491.q08	Introduction, results of Martinez-Barroso and Alvarez 1997	leaf Cl− concentrations of less than 1% and an electrical conductivity of the irrigation water (ECiw) of less than 2.0 dS m−1 did not produce toxicity symptoms on the cultivars studied
+W491.q09	Results and discussion, leaf damage	Strawberry plants developed a typical necrosis of older leaves (Fig. 1). We believe that this was a result of accumulation of Cl− in leaf hydathodes
+W491.q10	Results and discussion, plant survival	‘Albion’ had the highest survival rate (94%) at the highest salinity of irrigation water
+W491.q11	Results and discussion, plant survival	‘Monterey’ had the lowest survival (53%) at 2.5 dS m−1 (Table 4).
+W491.q12	Table 4, plant survival, note	Survival at ECiw = 0.7 dS m−1 is shown as relative survival of 100%.
+W491.q13	Table 6, mean fruit yield in Mg per ha with standard error; columns cultivar, ECiw 0.7, ECiw 1.0; different capital letters in a row mark a statistical difference	‘Monterey’ | 45.2 ± 4.6A | 32.6 ± 3.5AB | ‘Ventana’ | 44.4 ± 2.4A | 30.2 ± 1.3B | ‘Benicia’ | 41.9 ± 4.2A | 33.1 ± 1.6AB | ‘San Andreas’ | 39.1 ± 2.6A | 29.5 ± 2.1AB | ‘Albion’ | 29.6 ± 0.3A | 25.9 ± 2.8A

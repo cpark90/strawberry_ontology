@@ -1,3 +1,27 @@
-.claude/settings.local.json
-.claude/scheduled_tasks.lock
+# The agent channel and the runtime files of the harness are outside git (harness/README.md, R-01)
+harness/channel/
+harness/.watch-*
+harness/.wake-*
+harness/.check.log
+
+# Scratch work
+.scratch/
 __pycache__/
+*.pyc
+
+# Session-local settings and worktrees
+.claude/settings.local.json
+.claude/worktrees/
+
+# Bazel
+bazel-*
+user.bazelrc
+
+# The Rust tool farmdata: build output and local databases
+farmdata/target/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# The copy of a skill of the private repository docs-base; whether it is published is question D11.
+.claude/skills/document-authoring/

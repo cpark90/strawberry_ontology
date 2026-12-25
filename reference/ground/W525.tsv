@@ -1,0 +1,17 @@
+id	locator	quote
+W525.q01	introduction	Step controllers are not as sophisticated as computer control system, but they are also less expensive to install.
+W525.q02	introduction	Due to the smaller differential between the on and off points (+/- ½ to 1 degree F. for a controller vs. 4 to 8 degrees F. for a mechanical thermostat)
+W525.q03	introduction	For each 1 degree F. that the greenhouse is heated above the setpoint, energy usage increases 3%.
+W525.q04	controller advantages	The heating and cooling functions of the greenhouse are divided into stages; the controller steps between stages as conditions in the greenhouse change.
+W525.q05	controller advantages	The sensor is remote up to 100 feet and can be located among the plants, while the control box can be placed on an end wall or in the headhouse.
+W525.q06	how controllers work	It has two heating stages, a setpoint and two or four cooling stages.
+W525.q07	how controllers work	Equipment with motors that draw large amounts of power when starting require motor starters or contactors that are activated by the relay.
+W525.q08	optional features	Battery backup – stores settings in case of power failure.
+W525.q09	optional features	Override switches – desirable to allow manual control for special conditions, calibration or servicing equipment.
+W525.q10	optional features	Time delay between stages – a desirable feature to prevent rapid cycling of equipment.
+W525.q11	optional features	Aspirated sensor box – includes a small fan that draws air over the sensors to obtain an average temperature in the greenhouse.
+W525.q12	optional features	Ramping – controls the rate of change between day/night.
+W525.q13	optional features	Vent control – a unit that will provide variable vent opening is necessary for good cooling if your greenhouse has vents.
+W525.q14	optional features	Temperature sensitivity – accuracy should be between 1/2 to 1 degree F. for best control.
+W525.q15	optional features	Storage of data up to 7 days.
+W525.q16	optional features	Alarm activation – can be connected to a trouble alarm.

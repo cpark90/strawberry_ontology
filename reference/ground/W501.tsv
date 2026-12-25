@@ -1,0 +1,9 @@
+id	locator	quote
+W501.q01	Abstract	The dilution factors recommended for different textural classes ranged from 6.44 for clay soil to 12.29 for sandy soil
+W501.q02	Abstract	The dilution factor was inversely proportional to the cation exchange capacity of soil which reflected textural difference.
+W501.q03	p. 73, Table 2, dilution factor by texture (read on the page image)	Sand 12.29 | Sandy loam 11.03 | Silt loam 9.08 | Loam 9.30 | Silty clay loam 8.46 | Clay loam 7.36 | Clay 6.44
+W501.q04	p. 73, Table 2, note 2 (read on the page image)	DF = 14.752 - 0.481 × CEC
+W501.q05	p. 73 (read on the page image)	thus the dilution factor should be lower by 0.89(= 1.85 X 0.481) than the normal soils according to the equation.
+W501.q06	p. 71, Introduction (read on the page image)	EC1:5., which has been used to predict the ECe by simply multiplying the corresponding dilution ratio of 5 for 1:5 extract.
+W501.q07	p. 73, Table 2, range of the dilution factor in parentheses (read on the page image)	Sand (7.0~14.1) | Sandy loam (4.8~14.3) | Silt loam (2.4~12.9) | Loam (1.96~12.2) | Silty clay loam (1.96~11.7) | Clay loam (1.96~11.8) | Clay (1.96~10.2)
+W501.q08	p. 72, Table 1 and text (read on the page image)	Lee et al.(2000) reported the slope of 8.87 for laom soils and 5.87 for the silt loam soils.

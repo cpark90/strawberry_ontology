@@ -1,15 +1,25 @@
 ---
 type: term
-title: "배지 EC zone평균 (substrate EC zone mean)"
-category: "feature(관측 지표)"
-summary: "배지 전기전도도의 zone 평균(dS/m)"
+title: "Substrate EC zone mean"
+category: "feature"
+summary: "The mean of the substrate electrical conductivity over the zones (dS/m)"
 order: 9
 ---
+# Substrate EC zone mean
 
-# 배지 EC zone평균 (substrate EC zone mean)
+## Definition
 
-배지 EC zone평균(substrate EC, zone mean)은 배지 전기전도도(electrical conductivity)의 4개 zone
-평균(dS/m)이다. 고EC 진단(뿌리 발육 부진·칼슘부족·기형과)의 핵심 입력이다.
+The substrate EC zone mean is the mean (dS/m) of the substrate electrical conductivity over the four zones. It is the key input of
+the diagnoses of high EC: root development failure, calcium deficiency and deformed fruit.
 
-- 정규 id: `FT_REC` · 계산: `substrate_ec_ds_m` zone 평균 — `entities/features.md` §2.2.
-- 사용처: `rules/decision-tree.md`(R3a·R4 고EC 판정), 라벨 `LB_ROOT_EC_LOW`·`LB_ROOT_ECHIGH`.
+## Use
+
+- **Canonical id**: `FT_REC`.
+- **Computation**: the mean of `substrate_ec_ds_m` over the zones, stated in section 2.2 of
+  [`../entities/features.md`](../entities/features.md).
+- **Used in**: [`../rules/decision-tree.md`](../rules/decision-tree.md), in the rules `R3a` and `R4` for the judgement of high EC.
+- **Condition**: a low substrate EC and a high substrate EC are read from `FT_REC`.
+
+## Sources
+
+none

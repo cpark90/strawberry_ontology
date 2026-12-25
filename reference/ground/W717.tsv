@@ -1,0 +1,21 @@
+id	locator	quote
+W717.q01	Table 4, means of the growing period; columns substrate, NO3, PO4, K, Ca, Mg, Na, Zn, Fe in ppm	PP | 130za | 19.1ay | 53.5bc | 112a | 45.9a | 34.8a | 0.39a | 1.77a
+W717.q02	Table 4, means of the growing period; columns substrate, NO3, PO4, K, Ca, Mg, Na, Zn, Fe in ppm	RW | 126a | 7.14b | 45.4c | 130a | 42.1ab | 32.2a | 0.34a | 1.04b
+W717.q03	Table 4, means of the growing period; columns substrate, NO3, PO4, K, Ca, Mg, Na, Zn, Fe in ppm	D50 | 69.9c | 7.43b | 59.9ab | 81.7b | 30.6c | 32.0a | 0.41a | 0.49c
+W717.q04	Table 4, means of the growing period; columns substrate, NO3, PO4, K, Ca, Mg, Na, Zn, Fe in ppm	D100 | 98.5b | 10.8b | 65.9a | 66.8b | 35.9bc | 37.3a | 0.34a | 0.51c
+W717.q05	Results, drainage after transplanting, EC	딸기재배기간 동안 배액의 평균 EC는 0.5-2.3dS·m-1 범위였고 배지별 EC는 PP(1.44dS·m-1) > RW(1.33dS·m-1) > D100(1.16dS·m-1) > D50(1.04dS·m-1)
+W717.q06	Results, drainage after transplanting, pH	RW, D50, D100 배지에서 평균 6.3-6.4 수준으로 배지간 유의차가 없었고 적정범위를 보였으나 PP 배지의 배액 평균 pH는 3.5로 매우 낮았다
+W717.q07	Materials and methods, experiment 2	정식 초기에는 EC 0.6dS·m-1, pH 5.8 수준으로, 정식 2주후에는 EC 0.8dS·m-1, pH 5.8로, 정식 56일 후에는 EC 1.0dS·m-1, pH 6.0으로, 정식 154일 후에는 EC 1.2dS·m-1, pH 6.0으로
+W717.q08	Materials and methods, experiment 2	1일 6회, 1회 40-50mL씩 하루 250-300mL을 공급하여
+W717.q09	Table 1, nutrient solution; columns NO3-N, NH4-N, P, K, Ca, Mg, SO4 in ppm	98.0 | 10.5 | 22.6 | 97.8 | 90.2 | 30.4 | 40.1
+W717.q10	Results, substrate and plant after the culture	재배기간 동안 코이어 배지에서 K과 Na은 배액으로 지속적으로 용탈된 것으로 보이고 Ca과 Mg은 지속적으로 배지 내 축적된 것으로 보인다
+W717.q11	Table 2, never-used substrate, RDA method; columns substrate, K, Ca, Mg, Na in ppm	D50 | 208.7a | 21.74ab | 22.88b | 132.8a | D100 | 286.0a | 27.58b | 50.76a | 112.8a
+W717.q12	Table 5, substrate at the final harvest, RDA method; columns substrate, K, Ca, Mg, Na in ppm	D50 | 59.40a | 130.0a | 61.85b | 12.92b | D100 | 66.38a | 159.0a | 79.16a | 26.460a
+W717.q13	Results, substrate and plant after the culture	코이어 배지에 축적된 다량의 Ca과 Mg이 식물체 내 K 흡수를 저해한 것으로 판단된다
+W717.q14	Results, drainage before transplanting	배지의 pH와 EC가 안정화되기까지는 약 10일이 소요되었다
+W717.q15	Materials and methods, measurements	배액구에서 매일 관수 종료 후 30분경 수집한 것을 사용하였다
+W717.q16	Materials and methods, measurements	배액의 EC와 pH는 2일간격으로 휴대용 EC/pH측정기(HI9813-6N, HANNA, USA)로 측정하였고
+W717.q17	Materials and methods, cultivation	배액이 햇빛에 노출되어 성분변화와 증발되는 것을 막기 위하여 플라스틱 통 뚜껑에 구멍을 뚫어 호스가 관통하도록 한 뒤 뚜껑은 항상 덮어두었다
+W717.q18	Table 7, fruit from the second cluster; columns substrate, diameter mm, length mm, weight g	PP | 26.21b | 28.91b | 6.76c | D100 | 28.55a | 32.70a | 9.50a
+W717.q19	Table 6, leaf at the final harvest; columns substrate, T-N %, P2O5 %, K ppm	PP | 1.263za | 1.556aby | 106.2a | RW | 2.135a | 1.305b | 91.18b | D50 | 1.852a | 1.815a | 89.11b | D100 | 1.733a | 1.426ab | 84.61b
+W717.q20	Conclusion	지속적으로 안정적인 재사용을 위해서는 배양액 조성 시 K, Ca, Mg 이온 농도에 대한 보정이 필요할 것으로 생각된다

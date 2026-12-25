@@ -1,27 +1,89 @@
 ---
 id: PHY_LEAF_CURL
 type: knowledge
-title: "축엽 (leaf curl)"
+title: "Leaf curl"
 status: draft
+domain: physiological
+sources: [PDF1, W485, W489, W731, W742]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us]
 ---
-# physiological/leaf-curl (draft)
+# Leaf curl
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 축엽 장해  [PHY_LEAF_CURL]
-- **증상 (PDF1 p68)**: `질소질 과다 흡수로 신엽이 진한 녹색을 띠게 된다` · `잎이 아래로 굽어지면서 위축됨` · `잎이 극히 작아진다` · `생장점이 없어지기도 한다` · `잎이 접히고 각이 선다` · `과실은 얼룩무늬 생김, 기형`.
-- **발생원인 (PDF1 p68)**: `암모니아태 비료(아미노산)를 녹여 초기 다량관수시 발생한다` · `재배환경이 저온단일 심함` · `토양 산도가 pH5.5 이하이고 질소질 많을 때 다발생` · `고농도 질소질 영양제 살포시` · `유박비료, 질소질기비를 과다시용하여 꾸준히 흡수됨` · `저온에서 질소질 추비량 과다시`. (PDF1 p47) `퇴비, 유박과다 살포시 축엽증상이 지속적 발생` · `기온과 지온낮으면 축엽현상이 심해진다` · `3-4월 광합성양분이 과실로 이동을 못하면 엽색이 진해지고 영양과다에 의한 축엽이 발생함`. (PDF1 p27 염류장해) `엽색이 진녹색으로 변하며 축엽이 된다`.
-- **관리/대책 (PDF1 p68)**: `수광상태가 좋도록 2-3중 권취함` · `보온후 또는 겨울철 지온관리함` · `균형시비, 완숙퇴비사용함` · `초기 뿌리발근에 유의함` · `생육초기 질소액비 시용금물` · `붕산, 마그네슘제 엽면살포함` · `미리근알파, 미붕탄 관주처리함`.
-- **관련 수치 (PDF1 p68)**: `토양 산도가 pH5.5 이하이고 질소질 많을 때 다발생`.
+Leaf curl is a disorder in which an excessive uptake of nitrogen turns the new leaves dark green and the leaves bend downward and shrink (PDF1 p68). It occurs frequently when the soil acidity is pH 5.5 or below and nitrogen is abundant (PDF1 p68). Leaf curl becomes more severe when the air temperature and the soil temperature are low (PDF1 p47).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Leaf color**: through an excessive uptake of nitrogen the new leaves take on a dark green color (PDF1 p68).
+- **Bending**: the leaves bend downward and shrink (PDF1 p68).
+- **Leaf size**: the leaves become extremely small (PDF1 p68).
+- **Growing point**: the growing point sometimes disappears (PDF1 p68).
+- **Folding**: the leaves fold and form angles (PDF1 p68).
+- **Fruit**: the fruit develops a mottled pattern and is deformed (PDF1 p68).
 
-- `PDF1-p027-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p027-01.jpg) — **관찰**: 뿌리 대부분이 갈변·괴사한 근권, 건전한 흰 뿌리는 거의 없음. **근거**: 염류장해 — `엽색이 진녹색으로 변하며 축엽이 된다`의 근권 상해 원인 (PDF1 p27). **진단 활용**: 염류장해에 의한 근권 상해 → 진녹색·축엽 유발의 배경 신호.
-- `PDF1-p047-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p047-01.jpg) — **관찰**: 검은 멀칭 위 딸기, 화방 봉오리 일부 갈변, 잎은 녹색. **근거**: `기온과 지온낮으면 축엽현상이 심해진다` 페이지(냉해·저온) (PDF1 p47). **진단 활용**: 저온 정황 — 축엽과 동반하는 저온 스트레스(다소 일반적, ambiguous).
-- `PDF1-p047-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p047-02.jpg) — **관찰**: 관부 중심의 생장점이 흑갈색으로 고사. **근거**: p47 저온·냉해 생육이상 (PDF1 p47). **진단 활용**: 저온 스트레스 신호 — 축엽 특이 증상은 아님(ambiguous).
-- `PDF1-p047-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p047-03.jpg) — **관찰**: 군락 잎이 담황록색으로 변하고 컵 모양으로 오므라들며 말림. **근거**: `기온과 지온낮으면 축엽현상이 심해진다`·`엽색이 진해지고 축엽 발생` (PDF1 p47). **진단 활용**: 저온·영양과다 축엽의 잎 말림 신호.
-- `PDF1-p047-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p047-04.jpg) — **관찰**: 잎 가장자리가 갈색으로 괴사하고 엽맥 사이가 황록색. **근거**: p47 저온·지온저하 엽색·생육이상 (PDF1 p47). **진단 활용**: 저온 근권 스트레스 — 변연 괴사(축엽과는 별개 신호, ambiguous).
-- `PDF1-p068-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p068-01.jpg) — **관찰**: 생장점의 신엽이 진녹색으로 작게 말리고 아래로 굽으며 위축, 일부 소엽 기형. **근거**: `신엽이 진한 녹색을 띠게 된다`·`잎이 아래로 굽어지면서 위축됨`·`잎이 극히 작아진다` (PDF1 p68). **진단 활용**: 질소 과다흡수 축엽(leaf curl)의 전형 신호.
-- `PDF1-p068-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p068-02.jpg) — **관찰**: 진녹색 잎이 컵 모양으로 말리고 접혀 각이 서 있음. **근거**: `잎이 접히고 각이 선다`·`질소질 과다 흡수로 신엽이 진한 녹색` (PDF1 p68). **진단 활용**: 질소 과다 축엽 — 잎 접힘·각 신호.
+## Causes
+
+- **Ammonium fertilizer**: the disorder occurs when ammonium-form fertilizer (amino acid) is dissolved and irrigated in a large amount in the early period (PDF1 p68).
+- **Low temperature and short days**: the cultivation environment is one of severe low temperature and short days (PDF1 p68).
+- **Soil acidity and nitrogen**: the disorder occurs frequently when the soil acidity is pH 5.5 or below and nitrogen is abundant (PDF1 p68).
+- **Nitrogen spray**: the disorder occurs when a nitrogen nutrient product of high concentration is sprayed (PDF1 p68).
+- **Oil cake and basal nitrogen**: oil cake fertilizer and nitrogen basal fertilizer are applied in excess and are absorbed steadily (PDF1 p68).
+- **Topdressing at low temperature**: the disorder occurs when the amount of nitrogen topdressing is excessive at low temperature (PDF1 p68).
+- **Compost and oil cake**: the symptom of leaf curl occurs persistently when compost and oil cake are applied in excess (PDF1 p47).
+- **Air and soil temperature**: leaf curl becomes more severe when the air temperature and the soil temperature are low (PDF1 p47).
+- **March and April**: when the photosynthetic nutrients cannot move to the fruit in March and April, the leaf color darkens and leaf curl through excess nutrition occurs (PDF1 p47).
+- **Salt injury**: under salt injury the leaf color turns dark green and the leaves curl (PDF1 p27).
+
+## Management
+
+- **Light**: the second and third layers are rolled up so that the interception of light is good (PDF1 p68).
+- **Soil temperature**: the soil temperature is managed after the start of heat retention and in winter (PDF1 p68).
+- **Fertilization**: fertilization is balanced, and fully matured compost is used (PDF1 p68).
+- **Rooting**: attention is paid to early rooting (PDF1 p68).
+- **Nitrogen liquid fertilizer**: the application of nitrogen liquid fertilizer in early growth is prohibited (PDF1 p68).
+- **Foliar spray**: boric acid and a magnesium product are applied as a foliar spray (PDF1 p68).
+- **Drench**: the source lists two products for drenching (PDF1 p68); a product name is a regulated fact and is checked against the register of the country before use.
+
+## Quantitative criteria
+
+- **Soil acidity**: the disorder occurs frequently when the soil acidity is pH 5.5 or below and nitrogen is abundant (PDF1 p68).
+
+## Second sources
+
+- **Direction of the curl**: PDF1 p68 describes leaves that bend downward with a dark green color under excess nitrogen. The second sources describe leaves that curl upward, which is a different symptom and no contradiction.
+- **Upward curl by calcium**: a lack of calcium lets the leaf expand improperly and curl upward; uneven irrigation is the usual cause, not a shortage of calcium [W489.q01]. The link with [tip-burn.md](tip-burn.md) agrees with PDF3 p28, cited there, on leaves that bend upward in young plants.
+- **Boron**: its deficiency gives asymmetrical, curled leaves [W489.q02].
+- **Hormonal herbicides**: 2,4-D, clopyralid and dicamba curl or crinkle the leaves as the first symptom [W489.q03], and 2,4-D twists the petioles [W485.q08].
+- **Dose of the hormonal herbicides**: at half the field rate dicamba deformed the leaves more than 2,4-D [W742.q05], and the deformation by 2,4-D had almost gone after 56 days [W742.q06].
+- **Gas of a heater**: in greenhouse vegetables ethylene curls leaves and petioles downward [W731.q03], and oxides of nitrogen at a low level curve the leaf margins downward and darken the leaves [W731.q06]. The signs resemble those of PDF1 p68, so the heater is checked before excess nitrogen is concluded; this step is a note of this unit. See [gas-injury-in-closed-houses.md](gas-injury-in-closed-houses.md).
+- **Green petal disease**: the leaves curl upward, the petals stay green and the fruit does not ripen [W489.q05].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p027-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p027-01.jpg)): Observation: a root zone in which most roots are browned and necrotic; there are almost no healthy white roots. Ground: salt injury; the injury of the root zone that causes the leaf color to turn dark green and the leaves to curl (PDF1 p27). Use for diagnosis: injury of the root zone through salt injury, a background signal of what induces dark green color and leaf curl.
+- **`PDF1-p047-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p047-01.jpg)): Observation: a strawberry on black mulch; some buds of the flower cluster are browned, and the leaves are green. Ground: the page on cold injury and low temperature, which states that leaf curl becomes more severe when the air temperature and the soil temperature are low (PDF1 p47). Use for diagnosis: circumstances of low temperature; the low-temperature stress that accompanies leaf curl (rather general, ambiguous).
+- **`PDF1-p047-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p047-02.jpg)): Observation: the growing point in the center of the crown is dead and dark brown. Ground: growth abnormality through low temperature and cold injury (PDF1 p47). Use for diagnosis: a signal of low-temperature stress; it is not a symptom specific to leaf curl (ambiguous).
+- **`PDF1-p047-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p047-03.jpg)): Observation: the leaves of the stand turn a pale yellowish green, close up into the shape of a cup and roll. Ground: leaf curl becomes more severe when the air temperature and the soil temperature are low; the leaf color darkens and leaf curl occurs (PDF1 p47). Use for diagnosis: a signal of the rolling of leaves in leaf curl through low temperature and excess nutrition.
+- **`PDF1-p047-04`** ([image](../../../assets/pdf_images/PDF1/PDF1-p047-04.jpg)): Observation: the leaf margins are necrotic and brown, and the interveinal tissue is yellowish green. Ground: abnormality of leaf color and growth through low temperature and reduced soil temperature (PDF1 p47). Use for diagnosis: low-temperature stress of the root zone; necrosis of the margin, a signal separate from leaf curl (ambiguous).
+- **`PDF1-p068-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p068-01.jpg)): Observation: the new leaves at the growing point are dark green, rolled small, bent downward and shrunken; some leaflets are deformed. Ground: the new leaves take on a dark green color; the leaves bend downward and shrink; the leaves become extremely small (PDF1 p68). Use for diagnosis: the typical signal of leaf curl through an excessive uptake of nitrogen.
+- **`PDF1-p068-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p068-02.jpg)): Observation: dark green leaves are rolled into the shape of a cup and folded so that they form angles. Ground: the leaves fold and form angles; through an excessive uptake of nitrogen the new leaves are dark green (PDF1 p68). Use for diagnosis: leaf curl through excess nitrogen; the signal of folded leaves and angles.
+
+## Limits
+
+- The source names the two products for drenching by trade name (PDF1 p68); the trade names are not rendered in this unit.
+- The source gives ammonium-form fertilizer with the gloss amino acid in parentheses (PDF1 p68); the relation between the two terms is not explained by the source.
+- The statement on rolling up (PDF1 p68) names the second and third layers only; they are read as the second and third film layers of the greenhouse, which the units [overgrowth.md](overgrowth.md) and [cold-injury.md](cold-injury.md) name.
+- The uses for diagnosis of the images `PDF1-p047-01`, `PDF1-p047-02` and `PDF1-p047-04` are marked ambiguous.
+- The statements carry a page and no ground id.
+- The signs of the gases were described on greenhouse vegetables and not on strawberry.
+- No second source was found for the downward bending under excess nitrogen and for the pH of 5.5 or below that PDF1 p68 names.

@@ -1,0 +1,21 @@
+id	locator	quote
+W552.q01	2.1 Experimental greenhouse	east–west oriented and single-span greenhouses covered with polyethylene (PE) films
+W552.q02	2.1 Experimental greenhouse	a width of 7 m, a height of about 3 m, a length of 70 m, and a growing area of about 500 m2. This strawberry farm consisted of three greenhouses
+W552.q03	2.1 Experimental greenhouse	The P-band used for ventilation is a system that determines the window opening (%) by calculating the ventilation load through the external temperature, wind direction, wind speed, and solar radiation
+W552.q04	2.1 Experimental greenhouse	a total of six windows, which were three top windows and three side windows
+W552.q05	2.2 Control method	the output value was the predicted inside temperature after 30 min
+W552.q06	2.2 Control method	The logic determining window opening for ventilation used the momentum-based gradient descent method by setting a node with a separate sub-routine that calculates the difference between temperature change after 30 min and the target temperature.
+W552.q07	2.4 Field test	the P-band algorithm, which is a kind of proportional parameter that determines the opening angle of the window according to an excess of the desired temperature
+W552.q08	5 Conclusions	Comparing the predicted and measured temperature yielded an R2 of 0.99 and an RSME 0.78 °C in the validation samples; comparing changes in temperature yielded an R2 of 0.94 and an RMSE 0.19 °C.
+W552.q09	3 Results, simulation of 11 May	While the overall RMSE between the target ventilation temperature and the actual measured temperature during the day was ~2.50 °C, this was improved (1.54) with better ventilation control performance when the proposed method was used.
+W552.q10	5 Conclusions	used in a field experiment for six days by comparing two greenhouses driven by conventional control logic and the developed control logic; a comparison of the results showed RMSEs of 3.01 °C and 2.45 °C, respectively
+W552.q11	3 Results	the proposed method adjusted windows more frequently or precisely than the conventional controller
+W552.q12	4 Discussion	P-band-based control logic is mainly used in commercialized greenhouse controllers [34] and requires users to input many setting values for optimal environmental conditions, which is not easy for growers
+W552.q13	4 Discussion	In Raspberry Pi, this took 1100 ± 125 ms while using 100% of the CPU, meaning that environmental monitoring and server data transfer could not be performed at the same time.
+W552.q14	2.1 Experimental greenhouse	The accumulated data were obtained by operating a P-band control logic for two months, which had all of the environmental information and control history from March 2018 to May 2018.
+W552.q15	1 Introduction	The most realistic control algorithms are based on proportional–integral–derivative logic, but it is difficult to apply this effectively in complex systems such as greenhouses because the relevant coefficients must be tuned
+W552.q16	4 Discussion	several windows (Figure 10a). This is because a simple linear algorithm makes a decision to open the window in response to a sharp rise in temperature at this time.
+W552.q17	2.2 Control method	The model used 15 input variables divided between the data obtained from the sensors and the current controller history.
+W552.q18	4 Discussion	the actual temperature decreased sharply between 6 AM and 7 AM, caused by low-temperature air entering the greenhouse
+W552.q19	4 Discussion	A server computer was installed in the field due to the overloading of the Raspberry Pi-based micro-controller.
+W552.q20	4 Discussion	the neural network-based prediction model and control logic yield better control signals only in the greenhouse where training was conducted

@@ -1,23 +1,46 @@
 ---
 id: NUT_CO
 type: knowledge
-title: "코발트 (Co)"
+title: "Cobalt (Co)"
 status: draft
+domain: nutrients
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Cobalt (Co)
 
-# nutrients/micro/Co (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Cobalt is a non-essential, beneficial trace element kept here for reference. A trace of cobalt is known to act like a growth hormone or to promote oxidative metabolism [PDF2.p006.q03], and cobalt is recognized as a constituent of vitamin B12 [PDF2.p006.q04]. The average cobalt content of angiosperms is about 0.48 mg/kg [PDF2.p006.q06].
 
-## 코발트 (Co)  [entity id: NUT_CO]  (비필수 · 미량 유익원소, 참고)
+## Role
 
-- **역할/기능**: PDF2 p6: "미량의 코발트 그 자체가 생장호르몬과 비슷한 작용을 하거나 산화적 대사과정에서 코발트가 촉진역할을 하는 것으로 알려져 있다."; PDF2 p6: "비타민 B12의 구성성분으로 코발트가 필요한 것으로 인정되고 있다."; PDF2 p6: "분자상 질소를 고정하는 남조류는 코발트 요구성이 있고, 콩과식물의 공생적 질소고정에도 코발트의 효과를 인정하고 있다."
-- **정량기준**: PDF2 p6: "피자식물(속씨식물)의 평균 코발트 함량은 0.48mg/kg 정도이다."
-- **결핍·과잉·교정·길항**: 근거 없음.
-- (주: 요청 대상 목록에는 없으나 reference에 미량원소로 grounded 서술이 있어 참고용으로 포함. 딸기 재배 필수 미량원소는 아님.)
+- **Hormone-like action**: a trace of cobalt is known to act by itself in a way similar to a growth hormone, or to play a promoting role in oxidative metabolic processes [PDF2.p006.q03].
+- **Vitamin B12**: cobalt is recognized as necessary as a constituent of vitamin B12 [PDF2.p006.q04].
+- **Nitrogen fixation**: the blue-green algae that fix molecular nitrogen require cobalt, and an effect of cobalt is also recognized in the symbiotic nitrogen fixation of legumes [PDF2.p006.q05].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Quantitative criteria
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Content**: the average cobalt content of angiosperms is about 0.48 mg/kg [PDF2.p006.q06].
 
-- `PDF2-p006-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg) — **관찰**: 딸기 삼출엽(trifoliate leaflet) 한 장의 근접 사진. 엽맥은 녹색을 유지하고 엽맥 사이가 옅은 황록색을 띠는 경미한 엽맥간황화(interveinal chlorosis) 경향만 있고, 괴사·반점·기형은 없다. **근거**: 이 이미지는 코발트(Co)를 비롯한 비필수·미량 유익원소를 다루는 PDF2 p6 개요 페이지의 일반 삽화다. 이 문서에서 Co는 결핍·과잉 증상 근거가 없는 비필수 원소로 정리돼 있어, 이 이미지가 예시하는 Co 특이 증상은 존재하지 않는다(PDF2 p6). **진단 활용**: Co 진단용 시각 지표가 아니다(개요 삽화). 이미지 기반 Co 결핍/과잉 판정에는 사용하지 않는다.
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF2-p006-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)
+  - **Observation**: a close-up photograph of one trifoliate strawberry leaf. The veins stay green and the areas between the veins are pale yellowish green, so that only a slight tendency to interveinal chlorosis shows; there is no necrosis, spot or malformation.
+  - **Ground**: this image is a general illustration of the overview page PDF2 p6, which treats cobalt (Co) and other non-essential, beneficial trace elements. In this unit Co is a non-essential element with no ground for deficiency or excess symptoms, so no symptom specific to Co exists that this image illustrates (PDF2 p6).
+  - **Use for diagnosis**: the image is not a visual indicator for the diagnosis of Co, because it is an overview illustration. It is not used for judging Co deficiency or excess from images.
+
+## Limits
+
+- No source for deficiency, excess, correction or antagonism of cobalt.
+- Cobalt is included for reference because the source holds grounded statements on it as a trace element; it is not an essential micronutrient of strawberry cultivation.
+- The only image of the cited page is a general illustration and shows no symptom specific to cobalt.

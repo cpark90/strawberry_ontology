@@ -1,0 +1,7 @@
+id	locator	quote
+W310.q01	Strawberry Diseases	The spores are wind- and splash-dispersed, and the fungus requires free moisture (>6h of LW) and temperatures between 60°F and 72°F to infect and sporulate.
+W310.q02	Strawberry Diseases	Its development is favored by temperatures greater than 65°F and wet weather (>12h of Leaf Wetness – LW).
+W310.q03	Introduction	Our results have shown that fungicide applications could be reduced by half in some years by following the recommendations of the system without affecting disease control, fruit quality, and yield.
+W310.q04	The Strawberry Advisory System > Disease Simulation Outputs	Each line in the table contains the date, number of uninterrupted hours of leaf wetness, temperature in degrees Fahrenheit and Celsius, disease infection index (0-1), and a respective description of disease level (Low risk, Moderate risk, or High risk).
+W310.q05	The Strawberry Advisory System > Fungicide Spray Recommendations	In this case, the recommendation is based on a set of rules that take into account previous fungicide applications and the current stage of development of the crop since bloom is the most critical stage.
+W310.q06	Strawberry Diseases	In Florida, control for anthracnose and Botrytis fruit rots was based on preventive weekly applications of fungicides throughout the season.

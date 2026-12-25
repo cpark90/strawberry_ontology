@@ -1,42 +1,183 @@
 ---
 id: SUB_PH
 type: knowledge
-title: "배지 pH (substrate pH)"
+title: "Substrate pH"
 status: draft
+domain: substrate
+sources: [PDF1, PDF2, PDF3, W175, W187, W317, W495, W496, W497, W498, W499, W500, W508, W509]
+agreement: [PDF2, W509]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, jp]
+relations:
+  related_to: [SUB_LIMING_SULFUR_AND_ORGANIC_MATTER, SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION, CROP_HYDROPONIC_PH_AND_DRAINAGE_MONITORING]
 ---
-# substrate/ph (draft)
+# Substrate pH
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## pH(산도)  [entity id: SUB_PH]
+The optimum pH range of a lightweight substrate is about 5.6 to 6.3, which is 0.5 to 1.0 lower than that of mineral soil
+[PDF2.p012.q02]. When the pH leaves the adequate range toward acid or alkaline, the availability of the micronutrients to the
+plant changes and a state of deficiency or of excess follows [PDF2.p011.q06]. The unit holds the definition of pH, the adequate
+range, the relation between pH and nutrient availability, the alkalinity of the irrigation water, and the measures against high
+and against low pH, including the pH management by period for the strawberry in elevated cultivation [PDF1.p039.q03].
 
-- **정의/기준** — PDF2 p11: "pH의 범위는 0~14이며, H+ 이온의 수와 OH- 이온의 수가 균형을 이루는 pH 값인 7에서 중성이다 … pH는 H+ 이온 농도 역수의 로그값이므로 pH 5는 pH 6보다 H+ 이온농도가 10배 더 높은 산성이고, pH 4는 pH 6에 비해 H+ 이온농도가 100배 높아 더 강산성인 토양 반응을 나타낸다."
+## Definition
 
-- **정량기준(적정 범위, 경량상토)**:
-  - PDF2 p12: "경량상토의 최적 pH 범위는 무기질 토양보다 0.5~1.0이 낮은 5.6~6.3 정도이다."
-  - PDF2 p12: "pH가 상승함에 따라 상토에 존재하는 인, 철, 망간 그리고 붕소의 가용성이 급격하게 감소된다 … 경량상토의 pH를 무기질 토양의 pH보다 월등히 낮은 5.6~6.3 정도로 유지하는 것이 바람직하다."
-  - PDF2 p11: "많은 식물은 pH 4에서 pH 8에 이르는 광범위한 수소이온 농도에서 생장할 수 있다"(단, 적정범위 이탈 시 미량원소 유효성 변화).
-  - **딸기 특이 pH 기준** — PDF1 p39("시기별 pH관리", 고설재배 급액관리): "그러므로 pH는 6을 기준으로 관리한다." PDF2 p12의 경량상토 일반 최적범위(5.6~6.3)와 정합적이나 출처가 다르다(PDF1은 딸기 고설재배 실무, PDF2는 경량상토 일반).
+- **Scale**: the range of pH is 0 to 14, and the reaction is neutral at 7, the pH value at which the number of H+ ions and the
+  number of OH- ions are in balance. Because pH is the logarithm of the reciprocal of the H+ ion concentration, pH 5 is more acid
+  than pH 6, with an H+ ion concentration 10 times higher, and pH 4 shows a more strongly acid soil reaction, with an H+ ion
+  concentration 100 times higher than pH 6 [PDF2.p011.q04].
 
-- **문제/장해(pH ↔ 양분 유효성)**:
-  - PDF2 p11: "pH가 적정범위를 벗어나 산성 또는 알칼리성으로 변할 경우 미량원소의 식물 이용성이 변하여 결핍 또는 과잉상태로 변한다."
-  - **pH 높을 때** — PDF2 p12: 인·철·망간·붕소 가용성 급감(위 인용); 관개수 알칼리도 과다 시 "Fe 등 미량원소의 결핍 원인"(PDF2 p32).
-  - **pH 낮을 때** — PDF2 p32: 알칼리도 50mg/L 이하로 관개수 완충력 부족 시 "상토의 pH가 5.5 이하로 낮아질 위험이 있으며, pH가 너무 낮을 경우 Ca이나 Mg 등의 결핍 원인이 된다."
-  - 원소 예외 — PDF2 p4~5: 몰리브덴은 "결핍이 산성토양에서 나타나기 쉽다 … pH가 높을 때 몰리브덴의 흡수량이 증가"(Fe·Mn·Zn·Cu·B와 반대 경향).
+## Adequate range
 
-- **관개수 알칼리도**:
-  - 정의 — PDF2 p32: "알칼리도는 물 속에 용해되어 있는 중탄산(HCO3-), 탄산(CO3 2-) 및 수산기(OH-)의 총합에 의해 결정되며, 물의 pH 변화에 대하여 완충작용을 한다."; PDF3 p9: "주 함유 성분은 중탄산 이온임(HCO3)- · 알칼리성이 강한 물로 관수할 경우 pH가 계속 상승함."
-  - 적정치 — PDF2 p32: "원예작물의 육묘를 위한 관개수의 적정 알칼리도는 60~80mg/L이며, 알칼리도가 50mg/L 이하로 낮을 경우 상토의 pH가 5.5 이하로 낮아질 위험이 있으며 …"
-  - PDF2 p32: "관개수의 알칼리도가 상토의 근권부 pH 변화에 가장 큰 영향을 미치는 중요한 요인인데, 관개수의 알칼리도가 높을수록 상토의 근권부 pH를 더 빨리 상승시킨다."
+- **Lightweight substrate**: the optimum pH range of a lightweight substrate is about 5.6 to 6.3, which is 0.5 to 1.0 lower than
+  that of mineral soil [PDF2.p012.q02].
+- **Reason for the lower range**: as the pH rises, the availability of the phosphorus, iron, manganese and boron present in the
+  substrate decreases sharply; it is desirable to keep the pH of a lightweight substrate at about 5.6 to 6.3, far lower than the
+  pH of mineral soil (PDF2 p12).
+- **Range of growth**: many plants can grow over a wide range of hydrogen ion concentration, from pH 4 to pH 8
+  [PDF2.p011.q05]; outside the adequate range, however, the availability of the micronutrients changes.
+- **Criterion for the strawberry**: under the heading of pH management by period [PDF1.p039.q03], in the management of the supply
+  solution of elevated cultivation, the source states that the pH is therefore managed with 6 as the standard (PDF1 p39). This
+  agrees with the general optimum range of a lightweight substrate of PDF2 p12 (5.6 to 6.3), but the sources differ: PDF1 is the
+  practice of elevated strawberry cultivation and PDF2 treats lightweight substrates in general.
 
-- **관리/교정**:
-  - pH 변화 요인 — PDF2 p31: "상토 조제과정에서 기비로 혼합된 석회와 관개수의 알칼리도가 상토의 pH에 가장 큰 영향을 미친다." 재료: 피트 강산성·펄라이트/버미큘라이트 약알칼리성(PDF2 p31). 비료: "암모늄태질소의 비율이 높은 비료는 … pH를 낮춘다. 질산태질소의 비율이 높은 비료는 … pH를 상승시킨다"(PDF2 p32, PDF3 p10).
-  - **pH 상승 원인 보강** — PDF3 p8: 관개수 알칼리도 과다·알칼리성 비료(질산태 비율 높음)·작물 자체의 pH 상승·기비 석회질 과다에 더해, **혼합상토의 완충력(buffering capacity)이 너무 낮아** 알칼리도·염기성 비료에 의한 pH 상승을 막지 못하는 경우, 그리고 **pH미터 고장**으로 측정값 오류가 pH 이상으로 오인되는 경우도 원인 후보로 점검한다.
-  - **pH 높을 때 대처** — PDF2 p32/p36, PDF3 p11: ① 관비 질소를 질산태→암모늄태로 바꿈, ② 관개수 최종 pH를 5.8(대략 1.5~2.0 meq/L 알칼리도)로 산성화, ③ 철분비료 관주(Fe-EDDHA 37.4g/100L, Fe-DTPA 37.4g/100L, 또는 FeSO4·7H2O 30~60g/100L) 후 물 살수로 엽소 방지, ④ 관개수 pH를 계속 5.8로 조절. 반복 상승 시: 암모늄 산성비료 위주 시비, 원수 pH 5.1(대략 0.75~1.0 meq/L 알칼리도)로 조절, 기비 석회 감량. ⑤ 강한 산성화가 필요하면 — PDF3 p12: **황산알루미늄 또는 황산철을 관비**한다(농도 47.1g/100L 물, 관수량 120cc/1000cc 상토 기준).
-  - **딸기 시기별 pH 변동 요인·대응(고설재배)** — PDF1 p39: "시기별·수질별 pH 변화가 많이 생긴다." 방향성 — "산성이 될수록 칼슘·마그네슘 흡수저하됨 / 알칼리성 될수록 철분흡수장해 다발생함 / 극단적인 pH 8이상일 때 망간·인산 부족." 변동 요인 — "고온 고광도에서 흡수 많아져 pH 상승함 / 저온약광에서는 흡수력 저하로 내려간다 / 재배일수 길어질수록 pH 상승함 / 유황함유 영양제 관주시 변동이 많아진다." 장해 — "pH가 7이상 상승시 급속도로 장해다발생 / 잎이 황화되는 망간·철분 부족이 많아짐"(PDF1 p39). 대응 — "시기별 수질검사로 근본문제 해결 / 급액과 퇴수의 농도·산도를 체크 / 급액기 자동체크봉(센서)을 청소 / 양액탱크 수온은 높거나 낮지 않도록 함 / 양액관련 전문기관의 컨설팅을 받는다"(PDF1 p39).
-  - **pH 낮을 때 대처** — PDF2 p32, PDF3 p13/p14: 산 첨가 중단, "소석회(Ca(OH)2)를 1.2g/L로 용해시키고 침전물이 가라앉은 후 그 상등액 또는 탄산칼슘을 2.0g/L로 용해시킨 후 현탁액 관수", 관비 질소를 암모늄태→질산태로 바꿈, 가시적 Ca 결핍 시 1주 간격 염화칼슘 엽면살포, 중탄산칼륨(KHCO3) 100g/100L 처리("매 관수시 1meq/L의 알칼리도와 39ppm의 칼륨을 공급"), 기비 석회 증량.
+## pH and nutrient availability
 
-- **feature/label 연관**:
-  - core에 배지 pH 전용 feature/label은 현재 미등재 — 이 지식은 향후 pH feature/label 추가의 근거 기반.
-  - `FT_REC`/`LB_ROOT_EC*`와 인과 연결: pH는 근권 무기양분 유효도를 좌우(PDF2 p11)하므로 EC(총 염)와 별개 축으로 진단에 결합.
-  - `NUT_FE`·`NUT_MN`·`NUT_B` 등 미량원소 결핍(knowledge/../nutrients/micro/README.md) ← pH 상승 시 가용성 급감(PDF2 p12).
+- **Outside the adequate range**: when the pH leaves the adequate range and turns acid or alkaline, the availability of the
+  micronutrients to the plant changes and a state of deficiency or of excess follows [PDF2.p011.q06].
+- **High pH**: the availability of phosphorus, iron, manganese and boron decreases sharply (PDF2 p12). An excessive alkalinity of
+  the irrigation water is a cause of the deficiency of micronutrients such as Fe [PDF2.p032.q01].
+- **Low pH**: when the alkalinity is 50 mg/L or below and the buffering of the irrigation water is insufficient, there is a risk
+  that the pH of the substrate falls to 5.5 or below, and a pH that is too low becomes a cause of the deficiency of Ca, Mg and
+  others [PDF2.p032.q02].
+- **Exception among the elements**: the deficiency of molybdenum tends to appear in acid soil, and the uptake of molybdenum
+  increases when the pH is high (PDF2 p4, p5); this tendency is the reverse of that of Fe, Mn, Zn, Cu and B.
+
+## Alkalinity of the irrigation water
+
+- **Definition**: alkalinity is determined by the sum of the bicarbonate (HCO3-), the carbonate (CO3 2-) and the hydroxyl (OH-)
+  dissolved in the water, and it buffers the water against a change of pH [PDF2.p032.q03]. The main constituent is the
+  bicarbonate ion (HCO3)-; when strongly alkaline water is used for irrigation, the pH keeps rising (PDF3 p9).
+- **Adequate value**: the adequate alkalinity of the irrigation water for raising seedlings of horticultural crops is 60 to
+  80 mg/L; when the alkalinity is low, at 50 mg/L or below, there is a risk that the pH of the substrate falls to 5.5 or below
+  [PDF2.p032.q04].
+- **Weight of the factor**: the alkalinity of the irrigation water is the important factor with the greatest influence on the
+  change of the pH of the root zone of the substrate; the higher the alkalinity of the irrigation water, the faster the pH of the
+  root zone rises (PDF2 p32).
+
+## Management
+
+### Factors that change the pH
+
+- **Lime and alkalinity**: the lime mixed in as base fertilizer when the substrate is prepared and the alkalinity of the
+  irrigation water have the greatest influence on the pH of the substrate (PDF2 p31).
+- **Materials**: peat is strongly acid; perlite and vermiculite are weakly alkaline (PDF2 p31).
+- **Fertilizer**: a fertilizer with a high proportion of ammonium nitrogen lowers the pH, and a fertilizer with a high proportion
+  of nitrate nitrogen raises the pH [PDF2.p031.q01] (PDF2 p32, PDF3 p10).
+- **Further causes of a rise of pH**: beside an excessive alkalinity of the irrigation water, alkaline fertilizers with a high
+  proportion of nitrate, the rise of pH caused by the crop itself and an excess of lime in the base fertilizer, two further
+  candidate causes are checked: a buffering capacity of the mixed substrate that is too low to prevent the rise of pH caused by
+  alkalinity and basic fertilizers, and a faulty pH meter whose wrong reading is taken for an abnormal pH (PDF3 p8).
+
+### Measures against high pH
+
+The measures are those of PDF2 p32, PDF2 p36 and PDF3 p11.
+
+1. The nitrogen of the fertigation is changed from the nitrate form to the ammonium form.
+2. The irrigation water is acidified to a final pH of 5.8, which is approximately 1.5 to 2.0 meq/L of alkalinity.
+3. An iron fertilizer is drenched (Fe-EDDHA at 37.4 g/100 L, Fe-DTPA at 37.4 g/100 L, or FeSO4·7H2O at 30 to 60 g/100 L), and
+   water is then sprinkled to prevent leaf burn.
+4. The pH of the irrigation water is kept adjusted to 5.8.
+5. When a strong acidification is required, aluminium sulfate or iron sulfate is applied by fertigation, at a concentration of
+   47.1 g per 100 L of water and an amount of irrigation of 120 cc per 1000 cc of substrate (PDF3 p12).
+
+- **Repeated rise**: fertilization relies mainly on acid ammonium fertilizers, the raw water is adjusted to pH 5.1, which is
+  approximately 0.75 to 1.0 meq/L of alkalinity, and the lime of the base fertilizer is reduced (PDF2 p32, PDF2 p36, PDF3 p11).
+
+### pH by period for the strawberry in elevated cultivation
+
+- **Variation**: the pH changes much with the period and with the water quality (PDF1 p39).
+- **Direction**: the more acid the solution, the lower the uptake of calcium and magnesium; the more alkaline, the more frequent
+  the disorders of iron uptake; at an extreme pH of 8 or above, manganese and phosphate are short (PDF1 p39).
+- **Factors of variation**: under high temperature and high light intensity the uptake increases and the pH rises; under low
+  temperature and weak light the pH falls because the capacity of uptake declines; the pH rises as the days of cultivation
+  lengthen; drenching nutrient agents that contain sulfur increases the variation (PDF1 p39).
+- **Disorder**: when the pH rises to 7 or above, disorders occur rapidly and in number, and shortages of manganese and iron, with
+  yellowing of the leaves, become frequent [PDF1.p039.q04].
+- **Response**: the underlying problem is resolved with a water quality test by period; the concentration and the acidity of the
+  supply solution and of the drainage solution are checked; the automatic check probe (sensor) of the supply unit is cleaned; the
+  water temperature of the nutrient solution tank is kept neither high nor low; a specialist institution for nutrient solutions
+  is consulted [PDF1.p039.q05].
+
+### Measures against low pH
+
+The measures are those of PDF2 p32, PDF3 p13 and PDF3 p14.
+
+- **Acid**: the addition of acid is stopped.
+- **Lime solution**: slaked lime (Ca(OH)2) is dissolved at 1.2 g/L and, after the precipitate has settled, the supernatant is
+  applied by irrigation; or calcium carbonate is dissolved at 2.0 g/L and the suspension is applied by irrigation
+  [PDF3.p014.q01].
+- **Nitrogen form**: the nitrogen of the fertigation is changed from the ammonium form to the nitrate form.
+- **Visible calcium deficiency**: calcium chloride is sprayed on the leaves at intervals of one week.
+- **Potassium bicarbonate**: potassium bicarbonate (KHCO3) is applied at 100 g/100 L; this supplies 1 meq/L of alkalinity and
+  39 ppm of potassium at each irrigation [PDF3.p014.q02].
+- **Base fertilizer**: the lime of the base fertilizer is increased.
+
+## Related features
+
+- **No pH feature**: no feature for the substrate pH is registered at present; this unit is the ground for adding one later.
+- **`FT_REC`**: the pH governs the availability of the mineral nutrients of the root zone (PDF2 p11), so it enters a diagnosis as
+  an axis separate from the EC, which is the total of the salts.
+- **`NUT_FE`, `NUT_MN`, `NUT_B`**: the deficiency of micronutrients such as iron, manganese and boron
+  ([micronutrients](../nutrients/micro/README.md)) follows from the sharp decrease of availability as the pH rises (PDF2 p12).
+
+## Second sources
+
+- **Optimum in soil**: the sources give different ranges for the strawberry in soil.
+
+| pH | area and method | ground |
+|---|---|---|
+| 6.0-6.5 | Korea, greenhouse soil, soil to water 1:5 | [W496.q02] [W496.q05] |
+| 5.4-6.2 | Aichi, Japan, before planting, soil to water 1:2.5 | [W498.q01] [W498.q02] [W498.q03] |
+| 5.4-6.5 | Oregon and Washington, method not stated in the passage | [W500.q01] |
+| 6.0-6.5 | Southeast of the United States, method not stated in the passage | [W175.q15] |
+| 6.0 in mineral, 5.5 in mineral/organic, 5.0 in organic soil | North Carolina, target | [W499.q02] |
+
+- **Lightweight substrate against mineral soil**: [PDF2.p012.q02] places the substrate at 5.6 to 6.3, 0.5 to 1.0 below mineral
+  soil. North Carolina likewise sets a lower target the more organic the soil is, 5.0 against 6.0 [W499.q02]. The direction and
+  the size agree. The ranges of Aichi and of Oregon and Washington for soil reach down to 5.4, below the range of PDF2 for the
+  substrate; here the sources differ in number.
+- **Container media in general**: a pH of 5.5 to 6.5 lets the nutrients be absorbed at adequate levels [W509.q04]. This is
+  slightly wider than the 5.6 to 6.3 of [PDF2.p012.q02] and includes the standard of 6 of [PDF1.p039.q03].
+- **High pH**: in container media phosphorus, iron, manganese, zinc and boron become less available [W509.q06]. This agrees with
+  PDF2 p12 and adds zinc. A low iron content of strawberry leaves is often associated with a high soil pH [W499.q07], in
+  agreement with [PDF1.p039.q04].
+- **Low pH**: in container media, below about 5.0 for most plants, the nutrients dissolve so far that they can become toxic
+  [W509.q05]. A low calcium content of strawberry leaves is often associated with a low soil pH [W499.q07], in agreement with
+  [PDF2.p032.q02].
+- **Nitrogen at low pH**: the change of ammonium to nitrate is much slower at a low pH [W500.q13].
+- **Availability in soil**: a Korean guide calls the availability of all nutrients in soil comparatively high at about pH 6.5
+  [W497.q11]; the 5.6 to 6.3 of [PDF2.p012.q02] is for a lightweight substrate. The difference is one of material.
+- **Legal range in Korea**: the payment rule accepts pH 5.5 to 7.5 in protected soil inland [W495.q01]. The range decides on
+  compliance and is no optimum.
+- **Lowering the pH of soil**: elemental sulfur works by soil microbes and takes months [W508.q01]. Rates of lime and sulfur are
+  in [liming-sulfur-and-organic-matter.md](liming-sulfur-and-organic-matter.md).
+
+## Limits
+
+- **Criterion for the strawberry**: the standard of 6 of PDF1 p39 is stated for the management of the supply solution of elevated
+  cultivation; the range of 5.6 to 6.3 of PDF2 p12 is the general optimum of a lightweight substrate. The two come from different
+  sources.
+- **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
+- **Molybdenum**: the statement on molybdenum is abridged from PDF2 p4 and p5; a passage between its two parts is omitted.
+- **Optimum of soil**: the second sources differ by up to 0.6 at the lower end of the range, 5.4 against 6.0. The soil to water
+  ratio differs between Korea and Japan, and two sources do not name it.
+- **Solution and Fusarium wilt**: a Korean source advises pH 6 to 6.5 of the solution to reduce Fusarium wilt [W317.q16]; an
+  American guide holds 5.5 to 6.0 [W187.q06]. The first argues from the disease and the second from the lack of iron at a high pH of the root zone [W187.q08].

@@ -1,0 +1,18 @@
+id	locator	quote
+W526.q01	selection of unit	It is not always necessary to provide standby power for all greenhouse electrical equipment.
+W526.q02	abstract and selection of unit	at least two kilowatts of generator capacity for each brake horsepower as shown on the nameplate
+W526.q03	selection of unit	generator power capacity should be about three times that of the wattage of the largest motor that is to be started
+W526.q04	selection of unit	the starting amperage will be from two to seven times this amount.
+W526.q05	selection of unit	Start the largest or most heavily loaded one first.
+W526.q06	table 1	1 4000 4000 1000
+W526.q07	type of units	A standby power system should be completely automatic if critical operations cannot be without power for more than a short time.
+W526.q08	type of units	They can be set to turn on the motors in sequence to minimize the initial load starting requirements.
+W526.q09	type of units	tractor must produce two horsepower for each kilowatt of electric power produced by the generator.
+W526.q10	care and maintenance	The generator should be started at least once a month to check for proper operation and recharge starting batteries.
+W526.q11	care and maintenance	automatic switching units once a week to make sure the unit will start when needed.
+W526.q12	alarms	Provide alarms or devices that notify the greenhouse operator at home when power is interrupted.
+W526.q13	alarms	sure that alarms monitor all three phases of a three-phase system.
+W526.q14	installation	Use a double-pole/double-throw switch that is approved by NEC to transfer the load to the generator.
+W526.q15	venting exhaust fumes	Engines running on fossil fuels give off exhaust fumes that can damage plant materials and can be poisonous to personnel.
+W526.q16	alarms	Check the operation of alarms frequently
+W526.q17	installation	It is best to employ a professional electrician to wire an auxiliary power unit and transfer switches into your electrical system.

@@ -1,22 +1,80 @@
 ---
 id: NUT_CL
 type: knowledge
-title: "염소 (Cl)"
+title: "Chlorine (Cl)"
 status: draft
+domain: nutrients
+sources: [PDF2, PDF3, W453, W188, W491, W492, W502, W722]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, nl]
 relations:
+  related_to: [SUB_SALT_TOLERANCE, CROP_HYDROPONIC_WATER_QUALITY, NUT_FERTILIZER_MATERIALS_AND_SALT_INDEX]
   antagonizes: [NUT_FE]
 ---
+# Chlorine (Cl)
 
-# nutrients/micro/Cl (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Chlorine takes part, in cooperation with manganese, in the photolysis of water in photosystem II [PDF2.p005.q03]. An excessively high chlorine concentration of the irrigation water [PDF3.p004.q05] lowers the uptake of other elements [PDF3.p004.q06], iron above all [PDF3.p004.q07]. Under an excessive salt concentration of the root zone the margins of the lower leaves turn brown first [PDF3.p004.q03].
 
-## 염소 (Cl)  [entity id: NUT_CL]
+## Role
 
-- **역할/기능**: PDF2 p5: "염소의 생리적 기능은 광합성 작용중 광반응계 II에서 물이 광분해 되어 O2를 발생하고 환원물질이 생성되는데 염소는 망간과 협동으로 광 분해 작용에 관여한다. 그리고 세포액의 pH 조절기능, 세포의 삼투포텐셜을 낮추는 수화작용 기능"(이후 OCR상 문장 미완).
-- **결핍증상**: 근거 없음.
-- **과잉증상**: PDF3 p4: "관개용수의 염소농도가 과도하게 높아 뿌리에 피해를 유발하고 다른 원소의 흡수량이 저하되는 원인이 됨. · 철의 흡수량 저하가 대표적인 현상."; PDF3 p4(근권 염농도 과도시): "초기에 하위엽의 가장자리가 갈변, · 심하면 괴사하면서 엽전체가 탈락한다."
-- **발생원인**: PDF3 p4: "해안에 인접한 지역", "관개용수의 염소농도가 과도하게 높아"; 근권부 염농도 과도.
-- **교정/관리**: 근거 없음(염소 자체 교정 직접 서술 없음).
-- **정량기준**: 근거 없음.
-- **길항/상조**: PDF3 p4: 염소 과잉 → "다른 원소의 흡수량이 저하", 특히 "철의 흡수량 저하"; PDF2 p5: 광분해에서 "망간과 협동."
+- **Photolysis and cell sap**: in photosystem II of photosynthesis water is split by light, O2 is evolved and reducing substances are formed; chlorine takes part in this photolysis in cooperation with manganese. Chlorine also has the function of regulating the pH of the cell sap and the hydration function of lowering the osmotic potential of the cell [PDF2.p005.q03].
+
+## Deficiency
+
+- **Deficiency symptoms**: no source.
+
+## Excess
+
+- **Irrigation water**: the chlorine concentration of the irrigation water is excessively high, which causes damage to the roots and becomes a cause of reduced uptake of other elements; the reduced uptake of iron is the representative phenomenon (PDF3 p4).
+- **Excessive salt concentration of the root zone**: at first the margins of the lower leaves turn brown; when it is severe they become necrotic and the whole leaf drops [PDF3.p004.q03].
+
+## Causes
+
+- **Location**: areas adjacent to the coast [PDF3.p004.q04].
+- **Irrigation water**: an excessively high chlorine concentration of the irrigation water [PDF3.p004.q05].
+- **Root zone**: an excessive salt concentration of the root zone (PDF3 p4).
+
+## Correction
+
+- **Correction**: no source; the sources hold no direct statement on the correction of chlorine itself.
+
+## Quantitative criteria
+
+- **Criteria**: no source.
+
+## Interactions
+
+- **Other elements**: under chlorine excess the uptake of other elements falls [PDF3.p004.q06], in particular the uptake of iron [PDF3.p004.q07].
+- **Manganese**: chlorine acts in cooperation with manganese in the photolysis of water (PDF2 p5).
+
+## Second sources
+
+- **Sensitivity**: the California guideline calls the strawberry plant very sensitive to salinity and chloride [W453.q24].
+- **Choice of the fertilizer**: a grower with high sodium and chloride avoids potassium chloride [W453.q23].
+- **Injury to the leaf**: a trial attributes the injury of the leaves by salt to chloride and not to sodium [W491.q03]. The first sign is a
+  necrosis of the older leaves [W491.q09], which agrees with the lower leaves of [PDF3.p004.q03]. Chloride injury normally starts at the
+  extreme leaf tip, sodium injury along the outer edge [W502.q04].
+- **Leaf content**: a leaf chloride below 1% went without toxicity symptoms in the cultivars of a cited trial [W491.q08].
+- **Water and root zone**: the maximum chloride without leaf injury is 7.5 me/L in the root zone and 5.0 in the irrigation water for Lassen, and
+  5.0 and 3.3 for Shasta [W502.q01]. The Dutch guide sets less than 3.0 mmol/L in the supply water of an open system [W188.q05].
+- **Yield**: in Fronteras, water with 7.7 and 11.7 meq/L of chloride [W492.q04] cut the marketable yield by 13 and 17% [W492.q03].
+- **Nitrate**: more chloride can lower the uptake of nitrate [W722.q18]. Of the other elements the first source names iron [PDF3.p004.q07].
+- **Values of other crops**: a tomato recipe asks for 50 to 200 ppm of chloride for the quality of the fruit [W722.q19]. The range reaches above the
+  3.0 mmol/L of [W188.q05], which is about 106 ppm by an arithmetic of this unit, so it is not carried over to the strawberry.
+- **Correction**: the sources act on the supply: another source of potassium [W453.q23] and water within the limits above. The further
+  measures against salt stand in [`salt-tolerance.md`](../../substrate/salt-tolerance.md).
+
+## Limits
+
+- The sentence on the physiological functions [PDF2.p005.q03] is incomplete in the OCR text after the hydration function.
+- No source for the deficiency symptoms of chlorine; PDF2 and PDF3 hold neither a correction nor criteria.
+- The limits for Lassen and Shasta belong to old cultivars of California; no limit for a Korean cultivar was found.
+- W491, W492 and W502 speak of irrigation water and the root zone of their own trials; the values are no standard for a substrate.

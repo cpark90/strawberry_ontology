@@ -1,0 +1,33 @@
+id	locator	quote
+W286.q01	I.1 Purpose and ground of the survey	시설채소 온실현황 및 채소류 생산실적 조사는 국가승인통계로 ｢통계법｣ 제18조 및 ｢농업통계조사규칙｣ 기획재정부령 제509호(2015.11.16)에 따라 실시하고 있음
+W286.q02	I.4 Method of the survey, note	* 통계청 면적조사 19종에 대해 농식품부 단수조사(행정조사) 후 통계청 결과 통보
+W286.q03	II.2 Production by province and crop, strawberry, p. 45; columns total area, yield, production; open field area, yield, production; protected area, yield, production; unit ha, kg/10a, t	전 국 5,600 2,848 159,475 40 2,183 871 5,560 2,853 158,604
+W286.q04	II.2 strawberry, p. 45	경 남 2,514 2,638 66,317 8 3,800 306 2,506 2,634 66,011
+W286.q05	II.2 strawberry, p. 45	충 남 1,129 2,976 33,597 7 1,659 119 1,122 2,983 33,478 전 북 462 3,140 14,507 0 3,343 3 462 3,137 14,504 전 남 573 2,747 15,742 1 3,343 39 571 2,748 15,703
+W286.q06	II.2 strawberry, p. 45	경 북 434 3,359 14,579 3 1,122 31 431 3,377 14,548
+W286.q07	II.2 strawberry, p. 45	경 기 158 3,137 4,957 5 2,073 94 153 3,170 4,863 강 원 37 1,889 699 5 885 43 32 2,069 656 충 북 142 3,676 5,220 1 3,862 21 142 3,673 5,199
+W286.q08	II.2 strawberry, p. 45	제 주 71 2,489 1,767 2 1,210 26 69 2,511 1,741
+W286.q09	II.2 strawberry, p. 45	세 종 31 2,516 780 0 1,659 3 31 2,502 777
+W286.q10	III.1 Production by crop and year, strawberry, p. 93; same columns	’80 10,195 1,006 103,551 8,281 1,018 84,325 1,914 952 18,225
+W286.q11	III.1 strawberry, p. 93	’90 6,857 1,584 108,647 2,142 1,252 26,822 4,715 1,735 81,825
+W286.q12	III.1 strawberry, p. 93	’00 7,090 2,546 180,501 535 1,473 7,878 6,555 2,633 172,623
+W286.q13	III.1 strawberry, p. 93	’10 7,049 3,288 231,803 208 1,493 3,105 6,841 3,343 228,698
+W286.q14	III.1 strawberry, p. 93	’19 6,462 3,625 234,225 41 2,283 934 6,421 3,633 233,291 ’20 5,683 2,879 163,646 49 2,280 1,126 5,634 2,885 162,520
+W286.q15	III.1 strawberry, p. 93	평 년 5,970 2,930 174,922 49 2,083 1,028 5,906 2,940 173,662
+W286.q16	III Notes	4. 평년은 2018~2022년 5개년 중 면적, 단수, 생산량의 최고, 최저 연도를 제외한 3개년 평균치임
+W286.q17	III.1 strawberry, p. 93	’69 40 1,083 433 - - - 40 1,085 433
+W286.q18	IV.2.f Hydroponic culture by province, all vegetables; columns total, solid substrate sum, perlite, rockwool, coconut peat, other, water culture sum, DFT, NFT, aeroponic, other; unit ha	전 국 4,351 3,970 1,114 249 1,832 775 381 86 27 63 205
+W286.q19	Reference 1 Wholesale prices of vegetables by year (Garak market, Seoul), heading	딸기 도매가격(원/2kg, 상품기준) * 자료 : 서울시농수산식품공사
+W286.q20	Reference 1, definition of the normal year	평년 : 2019~2023년 5개년 가격 중 최고, 최저 연도를 제외한 3개년 평균가격
+W286.q21	Reference 1, strawberry, January, columns 2019 to 2024 and normal-year price	월평균 20,506 28,707 24,630 39,819 28,983 36,033 27,440
+W286.q22	Reference 1, strawberry, February	월평균 16,286 17,872 20,017 22,704 23,980 30,804 20,198
+W286.q23	Reference 1, strawberry, March	월평균 13,702 15,327 16,540 17,710 18,706 22,364 16,526
+W286.q24	Reference 1, strawberry, April	월평균 13,638 17,296 16,773 18,726 18,988 19,667 17,598
+W286.q25	Reference 1, strawberry, May	월평균 14,269 16,026 17,576 18,954 17,620 18,443 17,074
+W286.q26	Reference 1, strawberry, June	월평균 19,592 10,204 20,828 11,901 23,696 23,037 17,440
+W286.q27	Reference 1, strawberry, late October, columns 2019 to 2023 and normal-year price	하순 38,994 68,082 45,022 68,567 89,301 60,557
+W286.q28	Reference 1, strawberry, November, columns 2019 to 2023 and normal-year price	월평균 30,764 49,226 34,299 50,321 64,732 44,615
+W286.q29	Reference 1, strawberry, December, columns 2019 to 2023 and normal-year price	월평균 27,211 29,857 39,118 34,114 39,037 34,336
+W286.q30	Reference 1, strawberry, November by ten-day period	상순 34,961 58,152 36,399 69,053 75,523 54,535 중순 32,135 51,251 38,381 48,437 73,146 46,023 11월 하순 25,663 38,021 27,344 33,263 47,660 32,876
+W286.q31	Reference 1, heading of the second strawberry table	딸기 도매가격(설향, 원/2kg, 상품기준)
+W286.q32	Colophon	2024년 11월 일 발행 발행처 : 농림축산식품부 유통소비정책관 원예산업과

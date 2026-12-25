@@ -1,26 +1,128 @@
 ---
 id: PEST_MOTH
 type: knowledge
-title: "나방류 (moth)"
+title: "Moth"
 status: draft
+domain: pests
+sources: [PDF1, W301, W238, W615]
+agreement: [PDF1, W238]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us]
 ---
+# Moth
 
-# pests/moth (draft)
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 나방류(담배거세미나방·파밤나방)  [PEST_MOTH]
-- **발생조건/발생특성**: 육묘기 담배거세미나방, 2~3월 파밤나방 유충, 산란수 1800개. PDF1 p102: "담배거세미나방은 폭식성 해충으로 고온기 초기 방제에 주력한다", "육묘기간은 주로 담배거세미나방이며 2-3월은 파밤나방 유충임", "성충의 산란수는 1800개 정도임", "콩밭주변의 육묘포장에서 다발생". PDF1 p52: "담배거세미나방 유충이 어린꽃을 집중 식해한다".
-- **증상/피해**: PDF1 p102: "잎 뒷면을 갉아먹어 지저분한 구멍을 낸다", "유충이 자라면서 섭식량이 증가하여 잎줄기만 남긴다", "보온직후 나오는 화방을 가해한다", "열매를 가해하다가 먹을것이 없으면 과실속으로 들어감".
-- **전염/전파**: PDF1 p102: "정식포장주변에 콩밭에서 유입됨". PDF1 p52: "환기량이 많아지면 외부에서 성충유입 많아짐".
-- **방제/관리**: PDF1 p102: "시설측면에 방충막을 설치해 성충 나방의 유입을 막는다", "약액은 잎 뒷면까지 고루 뿌린다", "친환경살충제(에코윈-S)로 방제한다", "에이팜,토리치,프레바톤 약제사용함". 약제(파밤나방, PDF1 p114): "등록약제: 모카스,파밤탄,매치,아리엑설트,라이몬,만장일치,에이팜,암메이트,스튜어드,스트라이크,아타브론,애니충 …". 약제(담배거세미나방, PDF1 p114): "등록약제: 벨스모,제왕,펀치볼 / 미등록약제: 비락탄,토리치 / 친환경약제: 젠타리,영일비티,참청,미성살충탄,토박이,그물망".
+This unit covers the moths, namely the tobacco cutworm and the beet armyworm. During the nursery period the pest is mainly the
+tobacco cutworm, and in February to March it is the larva of the beet armyworm [PDF1.p102.q03]. An adult lays about 1800 eggs
+[PDF1.p102.q04]. The larvae eat the leaves, the flower clusters and the fruit [PDF1.p102.q06] [PDF1.p102.q08] [PDF1.p102.q09].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Conditions
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Tobacco cutworm**: the tobacco cutworm is a voracious pest, and the effort goes to early control in the high-temperature
+  season [PDF1.p102.q01].
+- **Species by period**: during the nursery period the pest is mainly the tobacco cutworm, and in February to March it is the
+  larva of the beet armyworm [PDF1.p102.q03].
+- **Egg laying**: an adult lays about 1800 eggs [PDF1.p102.q04].
+- **Soybean fields**: the pest occurs in quantity in nursery fields next to soybean fields [PDF1.p102.q02].
+- **Young flowers**: the larvae of the tobacco cutworm feed intensively on young flowers [PDF1.p052.q07].
 
-- `PDF1-p052-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg) — **관찰**: 토양·유기물 배경의 흰~연노랑 구더기형 유충 1마리. **근거**: 토양성 유충으로 나방류(잎·꽃 식해)와 무관 — 동일 p52의 작은뿌리파리 사례 (PDF1 p52). **진단 활용**: 나방 신호 아님 — 근권 해충 감별.
-- `PDF1-p052-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg) — **관찰**: 딸기 잎이 갈색으로 퇴색하고 미세 반점 다수. **근거**: 흡즙성 잎 퇴색으로 나방 식해와 무관 — 동일 p52의 응애·총채 사례 (PDF1 p52). **진단 활용**: 나방 신호 아님.
-- `PDF1-p052-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg) — **관찰**: 딸기 꽃/화방이 갈변하고 식해되어 기형으로 변형됨. **근거**: p52의 "담배거세미나방 유충이 어린꽃을 집중 식해한다" (PDF1 p52). **진단 활용**: 어린꽃 식해·갈변 = 나방 유충 화방 가해 신호.
-- `PDF1-p052-04` [열기](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg) — **관찰**: 딸기 포기 잎에 크고 작은 식해 구멍이 다수, 잎 가장자리가 갉힘. **근거**: p102의 "잎 뒷면을 갉아먹어 지저분한 구멍을 낸다" (PDF1 p52). **진단 활용**: 잎 식해 구멍 = 나방 유충 잎 가해 신호.
-- `PDF1-p102-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p102-01.jpg) — **관찰**: 딸기 화방 중심에 갈색 나방 유충(애벌레) 1마리가 있고, 꽃·신엽이 갈변·거미줄·식해된 모습. **근거**: p102의 "보온직후 나오는 화방을 가해한다", p52의 "어린꽃을 집중 식해" (PDF1 p102). **진단 활용**: 화방 속 나방 유충 = 나방(moth) 직접 동정 + 화방 식해 확정 신호.
-- `PDF1-p102-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p102-02.jpg) — **관찰**: 딸기 신엽·잎에 식해 구멍이 다수(손으로 잡고 촬영). **근거**: p102의 "잎 뒷면을 갉아먹어 지저분한 구멍을 낸다", "잎줄기만 남긴다" (PDF1 p102). **진단 활용**: 지저분한 식해 구멍 = 나방 유충 잎 가해 신호.
+## Symptoms
+
+- **Leaves**: the larvae gnaw the underside of the leaves and make messy holes [PDF1.p102.q06].
+- **Growing larvae**: as the larvae grow, the amount they eat increases and only the leaf stalks are left [PDF1.p102.q07].
+- **Flower clusters**: the larvae damage the flower clusters that emerge right after the start of heat retention
+  [PDF1.p102.q08].
+- **Fruit**: the larvae damage the fruit and, when nothing is left to eat, enter the fruit [PDF1.p102.q09].
+
+## Spread
+
+- **Soybean fields**: the pest comes in from soybean fields around the transplanted field [PDF1.p102.q05].
+- **Ventilation**: when the amount of ventilation increases, more adults come in from outside [PDF1.p052.q06].
+
+## Management
+
+- **Insect screen**: an insect screen is installed on the sides of the facility to block the entry of adult moths
+  [PDF1.p102.q10].
+- **Coverage**: the spray liquid is applied evenly up to the underside of the leaves [PDF1.p102.q11].
+- **Environment-friendly insecticide**: control is done with an environment-friendly insecticide, for which the source names one
+  product in parentheses [PDF1.p102.q12]; the name is not reproduced here.
+- **Products named on the pest page**: the source names three products that are used [PDF1.p102.q13]; the names are not
+  reproduced here.
+- **Products of the summary table for the beet armyworm**: the source lists registered products for the beet armyworm
+  [PDF1.p114.q06]; the names are not reproduced here.
+- **Products of the summary table for the tobacco cutworm**: the source lists registered products, unregistered products and
+  environment-friendly products for the tobacco cutworm [PDF1.p114.q07]; the names are not reproduced here.
+- **Product names**: a product name is a regulated fact and is checked against the pesticide register of the country before use.
+
+## Second sources
+
+### Korea
+
+- The tobacco cutworm attacks 100 or more species of about 40 plant families, strawberry among them [W615.q01].
+- A female lays 1,000 to 2,000 eggs in all, in masses of 100 to 300 eggs on the underside of leaves, over 2 to 5 days [W615.q02]. The figure of about 1800 eggs of PDF1 lies within this range [PDF1.p102.q04].
+- The tobacco cutworm has five generations a year, with peaks in early May, mid June, late July, late August and mid to late September; the fourth generation is the largest [W615.q03].
+- In greenhouses of Jeju surveyed from 2013 to 2016 the tobacco cutworm appeared from the autumn right after transplanting (late September), occurred once or twice in the growing period and damaged leaves, flowers and fruit [W238.q08].
+- The cotton bollworm (Helicoverpa armigera) occurred once in autumn there; the tobacco cutworm damaged mainly young fruit and the cotton bollworm also ripe fruit [W238.q09].
+
+### Beet armyworm and black cutworm in the open field of California
+
+- Beet armyworm damage can be serious where larvae feed on the crowns of newly transplanted plants, which can kill the transplants [W301.q83].
+- Flights are monitored with pheromone traps just before and after transplanting; where the catches are high, young plants are examined for egg masses and treatments are timed to egg hatch [W301.q84].
+- Weeds attract the moths for egg laying, so weed control keeps the numbers down [W301.q85].
+- Bacillus thuringiensis is effective only when applied no later than the second instar [W301.q86].
+- The black cutworm is the main cutworm of strawberry in most growing areas of California [W301.q87]. The larvae feed at night and hide in the soil at the plant base by day [W301.q88].
+- Cutworm damage often occurs along field edges next to homes or to favoured crops such as lettuce or beans [W301.q89].
+- No specific treatment threshold exists for cutworms; the damage is local, so spot treatment is recommended [W301.q90].
+- Weed control is the main prevention of cutworm problems [W301.q91].
+
+## Source images
+
+The source images of the PDF pages that this unit cites. Storage and naming: `assets/pdf_images/`.
+
+- `PDF1-p052-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-01.jpg), PDF1 p52)
+  - **Observation**: one white to pale yellow maggot-like larva against a background of soil and organic matter.
+  - **Ground**: a soil-dwelling larva, unrelated to the moths, which eat leaves and flowers; it is a case of the fungus gnat on
+    the same page p52.
+  - **Use for diagnosis**: not a sign of moths; the case is differentiated as a root-zone pest.
+- `PDF1-p052-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-02.jpg), PDF1 p52)
+  - **Observation**: strawberry leaves faded to brown, with many fine spots.
+  - **Ground**: leaf fading by sucking, unrelated to moth feeding; it is a case of mites or thrips on the same page p52.
+  - **Use for diagnosis**: not a sign of moths.
+- `PDF1-p052-03` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-03.jpg), PDF1 p52)
+  - **Observation**: a strawberry flower or flower cluster that is browned, eaten and deformed.
+  - **Ground**: the statement of p52 that the larvae of the tobacco cutworm feed intensively on young flowers [PDF1.p052.q07].
+  - **Use for diagnosis**: eaten and browned young flowers are a sign of damage to the flower cluster by moth larvae.
+- `PDF1-p052-04` ([image](../../../assets/pdf_images/PDF1/PDF1-p052-04.jpg), PDF1 p52)
+  - **Observation**: many large and small feeding holes in the leaves of a strawberry plant; the leaf margins are gnawed.
+  - **Ground**: the statement of p102 that the larvae gnaw the underside of the leaves and make messy holes (PDF1 p102).
+  - **Use for diagnosis**: feeding holes in leaves are a sign of leaf damage by moth larvae.
+- `PDF1-p102-01` ([image](../../../assets/pdf_images/PDF1/PDF1-p102-01.jpg), PDF1 p102)
+  - **Observation**: one brown moth larva (caterpillar) in the center of a strawberry flower cluster; the flowers and the new
+    leaves are browned, webbed and eaten.
+  - **Ground**: the statement of p102 that the larvae damage the flower clusters that emerge right after the start of heat
+    retention [PDF1.p102.q08], and the statement of p52 on intensive feeding on young flowers (PDF1 p52).
+  - **Use for diagnosis**: a moth larva inside a flower cluster is the direct identification of moths and a confirming sign of
+    feeding damage on the flower cluster.
+- `PDF1-p102-02` ([image](../../../assets/pdf_images/PDF1/PDF1-p102-02.jpg), PDF1 p102)
+  - **Observation**: many feeding holes in the new leaves and the leaves of a strawberry plant, photographed while held by hand.
+  - **Ground**: the statements of p102 that the larvae gnaw the underside of the leaves and make messy holes [PDF1.p102.q06] and
+    that only the leaf stalks are left [PDF1.p102.q14].
+  - **Use for diagnosis**: messy feeding holes are a sign of leaf damage by moth larvae.
+
+## Limits
+
+- The list of registered products for the beet armyworm [PDF1.p114.q06] ends with an ellipsis in the ground record; the list is
+  truncated there, and this unit holds no unregistered or environment-friendly products for the beet armyworm.
+- The last entry of the environment-friendly list for the tobacco cutworm [PDF1.p114.q07] reads literally as netting; the source
+  does not show whether it is a product name or a material.
+- The images `PDF1-p052-01` and `PDF1-p052-02` do not correspond to the moth statements.
+- The product names of PDF1 p102 and p114 are not reproduced in this unit; the ground records hold the original wording.
+- The second sources on Korea state the life cycle and the occurrence and no registered product. No source read states a threshold or a pheromone-trap standard for moths on strawberry in Korea.
+- The black cutworm and the thresholds of the open field of California are not stated for Korea.

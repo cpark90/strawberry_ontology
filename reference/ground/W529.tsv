@@ -1,0 +1,9 @@
+id	locator	quote
+W529.q01	light (solar radiation) sensors	Because the calibration of light sensors drifts over time, they should be recalibrated every two years.
+W529.q02	light (solar radiation) sensors	For accurate measurements, it’s important to ensure that sensors are level and kept clean.
+W529.q03	light (solar radiation) sensors	Because human eyes perceive light differently than plants do, such sensors should not be used.
+W529.q04	light (solar radiation) sensors	Ideally, measurements should be taken once per minute or more often.
+W529.q05	light (solar radiation) sensors	it is important to place light sensors on top of the weather station so that other instruments do not shade them.
+W529.q06	temperature, relative humidity and vapor pressure deficit	Sensors measuring temperature and relative humidity should be enclosed within a radiation shield to enable accurate measurements.
+W529.q07	soil moisture sensors	These sensors can be accurate to within 1 to 5 percent of VWC, but must be calibrated to the specific soil type being monitored.
+W529.q08	weather station placement	Weather stations should be installed in the growing environment in a flat area away from buildings, pavement, and trees.

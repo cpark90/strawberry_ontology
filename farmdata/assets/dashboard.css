@@ -1,0 +1,292 @@
+/* farmdata dashboard. Colors are roles; the dark values are selected steps of
+   the same hues, not an automatic inversion. */
+:root {
+  color-scheme: light;
+  --page: #f9f9f9;
+  --surface-1: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.10);
+  --wash: rgba(11, 11, 11, 0.05);
+  --focus: #257de0;
+  --critical: #dc3c3d;
+  /* Categorical slots, assigned to zones in fixed order: red, blue, yellow,
+     aqua, orange, violet, green, magenta. The order passes the adjacent-pair
+     checks of the palette validator in both modes, and its first four hues are
+     the four that separate best when every pair of lines can cross. */
+  --series-1: #ec4647;
+  --series-2: #257de0;
+  --series-3: #f2a600;
+  --series-4: #00b894;
+  --series-5: #f47230;
+  --series-6: #6a4ce2;
+  --series-7: #008a17;
+  --series-8: #ee7fac;
+  /* Zones past the eighth share this neutral. */
+  --series-other: #8a8a8a;
+  --band-opacity: 0.14;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b;
+    --surface-1: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #303030;
+    --axis: #474747;
+    --border: rgba(255, 255, 255, 0.10);
+    --wash: rgba(255, 255, 255, 0.07);
+    --focus: #338ced;
+    --critical: #dc3c3d;
+    --series-1: #eb6263;
+    --series-2: #338ced;
+    --series-3: #d28e05;
+    --series-4: #00a888;
+    --series-5: #e76624;
+    --series-6: #9887ef;
+    --series-7: #0aac23;
+    --series-8: #e24d8b;
+    --series-other: #7a7a7a;
+    --band-opacity: 0.20;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 20px 48px;
+}
+
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-bottom: 14px; }
+h1 { font-size: 20px; font-weight: 650; margin: 0; }
+h2 { font-size: 15px; font-weight: 600; margin: 0; }
+p { margin: 0; }
+.muted { color: var(--text-secondary); }
+code { font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+/* --- Filter row: one row above everything it scopes ---------------------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px 12px;
+  margin-bottom: 10px;
+}
+.field { display: flex; flex-direction: column; gap: 3px; position: relative; }
+.field-label { font-size: 12px; color: var(--text-secondary); }
+
+select, input[type="datetime-local"], .picker > summary, button {
+  font: inherit;
+  color: var(--text-primary);
+  background: var(--surface-1);
+  border: 1px solid var(--axis);
+  border-radius: 6px;
+  height: 32px;
+  padding: 0 10px;
+}
+select:disabled { color: var(--text-secondary); }
+button { cursor: pointer; }
+button:hover, .picker > summary:hover { background: var(--wash); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+.picker > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  min-width: 120px;
+  max-width: 320px;
+  white-space: nowrap;
+  user-select: none;
+}
+.picker > summary::-webkit-details-marker { display: none; }
+.picker > summary > span { overflow: hidden; text-overflow: ellipsis; }
+.picker > summary::after {
+  content: "";
+  margin-left: auto;
+  border: 4px solid transparent;
+  border-top-color: var(--text-secondary);
+  border-bottom-width: 0;
+}
+.panel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 200px;
+  max-height: 60vh;
+  overflow: auto;
+  padding: 8px;
+  background: var(--surface-1);
+  border: 1px solid var(--axis);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+}
+.panel.wide { width: min(560px, 90vw); }
+.panel-actions { display: flex; gap: 6px; margin-bottom: 6px; }
+.panel-actions button { height: 26px; padding: 0 8px; font-size: 12px; }
+.group-title {
+  margin: 8px 0 2px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+.group-title:first-child { margin-top: 0; }
+.option {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 3px 4px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.option:hover { background: var(--wash); }
+.option input { margin: 0; align-self: center; }
+.option .option-note { color: var(--text-secondary); font-size: 12px; }
+.panel-note { margin-top: 8px; font-size: 12px; color: var(--text-secondary); }
+
+/* --- Legend and keys ----------------------------------------------------- */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 10px 0 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  min-height: 18px;
+}
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+/* A zone entry is a button: hover or focus highlights that zone in every chart. */
+button.legend-item {
+  height: auto;
+  padding: 1px 6px;
+  margin: -1px -6px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  cursor: default;
+}
+button.legend-item:hover, button.legend-item:focus-visible { background: var(--wash); color: var(--text-primary); }
+/* A short stroke of the series color: line keys, not boxes. */
+.key {
+  display: inline-block;
+  flex: none;
+  width: 14px;
+  height: 0;
+  border-top: 3px solid var(--key, var(--series-other));
+  border-radius: 2px;
+}
+.key.band { height: 8px; border-top: 0; background: var(--text-secondary); opacity: 0.3; border-radius: 1px; }
+.key.event { border-top: 2px dashed var(--text-secondary); }
+
+/* --- Status, empty and error text ---------------------------------------- */
+.status {
+  margin: 10px 0;
+  padding: 10px 12px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.status.error, .message.error { border-left: 3px solid var(--critical); }
+.message { padding: 18px 4px; color: var(--text-secondary); }
+.message.error { padding-left: 10px; color: var(--text-primary); }
+
+/* --- Chart cards (small multiples, one metric each) ---------------------- */
+.charts { display: flex; flex-direction: column; gap: 10px; transition: opacity 120ms; }
+.charts.loading { opacity: 0.45; }
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px 10px;
+  margin-top: 10px;
+}
+.charts > .card { margin-top: 0; }
+.card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+.card-head .sub { color: var(--text-secondary); font-size: 12.5px; flex: 1 1 240px; }
+.card-head button { height: 24px; padding: 0 8px; font-size: 12px; margin-left: auto; }
+.readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  min-height: 20px;
+  margin-top: 4px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.readout .item { display: inline-flex; align-items: center; gap: 5px; }
+.readout strong { color: var(--text-primary); font-weight: 600; }
+.plot { margin-top: 2px; }
+.plot svg { display: block; width: 100%; outline-offset: 2px; touch-action: pan-y; }
+
+svg text { font: 11px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.grid { stroke: var(--grid); stroke-width: 1; shape-rendering: crispEdges; }
+.axis-line { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.series-line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.series-band { stroke: none; fill-opacity: var(--band-opacity); }
+.series-dot { stroke: var(--surface-1); stroke-width: 2; }
+.event-line { stroke: var(--text-secondary); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.event-mark { fill: var(--text-secondary); stroke: var(--surface-1); stroke-width: 1; }
+.crosshair { stroke: var(--text-secondary); stroke-width: 1; shape-rendering: crispEdges; }
+.hit { fill: transparent; cursor: crosshair; }
+/* Series of the zones that are not highlighted recede. */
+.dim { opacity: 0.14; }
+
+/* --- Tables (table view of a chart, events, database, ingest log) -------- */
+.table-wrap { max-height: 320px; overflow: auto; margin-top: 8px; border: 1px solid var(--border); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 4px 10px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+td.wrap { white-space: normal; overflow-wrap: anywhere; }
+th { position: sticky; top: 0; background: var(--surface-1); color: var(--text-secondary); font-weight: 600; }
+td.num, th.num { text-align: right; }
+tr:last-child td { border-bottom: 0; }
+.th-key { display: inline-flex; align-items: center; gap: 6px; }
+
+.fold > summary { cursor: pointer; font-weight: 600; font-size: 15px; }
+.fold[open] > summary { margin-bottom: 8px; }
+
+/* --- Tooltip -------------------------------------------------------------- */
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  max-width: 340px;
+  padding: 8px 10px;
+  background: var(--surface-1);
+  color: var(--text-primary);
+  border: 1px solid var(--axis);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.22);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+.tooltip .tip-time { color: var(--text-secondary); margin-bottom: 4px; }
+.tooltip .tip-row { display: flex; align-items: center; gap: 6px; }
+.tooltip .tip-row strong { font-weight: 650; }
+.tooltip .tip-row .tip-name, .tooltip .tip-row .tip-range { color: var(--text-secondary); }
+.tooltip .tip-range { margin-left: auto; padding-left: 10px; }
+.tooltip .tip-event { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--grid); overflow-wrap: anywhere; }
+.tooltip .tip-event .tip-kind { color: var(--text-secondary); }
+
+@media (forced-colors: active) {
+  .series-line { stroke-width: 3; }
+}

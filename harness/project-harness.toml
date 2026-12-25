@@ -1,0 +1,53 @@
+# The parameters of the harness of this project. The render reads them; package/README.md of agent-harness states each key.
+project = "strawberry-ontology"
+# Completes the sentence "the harness of the project <project>, which <purpose>" in the start prompt of a role session.
+purpose = "builds a sourced knowledge base of strawberry seedlings, traits, cultivars, cultivation, harvest, distribution and sales, with the rules and the tools that keep it true"
+user_language = "Korean"
+questionnaire_form = "`questionnaires/README.md`"
+decision_prefix = "D"
+operator = "none"
+# The sources under `reference/` are files of this project, not repositories, so no read-only root exists.
+guard_roots = []
+target_read_verbs = ["show", "log", "ls-tree", "grep", "rev-parse"]
+# The Korean sources, their text corpus and their ground records, and the Korean labels of the knowledge base.
+other_language_paths = ["reference/**", "ontology/ko/**"]
+# The skill copied from docs-base cites the rule ids of that project.
+foreign_rule_paths = [".claude/skills/**/*.md"]
+
+[aliases]
+
+[git]
+writer = "orchestrator"
+push = "on-task"
+remote = "origin"
+branch = "main"
+
+[dispatch]
+subagent_cap = 4
+
+[peer_mail]
+state = "none"
+
+[[profiles]]
+profile = "ResearchDocument"
+globs = ["docs/research/**/*.md", "ontology/**/*.md", "reference/**/*.md", "assets/**/*.md", ".claude/skills/**/*.md"]
+
+[[profiles]]
+profile = "ProseDocument"
+globs = ["docs/plan/*.md", "docs/rules/authoring.md", "farmdata/*.md"]
+
+[[read_on_demand]]
+path = "`INTENT.md`"
+when = "the purpose, the scope, a consumer or a flow is in question"
+
+[[read_on_demand]]
+path = "`docs/plan/plan.md`, `docs/plan/current-state.md`, `docs/plan/coverage.md`"
+when = "the stage of a task, what is open, or which part of the knowledge base is missing"
+
+[[read_on_demand]]
+path = "`docs/rules/authoring.md`"
+when = "a document or a unit of knowledge is written, revised or reviewed"
+
+[[read_on_demand]]
+path = "`ontology/README.md`, `ontology/ONTOLOGY.md`"
+when = "the layers, the types or the relations of the knowledge base are in question"

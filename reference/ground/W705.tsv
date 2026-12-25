@@ -1,0 +1,17 @@
+id	locator	quote
+W705.q01	Specifications, single-span houses	단동 비닐하우스(57종)
+W705.q02	Specifications, single-span houses, snow depth and wind speed	폭 7~7.6m(20종) 20~71 25~43
+W705.q03	Specifications, single-span houses, snow depth and wind speed	폭 8~8.9m(18종) 20~60 24~43
+W705.q04	Specifications, multi-span houses, snow depth and wind speed	폭 8~8.5m(35종) 20~60 26~45
+W705.q05	Installation	파이프는 반드시 KS규격 인증을 받은 제품 사용(비닐하우스용 도금 강관, KS D 3760)
+W705.q06	Installation	하우스 동간 간격을 너무 좁게 설치하면 환기불량, 햇빛투입량 감소, 대설시 쌓인 눈에 의한 하우스 측벽시설 파손 우려
+W705.q07	Before the event	노후화된 시설은 사전점검 및 보강지주 설치
+W705.q08	Before the event	느슨해진 하우스밴드(끈)는 팽팽하게 당겨줌
+W705.q09	During the event, strong wind	환기창을 모두 닫고 환풍기 가동으로 골조와 비닐 밀착
+W705.q10	During the event, heavy snow	보강지주를 2~6m 간격으로 설치, 넉가래 등으로 하우스 위에 쌓인 눈을 쓸어내림
+W705.q11	During the event, heavy snow	가온하우스 커튼과 내부 이중비닐을 열고 난방기 가동,
+W705.q12	During the event, heavy snow	시설붕괴 우려시 비닐찢기 실시(안전사고 유의)
+W705.q13	During the event, cold wave	정전 시 난방기 고장에 대비 응급자재(양초, 알코올 등) 준비
+W705.q14	After the event	응급대책 활용시 화재 위험성 및 산소부족으로 불이 꺼질 수 있으므로 세심한 관리 필요
+W705.q15	After the event	생육부진 포장 엽면시비 및 보온재(비닐, 부직포 등)를 이용해 소형 터널로 보온
+W705.q16	Before the event	온풍기 고장 및 정전 대비 전기시설 점검

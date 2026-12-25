@@ -1,41 +1,151 @@
 ---
 id: SUB_FERT
 type: knowledge
-title: "시비관리 (fertilization)"
+title: "Fertilization"
 status: draft
+domain: substrate
+sources: [PDF2, W494, W496, W497, W499, W505, W506, W722, W724]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, jp]
+relations:
+  related_to: [SUB_SOIL_STANDARDS_AND_FERTILIZER_RECOMMENDATION, SUB_ROOT_TEMPERATURE, SUB_EC, CROP_SOIL_FERTIGATION, NUT_FERTILIZER_MATERIALS_AND_SALT_INDEX, NUT_NUTRIENT_SOLUTION_CALCULATION]
 ---
-# substrate/fertilization (draft)
+# Fertilization
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 시비관리  [entity id: SUB_FERT]
+Up to a certain limit, plant growth increases as the amount of fertilizer and with it the supply of nutrients increases
+[PDF2.p010.q05]; above a certain level, plant growth is suppressed and the plant finally dies [PDF2.p010.q06]. An excessive
+amount of fertilizer damages growth more than a shortage [PDF2.p016.q09]. The unit holds the response of growth to the amount of
+fertilizer, the reduced uptake at low temperature, the management and the checks of fertigation, and the general principles of
+corrective fertilization [PDF2.p020.q01] [PDF2.p036.q01].
 
-- **정의/기준(시비량 ↔ 생장 반응곡선)**:
-  - PDF2 p10: "어느 한계수준까지 시비량을 늘려서 양분 공급량이 증가하면 식물의 생장량이 증가"하나, "어느 수준 이상으로 시비량이 증가하면 식물 생장이 억제되고 최종적으로 고사한다"(그림 2-4: 부족/최적/과다/독성 구간).
-  - PDF2 p16: "작물의 요구도보다 적은 양을 시비할 때 작물 생육이 불량하고 생육이 억제되지만 시비량이 과도하면 시비량이 부족할 때보다 생육에 더 큰 피해를 유발한다." → **과다 시비가 부족보다 더 위험**.
-  - 시기별 요구도 — PDF2 p11: "식물이 어리고 활발하게 생장할 때가 노화되어 생장속도가 느릴 때보다 식물체 내 양분 함량이 높다"(국화 자료: 정식 4주에 최종 P의 35% 흡수). PDF2 p39: "일반적으로 지상부 생체중이 급격히 증가하는 시기보다 식물이 아주 어린 시기나 개화기의 양분 요구도가 적음."
+## Response of growth to the amount of fertilizer
 
-- **문제/장해**:
-  - 저온·저광의 흡수 저해 — PDF2 p18: "재배온도를 낮게 관리할 때 흡수량이 가장 현저하게 적어지는 양분은 인산과 칼륨이며, 질산태질소도 흡수량이 적어진다 … 암모늄태질소는 … 크게 변화하지 않으며, 칼슘과 마그네슘도 온도의 영향을 비교적 적게 받는다." 표 3-1(토마토, 지온별 흡수 mg): 질산태질소 10℃ 26.3 / 15℃ 62.0 / 25℃ 86.9 (PDF2 p19). 저온에서 고염류 장해에 취약 — PDF2 p18: "저온 조건에서는 작물의 활력이 저하하고 고농도에 의한 장해를 받기 쉬워지며 …"
-  - 과다 시비 현실 — PDF2 p13: "최근 딸기의 시설재배는 일반적으로 적정량보다 과다하게 시비하여 재배하는 작물의 생리장해가 많이 발생한다."
+- **Increase**: up to a certain limit, when the amount of fertilizer is raised and the supply of nutrients increases, the growth
+  of the plant increases [PDF2.p010.q05].
+- **Suppression**: when the amount of fertilizer rises above a certain level, plant growth is suppressed and the plant finally
+  dies [PDF2.p010.q06]. Figure 2-4 of the source shows the ranges deficient, optimum, excessive and toxic (PDF2 p10).
+- **Excess against shortage**: when less than the requirement of the crop is applied, the growth of the crop is poor and
+  suppressed, but an excessive amount of fertilizer causes greater damage to growth than a shortage [PDF2.p016.q09].
+  Over-fertilization is therefore more dangerous than a shortage.
+- **Requirement by period**: the nutrient content of the plant is higher when the plant is young and grows actively than when
+  it is senescent and grows slowly [PDF2.p011.q03]; in data on the chrysanthemum, 35% of the final P is taken up at 4 weeks after
+  transplanting (PDF2 p11).
+- **Periods of low requirement**: in general the nutrient requirement is smaller in the period when the plant is very young and
+  in the flowering period than in the period when the fresh weight of the shoot increases rapidly (PDF2 p39).
 
-- **관리/교정(관비)**:
-  - PDF2 p16: "식물의 비료 흡수량과 시비를 통한 공급량이 균형을 이루도록 시비의 시기 및 농도를 조절해야 한다 … 재배농가에서는 반드시 근권부의 pH와 전기전도도(EC)를 측정하고 적정한 수준을 유지하도록 관리해야 한다."
-  - PourThru 관비 상황 반영 — PDF2 p29: "매번 관수할 때마다 비료를 물에 용해시켜 시비와 관수를 병행하는 관비방법으로 작물을 재배할 경우 평상시와 동일한 방법으로 관비한다."
-  - 관비용액 EC 검증 — PDF2 p39/p40: "관비용액 EC − 원수의 EC = 비료 용액이 EC에 미치는 영향. 이 값을 기록하여 두고 수시로 … 관비장치의 오작동 여부를 확인할 수 있다."
-  - **관비장치 트러블슈팅(근권 EC/양분 이상 시 점검)** — PDF2 p39~46, 여러 원소 절에 반복 등장하는 공통 점검 항목:
-    - **순 비료영향 산출** — PDF2 p39/p40: "관비용액 EC − 원수의 EC = 비료 용액이 EC에 미치는 영향." 이 값을 기록해 두고 수시로 관비용액 EC를 측정하면 관비장치의 오작동 여부를 확인할 수 있다.
-    - **완효성 비료 용출기간 오선택** — PDF2 p39(근권 EC 저하 원인): "용출기간이 90일인 비료 대신 30일인 비료를 시비한 경우"; 반대로 PDF2 p41(식물체 N 부족): "용출기간이 30일인 비료 대신 90일인 비료를 시비한 경우." 캡슐형은 고온 시 용출속도가 빨라지고(PDF2 p39) 저온 시 느려진다(PDF2 p41).
-    - **비료희석기·농축액 오작동** — PDF2 p39: "농축액을 잘못 계산한 경우 또는 농축액을 원수로 희석하는 과정상 비료희석기의 오작동(농축액 조제 과정 계산상 오류·비료 정량 오류·희석 비율이 부정확한 경우)." → PDF2 p39: "이를 다시 정밀하게 체크한다."
-    - **EC 미터 점검·교정** — PDF2 p39("EC 미터의 고장 또는 작동 불량"이 근권 EC 저하 원인 후보): "EC 미터의 정확도를 확인하기 위해 EC 미터를 점검하고 표준용액을 이용하여 측정값을 보정한다 · 전지를 교체한다 · EC 보정을 위한 표준용액을 교체한다 · EC 전극을 교체한다 · EC 미터(측정기)를 교체한다."
+## Disorders
 
-- **교정시비 일반원칙**:
-  - **정확한 진단 우선** — PDF2 p20: "어느 정도 시간이 걸리더라도 생리장해가 발생한 원인을 정확하게 진단해야 하며, 정확한 진단과 함께 해결책을 강구하는 것이 오히려 시간과 노력, 그리고 문제 해결을 위한 경비를 절약할 수 있는 방법이다."
-  - **진단 없는 교정 금지** — PDF2 p36: "정확한 진단이 이루어진 후에 그 [원인을] 해결하기 위한 교정시비가 이루어져야 하며, [진단이] 정확하지 않은 채 교정시비를 하면 문제를 더 악화시킬 수도 있다."
-  - **소규모 선행 시험** — PDF2 p36: "시설하우스 내의 전체 식물체를 대상으로 교정시비 방법을 적용하기 전에 일부 식물체를 대상으로 시험을 하여 교정시비가 작물에 어떤 영향을 미치는지 확인하는 과정이 필요하다."
-  - **진단 절차** — PDF2 p16: 결핍 증상 발현 부위(신엽 vs 노엽) 확인 → 원소별 이동성 차이로 판별. 질소(재이동O, 노엽부터)와 칼슘(재이동X, 생장점부터)이 대표 예(PDF2 p16). 증상별 원인표(표 4-1)로 관련 없는 항목을 순차 제거해 최유력 원인 선택(PDF2 p21).
+- **Reduced uptake at low temperature**: when the cultivation temperature is kept low, the nutrients whose uptake decreases most
+  markedly are phosphate and potassium, and the uptake of nitrate nitrogen decreases as well; the uptake of ammonium nitrogen does
+  not change much, and calcium and magnesium are also comparatively little affected by temperature (PDF2 p18).
+- **Uptake by soil temperature in table 3-1**: for the tomato, the uptake of nitrate nitrogen in mg is 26.3 at 10 °C, 62.0 at
+  15 °C and 86.9 at 25 °C (PDF2 p19).
+- **Injury by high salt concentration at low temperature**: under conditions of low temperature the vigor of the crop falls and
+  the crop becomes prone to injury by high concentration [PDF2.p018.q07].
+- **Over-fertilization in practice**: in recent protected cultivation of the strawberry, fertilizer is generally applied in
+  excess of the adequate amount, and physiological disorders of the crop occur often [PDF2.p013.q04].
 
-- **feature/label 연관**:
-  - `FT_REC`(EC)·`LB_ROOT_EC*` — 시비량 과부족의 직접 지표. EC 관리(§SUB_EC)와 시비량 반응곡선(PDF2 p10)이 결합해 진단·처방 근거.
-  - 저온 흡수저해(PDF2 p18/p19) — 환경 feature(`FT_RT`(배지온, substrate temperature)·`ENV_*`)와 EC/양분 흡수의 교차 인과(knowledge/../environment/README.md와 연계).
-  - 교정시비 일반원칙(PDF2 p20/p36)은 EC·양분 과부족 교정 방향의 지식 근거다.
+## Management of fertigation
+
+- **Balance**: the timing and the concentration of fertilization must be adjusted so that the fertilizer uptake of the plant and
+  the supply through fertilization are in balance; the grower must measure the pH and the electrical conductivity (EC) of the
+  root zone and keep them at an adequate level [PDF2.p016.q10].
+- **Fertigation and the pour-through method**: when the crop is grown by fertigation, in which the fertilizer is dissolved in the
+  water at every irrigation so that fertilization and irrigation go together, the fertigation is carried out in the same way as
+  usual [PDF2.p029.q01].
+- **Verification of the EC of the fertigation solution**: the EC of the fertigation solution minus the EC of the raw water is
+  the effect of the fertilizer solution on the EC. When this value is recorded and the EC of the fertigation solution is measured
+  from time to time, it can be confirmed whether the fertigation equipment malfunctions (PDF2 p39, p40).
+
+### Checks of the fertigation equipment
+
+These checks apply when the EC or the nutrients of the root zone are abnormal. They are common items that recur in the sections
+on several elements (PDF2 p39 to p46).
+
+- **Net effect of the fertilizer**: the EC of the fertigation solution minus the EC of the raw water is the effect of the
+  fertilizer solution on the EC; with this value recorded, a measurement of the EC of the fertigation solution from time to time
+  shows whether the fertigation equipment malfunctions (PDF2 p39, p40).
+- **Wrong release period of a slow-release fertilizer**: a cause of a low EC of the root zone is that a fertilizer with a
+  release period of 30 days was applied instead of one with a release period of 90 days [PDF2.p039.q04]. Conversely, a cause of a
+  shortage of N in the plant is that a fertilizer with a release period of 90 days was applied instead of one with a release
+  period of 30 days (PDF2 p41). An encapsulated fertilizer releases faster at high temperature (PDF2 p39) and more slowly at low
+  temperature (PDF2 p41).
+- **Malfunction of the fertilizer injector or error in the concentrate**: the concentrate was calculated wrongly, or the
+  fertilizer injector malfunctioned while the concentrate was diluted with raw water; the cases are an error of calculation in
+  the preparation of the concentrate, an error in weighing the fertilizer, and an inaccurate dilution ratio (PDF2 p39). This is
+  checked again with precision [PDF2.p039.q05].
+- **Check and calibration of the EC meter**: a failure or a malfunction of the EC meter [PDF2.p039.q06] is a candidate cause of
+  a low EC of the root zone (PDF2 p39). To confirm the accuracy of the EC meter, the meter is checked and its reading is
+  calibrated with a standard solution; the battery is replaced; the standard solution for the EC calibration is replaced; the EC
+  electrode is replaced; the EC meter is replaced [PDF2.p039.q07].
+
+## General principles of corrective fertilization
+
+- **Accurate diagnosis first**: even if it takes some time, the cause of a physiological disorder must be diagnosed accurately;
+  seeking the solution together with an accurate diagnosis is the way to save time, effort and the cost of solving the problem
+  [PDF2.p020.q01].
+- **No correction without a diagnosis**: corrective fertilization to resolve the cause must follow an accurate diagnosis;
+  corrective fertilization on a diagnosis that is not accurate can make the problem worse (PDF2 p36).
+- **Trial on a small scale first**: before a method of corrective fertilization is applied to all the plants in the greenhouse,
+  a trial on some of the plants is required to confirm what effect the corrective fertilization has on the crop
+  [PDF2.p036.q01].
+- **Procedure of diagnosis**: the part on which the deficiency symptom appears, new leaves or old leaves, is established, and the
+  element is identified by the difference of mobility between elements. Nitrogen, which is remobilized and shows from the old
+  leaves, and calcium, which is not remobilized and shows from the growing point, are the representative examples (PDF2 p16). With
+  the table of causes by symptom (table 4-1), the items that do not apply are eliminated in turn and the most probable cause is
+  chosen (PDF2 p21).
+
+## Related features
+
+- **`FT_REC`**: the substrate EC is the direct indicator of an excess or a shortage of fertilizer. The management of EC
+  (`SUB_EC`, [ec.md](ec.md)) and the response curve of growth to the amount of fertilizer (PDF2 p10) together ground diagnosis
+  and prescription.
+- **`FT_RT` and `ENV_*`**: the reduced uptake at low temperature (PDF2 p18, p19) is a cross causation between the features of
+  the environment, such as the substrate temperature `FT_RT`, and the EC and nutrient uptake; see
+  [environment](../environment/README.md).
+- **Corrective fertilization**: the general principles of corrective fertilization (PDF2 p20, p36) are the ground of knowledge
+  for the direction in which an excess or a shortage of EC and nutrients is corrected.
+
+## Second sources
+
+- **Over-fertilization**: the survey of 435 strawberry greenhouses found a mean of 910 mg/kg of available phosphate against an
+  optimum of 350 to 450 [W496.q03] [W496.q02], and only 5.3 % of the samples within it [W496.q04]. This agrees with
+  [PDF2.p013.q04], that protected strawberries receive more fertilizer than is adequate.
+- **Standard amount in Korea**: 9.6 kg of N, 4.9 kg of P2O5 and 7.4 kg of K2O per 1,000 square metres for the protected
+  strawberry [W497.q01]. The first source gives no amount. The split into base and top fertilizer and the field amounts are in
+  [soil-standards-and-fertilizer-recommendation.md](soil-standards-and-fertilizer-recommendation.md).
+- **Amount in North Carolina**: about 120 lb of nitrogen per acre in the season, half of it before planting [W499.q05].
+- **Salt from the base fertilizer**: 90 lb of nitrogen per acre in two bands on a bed of 52 inches can raise the salinity of the
+  root zone by 3.4 dS/m by calculation [W494.q05]. This supports the statement that an excess is harmful [PDF2.p016.q09].
+- **Supply in balance with the uptake**: North Carolina adjusts the fertigation by a tissue analysis every two weeks [W499.q13].
+  The method differs from the measurement of pH and EC of the root zone of [PDF2.p016.q10]; the aim is the same.
+- **Low temperature**: a low root temperature lowered the fresh weight of root and shoot of Akihime in aeroponics [W506.q03],
+  which agrees in direction with the loss of vigor of [PDF2.p018.q07]. In deep flow culture of Tochiotome [W505.q06] 10 °C
+  raised the root biomass against 20 °C [W505.q02], which does not agree. Neither source measured the uptake of nutrients.
+- **Salt of the fertilizer**: potassium chloride has a salt index of 116 and potassium sulfate of 46 [W724.q01] [W724.q02]. That
+  the choice of the fertilizer bears on the injury by an excess of [PDF2.p016.q09] is a conclusion of this unit; the table is in
+  [fertilizer-materials-and-salt-index.md](../nutrients/fertilizer-materials-and-salt-index.md).
+- **Error in the concentrate**: PDF2 p39 names a wrong calculation as a cause of a wrong EC. The steps of the calculation [W722.q01] [W722.q03] are
+  in [nutrient-solution-calculation.md](../nutrients/nutrient-solution-calculation.md).
+
+## Limits
+
+- **Reconstructed words**: in the statement of PDF2 p36 on correction without a diagnosis, the words for the cause and for the
+  diagnosis are reconstructed readings of a damaged passage.
+- **Abridged statements**: the statement of PDF2 p18 on injury by high concentration at low temperature breaks off in its ground
+  record, and the statement of PDF2 p18 on reduced uptake is abridged.
+- **Crop of the data**: the data on uptake by soil temperature are for the tomato, and the data on the uptake of P are for the
+  chrysanthemum; they are not data on the strawberry.
+- **Statements cited by page only**: the statements marked with a page and no ground id have no ground record.
+- **Uptake by temperature**: the second sources measured growth and not uptake, so the data on uptake remain those of the
+  tomato.
+- **Standard amounts at second hand**: W497 reproduces the standard of the Rural Development Administration; the original was not
+  reached.

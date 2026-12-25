@@ -1,41 +1,63 @@
 ---
 type: index
-title: "미량·유해원소 (micronutrients)"
+title: "Micronutrients"
 ---
+# Micronutrients
 
-# nutrients/micro — 미량·유해원소 지식 (draft)
+Knowledge of the micronutrients and of the non-essential elements treated with them.
 
-> 상태: draft
->
-> 소스(read-only):
-> - PDF2 = `scratchpad/ref_text/pdf2_clean.txt` (주 소스)
-> - PDF3 = `scratchpad/ref_text/pdf3.txt`
-> - PDF1 = `scratchpad/ref_text/pdf1_clean.txt` (보조)
->
-> 규칙: 모든 서술은 `PDF{n} p{N}: "직접 인용"`으로 grounding. 근거 없는 항목은 "근거 없음"으로 명시.
-> OCR 정리본이므로 의미 불명확한 구절은 인용하지 않고, 수치·기호·화학식은 원문 유지.
-> 출처: `../../(원본 nutrients/micro/, 분할 후 제거)` 분할
+## Sources
 
-## 개요 · 미량원소 분류  [entity id: NUT_MICRO_OVERVIEW]
+- **PDF2**: `reference/text/pdf2_clean.txt`, the main source.
+- **PDF3**: `reference/text/pdf3.txt`.
+- **PDF1**: `reference/text/pdf1_clean.txt`, an auxiliary source.
 
-- **미량원소 정의**: PDF2 p1: "식물체의 요구량이 적고 비교적 소량으로도 생육에는 지장이 없는 것을 미량영양소라 하며 Fe, Mn, Cu, Zn, Mo, B, Cl 등이 이에 속한다."
-- **흡수 형태 분류**: PDF2 p1: "넷째로 Fe, Cu, Zn, Mo 등의 군이다. 이들 원소는 식물체 내에서는 주로 킬레이트 상태로 존재한다. 그리고 식물체에 흡수될 때에도 킬레이트 화합물의 형태를 취한다. 그러나 Mo는 예외이다."; PDF2 p1: "셋째는 K, Na, Ca, Mg, Mn, Cl 등의 군이다. 이들 원소는 그 자체의 이온 형태로 흡수된다."
-- **유해원소**: PDF2 p1: "이 중에서도 특히 알루미늄(Al), 니켈(Ni), 셀레늄(Se), BAF)은 식물의 생육에는 오히려 해로운 것으로 알려져 있다." (OCR상 마지막 항목 표기 불명확)
-- **잎 조직 중 미량원소 함량(일반)**: PDF2 p7: "구리와 붕소 같은 미량원소들은 10~100ppm 정도로 훨씬 적은 함량을 갖는다."
-- **대표적 길항작용**: PDF3 p5: "인산과 미량금속원소: 근권부의 인 농도가 높아지면 아연, 철 또는 구리 결핍."; PDF3 p5: "철과 망간:" (OCR상 상세 서술 이후 끊김 — 항목만 존재)
+Each statement carries its ground id or its page. An item without a ground is marked as having no source. The texts are cleaned OCR output: a passage whose meaning is unclear is not cited, and numbers, symbols and chemical formulae are kept as in the source.
 
-## 원소 목록
+## Overview and classification of micronutrients
 
-- [`Fe.md`](./Fe.md) — 철 (Fe) [NUT_FE]: 전자전달·엽록체 구성, 결핍 시 신생엽 엽맥간 황화.
-- [`Mn.md`](./Mn.md) — 망간 (Mn) [NUT_MN]: 광합성 전자전달계, 결핍 시 신생엽 엽맥간 황화.
-- [`B.md`](./B.md) — 붕소 (B) [NUT_B]: 세포벽 안정·세포분열, 결핍 시 정단부 고사, 적정농도 폭 좁음.
-- [`Cu.md`](./Cu.md) — 구리 (Cu) [NUT_CU]: 산화환원 조절, 결핍 시 선단부 백화·비틀림.
-- [`Mo.md`](./Mo.md) — 몰리브덴 (Mo) [NUT_MO]: 질산환원 효소, 결핍은 산성토양에서 다발(pH 거동 반대).
-- [`Zn.md`](./Zn.md) — 아연 (Zn) [NUT_ZN]: IAA 형성, 결핍 시 신엽 왜소·로젯트형.
-- [`Cl.md`](./Cl.md) — 염소 (Cl) [NUT_CL]: 광분해 관여, 과잉 시 하위엽 갈변·철 흡수 저하.
-- [`Na.md`](./Na.md) — 나트륨 (Na) [NUT_NA]: 비필수, 칼륨 기능 부분 대체.
-- [`Si.md`](./Si.md) — 규소 (Si) [NUT_SI]: 비필수, 병충해·도복 저항성 증대(규질화), 질소 과잉흡수 억제, 망간 해독.
+The id of this overview is `NUT_MICRO_OVERVIEW`.
 
-> 이전됨: **유해원소** 알루미늄(Al)·니켈(Ni)은 영양소가 아니라 독성 원소이므로 `../harmful/`로 이동
-> (HARM_AL·HARM_NI).
-- [`Co.md`](./Co.md) — 코발트 (Co) [NUT_CO]: 비필수·미량 유익원소(참고), 딸기 필수 미량원소 아님.
+- **Definition of micronutrients**: the nutrients that plants require in small amounts, and of which a relatively small quantity does not hinder growth, are called micronutrients; Fe, Mn, Cu, Zn, Mo, B and Cl belong to them [PDF2.p001.q02].
+- **Classification by form of uptake**: the fourth group is that of Fe, Cu, Zn, Mo and others. These elements exist in the plant mainly in the chelated state, and they also take the form of chelate compounds when they are taken up by the plant; Mo, however, is an exception [PDF2.p001.q07]. The third group is that of K, Na, Ca, Mg, Mn, Cl and others; these elements are taken up in the form of their own ions [PDF2.p001.q08].
+- **Harmful elements**: among these, aluminium (Al), nickel (Ni), selenium (Se) and a further item that is illegible in the source are known in particular to be, on the contrary, harmful to the growth of plants [PDF2.p001.q09].
+- **Micronutrient content of leaf tissue (general)**: micronutrients such as copper and boron have far lower contents, of about 10 to 100 ppm [PDF2.p007.q07].
+- **Representative antagonisms**: phosphate and trace metal elements: when the phosphorus concentration of the root zone rises, zinc, iron or copper deficiency follows [PDF3.p005.q07]. The source also lists the pair iron and manganese [PDF3.p005.q09].
+
+## Elements
+
+- [`Fe.md`](./Fe.md): iron (Fe), `NUT_FE`; electron transfer and a constituent of the chloroplast; interveinal chlorosis of the young leaves under deficiency.
+- [`Mn.md`](./Mn.md): manganese (Mn), `NUT_MN`; the electron transport system of photosynthesis; interveinal chlorosis of the young leaves under deficiency.
+- [`B.md`](./B.md): boron (B), `NUT_B`; stability of the cell wall and cell division; death of the apex under deficiency; a narrow range of adequate concentration.
+- [`Cu.md`](./Cu.md): copper (Cu), `NUT_CU`; regulation of oxidation and reduction; whitening and twisting of the tips under deficiency.
+- [`Mo.md`](./Mo.md): molybdenum (Mo), `NUT_MO`; the enzyme of nitrate reduction; deficiency is frequent in acid soil (the pH behaviour is the reverse of the other micronutrients).
+- [`Zn.md`](./Zn.md): zinc (Zn), `NUT_ZN`; formation of IAA; dwarfed young leaves and a rosette form under deficiency.
+- [`Cl.md`](./Cl.md): chlorine (Cl), `NUT_CL`; takes part in the photolysis of water; browning of the lower leaves and reduced iron uptake under excess.
+- [`Na.md`](./Na.md): sodium (Na), `NUT_NA`; non-essential; partly substitutes for the functions of potassium.
+- [`Si.md`](./Si.md): silicon (Si), `NUT_SI`; non-essential; raises resistance to diseases, pests and lodging (silicification), restrains the excessive uptake of nitrogen, and detoxifies manganese.
+- [`Co.md`](./Co.md): cobalt (Co), `NUT_CO`; a non-essential, beneficial trace element kept for reference; not an essential micronutrient of the strawberry.
+
+The harmful elements aluminium (Al) and nickel (Ni) are toxic elements and not nutrients; they are held under [`../harmful/`](../harmful/README.md) as `HARM_AL` and `HARM_NI`.
+
+
+## Units
+
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `NUT_B` | [B.md](B.md) | Boron (B) | draft |
+| `NUT_CL` | [Cl.md](Cl.md) | Chlorine (Cl) | draft |
+| `NUT_CO` | [Co.md](Co.md) | Cobalt (Co) | draft |
+| `NUT_CU` | [Cu.md](Cu.md) | Copper (Cu) | draft |
+| `NUT_FE` | [Fe.md](Fe.md) | Iron (Fe) | draft |
+| `NUT_MN` | [Mn.md](Mn.md) | Manganese (Mn) | draft |
+| `NUT_MO` | [Mo.md](Mo.md) | Molybdenum (Mo) | draft |
+| `NUT_NA` | [Na.md](Na.md) | Sodium (Na) | draft |
+| `NUT_SI` | [Si.md](Si.md) | Silicon (Si) | draft |
+| `NUT_ZN` | [Zn.md](Zn.md) | Zinc (Zn) | draft |
+<!-- /generated -->
+
+## Limits
+
+- The last item of the list of harmful elements [PDF2.p001.q09] is damaged by OCR; the source text reads `BAF)` and the item is not identified.
+- The antagonism entry for iron and manganese [PDF3.p005.q09] is cut off by OCR after the heading; only the heading of the item exists.

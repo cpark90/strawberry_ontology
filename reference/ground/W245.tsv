@@ -1,0 +1,20 @@
+id	locator	quote
+W245.q01	Abstract	Strawberry colored with 60±5% of the skin was harvested at 07:00 am or 15:00 pm, respectively. After harvesting, some strawberries were precooled to 0, 2, 4°C for 3 hours in the cold store, respectively, and the others were kept at room temperature.
+W245.q02	Abstract	The incidence of gray mold was higher at 15:00 pm harvest than at 07:00 am harvest, and it was significantly higher in the treatments stored at 10°C after precooling similarly.
+W245.q03	Abstract	In this study, strawberry ‘Maehyang’ for export harvested at 07:00 am and stored at 4°C after precooling at 0°C maintained the best shelf life, therefore, it is judged that desirable to harvest in the morning with low temperature and to precool and store at low temperature.
+W245.q04	재료 및 방법, p. 154	수확 당시 온실 내부의 온도는 오전 07:00시에 13-15°C, 오후 15:00시에는 30-35°C 범위였다.
+W245.q05	서론, p. 153	수출은 11월말부터 다음 해 5월까지 이루어지고 있으나, 온도가 급격히 높아지는 3-5월에는 수출 후 딸기의 신선도가 급격히 저하되고 잿빛곰팡이가 다발하여 수입국으로부터 클레임 발생이 증가하고 있어 이를 해결하기 위한 방안이 필요하다.
+W245.q06	서론, p. 154	예냉이란 저장 전 과실의 품온을 인위적으로 낮추어 호흡 등의 대사 작용을 지연시키고 저장 양분의 소모와 수분 증산을 억제하여 저장기간을 증가시키는 방법이다
+W245.q07	서론, p. 154	딸기는 과육이 연약하여 저장기간이 7일 정도로 짧기 때문에 간단하면서 신속하고 경제적으로 처리할 수 있는 다양한 예냉 방법에 대한 연구가 진행되고 있다.
+W245.q08	결과 및 고찰, p. 155	또한 대부분 과채류에서 수분이 3-10% 이상이 손실됐을 때 신선도가 떨어지므로 딸기 과실의 경우 무게 손실률이 3% 이상 초과하지 않기 위해서는 예냉 후 저온에서의 저장기간은 7일을 넘기지 않아야 할 것으로 판단된다
+W245.q09	결과 및 고찰, p. 157	잿빛곰팡이는 오전 07:00시와 오후 15:00시 수확 시 모두 저장기간 8일째 이후에 발생하였다
+W245.q10	결과 및 고찰, p. 157	이는 상대적으로 저온인 오전 07:00시에 수확한 후 4°C의 예냉고에 저장되어 있던 딸기를 높은 저장온도인 10°C로 옮겼을 때 온도차로 인해 과실표면에 수증기가 응결되어 예냉을 했음에도 불구하고 잿빛곰팡이 발생률이 높게 나타난 것으로 판단된다.
+W245.q11	결과 및 고찰, p. 156	펙티나아제의 활성은 0°C 에서 30°C 까지 온도가 증가함에 따라 활성이 증가하고 30°C에서부터 45°C 까지는 감소하게된다
+W245.q12	재료 및 방법, p. 155	경도는 과일경도계(DFT-01, Proem Co. Ltd., Seoul, Korea)를 이용하여 직경 5mm 탐침으로 과실의 측면 중앙부를 찔러 측정하였으며, 당도(PR-201a, Atago Co. Ltd., Tokyo, Japan)는 경도를 측정한 과실의 앞쪽을 5mm 가량을 잘라낸 후 착즙하여 측정하였다.
+W245.q13	재료 및 방법, p. 155	색도는 색차계(CM-3500d, Minolta Co. Ltd., Tokyo, Japan)를 사용하여 Hunter L, a, b 값을 측정한 뒤 평균값으로 나타내었다.
+W245.q14	재료 및 방법, p. 154	과실은 과피의 착색이 60±5%로 진행된 과실 중 ‘Large’ 등급(17-25g) 만을 선별하였다.
+W245.q15	결과 및 고찰, p. 156	결과적으로 저장 초기에 저장온도가 낮을수록 명도가 높고 적색도가 낮아 과실의 착색이 지연된 것을 확인할 수 있었다.
+W245.q16	재료 및 방법, p. 154	통상적인 수출 시 검역 및 통관절차 등에 따른 상온 노출 시간을 적용하여 5시간 동안 저온저장고를 개방하여 23±2°C의 상온에 강제 노출시킨 후 다시 저온 저장하였다.
+W245.q17	결과 및 고찰, p. 155	오후 15:00시 수확 시 예냉을 하지 않고 10°C 저장 처리는 저장 후 2일째에 과실의 경도가 유의적으로 가장 낮게 나타났는데
+W245.q18	결과 및 고찰, p. 157	이 외에도 예냉하지 않은 처리에서는 오전 07:00시와 오후 15:00시 수확 시 잿빛곰팡이 발생률이 높은 경향을 보였다.
+W245.q19	Table 1, p. 154 (Precooling status | Precooling temperature (°C) | Storage temperature (°C))	○ | 0 | 4 ; ○ | 2 | 8 ; ○ | 4 | 10 ; × | - | 4 ; × | - | 8 ; × | - | 10

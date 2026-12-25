@@ -1,0 +1,12 @@
+id	locator	quote
+W188.q01	chapter 2 'Water quality', page 6	An exception to this is iron which is present in the water. This precipitates as Fe(OH)3 and iron phosphate and hence is not available to plants.
+W188.q02	chapter 2 'Water quality', page 6	Other ions present in water are absorbed by plants in small quantities, but will soon reach concentrations harmful to plants. Examples of this are Na and Cl.
+W188.q03	chapter 2 'Water quality', page 6	Accumulation of HCO3 will increase the pH markedly. For this reason it must be neutralised with acids.
+W188.q04	chapter 2 'Water quality', page 6	Usually nitric acid or phosphoric acid are used for this neutralisation. This is possible until a HCO3 concentration of 6 mmol.l-1.
+W188.q05	chapter 2 'Water quality', page 6	For an open system with drain the EC, Na and Cl should be lower than 1.0 mS/cm, 3.0 and 3.0 mmol.l-1.
+W188.q06	chapter 2 'Water quality', page 6	In a system with limited drain the EC, Na and Cl should be lower than 0.5 mS.cm-1, 1.5 and 1.5 mmol.l-1.
+W188.q07	chapter 2 'Water quality', page 6	In a closed system the element concentrations in the water should not exceed the maximum uptake of the crop.
+W188.q08	chapter 2 'Water quality', page 6	To prevent blocking of drip irrigation the total Fe concentration should be lower than 5 µmol.l-1
+W188.q09	supplement 6, page 31, table 'Strawberry in recirculating water', row EC; columns standard nutrient solution of the closed system, target value in root environment	EC, mS/.m-1 1.5 2.0
+W188.q10	supplement 6, page 31, table 'Strawberry in recirculating water', macro elements; columns standard nutrient solution of the closed system, target value in root environment	NH4 mmol.l-1 0.5 0.1 | K 5.25 5 | Na <4 | Ca 2.75 4.5 | Mg 1.125 2.0 | NO3 10.0 12.0 | Cl <4 | SO4 1.125 2.5 | HCO3 <1 | H2PO4 1.25 0.7
+W188.q11	supplement 6, page 31, table 'Strawberry in recirculating water', micro elements; columns standard nutrient solution of the closed system, target value in root environment	Fe, µmol.l-1 20 35 | Mn 10 7 | Zn 4 7 | B 20 20 | Cu 0.75 0.7 | Mo 0.5 0.5

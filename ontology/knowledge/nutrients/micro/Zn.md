@@ -1,41 +1,145 @@
 ---
 id: NUT_ZN
 type: knowledge
-title: "아연 (Zn)"
+title: "Zinc (Zn)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3, W450, W451, W454, W455, W458, W463]
+agreement: [PDF3, W455]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, ca]
 relations:
   antagonizes: [NUT_CA, NUT_MN, NUT_CU, NUT_FE, NUT_P]
 ---
+# Zinc (Zn)
 
-# nutrients/micro/Zn (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Zinc is taken up mainly as the divalent ion Zn2+, and its uptake is inhibited by antagonism with other divalent cations such as Ca, Mn, Cu and Fe [PDF2.p005.q14]. Under deficiency the young leaves are small and malformed and the plant takes a rosette form (PDF3 p38). Excess zinc brings interveinal chlorosis and the symptoms of iron and manganese deficiency, in the cultivar Maehyang from the 2.0 mM treatment on [PDF2.p080.q05]. A deficiency in a soilless substrate is corrected with a drench of zinc sulfate at a Zn concentration of 13.90 ppm [PDF2.p055.q01].
 
-## 아연 (Zn)  [entity id: NUT_ZN]
+## Role
 
-- **역할/기능**: PDF2 p5: "아연은 주로 2가 이온(Zn2+)으로 흡수되며, 낮은 pH에서 아연의 유효도가 증가하여 흡수량이 증가하고, 다른 2가 양이온인 Ca, Mn, Cu, Fe 등과의 길항작용이 있어 흡수가 억제된다."; PDF3 p38: 신엽 기형·왜소의 원인으로 "식물호르몬 IAA 형성 저해가 원인."
-- **결핍증상**: PDF3 p38: "엽신과 절간의 신장 억제 잎이 옆으로 퍼져서 로젯트형이 됨 · 신엽이 기형이 되며 잎이 작아지는 경우 (식물호르몬 IAA 형성 저해가 원인) · 갈색의 작은반점이 엽병이나 엽맥간에 많이 발생 (반점은 노엽에서 발생) · 엽맥사이 황화현상(감귤)"; PDF1 p55: "새잎이 작고, 색이 엷어지며, 엽맥이 드러남."
-- **과잉증상**: PDF1 p55: "생육저해, 철 결핍유발, 잎 전체 황화 및 고사."; PDF2 p80('매향'): "0.5 및 1.0mM 시비구에서는 특별한 증상이 나타나지 않았으나, 2.0mM 시비구부터 엽맥간 황화현상과 철 및 망간 결핍증상이 나타남 … 반점 형태 또는 잎 가장자리 전체가 갈변하는 증상이 나타나며, 함께 가장자리 안쪽으로 흑변하는 증상이 나타나고 있음."; PDF2 p80('금향'): "1.0mM 이상의 아연 시비구에서 증상이 나타나기 시작함. 1.0mM에서 나타난 증상은 철 결핍증상이며, 2.0mM 시비구에서는 철 및 망간 결핍 초기증상이, 3.0mM 및 4.0mM 시비구에서는 철 및 망간 결핍과 함께 칼슘 결핍증상이 동시에 발현되고 있음."; PDF2 p81('설향'): "1.0mM 이상의 시비농도에서 하위엽 가장자리에 갈변하는 증상이 나타남."
-- **발생원인**: PDF3 p37: "시비량 부족 · 토양 산도가 7.0 이상의 알칼리성일때 (석회질 비료 과다 시용) · 관개수 속에 CaCO3의 농도가 너무 높을때 · 유기물 함량이 높은 토양조건 · Fe, Mn 및 P의 과다 시비."; PDF3 p5: "인 농도가 높아지면 아연 … 결핍."; PDF2 p55(결핍 원인): "상토의 P 농도가 너무 높을 때 Zn 흡수가 억제된다 … 상토의 Cu 농도가 너무 높을 때 Zn 흡수가 억제된다."
-- **교정/관리**: PDF3 p39: "황산아연을 10ha당 400g 살포하고 · 산성 사질토에서는 0.2 -0.5% 용액을 엽면 살포 · 토양산도 교정: 약 6.5 이하 · 질산태질소를 암모늄태로 전환 · 석회질비료의 과다시용 금지."; PDF1 p55: "0.2% 황산아연 시비, 토양을 산성으로, 인산과잉시용 중지."; 과잉 교정 PDF1 p55: "석회질로 pH를 상승시켜 아연 불용화 촉진."; PDF2 p55(결핍 교정): "무토양 상토의 교정시비를 위해서는 Zn 농도가 13.90ppm이 되도록 황산아연(ZnSO4)을 물에 용해시켜 관주처리한다. 교정시비를 하면 1~2주 이내에 잎의 색이 정상 색깔로 회복된다. 황산아연(ZnSO4, Zn 함량 36%)을 물 100L 당 3.76을 용해시켜 처리한다."
-- **정량기준**: 체내 함량 "20~100mg/kg 정도" (PDF2 p5); 시비 황산아연 10ha당 400g, 산성 사질토 0.2-0.5% 엽면 (PDF3 p39); 관주 황산아연(ZnSO4, 36%) 3.76/100L(=13.90ppm, PDF2 p55).
-- **길항/상조**: PDF2 p5: "다른 2가 양이온인 Ca, Mn, Cu, Fe 등과의 길항작용이 있어 흡수가 억제된다."; PDF3 p5: 인산 과다 → 아연 결핍.; PDF2 p55: "상토의 P 농도가 너무 높을 때 Zn 흡수가 억제된다 … 상토의 Cu 농도가 너무 높을 때 Zn 흡수가 억제된다."
+- **Uptake**: zinc is taken up mainly as the divalent ion (Zn2+); at low pH the availability of zinc rises and its uptake increases; it is in antagonism with other divalent cations such as Ca, Mn, Cu and Fe, by which its uptake is inhibited [PDF2.p005.q14].
+- **Plant hormone**: the inhibition of the formation of the plant hormone IAA is the cause of the malformation and dwarfing of the young leaves (PDF3 p38).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Symptoms (PDF3 p38)**: the elongation of the leaf blades and internodes is inhibited and the leaves spread sideways into a rosette form; the young leaves become malformed and the leaves become small (the cause is the inhibition of the formation of the plant hormone IAA); many small brown spots occur on the petioles and between the veins (the spots occur on old leaves); interveinal chlorosis (citrus) (PDF3 p38).
+- **Symptoms (PDF1 p55)**: the new leaves are small, their colour becomes pale, and the veins stand out (PDF1 p55).
 
-- `PDF2-p080-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-01.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 삼출엽 2×2 패널. 고농도(4.0·3.0mM)에서 엽맥은 진한 녹색으로 남고 엽맥 사이가 뚜렷이 황화되는 엽맥간황화(interveinal chlorosis)가 나타나며, 저농도(1.0·0.5mM)는 녹색. **근거**: "'매향' 2.0mM부터 엽맥간 황화현상과 철·망간 결핍증상이 나타남"이라는 Zn 과잉 서술의 예시(PDF2 p80). **진단 활용**: Zn 과잉 → 철·망간 흡수 억제(길항) → 엽맥간황화. 신엽 우선 엽맥간황화가 Zn 과잉 유발 Fe/Mn 결핍의 핵심 신호.
-- `PDF2-p080-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-02.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM는 녹색(일부 소엽 가장자리 경미 황변), 2.0mM는 엽맥간황화가 시작된다. **근거**: 2.0mM 부근에서 철·망간 결핍성 엽맥간황화가 개시된다는 서술의 초기 예시(PDF2 p80). **진단 활용**: 엽맥간황화 개시 → Zn 과잉 초기(Fe/Mn 결핍 유발). 용량반응 참고.
-- `PDF2-p080-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-03.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 고농도 잎의 톱니 가장자리·선단이 적갈색~황갈색으로 변색·괴사하고, 저농도는 녹색에 붉은 선단만 경미하다. **근거**: "반점 형태 또는 잎 가장자리 전체가 갈변 … 가장자리 안쪽으로 흑변"하는 '매향' Zn 과잉 서술의 예시(PDF2 p80). **진단 활용**: 가장자리 갈변·흑변 → Zn 과잉 진행. 엽맥간황화(초기)와 가장자리 괴사(진행)가 함께 나타남이 감별점.
-- `PDF2-p080-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-04.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM 녹색 정상, 2.0mM는 잎 가장자리에 경미한 황갈색 변색이 있다. **근거**: 중농도에서 가장자리 갈변이 시작되는 Zn 과잉 서술의 예시(PDF2 p80). **진단 활용**: 가장자리 갈변 개시 → Zn 과잉 진행 지표.
-- `PDF2-p080-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-05.jpg) — **관찰**: 개체 전경, 잎이 대체로 녹색으로 무성해 뚜렷한 병징이 적다. **근거**: 저농도 Zn 처리 개체의 정상~경미 상태 사진(PDF2 p80). **진단 활용**: Zn 처리 개체의 정상 기준선 참고.
-- `PDF2-p080-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-06.jpg) — **관찰**: 개체 전경으로 잎 전반이 옅은 황록색으로 바래 있어 신엽 포함 전신 퇴록이 뚜렷하다. **근거**: Zn 과잉이 유발하는 철 결핍성 황화("철 결핍유발, 잎 전체 황화"; '금향' 철 결핍증상) 서술의 개체 예시(PDF1 p55; PDF2 p80). **진단 활용**: 전신 퇴록(철 결핍형 황화) → Zn 과잉에 의한 Fe 결핍. 개체 수준 황화의 대표 이미지.
-- `PDF2-p080-07` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-07.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 잎이 컵 모양으로 오그라들고(변형) 엽맥간황화와 기부 붉은 반점, 가장자리 갈변이 섞여 나타난다. **근거**: 신엽 기형·왜소(IAA 형성 저해)와 철·망간 결핍이 동반되는 Zn 이상 서술(PDF3 p38; PDF2 p80). **진단 활용**: 엽 변형 + 엽맥간황화 + 가장자리 갈변 복합 → Zn 과잉 심화. 변형 동반이 단순 Fe 결핍과의 감별점.
-- `PDF2-p080-08` [열기](../../../../assets/pdf_images/PDF2/PDF2-p080-08.jpg) — **관찰**: 0.25·2.0mM 패널. 두 처리 모두 비교적 녹색이며 2.0mM에 경미한 변색만 있다. **근거**: 중농도에서 증상이 경미한 Zn 과잉 용량반응 예시(PDF2 p80). **진단 활용**: 저강도 Zn 과잉의 경계 상태 참고.
-- `PDF2-p081-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p081-01.jpg) — **관찰**: 개체 전경. 잎은 녹색이나 일부 잎이 물결지듯 오그라들고 신엽이 옅은 색을 띤다. **근거**: '설향' Zn 과잉은 상대적으로 경미해 "하위엽 가장자리에 갈변"이 주 증상이라는 서술과 연결되는 개체 사진(PDF2 p81). **진단 활용**: 경미한 잎 변형·퇴록 → '설향'형 Zn 과잉(저감수성 품종) 개체 참고.
-- `PDF2-p081-02` [열기](../../../../assets/pdf_images/PDF2/PDF2-p081-02.jpg) — **관찰**: 개체 전경, 무성한 녹색 잎 중 하위엽 일부의 가장자리가 황색으로 바래 있다. **근거**: "'설향'은 1.0mM 이상에서 하위엽 가장자리에 갈변"한다는 서술의 개체 예시(PDF2 p81). **진단 활용**: 하위엽 가장자리 국한 황변·갈변 → '설향'형 Zn 과잉. 발현이 하위엽에 국한됨이 감별점.
-- `PDF2-p081-03` [열기](../../../../assets/pdf_images/PDF2/PDF2-p081-03.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 잎 전반이 옅은 황록색으로 엽맥간이 황화되어 있고 저농도도 다소 퇴록하다. **근거**: Zn 과잉이 유발하는 철·망간 결핍성 엽맥간황화 서술의 예시(PDF2 p81; PDF2 p80). **진단 활용**: 엽맥간황화 → Zn 과잉 유발 Fe/Mn 결핍. '설향'에서도 나타나는 황화 패턴 참고.
-- `PDF2-p081-04` [열기](../../../../assets/pdf_images/PDF2/PDF2-p081-04.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM는 짙은 녹색 정상, 2.0mM는 엽맥은 녹색이고 엽맥 사이가 황화되는 엽맥간황화를 보인다. **근거**: 중농도에서 철·망간 결핍성 엽맥간황화가 나타나는 Zn 과잉 서술의 예시(PDF2 p81). **진단 활용**: 엽맥 유지·엽맥간 황화 → Zn 과잉(Fe/Mn 결핍형). 대조와 대비해 판정.
-- `PDF2-p081-05` [열기](../../../../assets/pdf_images/PDF2/PDF2-p081-05.jpg) — **관찰**: 1.0·4.0·0.5·3.0mM 패널. 고농도(4.0mM)에서 엽맥간황화가 강하게 나타나고 저농도도 옅은 퇴록을 보인다. **근거**: Zn 과잉 농도 상승에 따른 엽맥간황화 심화 서술의 예시(PDF2 p81). **진단 활용**: 농도↑에 따른 엽맥간황화 심화 → Zn 과잉 용량반응. Fe/Mn 결핍 유발 강도 참고.
-- `PDF2-p081-06` [열기](../../../../assets/pdf_images/PDF2/PDF2-p081-06.jpg) — **관찰**: 0.25·2.0mM 패널. 0.25mM 짙은 녹색 정상, 2.0mM는 엽맥간황화로 잎이 전반적으로 옅은 황록색이다. **근거**: 중농도에서 엽맥간황화가 발현되는 Zn 과잉 서술의 예시(PDF2 p81). **진단 활용**: 엽맥간황화 → Zn 과잉 유발 Fe/Mn 결핍. 무증상 대조 대비로 확정.
+## Excess
+
+- **General**: growth inhibition, induction of iron deficiency, and yellowing and death of the whole leaf (PDF1 p55); the induction of iron deficiency and the yellowing of the whole leaf are grounded as [PDF1.p055.q13].
+- **Cultivar Maehyang**: no particular symptom appeared in the 0.5 mM and 1.0 mM treatments, but from the 2.0 mM treatment on interveinal chlorosis and the symptoms of iron and manganese deficiency appeared; browning appears as spots or along the whole leaf margin, and together with it blackening appears inward from the margin [PDF2.p080.q05].
+- **Cultivar Keumhyang**: symptoms begin to appear in the zinc treatments of 1.0 mM or more. The symptom at 1.0 mM is that of iron deficiency; in the 2.0 mM treatment the early symptoms of iron and manganese deficiency appear; in the 3.0 mM and 4.0 mM treatments the symptoms of calcium deficiency are expressed at the same time as those of iron and manganese deficiency [PDF2.p080.q06].
+- **Cultivar Seolhyang**: at fertilization concentrations of 1.0 mM or more, browning appears at the margins of the lower leaves [PDF2.p081.q03].
+
+## Causes
+
+- **Causes of deficiency (PDF3 p37)**: an insufficient amount of fertilizer; alkaline soil with a soil pH of 7.0 or above (excessive application of lime fertilizers); too high a concentration of CaCO3 in the irrigation water; soil conditions with a high content of organic matter; excessive fertilization with Fe, Mn and P (PDF3 p37).
+- **Phosphorus**: when the phosphorus concentration rises, zinc deficiency follows [PDF3.p005.q10].
+- **Substrate (PDF2 p55, causes of deficiency)**: Zn uptake is inhibited when the P concentration of the substrate is too high; Zn uptake is inhibited when the Cu concentration of the substrate is too high (PDF2 p55).
+
+## Correction
+
+- **Fertilization and soil (PDF3 p39)**: zinc sulfate is sprayed at 400 g per 10 ha; on acid sandy soil a 0.2 to 0.5% solution is sprayed on the leaves; the soil acidity is corrected to about 6.5 or below; nitrate nitrogen is changed to the ammonium form; excessive application of lime fertilizers is avoided (PDF3 p39).
+- **Deficiency (PDF1 p55)**: 0.2% zinc sulfate is applied, the soil is made acid, and the excessive application of phosphate is stopped (PDF1 p55).
+- **Excess (PDF1 p55)**: the pH is raised with lime materials to promote the insolubilization of zinc (PDF1 p55).
+- **Correction of deficiency in a soilless substrate**: for the corrective fertilization of a soilless substrate, zinc sulfate (ZnSO4) is dissolved in water so that the Zn concentration is 13.90 ppm and applied as a drench. After corrective fertilization the leaf colour recovers to the normal colour within 1 to 2 weeks. 3.76 of zinc sulfate (ZnSO4, Zn content 36%) is dissolved per 100 L of water for the treatment [PDF2.p055.q01].
+
+## Quantitative criteria
+
+- **Content in the plant**: about 20 to 100 mg/kg [PDF2.p005.q02].
+- **Fertilization**: zinc sulfate 400 g per 10 ha; on acid sandy soil a 0.2 to 0.5% foliar solution (PDF3 p39).
+- **Drench**: zinc sulfate (ZnSO4, 36%) 3.76 per 100 L, equal to 13.90 ppm (PDF2 p55).
+
+## Interactions
+
+- **Divalent cations**: zinc is in antagonism with other divalent cations such as Ca, Mn, Cu and Fe, by which its uptake is inhibited [PDF2.p005.q15].
+- **Phosphorus**: excess phosphate leads to zinc deficiency (PDF3 p5).
+- **Substrate**: Zn uptake is inhibited when the P concentration of the substrate is too high, and when the Cu concentration of the substrate is too high (PDF2 p55).
+
+## Second sources
+
+- **Leaf blade range**: 13 to 28 ppm before harvest [W451.q10] and 11 to 20 ppm in the main harvest [W451.q21] in Albion, 15 to 60 ppm in North Carolina [W450.q14], and 15 to 100 ppm in Ontario [W454.q03]. The content of 20 to 100 mg/kg of [PDF2.p005.q02] differs in number at its lower end: fields of high yield in California lie at 20 ppm or below in harvest.
+- **Symptom and position**: distorted young leaves with a green halo at the margin and red spots inside [W455.q09]. The young malformed leaves agree with PDF3 p38; the green halo is not named in PDF1 to PDF3.
+- **pH**: the acid fertilizer gave more zinc in the shoot of Seolhyang than the neutral and basic ones [W463.q03], in line with [PDF2.p005.q14].
+- **Boron**: zinc in the shoot rose with the boron of the solution [W458.q03].
+- **Correction**: one application of 0.125 lb zinc per acre at a low leaf value [W450.q38].
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF2-p080-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-01.jpg)
+  - **Observation**: a 2 by 2 panel of trifoliate leaves at 1.0, 4.0, 0.5 and 3.0 mM. At high concentration (4.0, 3.0 mM) the veins stay dark green and the areas between the veins are clearly yellowed (interveinal chlorosis); the leaves at low concentration (1.0, 0.5 mM) are green.
+  - **Ground**: an example of the statement on Zn excess that in Maehyang interveinal chlorosis and the symptoms of iron and manganese deficiency appear from 2.0 mM on (PDF2 p80).
+  - **Use for diagnosis**: Zn excess inhibits the uptake of iron and manganese (antagonism) and leads to interveinal chlorosis. Interveinal chlorosis that starts with the young leaves is the key sign of the Fe and Mn deficiency induced by Zn excess.
+- `PDF2-p080-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-02.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is green (slight marginal yellowing on some leaflets); at 2.0 mM interveinal chlorosis begins.
+  - **Ground**: an early example of the statement that interveinal chlorosis of the iron and manganese deficiency type sets in around 2.0 mM (PDF2 p80).
+  - **Use for diagnosis**: the onset of interveinal chlorosis indicates the early stage of Zn excess (induced Fe and Mn deficiency). The image is a reference for the dose response.
+- `PDF2-p080-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-03.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. The serrated margins and tips of the leaves at high concentration are discoloured reddish brown to yellowish brown and necrotic; the leaves at low concentration are green with only slightly red tips.
+  - **Ground**: an example of the statement on Zn excess in Maehyang that browning appears as spots or along the whole leaf margin and blackening appears inward from the margin [PDF2.p080.q07].
+  - **Use for diagnosis**: browning and blackening of the margins indicate advancing Zn excess. The joint occurrence of interveinal chlorosis (early) and marginal necrosis (advanced) is the point of differentiation.
+- `PDF2-p080-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-04.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is green and normal; the 2.0 mM leaf has a slight yellowish-brown discoloration at the margins.
+  - **Ground**: an example of the statement on Zn excess in which marginal browning begins at medium concentration (PDF2 p80).
+  - **Use for diagnosis**: the onset of marginal browning is an indicator of advancing Zn excess.
+- `PDF2-p080-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-05.jpg)
+  - **Observation**: a whole plant; the leaves are mostly green and lush, with few clear symptoms.
+  - **Ground**: a photograph of the normal to slight state of a plant under low-concentration Zn treatment (PDF2 p80).
+  - **Use for diagnosis**: a reference for the normal baseline of plants under Zn treatment.
+- `PDF2-p080-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-06.jpg)
+  - **Observation**: a whole plant whose leaves have faded overall to pale yellowish green, with clear chlorosis of the whole plant including the young leaves.
+  - **Ground**: a plant-level example of the statements on the iron-deficiency chlorosis that Zn excess induces: induction of iron deficiency and yellowing of the whole leaf [PDF1.p055.q13], and the iron deficiency symptom of Keumhyang (PDF2 p80).
+  - **Use for diagnosis**: chlorosis of the whole plant (chlorosis of the iron-deficiency type) indicates Fe deficiency caused by Zn excess. This is the representative image of chlorosis at plant level.
+- `PDF2-p080-07` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-07.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. The leaves are shrivelled into a cup shape (deformation), and interveinal chlorosis, red spots at the base and marginal browning appear together.
+  - **Ground**: the statements on Zn disorder in which malformation and dwarfing of the young leaves (inhibition of IAA formation) go together with iron and manganese deficiency (PDF3 p38; PDF2 p80).
+  - **Use for diagnosis**: the combination of leaf deformation, interveinal chlorosis and marginal browning indicates advanced Zn excess. The accompanying deformation is the point of differentiation from plain Fe deficiency.
+- `PDF2-p080-08` [open](../../../../assets/pdf_images/PDF2/PDF2-p080-08.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. Both treatments are fairly green, and the 2.0 mM leaf shows only a slight discoloration.
+  - **Ground**: an example of the dose response of Zn excess in which the symptom is slight at medium concentration (PDF2 p80).
+  - **Use for diagnosis**: a reference for the borderline state of low-intensity Zn excess.
+- `PDF2-p081-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p081-01.jpg)
+  - **Observation**: a whole plant. The leaves are green, but some are shrivelled in waves and the young leaves are pale.
+  - **Ground**: a plant photograph linked to the statement that Zn excess in Seolhyang is comparatively slight and that browning at the margins of the lower leaves [PDF2.p081.q03] is its main symptom (PDF2 p81).
+  - **Use for diagnosis**: slight leaf deformation and chlorosis are a plant-level reference for Zn excess of the Seolhyang type (a cultivar of low susceptibility).
+- `PDF2-p081-02` [open](../../../../assets/pdf_images/PDF2/PDF2-p081-02.jpg)
+  - **Observation**: a whole plant; among lush green leaves the margins of some lower leaves have faded to yellow.
+  - **Ground**: a plant-level example of the statement that in Seolhyang browning appears at the margins of the lower leaves at 1.0 mM or more (PDF2 p81).
+  - **Use for diagnosis**: yellowing and browning confined to the margins of the lower leaves indicate Zn excess of the Seolhyang type. The confinement of the expression to the lower leaves is the point of differentiation.
+- `PDF2-p081-03` [open](../../../../assets/pdf_images/PDF2/PDF2-p081-03.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. The leaves are pale yellowish green overall with yellowing between the veins, and the leaves at low concentration are also somewhat chlorotic.
+  - **Ground**: an example of the statement on the interveinal chlorosis of the iron and manganese deficiency type that Zn excess induces (PDF2 p81; PDF2 p80).
+  - **Use for diagnosis**: interveinal chlorosis indicates Fe and Mn deficiency induced by Zn excess. The image is a reference for the chlorosis pattern that also appears in Seolhyang.
+- `PDF2-p081-04` [open](../../../../assets/pdf_images/PDF2/PDF2-p081-04.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is dark green and normal; the 2.0 mM leaf shows interveinal chlorosis, with green veins and yellowed areas between the veins.
+  - **Ground**: an example of the statement on Zn excess in which interveinal chlorosis of the iron and manganese deficiency type appears at medium concentration (PDF2 p81).
+  - **Use for diagnosis**: retained veins with interveinal yellowing indicate Zn excess (the Fe and Mn deficiency type). The judgement rests on the contrast with the control.
+- `PDF2-p081-05` [open](../../../../assets/pdf_images/PDF2/PDF2-p081-05.jpg)
+  - **Observation**: a panel at 1.0, 4.0, 0.5 and 3.0 mM. Interveinal chlorosis is strong at high concentration (4.0 mM), and the leaves at low concentration also show a pale chlorosis.
+  - **Ground**: an example of the statement on the worsening of interveinal chlorosis with a rising concentration of Zn excess (PDF2 p81).
+  - **Use for diagnosis**: interveinal chlorosis that worsens as the concentration rises shows the dose response of Zn excess. The image is a reference for the strength of the induced Fe and Mn deficiency.
+- `PDF2-p081-06` [open](../../../../assets/pdf_images/PDF2/PDF2-p081-06.jpg)
+  - **Observation**: a panel at 0.25 and 2.0 mM. The 0.25 mM leaf is dark green and normal; the 2.0 mM leaf is pale yellowish green overall through interveinal chlorosis.
+  - **Ground**: an example of the statement on Zn excess in which interveinal chlorosis is expressed at medium concentration (PDF2 p81).
+  - **Use for diagnosis**: interveinal chlorosis indicates Fe and Mn deficiency induced by Zn excess. It is confirmed by the contrast with the symptomless control.
+
+## Limits
+
+- The amount 3.76 of zinc sulfate per 100 L of water [PDF2.p055.q01] carries no unit in the source text.
+- The spray rate of zinc sulfate reads 400 g per 10 ha in the source text (PDF3 p39); the unit of area is kept as written.
+- The interveinal chlorosis listed among the deficiency symptoms of PDF3 p38 is marked by the source as a symptom of citrus.
+- The cultivar name Keumhyang is a romanization; the project holds no cultivar id for it.
+- The statement on the cultivar Maehyang [PDF2.p080.q05] and the statements of PDF2 p55 are abridged; passages inside them are elided.
+- The statements of PDF3 p37 to p39, PDF2 p55 (causes) and most statements of PDF1 p55 carry page references only.
+- No new source gives a content of zinc at which toxicity begins.

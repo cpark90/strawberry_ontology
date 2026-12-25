@@ -1,0 +1,17 @@
+id	locator	quote
+W482.q01	Table, mid harvest, row seedy fruit	高温時に生育が旺盛となった際の給液不足や培地の乾燥が主因
+W482.q02	Table, mid harvest, row seedy fruit, note	種浮き果は低温期にも発生する
+W482.q03	Table, mid harvest, row seedy fruit, prevention	日射や気温が高くなる前に遮光・遮熱資材を使い、環境の急激な変化を抑制する
+W482.q04	Table, mid harvest, row thrips	ハウス内気温が高くなる３月以降に施設への飛び込みにより発生
+W482.q05	Table, late harvest, row small and soft fruit	収穫適期が短く、果実の軟質化が急激に進みやすい
+W482.q06	Table, early harvest, row small fruit and low sugar	高温で成熟期間が短いことで１果実の重量が軽くなる、同時に糖度の低いイチゴの割合が多くなる
+W482.q07	Table, late harvest, row small and soft fruit, prevention	クラウン冷却(18～20℃)、培地冷却（20～25℃）
+W482.q08	Table, late harvest, row small and soft fruit, measure when it occurs	日中の換気温度をできるだけ下げる
+W482.q09	Table, late harvest, row early stop of flower bud differentiation, measure when it occurs	2月、3月の換気開始温度を下げ、花芽分化しやすい環境をできるだけ長く維持する
+W482.q10	Table, late harvest, row early stop of flower bud differentiation, prevention	100％遮光資材（布団資材などの断熱資材も可）による2月頃からの日長制御
+W482.q11	Table, late harvest, row small and soft fruit, cause	高温により総果数（種）が減少し、成熟期間の短縮により果実が小さくなり収量が低下する
+W482.q12	Table, summer-autumn culture, high temperature and humidity, prevention	換気（側窓、妻面の全面開放）により気温上昇を防ぐ
+W482.q13	Table, summer-autumn culture, failure of fruit set and enlargement, prevention	例えば、寒冷紗を利用した遮光、培地冷却、細霧冷房、ウォーターカーテンといった技術の利用
+W482.q14	Table, late harvest, row small and soft fruit, prevention	日射や気温が高くなる前から遮光・遮熱資材を活用する
+W482.q15	Table, summer-autumn culture, row small fruit, cause	高温により総果数が減少し、果実が小さくなる
+W482.q16	Table, late harvest, row early stop of flower bud differentiation, prevention	クラウン冷却(18～20℃)、培地冷却（20～25℃）技術の活用

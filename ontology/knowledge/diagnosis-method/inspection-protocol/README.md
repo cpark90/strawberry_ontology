@@ -1,21 +1,30 @@
 ---
 type: index
-title: "식물체 계통 점검 방법 (systematic plant inspection)"
+title: "Systematic plant inspection"
 ---
+# Systematic plant inspection
 
-# 식물체 계통 점검 방법 (systematic plant inspection)
+This directory holds the protocol by which the plant is observed and recorded systematically before a nutrient disorder is
+diagnosed. It is the ground of the step of observation that leads to the result of a diagnosis (the decision tree over
+features). The source of the first three units is PDF3 p6, beside second
+sources of the web; the text of PDF3 is under `reference/text/`.
 
-영양장해(nutrient disorder) 진단 전, 식물체를 계통적으로 관찰·기록하는 프로토콜. 진단 결과(feature decision-tree)에 이르기 위한 **관찰 단계**의 근거. 출처: `reference/about_strawberry3.pdf` p6.
+## Steps
 
-## 단계 문서
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `METHOD_DIAGNOSIS_SEQUENCE` | [diagnosis-sequence.md](diagnosis-sequence.md) | Order of work of a diagnosis | draft |
+| `METHOD_EXTENT_TREND_PROGRESSION` | [extent-trend-progression.md](extent-trend-progression.md) | Extent, trend and progression | draft |
+| `METHOD_FIELD_TOOLS_AND_SERVICES` | [field-tools-and-services.md](field-tools-and-services.md) | Diagnosis services and field tools in Korea: plant hospital, photo application, soil test, virus kit | draft |
+| `METHOD_PLANT_SAMPLE_SUBMISSION` | [plant-sample-submission.md](plant-sample-submission.md) | Plant sample for a disease diagnosis: choice, packing and dispatch | draft |
+| `METHOD_RECORDING` | [recording.md](recording.md) | Recording | draft |
+| `METHOD_WHOLE_PLANT_INSPECTION` | [whole-plant-inspection.md](whole-plant-inspection.md) | Whole-plant inspection | draft |
+<!-- /generated -->
 
-| 문서 | 내용 |
-|---|---|
-| [whole-plant-inspection.md](whole-plant-inspection.md) | 전 부위 점검(잎 상·하부·줄기 아랫부분·뿌리, 이동성별 발현 부위) |
-| [recording.md](recording.md) | 기록·촬영(요약 기록·디지털 카메라, 원격 컨설팅) |
-| [extent-trend-progression.md](extent-trend-progression.md) | 발생 범위·뚜렷한 경향·진행 형태 |
+## Related units
 
-## 온톨로지 연관
-
-- 진단 결과 층: `../../../rules/decision-tree.md`(feature→진단).
-- 감별(비영양 원인 배제): [../differential-checklist/README.md](../differential-checklist/README.md).
+- **Layer of the result of diagnosis**: [../../../rules/decision-tree.md](../../../rules/decision-tree.md), from features to a
+  diagnosis.
+- **Differentiation (exclusion of non-nutritional causes)**:
+  [../differential-checklist/README.md](../differential-checklist/README.md).

@@ -1,15 +1,23 @@
 ---
 type: term
-title: "웃자람·도장 (overgrowth)"
-category: "병리·장해(disorder)"
-summary: "질소·수분 과다·저광 등으로 줄기·잎이 연약하게 웃자라는 상태"
+title: "Overgrowth"
+category: "disorder"
+summary: "The state in which stems and leaves grow soft and elongated through excess nitrogen and water, low light and the like"
 order: 5
 ---
+# Overgrowth
 
-# 웃자람·도장 (overgrowth)
+## Definition
 
-웃자람·도장(overgrowth)은 질소·수분 과다, 저광(low light), 야간 고온 등으로 줄기·잎이 연약하게
-웃자라는 상태다. 영양생장 과다 진단과 인과적으로 연결된다.
+Overgrowth is the state in which stems and leaves grow soft and elongated through excess nitrogen and water, low light, high night
+temperature and the like. It is causally linked to the diagnosis of excessive vegetative growth.
 
-- 관련 진단: `DX_VEG_OVER`(영양생장 과다), 관련 feature: `FT_DH`·`FT_LASTH`.
-- 사용처: `knowledge/physiological/overgrowth.md`.
+## Use
+
+- **Related diagnosis**: `DX_VEG_OVER` (excessive vegetative growth).
+- **Related features**: `FT_DH` and `FT_LASTH`.
+- **Used in**: [`../knowledge/physiological/overgrowth.md`](../knowledge/physiological/overgrowth.md).
+
+## Sources
+
+none

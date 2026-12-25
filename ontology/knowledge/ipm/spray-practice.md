@@ -1,50 +1,92 @@
 ---
 id: IPM_SPRAY_PRACTICE
 type: knowledge
-title: "방제 실무 절차 (spray practice)"
+title: "Spray practice"
 status: draft
+domain: ipm
+sources: [PDF1, W753, W754]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
+relations:
+  related_to: [IPM_SPRAY_APPLICATION_AND_OPERATOR_SAFETY]
 ---
+# Spray practice
 
-# ipm/spray-practice (draft)
+## Summary
 
-> 출처: PDF1 p108~109 "약제혼용 주의사항"·"[희석액조제]"·"[살포작업]"·"[약제보관함]".
-> 규칙: grounding-first — 모든 서술 뒤에 `PDF1 pN: "직접 인용"`. 약제 조제 순서·절차는 원문 유지.
+The unit holds the procedure of pesticide application of PDF1 p108 and p109, which the source gives under the headings of the
+cautions for mixing pesticides [PDF1.p108.q01], the preparation of the dilution [PDF1.p108.q02], the spraying work
+[PDF1.p108.q03] and the pesticide storage cabinet [PDF1.p108.q04]. The order of preparation and the procedure are those of the
+source.
 
-## 혼용 기본·잔류기간 확인  [IPM_SPRAY_PRACTICE]
+## Basics of mixing and the residual period
 
-- PDF1 p108: `"병해충 종합방제 개념을 도입하여 피해예방함"`
-- PDF1 p108: `"예찰은 필수이며 적용약제 선택에 주의"`
-- PDF1 p108: `"약제사용이 많으므로 안전사용이 중요하다"`
-- PDF1 p108: `"약제별 잔류기간을 확인하여 살포함"` (약제별 잔류기간 확인)
+- **Integrated control**: the concept of integrated control of diseases and pests is adopted to prevent damage
+  [PDF1.p108.q05].
+- **Monitoring**: monitoring is essential, and care is taken in the choice of the applicable pesticide [PDF1.p108.q06].
+- **Safe use**: because pesticides are used often, safe use is important [PDF1.p108.q07].
+- **Residual period**: the residual period of each pesticide is confirmed before it is sprayed [PDF1.p108.q08].
 
-## 희석액 조제 순서
+## Order of preparation of the dilution
 
-- PDF1 p109: `"살포목적에 맞는 약제를 미리 준비해둔다"`
-- PDF1 p109: `"혼용가부표를 참고하여 정확히 혼용한다"`
-- PDF1 p109: `"수화제는 양동이에 먼저 희석한 후 혼용한다"` (수화제 먼저 양동이 희석)
-- PDF1 p109: `"영양제, 액제, 수화제, 액상수화제 순으로 넣는다"` (영양제 → 액제 → 수화제 → 액상수화제 순)
-- PDF1 p109: `"침투성 살균제에는 침투확산제를 혼용치 않음"` (침투성 살균제 + 침투확산제 혼용 금지)
-- PDF1 p109: `"살포면적과 약량을 감안하여 조제한다"`
+- **Preparation**: the pesticides that suit the purpose of the spray are made ready in advance [PDF1.p109.q03].
+- **Compatibility chart**: the pesticides are mixed accurately with reference to the compatibility chart [PDF1.p109.q04].
+- **Wettable powder**: a wettable powder is first diluted in a bucket and then mixed [PDF1.p109.q05].
+- **Order of addition**: the products are added in the order nutrient agent, liquid formulation, wettable powder, suspension
+  concentrate [PDF1.p109.q06].
+- **Systemic fungicide**: a penetrating spreader is not mixed with a systemic fungicide [PDF1.p109.q07].
+- **Amount**: the dilution is prepared in view of the area to be sprayed and the amount of pesticide [PDF1.p109.q08].
 
-## 살포 작업 (살균제 아침 / 살충제·영양제 오후)
+## Spraying work
 
-- PDF1 p109: `"약제살포전 이병엽, 병든과실, 병든포기 제거함"` (이병엽·병든과·병든포기 사전 제거)
-- PDF1 p109: `"분무기의 노즐을 점검하여 곱게 뿌려지도록 함"`
-- PDF1 p109: `"작업자는 마스크, 방제복을 착용하여야한다"`
-- PDF1 p109: `"살균제위주로 살포시는 아침에 일찍 뿌린다"` (살균제 아침 살포)
-- PDF1 p109: `"살충제와 영양제위주살포는 오후 늦게 뿌린다"` (살충제·영양제 오후 살포)
-- PDF1 p109: `"살포작업후 분무기, 호스, 노즐, 약통을 씻어둔다"`
+Fungicides are sprayed in the morning [PDF1.p109.q12]; insecticides and nutrient agents are sprayed in the afternoon
+[PDF1.p109.q13].
 
-## 약제 보관함 관리
+- **Removal before spraying**: diseased leaves, diseased fruit and diseased plants are removed before the pesticide is sprayed
+  [PDF1.p109.q09].
+- **Nozzle**: the nozzle of the sprayer is checked so that the spray is fine [PDF1.p109.q10].
+- **Protection**: the worker must wear a mask and protective clothing [PDF1.p109.q11].
+- **Fungicides**: a spray that consists mainly of fungicides is applied early in the morning [PDF1.p109.q12].
+- **Insecticides and nutrient agents**: a spray that consists mainly of insecticides and nutrient agents is applied late in the
+  afternoon [PDF1.p109.q13].
+- **Cleaning**: after the spraying work the sprayer, the hose, the nozzle and the tank are washed [PDF1.p109.q14].
 
-- PDF1 p109: `"약제 오용과 남용을 막을 수 있다"`
-- PDF1 p109: `"종류별로 구분하여 보관함에 넣어둔다"`
-- PDF1 p109: `"직사광선을 받으면 포장재와 약성분 변질한다"`
-- PDF1 p109: `"필요한 시기에 정확한 양을 확인할 수 있다"`
-- PDF1 p109: `"방문객에게 농약이 보이지 않도록 주의한다"`
-- PDF1 p109: `"농약과 친환경 약제의 안전사용에 노력한다"`
+## Management of the pesticide storage cabinet
 
-## core 온톨로지 연관
+- **Misuse**: with a storage cabinet the misuse and the overuse of pesticides can be prevented [PDF1.p109.q15].
+- **Sorting**: the pesticides are sorted by kind and placed in the cabinet [PDF1.p109.q16].
+- **Sunlight**: under direct sunlight the packaging and the active ingredients deteriorate [PDF1.p109.q17].
+- **Amounts**: the exact amount can be confirmed at the time it is required [PDF1.p109.q18].
+- **Visitors**: care is taken that the pesticides are not visible to visitors [PDF1.p109.q19].
+- **Safe use**: effort goes to the safe use of pesticides and of eco-friendly agents [PDF1.p109.q20].
 
-- 시기별 중점방제·혼용 처방 흐름은 `../ipm/ipm-seasonal.md`(IPM_SEASONAL) 참조.
-- 병해별 방제 약제는 각 병해 문서(`anthracnose.md`·`gray-mold.md`·`powdery-mildew.md` 등) 참조.
+## Related units
+
+- **Seasonal flow**: the flow of priority control by period and the prescriptions of mixtures are in
+  [ipm-seasonal.md](ipm-seasonal.md) (`IPM_SEASONAL`).
+- **Pesticides by disease**: the control agents of each disease are in the unit of that disease, for example
+  [anthracnose.md](../diseases/anthracnose.md), [gray-mold.md](../diseases/gray-mold.md) and
+  [powdery-mildew.md](../diseases/powdery-mildew.md).
+
+## Second sources
+
+- The Korean service of Jeju asks for spraying in the cool morning or evening and not in the heat of noon [W753.q02]. PDF1
+  p109 puts fungicides in the morning and insecticides in the afternoon [PDF1.p109.q12], [PDF1.p109.q13], a division by kind
+  of pesticide that the Jeju note does not make.
+- It asks for the compatibility table of the current year before mixing [W753.q04].
+- The Rural Development Administration asks for a mask, goggles and gloves already at mixing and for full protection at
+  spraying [W754.q02], [W754.q01]; PDF1 p109 names a mask and protective clothing [PDF1.p109.q11].
+- Deposition, calibration and the protection of the operator are held in
+  [spray-application-and-operator-safety.md](spray-application-and-operator-safety.md).
+
+## Limits
+
+- **Formulation names**: the source names four classes of product in the order of addition (PDF1 p109); they are read as
+  nutrient agent, liquid formulation, wettable powder and suspension concentrate.
+- **Residual periods and compatibility**: this unit holds no residual period of any pesticide and no compatibility chart.

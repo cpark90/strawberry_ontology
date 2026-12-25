@@ -1,0 +1,14 @@
+id	locator	quote
+W548.q01	introduction	Due to the smaller differential between the on and off points (+/- ½ to 1 degree F. for a controller vs. 4 to 8 degrees F. for a mechanical thermostat)
+W548.q02	introduction	For each 1 degree F. that the greenhouse is heated above the setpoint, energy usage increases 3%.
+W548.q03	How controllers work	It has two heating stages, a setpoint and two or four cooling stages.
+W548.q04	How controllers work	The setpoint is the temperature that you desire for the greenhouse and is a stage between heating and cooling. The air circulation system may be the only equipment operating at this stage.
+W548.q05	How controllers work	When cooling is needed, a fan may turn on the “first stage” – low speed. If it can’t keep up with the ventilation needs, the next stage kicks in and turns the fan to high speed.
+W548.q06	Programming Example, table of control stages	High heat (60°): Heaters 1 and 2, HAF; Low heat (62°): Heater 1, HAF; Setpoint (65°): HAF; Minimum Venting (70°): HAF, Intake Shutters Open, Fan 1 Low; Intermediate venting (73°): Open, Fan 1 Hi; Maximum venting (76°): Open, Fan 1 Hi, Fan 2 Hi; Evaporative Cooling (79°): the same, Pad Pump
+W548.q07	Optional features	Time delay between stages – a desirable feature to prevent rapid cycling of equipment.
+W548.q08	Optional features	Temperature sensitivity – accuracy should be between 1/2 to 1 degree F. for best control.
+W548.q09	Optional features	Aspirated sensor box – includes a small fan that draws air over the sensors to obtain an average temperature in the greenhouse.
+W548.q10	Optional features	Ramping – controls the rate of change between day/night.
+W548.q11	introduction	Step controllers are not as sophisticated as computer control system, but they are also less expensive to install.
+W548.q12	Optional features	Override switches – desirable to allow manual control for special conditions, calibration or servicing equipment.
+W548.q13	Optional features	Programmable night cooling lockout – can disable one or more ventilation stages after dark.

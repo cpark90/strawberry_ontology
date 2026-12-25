@@ -1,28 +1,86 @@
 ---
 id: NUT_S
 type: knowledge
-title: "황 (S)"
+title: "Sulfur (S)"
 status: draft
+domain: nutrients
+sources: [PDF2, W450, W451, W455]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us]
 relations:
   antagonizes: [NUT_N]
 ---
+# Sulfur (S)
 
-# nutrients/macro/S (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Sulfur is a constituent of proteins and enzymes and takes part in photosynthesis [PDF2.p003.q24]. A shortage lowers protein synthesis, shows strongly on the upper growth, narrows the leaves and suppresses growth [PDF2.p003.q26]. An excess symptom of sulfur itself seldom appears [PDF2.p003.q28]. The dry weight holds 0.3 to 0.8% sulfur, and the minimum critical leaf concentration for harvest is 0.2% [PDF2.p003.q29].
 
-## 황 (S)  [NUT_S]
+## Role
 
-- **역할/기능**: PDF2 p3: "황은 단백질과 효소의 구성 성분이며 광합성에 관여한다. 파, 마늘, 양파, 무 그리고 배추 등의 매운 맛 성분의 구성 원소이다." / PDF2 p1: "C, H, O, N, S 등의 군으로 식물체에서 유기물의 구성요소가 되는 원소이다."
-- **흡수형태**: PDF2 p3: "식물체에는 SO4^2- 형태로 흡수되는데 ..." / PDF2 p1: "S는 토양에서는 SO4의 형태로 뿌리에서, 대기에서는 SO2의 형태로 잎에서 흡수된다. SO4 도 NO3 처럼 식물체에서 환원반응을 일으켜 S의 형태로 된다."
-- **결핍증상**: PDF2 p3: "황이 부족하면 단백질의 합성이 저하되고 비단백질 화합물이 과잉이 되며, 세포벽은 두꺼워지고 ... 생육 상부에서 크게 나타나며 잎이 가늘어지고 생장이 억제된다." (OCR로 "매운 맛이 극히 우비" 등 일부 문장은 판독 불가로 제외)
-- **과잉증상**: PDF2 p3: "황 자체에 의한 과잉증은 별로 나타나지 않고, 단지 황과 결합된 염류의 과잉피해가 나타나는 수가 있다."
-- **발생원인**:
-  - PDF2 p49 (상토 S 高 원인): "황 함량이 높은 비료를 시비할 경우" / "완효성 비료를 시비하거나 황산마그네슘을 고농도로 자주 시비한 경우" / "상토 pH를 산성화하기 위해 황산철 용액을 관주처리 하는 경우" / "관개용수의 S이 고농도로 존재할 경우" / "관개용수의 중탄산 농도가 높을 경우 이를 중화시키기 위하여 황산을 이용할 경우" / "작물에 Ca을 공급하기 위하여 석고(Gypsum)를 토양에 처리한 경우"
-  - PDF2 p49 (상토 S 低 원인): "S이 포함되지 않은 비료를 시비하고 S 함량이 높은 비료를 장기간 시비하지 않은 경우" / "매달 1회 이상 황산마그네슘을 시비하지 않은 경우" / "관개수의 S 농도가 아주 낮아 관개수를 통한 자연 공급이 거의 없을 때"
-  - PDF2 p49 (N 高 → S 흡수억제): "상토 N 농도가 과도하게 높을 경우 S 흡수가 억제될 수 있다: 상토 N 농도가 과도하게 높은지를 확인하기 위해 분석할 필요가 있다(<표 7-5>)."
-- **교정/관리**:
-  - PDF2 p49 (S 高 교정): "시비되는 비료 속의 S 농도를 계산하고 필요하면 황을 함유한 비료의 시비농도를 낮춘다 ... 황 함량이 높은 비료를 황 함량이 낮은 비료로 대체시킴(20-10-20 비료의 경우 S 함량이 없음)." / (황산철 관주 시) "황산철 용액을 배제하고 정상관수를 하면 상토의 황 농도가 정상으로 돌아온다." / (석고 처리 시) "정상적인 관수를 반복하면 상토의 S 농도가 낮아져 정상 범위에 포함된다." / (중탄산 중화용 황산) "황 농도가 너무 높을 경우 일부의 황산을 인산이나 질산으로 대체한다."
-  - PDF2 p49 (S 低 교정): "S을 포함하는 비료를 시비한다." / "매달 1회 이상 황산마그네슘(MgSO4·7H2O)을 100L의 관개수에 119~238g을 용해시켜 토양 관주처리한다."
-- **정량기준**: PDF2 p3: "건물중에 0.3~0.8%가 들어 있으며 수확을 위한 엽중 최저 한계 농도는 0.2%이다."
-- **길항/상조**: PDF2 p10: "흡수과정에서의 길항작용은 음이온들 사이에서도 발생하여 NO3-의 시비량이 증가하여 흡수량이 증가하면 SO4^2- 이온의 흡수량이 감소한다."
+- **Constituent and functions**: sulfur is a constituent of proteins and enzymes and takes part in photosynthesis. It is a constituent element of the pungent compounds of Welsh onion, garlic, onion, radish, Chinese cabbage and similar crops [PDF2.p003.q24].
+- **Constituent of organic matter**: C, H, O, N and S form the group of elements that are constituents of organic matter in the plant [PDF2.p001.q04].
+
+## Uptake form
+
+- **Ion**: the plant absorbs sulfur in the form SO4^2- [PDF2.p003.q25].
+- **Roots and leaves**: S is absorbed by the roots from the soil in the form SO4 and by the leaves from the atmosphere in the form SO2. SO4, like NO3, undergoes a reduction reaction in the plant and takes the form S [PDF2.p001.q06].
+
+## Deficiency
+
+- **Symptoms**: when sulfur is short, protein synthesis falls and non-protein compounds become excessive, and the cell walls thicken; the symptom shows strongly on the upper growth, the leaves become narrow and growth is suppressed [PDF2.p003.q26].
+
+## Excess
+
+- **Sulfur and its salts**: an excess symptom through sulfur itself seldom appears; only injury through an excess of the salts bound to sulfur appears at times [PDF2.p003.q28].
+
+## Causes
+
+- **High S in the substrate, fertilizer**: a fertilizer with a high sulfur content is applied [PDF2.p049.q01].
+- **High S in the substrate, slow-release fertilizer and magnesium sulfate**: slow-release fertilizer is applied, or magnesium sulfate is applied often at high concentration [PDF2.p049.q02].
+- **High S in the substrate, iron sulfate**: an iron sulfate solution is drenched to acidify the pH of the substrate [PDF2.p049.q03].
+- **High S in the substrate, irrigation water**: the irrigation water holds S at high concentration [PDF2.p049.q04].
+- **High S in the substrate, sulfuric acid**: sulfuric acid is used to neutralize a high bicarbonate concentration of the irrigation water [PDF2.p049.q05].
+- **High S in the substrate, gypsum**: gypsum is applied to the soil to supply Ca to the crop [PDF2.p049.q06].
+- **Low S in the substrate, fertilizer**: a fertilizer without S is applied and no fertilizer with a high S content is applied for a long period [PDF2.p049.q07].
+- **Low S in the substrate, magnesium sulfate**: magnesium sulfate is not applied once a month or more often [PDF2.p049.q08].
+- **Low S in the substrate, irrigation water**: the S concentration of the irrigation water is very low, so that the irrigation water gives almost no natural supply [PDF2.p049.q09].
+- **High N suppresses the uptake of S**: when the N concentration of the substrate is excessively high, the uptake of S can be suppressed; an analysis is needed to check whether the N concentration of the substrate is excessively high (Table 7-5 of the source) [PDF2.p049.q10].
+
+## Correction
+
+- **High S, fertilizer**: the S concentration in the fertilizer applied is calculated and, where needed, the concentration at which the fertilizer that contains sulfur is applied is lowered; a fertilizer with a high sulfur content is replaced by a fertilizer with a low sulfur content (a 20-10-20 fertilizer contains no S) [PDF2.p049.q11].
+- **High S, iron sulfate drench**: when the iron sulfate solution is left out and irrigation is normal, the sulfur concentration of the substrate returns to normal [PDF2.p049.q12].
+- **High S, gypsum**: repeated normal irrigation lowers the S concentration of the substrate into the normal range [PDF2.p049.q13].
+- **High S, sulfuric acid used to neutralize bicarbonate**: where the sulfur concentration is too high, part of the sulfuric acid is replaced by phosphoric acid or nitric acid [PDF2.p049.q14].
+- **Low S, fertilizer**: a fertilizer that contains S is applied [PDF2.p049.q15].
+- **Low S, drench**: once a month or more often, 119 to 238 g of magnesium sulfate (MgSO4·7H2O) is dissolved in 100 L of irrigation water and drenched on the soil [PDF2.p049.q16].
+
+## Quantitative criteria
+
+- **Normal content and critical level**: the dry weight holds 0.3 to 0.8% sulfur, and the minimum critical leaf concentration for harvest is 0.2% [PDF2.p003.q29].
+
+## Antagonism and synergism
+
+- **Nitrate and sulfate**: antagonism in the uptake process also occurs between anions; when the application of NO3- increases and its uptake increases, the uptake of the SO4^2- ion decreases [PDF2.p010.q04].
+
+## Second sources
+
+- **Leaf blade range**: 0.19 to 0.23% before harvest [W451.q08] and 0.15 to 0.21% in the main harvest [W451.q19] in Albion, and 0.15 to 0.40% in North Carolina [W450.q11]. They differ in number from [PDF2.p003.q29], which gives 0.3 to 0.8% in the dry weight and a critical leaf value of 0.2%: the range of the fields of high yield in California reaches from below that critical value to just above it in harvest.
+- **Symptom and position**: the entire leaf of young leaves turns pale green and then wholly chlorotic, and fruit and plant stay small [W455.q06]. The position agrees with the upper growth named in [PDF2.p003.q26]. The uniform yellowing of young leaves separates sulfur from nitrogen, whose shortage the same key places on the mature leaves [W455.q01].
+- **Ratio of nitrogen to sulfur**: a ratio above 18 to 1 can lead to poor use of either element, even when the leaf contents of both are sufficient [W450.q35], and often yellows the leaves [W450.q20]. PDF2 holds no such ratio.
+- **Correction**: magnesium sulfate at 7 to 10 lb per acre and week supplies sulfur and magnesium in open-field fertigation [W450.q32].
+
+## Limits
+
+- Some sentences of the passage on the deficiency symptom are unreadable through OCR damage and are excluded, among them a fragment on the pungent taste [PDF2.p003.q27].
+- The cited passages on the uptake form [PDF2.p003.q25], on the deficiency symptom [PDF2.p003.q26] and on the correction of high S through fertilizer [PDF2.p049.q11] are abridged in the unit; the omitted words are not rendered.
+- The unit has no source images.
+- The content of 0.3 to 0.8% [PDF2.p003.q29] names no plant part; the new ranges are those of the leaf blade.
+- The passage on the pungent taste that OCR damaged [PDF2.p003.q27] is not settled: no new source speaks on it.

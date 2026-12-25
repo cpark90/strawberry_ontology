@@ -1,0 +1,25 @@
+id	locator	quote
+W557.q01	Abstract	The developed model simulates total DM production and yield overtime using greenhouse environment, each inflorescence anthesis dates, leaf area, and physiological parameters as inputs.
+W557.q02	2.1 Data acquisition for modeling	The June-bearing strawberry cultivar ‘Benihoppe’
+W557.q03	Table 1, equations 1 to 4	PARn = Srn 0.5; In = PARn (1 − exp(−k LAIn)); In = PARn iLAI; DDMn = In LUE; TDMn = TDM(n−1) + DDMn
+W557.q04	Table 1, equation 9	RFGq_n = 1/(1 + 4615.91 exp(−0.011 TFq_n))
+W557.q05	Table 1, equations 11 to 13	GSn = 0.24 Σ DRFGi_n; VSn = 1.3 (0.07 Σ DRLGi_n); AFn = GSn/(VSn + GSn)
+W557.q06	Table 1, equations 16 to 18	FFq_n = DFq_n/DMC; Fn = Σ FFq_n; Yn = Σ Fn Pd/1000
+W557.q07	Table 2	k 0.85 (Estimated); LUE 2.75 g·MJ−1 (Measured in 2019); DMC 0.10 g·g−1 (Measured in 2019); Pd 7.05 plant·m−2
+W557.q08	2.2 Model description	the expected final harvested fruit weight of 250 g per fruit cluster, multiplied by the DW equivalent of 25 g
+W557.q09	2.2 Model description	Defining the leaf emergence interval as 160°C
+W557.q10	2.3 Model validation	Yields were validated over two growing seasons (2021–2022 and 2022–2023).
+W557.q11	3.2 Analysis of the model performance	simulated yields using measured iLAI (YSim_iL, R² = 0.97, RRMSE = 0.14, RMSE = 0.23 kg·m−²; Figure 4A) and LAI (YSim_L, R² = 0.99, RRMSE = 0.11, RMSE = 0.18 kg·m−²
+W557.q12	3.2 Analysis of the model performance	For the 2022–2023 season using measured LAI, the R², RRMSE, and RMSE values were 0.99, 0.15, and 0.20 kg·m−², respectively
+W557.q13	3.2 Analysis of the model performance	simulated yields were overestimated in December and April, at the start and end of harvest
+W557.q14	4.2 Future work	LUE was used as a constant, assuming a greenhouse CO2 concentration of 400 ppm
+W557.q15	4.2 Future work	the leaf and fruit growth parameters presented in this study may vary among cultivars
+W557.q16	2.3.2 Data acquisition for model input variables	iLAI was measured weekly using a web camera (C922 Pro Stream, Logitech) positioned 1.2 m above the plants
+W557.q17	3.2 Analysis of the model performance	was 0.54 from flowering to the start of the 1st inflorescence harvest (67–104 DAT) and 0.80 during the 2nd and 3rd inflorescence harvests
+W557.q18	2.2 Model description	The model calculated DM distribution to sink and source organs by determining the relative growth increments of leaf and fruit clusters
+W557.q19	2.3.2 Data acquisition for model input variables	The date of first flower anthesis for each inflorescence was recorded 2–3 times a week.
+W557.q20	4.2 Future work	the daily average temperature was within the range of 9.8°C–25.5°C, but the instantaneous values exceeded 30°C at times
+W557.q21	2.1 Data acquisition for modeling	ventilation was started at 25°C during daylight hours, with windows closed at 15°C, and 80% relative humidity was maintained using a fogging system. In winter, heating activated below 6°C.
+W557.q22	Table 1, equations 5 and 8	CTn = Σ (0 to n) Tn; TFq_n: Cumulative temperature from the first flower anthesis of the qth inflorescence
+W557.q23	2.3.2 Data acquisition for model input variables	Model input variables included daily average temperature (°C) and solar radiation in the greenhouse
+W557.q24	2.3.2 Data acquisition for model input variables	2–4 plants were randomly sampled, and their leaf areas were measured destructively at the same growth stages as in Section 2.1

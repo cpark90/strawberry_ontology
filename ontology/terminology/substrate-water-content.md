@@ -1,15 +1,25 @@
 ---
 type: term
-title: "배지 함수율 (substrate water content)"
-category: "feature(관측 지표)"
-summary: "기간 전체 배지 함수율 평균(%)"
+title: "Substrate water content"
+category: "feature"
+summary: "The mean water content (%) of the substrate over the whole period"
 order: 8
 ---
+# Substrate water content
 
-# 배지 함수율 (substrate water content)
+## Definition
 
-배지 함수율(substrate water content)은 기간 전체 배지 함수율 평균(%)이다. 과습·과건이 뿌리활력과
-근권 염 농도(삼투·매트릭퍼텐셜)에 영향을 준다.
+The substrate water content is the mean water content (%) of the substrate over the whole period. Excess moisture and excess
+dryness affect root vigor and the salt concentration of the root zone (osmotic potential and matric potential).
 
-- 정규 id: `FT_RWC` · 계산: `substrate_water_content_pct` 전체 평균 — `entities/features.md` §2.2.
-- 사용처: `rules/decision-tree.md`, 라벨 `LB_ROOT_WC_LOW`(배지 함수율 낮음).
+## Use
+
+- **Canonical id**: `FT_RWC`.
+- **Computation**: the mean of `substrate_water_content_pct` over the whole period, stated in section 2.2 of
+  [`../entities/features.md`](../entities/features.md).
+- **Used in**: [`../rules/decision-tree.md`](../rules/decision-tree.md).
+- **Condition**: a low substrate water content is read from `FT_RWC`.
+
+## Sources
+
+none

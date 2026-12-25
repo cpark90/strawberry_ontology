@@ -1,26 +1,60 @@
 ---
+id: METHOD_GROWTH_STAGE_RANKING
 type: knowledge
-title: "생육단계별 다발생 순위 (growth-stage disorder ranking)"
+title: "Growth-stage disorder ranking"
 status: draft
+domain: diagnosis-method
+sources: [PDF1]
+confidence: low
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [establishment, vegetative, flowering, fruiting, harvest]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Growth-stage disorder ranking
 
-# 생육단계별 다발생 순위 (growth-stage disorder ranking)
+## Summary
 
-출처: `reference/about_strawberry1.pdf` p54.
+This unit holds the ranking of the disorders, diseases and pests that occur often in each of four growth stages: establishment,
+early growth, mid growth and late growth (PDF1 p54). The source states that growth becomes stable when the factors of a
+disorder are identified and corrected quickly [PDF1.p054.q03]. The unit also names the diagnoses that dominate each stage.
 
-원문 p54: "장해요인을 파악하여 빨리 개선해야 생육이 안정된다." 다발생 정도는 **많음 > 적음** 순서
-(`>`는 원문의 순위 표기)로 표기한다.
+## Ranking by growth stage
 
-| 생육단계 | 생육 정도 | 장해증상 (많음>적음) | 병해발생 | 충해발생 |
+The degree of frequent occurrence is written from many to few [PDF1.p054.q02]; the sign `>` is the rank notation of the source.
+Each cell ends with the ground id of the line of the source that it renders.
+
+| Growth stage | State of growth | Disorder symptoms (many > few) | Diseases | Pests |
 |---|---|---|---|---|
-| 활착기 | 정식 작업 후 뿌리 발생·착근 | 활착부진 > 가스장해 > 신엽노화 > 칼슘결핍장해 | 뿌리고사증 > 탄저병 > 시들음병 | 작은뿌리파리유충 > 응애 > 진딧물 |
-| 생육초기 | 신엽 발생·1화방 출현·착과 후 비대 | 시들음 > 착과불량 > 기형과 > 2화방 미출현 | 시들음병 > 잿빛곰팡이병 > 흰가루병 > 역병 | 응애 > 작은뿌리파리 > 총채벌레 > 진딧물 |
-| 생육중기 | 연속 착과·수확, 영양소비 많음 | 축엽증상 > 기형과 > 착색불량과 > 뿌리활력저하 > 칼슘결핍 | 잿빛곰팡이병 > 흰가루병 > 아고병 > 역병 | 진딧물 > 응애 > 총채벌레 > 담배거세미나방 > 잎선충 |
-| 생육후기 | 웃자람 심함·포기 노화·과실품질 저하 | 칼슘결핍 > 웃자람증상 > 무름과 > 런너다발생 > 변색잎 | 흰가루병 > 잿빛곰팡이병 > 시들음병 > 탄저병 | 응애 > 진딧물 > 잎선충 > 총채벌레 > 담배거세미나방 |
+| Establishment | After the work of transplanting, roots emerge and the plant takes root [PDF1.p054.q04] | poor establishment > gas injury > aging of the new leaves > calcium deficiency disorder [PDF1.p054.q05] | root necrosis > anthracnose > wilt [PDF1.p054.q06] | fungus gnat larvae > mites > aphids [PDF1.p054.q07] |
+| Early growth | New leaves emerge, the first flower cluster appears, and the fruit sets and then enlarges [PDF1.p054.q08] | wilting > poor fruit set > deformed fruit > no emergence of the second flower cluster [PDF1.p054.q09] | wilt > gray mold > powdery mildew > phytophthora [PDF1.p054.q10] | mites > fungus gnat > thrips > aphids [PDF1.p054.q11] |
+| Mid growth | Continuous fruit set and harvest, with a high consumption of nutrients [PDF1.p054.q12] | leaf curl > deformed fruit > poorly colored fruit > decline of root vigor > calcium deficiency [PDF1.p054.q13] | gray mold > powdery mildew > crown rot > phytophthora [PDF1.p054.q14] | aphids > mites > thrips > tobacco cutworm > leaf nematode [PDF1.p054.q15] |
+| Late growth | Overgrowth is severe, the plants age and the quality of the fruit declines [PDF1.p054.q16] | calcium deficiency > overgrowth > soft fruit > profuse emergence of runners > discolored leaves [PDF1.p054.q17] | powdery mildew > gray mold > wilt > anthracnose [PDF1.p054.q18] | mites > aphids > leaf nematode > thrips > tobacco cutworm [PDF1.p054.q19] |
 
-## 단계별 우세 진단 연결
+## Diagnoses that dominate each stage
 
-- 활착기 병해 1순위 뿌리고사증 → `../../../grounding/DX_ROOT_POOR.md`; 탄저병 → `../../../grounding/DX_ANTHRAX.md`.
-- 생육초기 장해 1순위 시들음 → `../../../grounding/DX_ROOT_POOR.md`; 기형과 → `../../../grounding/DX_DEFORM.md`.
-- 생육중·후기 칼슘결핍 상위 → `../../../grounding/DX_CA_DEF.md`; 웃자람증상 → `../../../grounding/DX_VEG_OVER.md`.
-- 잿빛곰팡이병 → `../../../grounding/DX_GRAY_MOLD.md`; 흰가루병 → `../../../grounding/DX_POWDERY.md`.
+- **Establishment**: the first-ranked disease, root necrosis, leads to `DX_ROOT_POOR`
+  ([../../../diagnoses/root-development-failure.md](../../../diagnoses/root-development-failure.md)); anthracnose leads to
+  `DX_ANTHRAX` ([../../../diagnoses/anthracnose.md](../../../diagnoses/anthracnose.md)).
+- **Early growth**: the first-ranked disorder, wilting, leads to `DX_ROOT_POOR`
+  ([../../../diagnoses/root-development-failure.md](../../../diagnoses/root-development-failure.md)); deformed fruit leads to
+  `DX_DEFORM` ([../../../diagnoses/deformed-fruit.md](../../../diagnoses/deformed-fruit.md)).
+- **Mid and late growth**: calcium deficiency ranks high and leads to `DX_CA_DEF`
+  ([../../../diagnoses/calcium-deficiency.md](../../../diagnoses/calcium-deficiency.md)); overgrowth leads to `DX_VEG_OVER`
+  ([../../../diagnoses/excessive-vegetative-growth.md](../../../diagnoses/excessive-vegetative-growth.md)).
+- **Gray mold and powdery mildew**: gray mold leads to `DX_GRAY_MOLD`
+  ([../../../diagnoses/gray-mold.md](../../../diagnoses/gray-mold.md)); powdery mildew leads to `DX_POWDERY`
+  ([../../../diagnoses/powdery-mildew.md](../../../diagnoses/powdery-mildew.md)).
+
+## Limits
+
+- The source ranks by four growth stages of its own (establishment, early, mid and late growth). The head facet `stage` maps
+  them to the vocabulary of stages by the state of growth that the source gives for each stage.
+- The link from each ranked item to a diagnosis is a statement of this unit; PDF1 p54 gives the ranking only. The level that a
+  place in a list gives the base rate of a diagnosis is stated by
+  [../../../rules/stage-season-prior.md](../../../rules/stage-season-prior.md) and stored in the table `Priors` of that
+  diagnosis.
+- The disease name root necrosis renders the Korean name of the source; no unit of knowledge holds a disease of that name.

@@ -1,47 +1,88 @@
 ---
 type: index
-title: "환경·생육관리 (environment)"
+title: "Environment"
 ---
+# Environment
 
-# environment — 재배환경·생육관리 지식 (draft)
+Status: draft; the units still need to be compared with the original PDF. The sources are `reference/text/pdf1_clean.txt`
+(main source: general strawberry cultivation) and `reference/text/pdf2_clean.txt` (auxiliary source: soil temperature and
+nutrient uptake). Every statement carries its ground id or its page; an item with no ground is marked as having no source, and
+the numbers are those of the source.
 
-> 상태: **draft** (vnv 검증 전 — PDF 원본 대조 필요)
-> 소스: `scratchpad/ref_text/pdf1_clean.txt`(주: 딸기 재배 일반), `scratchpad/ref_text/pdf2_clean.txt`(보조: 지온-양분흡수)
-> 규칙: 모든 서술은 `PDF{n} p{N}: "직접 인용"`으로 grounding. 근거 없는 항목은 "근거 없음" 명시. 수치는 원문 유지.
-> 분할: 원본 `../(원본 environment/, 분할 후 제거)`의 각 `## <주제>` 섹션을 개별 문서로 그대로 이관. 온도·시설은 하위가 많아 서브디렉토리로 재귀 분해. 원본 파일은 보존.
+## Scope
 
-이 디렉토리는 딸기 재배의 **환경(온도·습도·CO2·광·수분)** 과 **생육단계별·시설 제어(actuator)** 지식을
-page-anchored 근거로 담는다. core 온톨로지의 feature(`FT_*`)·라벨(`LB_ENV_*`)과 교차 링크된다.
+This directory holds the knowledge of the growing environment of the strawberry (temperature, humidity, CO2, light, water) and
+of management by growth stage and by facility control (actuators), each statement anchored to a page of the sources. The units
+are cross-linked with the features `FT_*`.
 
-## 하위 목록
+## Units
 
-| 항목 | 형태 | 한 줄 설명 | feature 매핑 |
+<!-- generated:units -->
+| id | document | title | status |
 |---|---|---|---|
-| [temperature/](temperature/) | 대항목(디렉토리) | 온도: 주간·야간·지온·한계·화아분화 | `FT_DAYTEMP`·`FT_NIGHTTEMP`·`FT_RT` |
-| [humidity.md](humidity.md) | 항목 [ENV_RH] | 공중습도 적정·과습 병해·제습/가습 | `FT_RH` (·`LB_ENV_HUMID`) |
-| [co2.md](co2.md) | 항목 [ENV_CO2] | 탄산가스 시용 농도·시기·효과·환기 상충 | `FT_CO2`·`FT_CO2_SUPPLY` (·`LB_ENV_CO2_LOW`·`LB_CTRL_CO2_LOW`) |
-| [light.md](light.md) | 항목 [ENV_LIGHT] | 광합성·일조·전조·차광, 조도 raw 미직결 | (대리) `FT_SHADE` (→`FT_DLEAF`·`FT_DCROWN`) |
-| [water.md](water.md) | 항목 [ENV_WATER] | 관수·토양수분·배수·과습/건조 장해 | `FT_RWC` (·`FT_REC`·`FT_REC_MAX`) |
-| [growth-stages.md](growth-stages.md) | 항목 [ENV_STAGE] | 정식·활착·초기·중기·후기·수확·보온개시 | `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` (기준선 이동) |
-| [nursery-schedule.md](nursery-schedule.md) | 항목 [ENV_NURSERY] | 모주 육묘 타임라인(3/1~9월)·정식시기(고설 9/10·토경 9/20)·육묘상 관수개시 | (기간·정식일 배경) |
-| [flower-cluster-calendar.md](flower-cluster-calendar.md) | 항목 [ENV_FLOWER_CALENDAR] | 화방 출현 시기(1~7화방)·2/3화방 지연·연속화방 EC 1.0~1.2 | `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` |
-| [stage-management-checklist.md](stage-management-checklist.md) | 항목 [ENV_STAGE_CHECKLIST] | 육묘~수확 단계별 관리 자가진단 체크리스트 | (관리 이력 역추적) |
-| [facilities/](facilities/) | 대항목(디렉토리) | 시설·제어: 보온·난방·환기·차광 | `FT_CURTAIN`·`FT_FCU_FAN`·`FT_FCU_PUMP`·`FT_CIRC_FAN`·`FT_SHADE` |
+| `ENV_CO2` | [co2.md](co2.md) | CO2 | draft |
+| `ENV_CONTROL_CLIMATE_STRATEGY_BY_STAGE` | [control-climate-strategy-by-stage.md](control-climate-strategy-by-stage.md) | Climate control strategy by stage of forcing culture, compiled from independent sources | draft |
+| `ENV_CONTROL_CROWN_AND_ROOT_ZONE_COOLING` | [control-crown-and-root-zone-cooling.md](control-crown-and-root-zone-cooling.md) | Local cooling of the crown and the root zone in summer production | draft |
+| `ENV_CONTROL_DAY_EXTENSION_LIGHTING` | [control-day-extension-lighting.md](control-day-extension-lighting.md) | Day-extension and night-break lighting against dormancy in forcing culture | draft |
+| `ENV_CONTROL_HEAT_PUMP_HEATING_AND_DEHUMIDIFICATION` | [control-heat-pump-heating-and-dehumidification.md](control-heat-pump-heating-and-dehumidification.md) | Heat pump in the strawberry house: cost against oil, night temperature, yield and drying of the air | draft |
+| `ENV_CONTROL_HEATING_FAILURE_AND_COLD_EVENT` | [control-heating-failure-and-cold-event.md](control-heating-failure-and-cold-event.md) | Heating failure and cold event in the strawberry house: time to injury, first steps and recovery | draft |
+| `ENV_CONTROL_HEATING_SET_POINTS_AND_CROWN_HEATING` | [control-heating-set-points-and-crown-heating.md](control-heating-set-points-and-crown-heating.md) | Heating set points and crown heating as an energy-saving measure | draft |
+| `ENV_CONTROL_SUMMER_HOUSE_COOLING` | [control-summer-house-cooling.md](control-summer-house-cooling.md) | Cooling the air of the house in the hot season: shading, ventilation, fog and night cooling | draft |
+| `ENV_CONTROL_SUPPLEMENTAL_LIGHTING` | [control-supplemental-lighting.md](control-supplemental-lighting.md) | Supplemental photosynthetic lighting: intensity, hours and the yield response in forcing culture | draft |
+| `ENV_CONTROL_VENTILATION_AND_DEHUMIDIFICATION` | [control-ventilation-and-dehumidification.md](control-ventilation-and-dehumidification.md) | Ventilation and dehumidification in the season of low temperature and low sunshine | draft |
+| `ENV_FAC_HEATING` | [facilities/heating.md](facilities/heating.md) | Heating | draft |
+| `ENV_FAC_INSULATION` | [facilities/insulation.md](facilities/insulation.md) | Insulation | draft |
+| `ENV_FAC_SHADE` | [facilities/shade.md](facilities/shade.md) | Shade | draft |
+| `ENV_FAC_VENTILATION` | [facilities/ventilation.md](facilities/ventilation.md) | Ventilation | draft |
+| `ENV_FLOWER_CALENDAR` | [flower-cluster-calendar.md](flower-cluster-calendar.md) | Flower cluster calendar | draft |
+| `ENV_STAGE` | [growth-stages.md](growth-stages.md) | Growth stages | draft |
+| `ENV_HEATING_ENERGY_BY_SYSTEM` | [heating-energy-by-system.md](heating-energy-by-system.md) | Heating energy and heat retention by system | draft |
+| `ENV_RH` | [humidity.md](humidity.md) | Humidity | draft |
+| `ENV_LIGHT` | [light.md](light.md) | Light | draft |
+| `ENV_NURSERY_MEDIUM_TEMPERATURE` | [nursery-medium-temperature.md](nursery-medium-temperature.md) | Temperature of the medium in the nursery and the differentiation of the flower bud | draft |
+| `ENV_NURSERY` | [nursery-schedule.md](nursery-schedule.md) | Nursery schedule | draft |
+| `ENV_NURSERY_SHADING_AND_SUMMER_CLIMATE` | [nursery-shading-and-summer-climate.md](nursery-shading-and-summer-climate.md) | Nursery shading and the summer climate of the nursery house | draft |
+| `ENV_PHOTOSYNTHESIS_BY_LIGHT_TEMPERATURE_AND_CO2` | [photosynthesis-by-light-temperature-and-co2.md](photosynthesis-by-light-temperature-and-co2.md) | Photosynthesis by light, temperature and carbon dioxide | draft |
+| `ENV_RIPENING_TIME_AND_FRUIT_WEIGHT_BY_TEMPERATURE` | [ripening-time-and-fruit-weight-by-temperature.md](ripening-time-and-fruit-weight-by-temperature.md) | Ripening time and fruit weight by temperature, with degree days | draft |
+| `ENV_STAGE_CHECKLIST` | [stage-management-checklist.md](stage-management-checklist.md) | Growth-stage management checklist | draft |
+| `ENV_TARGETS_AIR_TEMPERATURE_BY_STAGE` | [targets-air-temperature-by-stage.md](targets-air-temperature-by-stage.md) | Air temperature targets by growth stage: official Korean table and independent sources | draft |
+| `ENV_TARGETS_CO2_ENRICHMENT` | [targets-co2-enrichment.md](targets-co2-enrichment.md) | Carbon dioxide enrichment: target concentration and the yield response reported by independent sources | draft |
+| `ENV_TARGETS_CROWN_TEMPERATURE` | [targets-crown-temperature.md](targets-crown-temperature.md) | Crown temperature: optimum, flower bud range and the values measured under local heating and cooling | draft |
+| `ENV_TARGETS_DAILY_LIGHT_INTEGRAL` | [targets-daily-light-integral.md](targets-daily-light-integral.md) | Daily light integral and solar radiation: targets, transmission of the house and the response of yield | draft |
+| `ENV_TARGETS_HUMIDITY_AND_VAPOUR_PRESSURE_DEFICIT` | [targets-humidity-and-vapour-pressure-deficit.md](targets-humidity-and-vapour-pressure-deficit.md) | Relative humidity and vapour pressure deficit: targets and the response to humidification by day | draft |
+| `ENV_TARGETS_LIGHT_SATURATION_AND_COMPENSATION` | [targets-light-saturation-and-compensation.md](targets-light-saturation-and-compensation.md) | Light saturation and light compensation points of the strawberry leaf | draft |
+| `ENV_TEMP_DAY` | [temperature/day.md](temperature/day.md) | Daytime temperature | draft |
+| `ENV_FLOWER_INDUCTION` | [temperature/flower-induction.md](temperature/flower-induction.md) | Flower induction | draft |
+| `ENV_TEMP_LIMIT` | [temperature/limit.md](temperature/limit.md) | Temperature limit | draft |
+| `ENV_TEMP_NIGHT` | [temperature/night.md](temperature/night.md) | Nighttime temperature | draft |
+| `ENV_TEMP_SOIL` | [temperature/soil.md](temperature/soil.md) | Soil temperature | draft |
+| `ENV_WATER` | [water.md](water.md) | Water | draft |
+<!-- /generated -->
 
-## core 온톨로지 교차 링크(요약)
+## Cross-links to features
 
-| environment entity | core 연결 |
+| Environment entity | Link |
 |---|---|
-| ENV_TEMP_NIGHT·ENV_TEMP_LIMIT | `FT_NIGHTTEMP`, `LB_ENV_NIGHT_COLD` |
-| ENV_RH | `FT_RH`, `LB_ENV_HUMID` |
-| ENV_CO2 | `FT_CO2`·`FT_CO2_SUPPLY`, `LB_ENV_CO2_LOW`·`LB_CTRL_CO2_LOW` |
-| ENV_TEMP_SOIL·ENV_WATER | `FT_RT`·`FT_RWC`·`FT_REC`, 지온-양분흡수(PDF2 p9) |
-| ENV_FLOWER_INDUCTION·ENV_STAGE·ENV_FLOWER_CALENDAR | 생육 Δ `FT_DCROWN`·`FT_DLEAF`·`FT_LASTH` |
-| ENV_NURSERY | 육묘·정식 일정(기간 배경), 품종 `CV_SEOLHYANG`(`../cultivars/`) 교차 |
-| ENV_FAC_* (보온·난방·환기·차광) | actuator `FT_CURTAIN`·`FT_FCU_FAN`·`FT_FCU_PUMP`·`FT_CIRC_FAN`·`FT_SHADE` |
+| ENV_TEMP_NIGHT, ENV_TEMP_LIMIT | `FT_NIGHTTEMP`, including the condition of low nighttime temperature |
+| ENV_RH | `FT_RH`, including the condition of high humidity |
+| ENV_CO2 | `FT_CO2`, `FT_CO2_SUPPLY`, including the conditions of low CO2 concentration and low CO2 supply |
+| ENV_TEMP_SOIL, ENV_WATER | `FT_RT`, `FT_RWC`, `FT_REC`; soil temperature and nutrient uptake (PDF2 p18, p19) |
+| ENV_FLOWER_INDUCTION, ENV_STAGE, ENV_FLOWER_CALENDAR | Growth deltas `FT_DCROWN`, `FT_DLEAF`, `FT_LASTH` |
+| ENV_NURSERY | Schedule of seedling raising and transplanting (background for the period); cross-link to the cultivar `CV_SEOLHYANG` ([../cultivars/](../cultivars/)) |
+| ENV_FAC_* (insulation, heating, ventilation, shading) | Actuators `FT_CURTAIN`, `FT_FCU_FAN`, `FT_FCU_PUMP`, `FT_CIRC_FAN`, `FT_SHADE` |
 
-## 미결·검증 필요(vnv)
+## Limits
 
-- PDF2 표3-1(지온별 양분흡수)은 **토마토** 데이터임 — 딸기 직접 적용 여부는 원문 맥락 대조 필요(PDF2 p9: `"딸기와 관련한 자료를 확보할 수 없어"` 유사 서술 존재).
-- 온도 기준이 문서 내 여러 절에서 미세하게 다름(예 주간 낮 20~25℃ vs 23~26℃) — 절별 맥락(개관/적온관리/생육기별)에 따른 차이이며, 라벨 임계값 확정 시 vnv가 reference answer를 참고 벤치마크로 대조해 통합 기준 선정.
-- 광(일조·조도)은 관측 raw feature에 직접 대응 없음 가정 → 차광 제어(`FT_SHADE`)로 대리. raw CSV에 조도 컬럼 존재 시 재매핑 필요.
+- Table 3-1 of PDF2 (nutrient uptake by soil temperature) holds data on tomato (PDF2 p19). Whether it applies directly to the
+  strawberry needs a comparison with the context of the source. PDF2 states elsewhere that data on the strawberry could not be
+  obtained (PDF2 p11); that statement concerns a figure on dry matter and nutrient uptake that shows data on chrysanthemum, not
+  Table 3-1.
+- The temperature criteria differ slightly between sections of the same source (for example a daytime temperature of 20 to
+  25 °C against 23 to 26 °C). The difference follows the context of each section (overview, management of the optimum
+  temperature, management by growth period). A unified criterion is not yet chosen.
+- Light (sunshine, illuminance) is assumed to have no direct counterpart among the observed raw features, so the shading control
+  (`FT_SHADE`) stands as its proxy. If the raw CSV files hold an illuminance column, the mapping needs to be redone.
+- The Korean file cited the passages of PDF2 on soil temperature and nutrient uptake, and the statement on missing strawberry
+  data, as `PDF2 p9`. In `reference/text/pdf2_clean.txt` they stand under the page markers 18, 19 and 11, and page 9 holds
+  another subject (leaching of nutrients from the substrate); the page references here follow the page markers. They are not
+  compared with the PDF file itself.

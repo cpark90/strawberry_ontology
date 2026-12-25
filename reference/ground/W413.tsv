@@ -1,0 +1,14 @@
+id	locator	quote
+W413.q01	abstract	従来の長崎県型高設栽培システムと比べ栽培槽を小型化し、培地加温を行わない長崎安価型高設栽培システムは８割程度の収量が確保でき、導入コストは６割程度である。
+W413.q02	outline: volume L per plant, heating of the substrate	長崎県型・慣行培土 長崎県型慣行培養土 5 有
+W413.q03	outline: volume L per plant, heating of the substrate	安価型・慣行培土 長崎型慣行培養土 3.5 無
+W413.q04	outline, note	薩摩土65％、ピートモス15％、ヤシピート10％、バーク堆肥10％
+W413.q05	outline, note	地中加温設定温度16℃
+W413.q06	table 4, cost of the system per 10 a, yearly depreciation in 1,000 yen	長崎県型 425万 478
+W413.q07	table 4, the same columns	安価型(慣行培養土) 246万(長崎型比58%） 277
+W413.q08	table 1, last columns: g per 10 plants, kg per 10 a, index; crop of 2004	8030 5781 100.0
+W413.q09	table 1, the same columns; low-cost type, crop of 2004	6073 4373 75.6
+W413.q10	table 1, the same columns; crop of 2005	6590 4745 100.0
+W413.q11	table 1, the same columns; low-cost type, crop of 2005	5339 3844 81.0
+W413.q12	points of attention 2	厳寒期の地温が確保できない地域については、電熱線等による培地加温を行う
+W413.q13	points of attention 1	気温が上昇する３月後半からは多めのかん水が必要である。

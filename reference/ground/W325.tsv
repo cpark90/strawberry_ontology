@@ -1,0 +1,15 @@
+id	locator	quote
+W325.q01	section Shading	차광막(백색, 흑색), 차광도포제, 알루미늄커튼 등이 사용되고 있으며, 사용 위치에 따라 온실 내부 온도를 최대 4℃ 낮출 수 있다.
+W325.q02	section Shading	차광도포제 : 피복재 외부에 바르는 것으로 내부 온도를 3~4℃ 가량 낮출 수 있으며, 3~4개월 후 자연스럽게 제거되지만, 남아 있다면 별도의 제거 작업이 필요함.
+W325.q03	reference material 1, effect of shading	차광은 고온기 7~8월에 주로 하며 전일 차광보다 낮 12시~오후 3시에 수시 차광하는 것이 좋음
+W325.q04	reference material 1, table of the cooling effect of shade nets	무차광(PE) 34.2 31.1 37.4 PE+흑색 차광(40%) 33.4 29.1 39.5 PE+은색 차광(40%) 31.6 29.0 34.0 외부 32.2 31.2 -
+W325.q05	section Ventilation	환기창과 환기팬을 설치해 환기 효율을 높이며, 여름철 환기 횟수는 시간당 45~60회(1분당 1회)가 적당.
+W325.q06	section Ventilation	차광한 상태에서 환기창, 환기팬과 함께 순환팬(유동팬)을 이용하면 내부 온도를 3℃ 낮출 수 있으며, 풍향 가변형 순환팬을 사용하면 최대 6.4℃ 낮출 수 있음.
+W325.q07	section Fog cooling	미세한 물 입자(0.05mm 이하)를 안개처럼 분무해 물 입자들이 증발하면서 주위 공기 열을 흡수해 기온을 낮춤.
+W325.q08	section Fog cooling	자연 환기와 비교해 최대 4~8℃ 낮출 수 있고, 과습하면 냉방 효율이 낮아지므로 습하고 더운 공기가 외부로 쉽게 나갈 수 있도록 환기를 철저히 해야 함.
+W325.q09	reference material 3, automatic fog control	고온기에 차광하지 않고 온실 기온을 32℃ 이하 유지, 대조 온실(차광률 35%)은 38℃. 저습도(40~60%) 환경(장마 전)에서 28℃ 이하, 고습도(60~80%) 환경(장마 후) 32℃ 이하 유지 가능.
+W325.q10	reference material 3, installation standard of the fog system	■ 물 분무량 : 최소 10톤/ha․시간 ■ 분무입자 크기 : 0.05mm 이하(작물과 바닥에 물방울이 없어야 함) ■ 분무압력 및 노즐직경 : 40kg/㎠이상, 노즐직경 0.2mm
+W325.q11	section Partial cooling	지하수나 냉각기로 만든 찬물을 배관으로 흘려보내면 작은 용량으로도 생장부 온도를 2~3℃ 낮출 수 있고 수확량은 10~25% 늘어남.
+W325.q12	reference material 4, partial cooling of summer strawberry	부분냉방방식 : 히트펌프 또는 지하수를 이용하여 15℃의 물을 냉축 열조에 저장 하였다가 냉수 배관을 통해 생장부(관부)만을 냉각함
+W325.q13	reference material 4, partial cooling of summer strawberry	관부 온도를 2~3℃ 낮추고 수량이 8~9월 25% 증수
+W325.q14	section Partial cooling	딸기 관부(뿌리와 줄기가 만나는 부분), 알뿌리(구근) 화훼 뿌리 등 온도에 민감한 부분만 집중적으로 냉방하는 방법이다

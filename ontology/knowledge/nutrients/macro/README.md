@@ -1,35 +1,48 @@
 ---
 type: index
-title: "다량원소 (macronutrients)"
+title: "Macronutrients"
 ---
+# Macronutrients
 
-# nutrients/macro — 다량원소 지식 (draft)
+Nutrients that plants require in relatively large amounts are called macronutrients; C, H, O, N, P, S, K, Ca and Mg belong to them [PDF2.p001.q01].
 
-> 상태: draft (vnv 검증 전)
-> 소스: PDF2 = `scratchpad/ref_text/pdf2_clean.txt` (영양장해 상세, 주 소스) · PDF3 = `scratchpad/ref_text/pdf3.txt` (영양장해 진단) · PDF1 = `scratchpad/ref_text/pdf1_clean.txt` (딸기 재배 일반, 보조)
-> grounding 규칙: 모든 서술은 `PDF{n} p{N}: "직접 인용"`. 근거 없는 항목은 "근거 없음"으로 명시. OCR로 의미 불명확한 문장은 인용하지 않음.
-> 출처: `../../(원본 nutrients/macro/, 분할 후 제거)` 분할
+The units of this directory draw on three sources: PDF2 (`reference/text/pdf2_clean.txt`, nutrient disorders in detail, the main source), PDF3 (`reference/text/pdf3.txt`, diagnosis of nutrient disorders) and PDF1 (`reference/text/pdf1_clean.txt`, strawberry cultivation in general, a supporting source). Every statement carries its ground id or its page. An item for which the sources give nothing is stated as "no source" in the section Limits of its unit. A sentence whose meaning is unclear through OCR damage is not cited.
 
-**다량원소(macronutrient) 범위**: PDF2 p1: "식물이 비교적 많이 요구하는 영양소를 다량영양소라 하며, 위에 열거한 C, H, O, N, P, S, K, Ca, Mg 등이 여기에 속한다."
+## Elements
 
-## 원소 목록
+- [`C-H-O.md`](./C-H-O.md): carbon, hydrogen and oxygen (C, H, O), `NUT_CHO`. Constituents of organic matter, about 90% of dry weight, no supply as fertilizer needed.
+- [`N.md`](./N.md): nitrogen (N), `NUT_N`. Constituent of protein, nucleic acids and chlorophyll; deficiency yellows the old leaves.
+- [`P.md`](./P.md): phosphorus (P), `NUT_P`. ATP, nucleic acids and phospholipids; deficiency turns the old leaves purple.
+- [`K.md`](./K.md): potassium (K), `NUT_K`. Translocation of sugars, opening and closing of stomata, regulation of osmotic pressure; deficiency causes necrosis of the margins of old leaves.
+- [`Ca.md`](./Ca.md): calcium (Ca), `NUT_CA`. Constituent of the cell wall, not remobilized; deficiency causes browning and necrosis of the plant apex.
+- [`Mg.md`](./Mg.md): magnesium (Mg), `NUT_MG`. Constituent of chlorophyll; deficiency causes interveinal yellowing of the old leaves.
+- [`S.md`](./S.md): sulfur (S), `NUT_S`. Constituent of proteins and enzymes; deficiency suppresses the growth of the upper part.
 
-- [`C-H-O.md`](./C-H-O.md) — 탄소·수소·산소 (C, H, O) [NUT_CHO]: 유기물 구성, 건물중 약 90%, 비료 공급 불필요.
-- [`N.md`](./N.md) — 질소 (N) [NUT_N]: 단백질·핵산·엽록소 구성, 결핍 시 노엽 황화.
-- [`P.md`](./P.md) — 인 (P) [NUT_P]: ATP·핵산·인지질, 결핍 시 노엽 자주색화.
-- [`K.md`](./K.md) — 칼륨 (K) [NUT_K]: 당 전이·기공 개폐·삼투압 조절, 결핍 시 노엽 가장자리 괴사.
-- [`Ca.md`](./Ca.md) — 칼슘 (Ca) [NUT_CA]: 세포벽 구성, 재이동 안됨, 결핍 시 선단부 갈변·괴사.
-- [`Mg.md`](./Mg.md) — 마그네슘 (Mg) [NUT_MG]: 엽록소 구성, 결핍 시 노엽 엽맥간 황화.
-- [`S.md`](./S.md) — 황 (S) [NUT_S]: 단백질·효소 구성, 결핍 시 상부 생육 억제.
+## Leaf analysis reference values of the macronutrients
 
-## 참고: 다량원소 잎 분석 기준값 (PDF2 p7)
+- **Leaf analysis of cultivated crops**: nitrogen 3 to 4.5%, phosphorus 0.3 to 0.6%, potassium 3 to 4.5%, calcium 1 to 2%, magnesium 0.2 to 0.5% [PDF2.p007.q06].
 
-PDF2 p7: "질소 3~4.5%, 인 0.3~0.6%, 칼륨 3~4.5%, 칼슘 1~2%, 마그네슘 0.2~0.5%" (재배 작물 잎 분석 결과)
+## Antagonism of the macronutrient cations
 
-## 참고: 다량원소 양이온 길항 요약 (PDF3 p5)
+- **Nitrogen and potassium**: the two are antagonistic in most crops, and a ratio of 1N : 1K is recommended [PDF3.p005.q06].
+- **Macronutrient cations**: the cations of the macronutrients are antagonistic to one another, and the optimal ratio is 4K : 2Ca : 1Mg [PDF3.p005.q04].
+- **Phosphate and the trace metal elements**: when the phosphorus concentration of the root zone rises, zinc, iron or copper becomes deficient [PDF3.p005.q07].
 
-PDF3 p5: "질소와 칼륨: 대부분 작물에서 길항작용 ... 1N : 1K의 비율이 추천됨." / "다량원소인 양이온간 길항작용: 최적 비율은 4K : 2Ca : 1Mg" / "인산과 미량금속원소: 근권부의 인 농도가 높아지면 아연, 철 또는 구리 결핍."
+## Combined diagnosis of deficiencies by plant part and symptom
 
-## 참고: 종합 결핍 진단 (부위·증상, PDF3 p17)
+- **Deficiencies side by side**: nitrogen deficiency shows as yellowing of the old leaves; phosphate deficiency shows as a purple color and yellowing that start from the old leaves; potassium deficiency shows as margins of old leaves that become necrotic in spots, after which the necrosis spreads gradually inward; calcium deficiency shows as browning or necrosis of the plant apex; magnesium deficiency shows as interveinal yellowing of the old leaves [PDF3.p017.q08].
 
-PDF3 p17: "질소 결핍(노엽의 황화) / 인산 결핍(노엽부터 자주색을 띄며 황화됨) / 칼륨 결핍(노엽의 가장자리가 반점형태로 괴사한 후 점차 안쪽으로 확산) / 칼슘결핍(식물 선단부의 갈변 또는 괴사) / 마그네슘 결핍(노엽의 엽맥 간 황화현상)"
+## Units
+
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `NUT_CHO` | [C-H-O.md](C-H-O.md) | Carbon, hydrogen and oxygen (C, H, O) | draft |
+| `NUT_CA` | [Ca.md](Ca.md) | Calcium (Ca) | draft |
+| `NUT_K` | [K.md](K.md) | Potassium (K) | draft |
+| `NUT_MG` | [Mg.md](Mg.md) | Magnesium (Mg) | draft |
+| `NUT_N` | [N.md](N.md) | Nitrogen (N) | draft |
+| `NUT_P` | [P.md](P.md) | Phosphorus (P) | draft |
+| `NUT_S` | [S.md](S.md) | Sulfur (S) | draft |
+<!-- /generated -->
+

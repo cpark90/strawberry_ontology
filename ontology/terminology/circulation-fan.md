@@ -1,15 +1,22 @@
 ---
 type: term
-title: "순환팬 (circulation fan)"
-category: "환경(environment)"
-summary: "실내 공기를 순환시켜 온습도 편차와 결로를 줄이는 팬"
+title: "Circulation fan"
+category: "environment"
+summary: "A fan that circulates the indoor air and reduces the differences of temperature and humidity and condensation"
 order: 11
 ---
+# Circulation fan
 
-# 순환팬 (circulation fan)
+## Definition
 
-순환팬(circulation fan)은 시설 내부 공기를 순환시켜 구역 간 온습도 편차와 결로(condensation)를
-줄이는 팬이다. 가동률이 낮으면 국소 과습·병해 위험이 커진다.
+A circulation fan is a fan that circulates the air inside a facility and reduces the differences of temperature and humidity
+between zones and condensation. A low on-ratio raises the risk of local excess humidity and of disease.
 
-- 관련 feature: `FT_CIRC_FAN`(순환팬 가동률), 라벨 `LB_CTRL_CIRC_LOW`.
-- 사용처: `knowledge/environment/facilities/ventilation.md`, ctrl 축 zone 인용.
+## Use
+
+- **Related feature**: `FT_CIRC_FAN`, the on-ratio of the circulation fan.
+- **Used in**: the unit [ventilation](../knowledge/environment/facilities/ventilation.md).
+
+## Sources
+
+none

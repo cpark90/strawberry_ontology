@@ -1,0 +1,29 @@
+id	locator	quote
+W317.q01	Introduction	시들음병을 일으키는 대부분의 병원균은 Fusarium oxysporum f. sp. fragariae (Fof)로 1962년에 호주에서 최초 보고되었으며
+W317.q02	Introduction	딸기 시들음병 증상은 건전한 딸기묘에 비해 생육이 저조하고 새로운 잎이 황화되며 1-2소엽이 작은 모양을 띄고 엽병의 기부아래가 적색을 보인다
+W317.q03	Introduction	시들음병 증상을 보이는 식물체의 관부를 세로로 잘라보면 도관 부위를 따라 부분적으로 갈변되고(Fig. 1B,C) 심해지면 관부 전체가 갈변 또는 흑변된다
+W317.q04	Introduction	국내에서 딸기 시들음병 발생은 2011년부터 수경 재배면적이 늘어나는 추세(Korea Rural Economic Institute, 2021)와 비슷한 경향을 보이고 있으며, 육묘기인 6월부터 증가하기 시작하며 본포 정식 후 10월에 가장 높은 발생률을 보였다
+W317.q05	Pathogen of strawberry Fusarium wilt	최근 미국 California주의 Oxnard 지역에서는 시들음병균의 저항성 유전자 FW1를 가진 Portola 품종에 병원성을 보이는 race2가 최초 보고되기도 하였으며(Dilla-Ermita 등, 2023), race2는 국내와 일본, 호주에서 발생하는 균과 동일한 그룹에 속하였다
+W317.q06	Infection route	위와 같이 딸기 시들음병의 감염은 주로 이병토양의 병원균이 뿌리로 침입하여 내부에 정착하는 방법(Fang 등, 2012a)과 전년 감염된 모주로부터 영양번식에 의해 자묘로 감염하는 방법(Nam 등, 2011a)이 있다.
+W317.q07	Infection route	최근에는 딸기에 발생하는 Fof는 화경, 런너, 엽병 등에서 형성된 sporodochia의 분생포자가 바람에 의해 짧은 거리를 공기 전염할 수 있다는 것이 밝혀졌다
+W317.q08	Control > Cultural > Resistant cultivars	일본에서 육성한 레드펄 품종과 충남농업기술원 딸기연구소에서 육성한 매향 품종은 시들음병에 감수성을 보였다
+W317.q09	Table 2, column Susceptible	Arihyang (Korea) | Maehyang (Korea) | Seolhyang (Korea)
+W317.q10	Control > Cultural > Resistance genes	University of California에 있는 565유전자원 분석을 통해 Fof에 저항성을 보이는 우성유전자 FW1을 찾았으며 시들음병균 race1에 대해 FW1, 2, 3, 4, 5 유전자좌에서 저항성 유전자를 확인하였다
+W317.q11	Control > Cultural > Disease-free plants	따라서 딸기 시들음병 방제를 위해서는 시들음병에 감염되지 않은 무병묘로부터 자묘를 채취하고 건전한 딸기묘를 정식하는 것이 중요한 방제 방법이 될 수 있다.
+W317.q12	Control > Cultural > Rotation	국내 딸기 재배는 딸기 수확 후 녹비작물이나 겨자과 식물을 재배 후 7-8월 태양열 소독이나 훈증제 처리를 하고 있다.
+W317.q13	Control > Cultural > Disinfection of pots and tools	또한 딸기 육묘 후 사용된 포트는 물로 세척한 후 1,000배로 희석된 염소계소독제에 20분간 담가 소독할 경우 시들음병 방제 효과가 높았다
+W317.q14	Control > Cultural > Temperature	Fang 등(2011a)은 17°C에서 시들음병 발생이 적으며 27°C 에서는 시들음병 발생이 증가하였다.
+W317.q15	Control > Cultural > pH and EC of the nutrient solution	딸기 수경재배에서 배양액의 낮은 pH (Fang 등, 2012c; Nam 등, 2018a)와 높은 EC 농도 조건(Nam 등, 2018a)에서 시들음병 발생은 증가한다.
+W317.q16	Control > Cultural > pH and EC of the nutrient solution	따라서 딸기 배양액의 pH는 7 이상에서 미량원소결핍 증상이 발생하는 것을 감안하여 6-6.5 수준으로 관리하는 것이 시들음병 발생을 줄일 수 있을 것으로 사료된다.
+W317.q17	Control > Cultural > Insects	국내 딸기 시들음병은 작은뿌리파리와 상호작용을 할 수 있다는 것이 밝혀졌으며
+W317.q18	Control > Physical	국내 딸기 시설재배의 경우도 미국의 ASD와 유사한 태양열 소독 방법을 적용하고 있으며 딸기 재배가 종료된 6-7월에 실시하고 소독 전 유기물 투입, 충분한 관수, 토양표면 비닐멀칭의 3단계를 거쳐 시들음병을 효과적으로 방제하고 있다.
+W317.q19	Control > Chemical > Fumigation before planting	국내 딸기에 등록된 토양 훈증처리제는 dazomat과 metam sodium과 같은 methyl isothiocyanate generators와 dimethyl disulfide와 같은 volatile sulphur generator가 있다
+W317.q20	Control > Chemical > Fungicides	등록된 살균제는 딸기 정식 전후 딸기 식물체당 50-100 ml씩 근부관주 처리하며 시들음병 발생 전 예방적으로 사용시 효과적이며 병 발생 후 처리는 방제 효과가 낮다.
+W317.q21	Control > Cultural > Temperature	딸기의 스트레스 요인은 시들음병 발생을 증가시킬 수 있으며 고온은 특히 시들음병 발생에 가장 중요한 요인이다.
+W317.q22	Control > Cultural > Resistance genes	FW1 저항성 딸기 품종에 비병원성 요인으론 secretes in xylem 6 (SIX6)가 작용한다
+W317.q23	Control > Cultural > Temperature	또한 Shaw 등(2002)에 의하면 Verticillium dahliae에 의한 딸기 시들음병은 자묘를 1°C에서 18일 이상 저온저장시 병 발생이 감소하여
+W317.q24	Table 3, column Common name	Iprodione+Prochloraz manganease | Prochloraz manganease | Pydiflumetofen | Fluxapyroxad+metalaxyl-M | Fluxapyroxad+pyraclostrobin | Pyribencarb | Etridiazole+thiophanate-methyl
+W317.q25	Table 3, column Spray timing	2 days before harvesting | After transplanting | Before transplanting | 3 weeks before transplanting | 4 weeks before transplanting
+W317.q26	Control > Crop rotation	윤작을 통한 딸기 시들음병 방제는 Fof가 토양에서 윤작 작물에 병징을 보이지 않고 군집 형성하는 데 식물의 종에 따라 병원균 밀도에 차이를 보였다(Henry 등, 2019)
+W317.q27	Control > Biological control	미생물을 이용한 딸기 시들음병 방제는 길항세균인 Bacillus subtilis TS06 (Zhang 등, 2012), B. velezensis NSB-1 (Nam 등, 2009), B. amyloliquefaciens FZB42 (Bisutti 등, 2017), B. amyloliquefaciens CMS5와 CMR12 (Yang 등, 2024), B. licheniformis X-1과 B. methylotrophicus Z-1 (Chen 등, 2020)이 효과적인 것으로 보고되었다
+W317.q28	Table 3, column Common name	Copper hydroxide | Copper oxychloride+copper hydroxide | Copper sulfate basic | Copper sulfate pentahydrate | Dazomet | Metam-sodium | Dimethyl disulfide

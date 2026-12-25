@@ -1,0 +1,19 @@
+id	locator	quote
+W182.q01	introduction	딸기 재배 방식은 기존 토경온실에 비해 고설수경재배에서 노동시간 30% 절감, 생산성 43% 향상 등으로 딸기의 수경재배 면적은 2012년 243ha에서 연평균 1.5배 증가하면서 2016년 1,149ha로 4.7배 늘어났으며
+W182.q02	introduction	그러나 딸기 재배는 ‘설향’을 중심으로 국내 육성 품종이 70% 이상을 차지하고 있으며, ‘매향’도 수출 재배 농가의 90% 이상의 높은 비중으로 재배되고 있으나, 수경재배 배양액은 주로 네덜란드와 일본에서 개발된 배양액을 사용하고 있다.
+W182.q03	materials and methods	재배 베드는 W690×L4150×H800mm로 재식간격을 20cm로 하여 베드 당 9주 씩 식재한 후 흑백 플라스틱 필름으로 베드를 피복하였다.
+W182.q04	materials and methods	배지는 코코넛 코이어(Dust:Chip=7:3)를 사용하였고, 급액시간은 09~17시, 일일 4~6회 타이머를 이용하여 1일 급액량은 150~300mL/plant로 동일하게 점적 관수하였다.
+W182.q05	materials and methods	UOS와 NewUOS배양액은 정식 후 1화방 개화 전까지는 초기 배양액을 공급하였으며, 그 이후에는 중·후기 배양액으로 공급하였다.
+W182.q06	Table 1, row RDA; columns NO3-N, NH4-N, P, K, Ca, Mg, SO4-S, Fe, Cu, B, Mn, Zn, Mo (ppm)	RDA 84 6.0 20.1 136.9 60.2 12.2 16.1 1.50 0.045 0.35 0.58 0.35 0.05
+W182.q07	Table 1, row Yamazaki; columns NO3-N, NH4-N, P, K, Ca, Mg, SO4-S, Fe, Cu, B, Mn, Zn, Mo (ppm)	Yamazaki 70 7 15.1 117.3 40.1 12.2 16.1 3.00 0.02 0.50 0.50 0.05 0.01
+W182.q08	Table 1, row PBG; columns NO3-N, NH4-N, P, K, Ca, Mg, SO4-S, Fe, Cu, B, Mn, Zn, Mo (ppm)	PBG 161 14 30.1 215.1 130.3 30.4 48.2 1.12 0.05 0.27 0.55 0.46 0.05
+W182.q09	Table 1, rows UOS; columns NO3-N, NH4-N, P, K, Ca, Mg, SO4-S (ppm), then Fe, Cu, B, Mn, Zn, Mo of both stages	UOS Early 98 10.5 22.6 97.8 90.2 30.4 40.1 | Middle - late 91 7 21.1 156.4 60.2 18.2 24.1 | 1.5 0.04 0.35 0.55 0.35 0.05
+W182.q10	Table 1, rows New UOS; columns NO3-N, NH4-N, P, K, Ca, Mg, SO4-S (ppm), then Fe, Cu, B, Mn, Zn, Mo of both stages	New UOS Early 133 11.2 24.1 176.0 100.3 30.4 40.1 | Middle - late 105 7 15.1 176.0 60.2 18.2 24.1 | 1.5 0.04 0.35 0.55 0.35 0.05
+W182.q11	Table 1, footnote	RDA: Rural Development Administration in Korea, PBG:Proefstation voor Bloemisterij en Glasgroente in the Netherlands, UOS and NewUOS: University of Seoul in Korea.
+W182.q12	results and discussion	딸기를 비롯한 원예작물의 양분흡수에 적합한 근권 pH는 5.5~6.5 범위이지만 배지의 종류, 배양액 조성, 식물 생육단계나 뿌리 활성정도에 따라 달라질 수 있다(Nelson, 2003; Jun 등, 2009).
+W182.q13	results and discussion	일반적으로 배액의 pH가 낮은 것은 양이온의 흡수가 많아졌을 때, 반대로 음이온의 흡수가 많아지면 pH가 높아지는 경향이 있으며, 정식 초기 뿌리가 건전하여 활발히 양분을 흡수하는 경우는 양이온에 비해 음이온을 왕성하게 흡수하는 특성이 있어 배액의 pH가 상승하는 경향이 있다(Jun 등, 2011).
+W182.q14	Korean abstract	영양생장기 배액의 EC는 공급수준보다 낮은 EC 0.7~0.8dS·m-1, 이후는 EC 1.0~1.2dS·m-1로 안정되었다.
+W182.q15	Korean abstract	배액 pH는 Yamazaki 배양액 처리에서 6.2~6.8로 높은 반면, UOS 배양액은 5.1~5.2로 낮았다.
+W182.q16	Korean abstract	따라서 이온 조성 차이에 따른 배양액 5종으로 수경재배하였을 때 ‘매향’의 생육은 차이를 보이지 않았으나, 시기별 상품성 향상을 위해 정식 후 ~ 2월까지는 NewUOS 배양액을, 고온과 화방당 착과량이 많아지는 3월 이후에는 Yamazaki 배양액으로 재배하는 것이 적합하리라 본다.
+W182.q17	results and discussion	정식 후 영양생장기 동안 ‘매향’은 공급 EC 1.0dS·m-1 보다 모든 배양액에서 낮은 EC 0.69~0.81dS·m-1 범위를 나타냈다
+W182.q18	results and discussion	이후 개화와 정화방의 수확 시기의 배액은 0.96~1.15dS·m-1 이었으나

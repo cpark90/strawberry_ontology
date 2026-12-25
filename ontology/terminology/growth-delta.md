@@ -1,15 +1,24 @@
 ---
 type: term
-title: "생육 Δ (growth delta)"
-category: "feature(관측 지표)"
-summary: "기간 마지막·첫 관측 차이로 계산한 초장·엽수·관부경 변화량"
+title: "Growth delta"
+category: "feature"
+summary: "The change of plant height, leaf count and crown diameter, computed as the difference between the last and the first observation of the period"
 order: 12
 ---
+# Growth delta
 
-# 생육 Δ (growth delta)
+## Definition
 
-생육 Δ(growth delta)는 기간 마지막 관측에서 첫 관측을 뺀 생육 변화량(Δ = last − first)이다.
-초장·엽수·관부경 세 지표로 영양생장 과다/부족을 변별한다.
+Growth delta is the change of growth obtained by subtracting the first observation of the period from the last one (Δ = last −
+first). The three measures plant height, leaf count and crown diameter discriminate excessive from insufficient vegetative growth.
 
-- 정규 id: `FT_DH`(초장 Δ, cm)·`FT_LASTH`(기간말 초장)·`FT_DLEAF`(엽수 Δ)·`FT_DCROWN`(관부경 Δ, mm) — `entities/features.md` §2.4.
-- 사용처: `rules/decision-tree.md`(영양생장 과다/부족 판정).
+## Use
+
+- **Canonical ids**: `FT_DH` (delta of plant height, cm), `FT_LASTH` (plant height at the end of the period), `FT_DLEAF` (delta of
+  leaf count) and `FT_DCROWN` (delta of crown diameter, mm), in section 2.4 of [the feature registry](../entities/features.md).
+- **Used in**: [the decision tree](../rules/decision-tree.md), for the judgement of excessive and of insufficient vegetative
+  growth.
+
+## Sources
+
+none

@@ -1,16 +1,40 @@
 ---
+id: METHOD_GROWTH_ELONGATION
 type: knowledge
-title: "생장·신장·측지 이상 (growth · elongation · branching)"
+title: "Growth, elongation and branching"
 status: draft
+domain: diagnosis-method
+sources: [PDF2]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 ---
+# Growth, elongation and branching
 
-# 생장·신장·측지 이상 (growth · elongation · branching)
+## Summary
 
-출처: `reference/about_strawberry2.pdf` p22~23 `<표 4-1>`.
+This unit holds the rows of table 4-1 of the source on abnormal growth, elongation and lateral branching, and on damage to the
+stem or the crown (PDF2 p22 to p23). Each row lists the candidate causes of one symptom; the candidates are narrowed by
+exclusion ([README.md](README.md)).
 
-| 증상 (symptom) | 원인 후보 (cause) |
+## Symptoms and candidate causes
+
+The rows are from PDF2 p22 to p23, table 4-1. The candidate causes of a row are separated by semicolons.
+
+| Symptom | Candidate causes |
 |---|---|
-| 외관 정상이나 생장속도 느림(생장 지연) | 시비량 부족으로 인한 무기원소 결핍; 뿌리 썩음; 재배온도 너무 낮게 관리; 생장 조절제 처리 농도 너무 높음; 육묘 시 뿌리 발생량 많은 상태에서 노화한 묘 |
-| 절간·엽병 신장량 과다(과신장) | 시비량 너무 많음(특히 암모늄); 생육온도 너무 높음; 광 강도 너무 약함; 재식 밀도 너무 높음; 연결포트 육묘 일수 과다로 노화 |
-| 과도한 측지 발생(witches broom) | B 또는 Zn 결핍; 식물 병원균 피해; 생장 조절제 에틸렌 처리; 제초제 처리 |
-| 줄기 또는 관부(crown) 피해 | 뿌리 썩음; 상토 EC 과도하게 높음; P·Fe·Ca 또는 B 결핍; 과다 관수로 통기성 불량; 근권부 온도 과도 상승; 과도한 건조 스트레스; 곰팡이 … 발생; 구리 결핍 |
+| Normal appearance with a slow rate of growth (delayed growth) | Deficiency of mineral elements from a shortage of fertilization; rot of the roots; temperature of cultivation managed too low; concentration of the treatment with a growth regulator too high; seedlings that aged in the nursery in a state with a large amount of roots |
+| Excessive elongation of the internodes or the petioles (over-elongation) | Amount of fertilization too large (ammonium above all); growing temperature too high; light intensity too weak; planting density too high; aging from too many days of seedling raising in connected pots |
+| Excessive emergence of lateral branches (witches' broom) | B or Zn deficiency; damage by a plant pathogen; treatment with the growth regulator ethylene; treatment with a herbicide |
+| Damage to the stem or the crown | Rot of the roots; substrate EC excessively high; P, Fe, Ca or B deficiency; poor aeration from excessive irrigation; excessive rise of the temperature of the root zone; excessive drought stress; occurrence of a fungus, in a passage that is not fully legible in the source; copper deficiency |
+
+## Limits
+
+- Table 4-1 of the source is heavily damaged by OCR; the unit holds only the legible items.
+- In the row on damage to the stem or the crown, the candidate that names a fungus is damaged in the source; what occurs with
+  the fungus is not legible.

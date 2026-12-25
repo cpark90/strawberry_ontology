@@ -1,0 +1,10 @@
+id	locator	quote
+W546.q01	summary	achieve, consistently, a user-specified daily target of integrated PPF.
+W546.q02	summary	The algorithm does not rely on weather data or daily weather forecasts
+W546.q03	rule 2	Do not permit lights to operate early in the morning during the brighter months of the year; anticipate adequate insolation until sufficient data has been accumulated to show a high probability the day will be dark.
+W546.q04	rule 2, a	if the daily accumulated PPF is not equal to at least one-quarter of the daily target by solar noon, permit lights to be on regardless of the value of H1.
+W546.q05	rule 3	If PPF accumulated to this hour from the sun meets or exceeds the accumulation target (Equation 3) for the hour, turn the lamps off.
+W546.q06	rule 5	Turn the lamps off if the hour is between sunrise and sunset and the PPF left to be accumulated could be accumulated by turning on the lamps at the next hour even if the solar PPF drops immediately to insignificance
+W546.q07	rule 7	Push as much of the supplemental lighting as possible into the off-peak hours.
+W546.q08	rules of the shade, 1	exceed the PPF daily target, deploy the shade immediately. Otherwise, leave it retracted (or retract it if already deployed).
+W546.q09	rules of the shade, 1	Starting two hours after sunrise, and continuing until one hour before sunset

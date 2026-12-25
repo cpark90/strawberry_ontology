@@ -1,24 +1,60 @@
 ---
 id: NUT_CHO
 type: knowledge
-title: "탄소·수소·산소 (C, H, O)"
+title: "Carbon, hydrogen and oxygen (C, H, O)"
 status: draft
+domain: nutrients
+sources: [PDF2, W722, W723]
+agreement: [PDF2, W722, W723]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us]
+relations:
+  related_to: [ENV_CO2]
 ---
+# Carbon, hydrogen and oxygen (C, H, O)
 
-# nutrients/macro/C-H-O (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Carbon, hydrogen and oxygen belong to the group of elements that are constituents of organic matter in the plant [PDF2.p001.q04]. The three elements make up about 90% of the plant on a dry weight basis [PDF2.p002.q05]. They do not have to be supplied as fertilizer, because water and air hold them in quantity [PDF2.p002.q09].
 
-## 탄소·수소·산소 (C, H, O)  [NUT_CHO]
+## Role
 
-- **역할/기능**:
-  - PDF2 p1: "C, H, O, N, S 등의 군으로 식물체에서 유기물의 구성요소가 되는 원소이다."
-  - PDF2 p2: "이 3원소는 건물중을 기준으로 식물체의 약 90%를 차지한다." / "세포막은 거의 C, H, O로 구성되어 있다." / "세포 내용물의 대부분을 차지하는 탄수화물과 지방은 C, H, O 만으로 구성된다."
-  - PDF2 p2: "광합성 작용에 의해 C, H, O를 기본물질로 합성된 당은 식물체의 각 부분에 이동되어 저장되거나 분해됨으로써 에너지의 근원이 되고 단백질, 전분 또는 셀룰로오스 등의 생합성에 이용될 뿐만 아니라 식물의 생명을 유지하는데도 필요하다."
-- **흡수형태**: PDF2 p1: "C는 대기에서는 CO2의 형태로, 잎과 토양에서는 HCO3-의 형태로 흡수한다. O는 C와 같은 형태로 흡수되어 동화된다."
-- **결핍증상**: 근거 없음 (reference에 C·H·O 결핍증상 서술 없음)
-- **과잉증상**: 근거 없음
-- **발생원인**: 근거 없음
-- **교정/관리**: PDF2 p2: "이들 원소들은 식물체 내에 가장 많이 존재하지만 물이나 공기 중에 많이 존재하기 때문에 우리가 직접 비료로 공급해 주지 않아도 된다."
-- **정량기준**: PDF2 p2: "이 3원소는 건물중을 기준으로 식물체의 약 90%를 차지한다."
-- **길항/상조**: 근거 없음
+- **Constituent of organic matter**: C, H, O, N and S form the group of elements that are constituents of organic matter in the plant [PDF2.p001.q04].
+- **Share of the plant**: the three elements make up about 90% of the plant on a dry weight basis [PDF2.p002.q05].
+- **Cell membrane**: the cell membrane consists almost entirely of C, H and O [PDF2.p002.q06].
+- **Cell contents**: carbohydrates and fats, which make up most of the cell contents, consist of C, H and O alone [PDF2.p002.q07].
+- **Sugars**: the sugars that photosynthesis synthesizes from C, H and O as base materials move to each part of the plant, where they are stored or broken down and so become the source of energy; they are used in the biosynthesis of protein, starch, cellulose and similar compounds, and they are also necessary to maintain the life of the plant [PDF2.p002.q08].
+
+## Uptake form
+
+- **Carbon and oxygen**: C is absorbed as CO2 from the atmosphere and as HCO3- in the leaf and the soil; O is absorbed in the same forms as C and assimilated [PDF2.p001.q05].
+
+## Correction
+
+- **Fertilizer supply**: these elements are the most abundant in the plant, but because water and air hold them in quantity they do not have to be supplied directly as fertilizer [PDF2.p002.q09].
+
+## Quantitative criteria
+
+- **Dry weight**: the three elements make up about 90% of the plant on a dry weight basis [PDF2.p002.q05].
+
+## Second sources
+
+- **Supply**: the University of Florida [W723.q11] and the University of Arizona [W722.q20] state that the three elements come from air and
+  water. This agrees with [PDF2.p002.q09].
+- **Carbon dioxide**: in a greenhouse that is not ventilated in winter, growers see a benefit from added carbon dioxide
+  [W723.q12]; the sheet is on the tomato. The
+  first source names no such case. The values for the strawberry stand in [`co2.md`](../../environment/co2.md).
+
+## Limits
+
+- The sources give no deficiency symptom of C, H and O: no source.
+- The sources give no excess symptom of C, H and O: no source.
+- The sources give no cause of occurrence of a disorder of C, H and O: no source.
+- The sources give no antagonism or synergism of C, H and O with other elements: no source.
+- The term "cell membrane" [PDF2.p002.q06] is a literal rendering of the source word; the passage does not tell whether the cell wall is meant.

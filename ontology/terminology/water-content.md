@@ -1,16 +1,24 @@
 ---
 type: term
-title: "함수율 (water content)"
-category: "근권·상토(root zone)"
-summary: "배지가 보유한 수분 비율(%)"
+title: "Water content"
+category: "root zone"
+summary: "The proportion of water that the substrate holds (%)"
 order: 7
 ---
+# Water content
 
-# 함수율 (water content)
+## Definition
 
-함수율(water content)은 배지가 보유한 수분의 비율(%)이다. 과습이면 통기 부족으로 뿌리 흡수장해가,
-과건이면 토양 용액 농축으로 뿌리 고사가 발생한다.
+Water content is the proportion (%) of water that the substrate holds. Under excess moisture a lack of aeration impairs the uptake
+by the roots; under excess dryness the soil solution concentrates and the roots die.
 
-- 관련 feature: `FT_RWC`(배지 함수율), 라벨 `LB_ROOT_WC_LOW`.
-- 사용처: `entities/features.md` §2.2, `grounding/DX_ROOT_POOR.md`.
-- 근거: 과습 시 흡수장해·직근 위주(PDF1 p20·p26), 과건 시 용액 농축 뿌리 고사(PDF3 p18).
+## Use
+
+- **Related feature**: `FT_RWC` (substrate water content), from which the condition of a low substrate water content is read.
+- **Used in**: section 2.2 of [`../entities/features.md`](../entities/features.md) and
+  [`../diagnoses/root-development-failure.md`](../diagnoses/root-development-failure.md).
+
+## Sources
+
+- Under excess moisture the uptake is impaired and mainly straight roots form (PDF1 p20, PDF1 p26).
+- Under excess dryness the solution concentrates and the roots die (PDF3 p18).

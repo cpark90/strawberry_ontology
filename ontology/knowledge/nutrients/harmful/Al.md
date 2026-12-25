@@ -1,28 +1,69 @@
 ---
 id: HARM_AL
 type: knowledge
-title: "알루미늄 (Al)"
+title: "Aluminium (Al)"
 status: draft
+domain: nutrients
+sources: [PDF1, PDF2, PDF3]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr]
 relations:
   antagonizes: [NUT_P, NUT_B]
 ---
+# Aluminium (Al)
 
-# nutrients/harmful/Al (draft)
+## Summary
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+Aluminium is a harmful element, not an essential element [PDF2.p001.q03]. Excess aluminium renders phosphate in the plant insoluble, and growth is inhibited through the resulting phosphorus deficiency [PDF2.p006.q01]. Ordinary plants contain about 200 mg/kg of aluminium [PDF2.p006.q02].
 
-## 알루미늄 (Al)  [entity id: HARM_AL]  (유해원소)
+## Role
 
-- **역할/기능**: 필수원소 아님. PDF2 p1: "특히 알루미늄(Al), 니켈(Ni), 셀레늄(Se) … 은 식물의 생육에는 오히려 해로운 것으로 알려져 있다."
-- **결핍증상**: 해당 없음(유해원소).
-- **과잉증상(장해)**: PDF2 p6: "알루미늄 과다에 의한 생육장해 요인은 체내 인산을 불용화시켜 인산 결핍에 의해 생육이 저해된다."; (붕소 흡착 관련) PDF3 p46: "알칼리 조건에서 hydroxy-Al surface 표면에 흡착"(붕소 결핍 유발 경로).
-- **발생원인·분포**: PDF2 p6: "알루미늄은 … 그 함량은 대체로 적어 일반 식물에는 200mg/kg 정도이다. 그러나 알루미늄 축적식물은 수천mg/kg에서 수만mg/kg의 알루미늄을 함유 … 줄기에는 함량이 적고 잎에 많으며 어린잎 보다 오래된 잎에 많고 이동성이 적어 재분배가 어렵다."
-- **교정/관리**: PDF1 p54: "산성토양(Al, Fe와 결합)개량"(인산 결핍 대책 맥락에서 Al 결합에 의한 인산 불용화 교정).
-- **정량기준**: 일반 식물 함량 200mg/kg, 축적식물 수천~수만mg/kg (PDF2 p6).
-- **길항/상조**: PDF2 p6: Al 과다 → 체내 인산 불용화(인산과 결합); PDF3 p46: hydroxy-Al 표면이 붕소 흡착 → 붕소 결핍.
+- **Essentiality**: aluminium is not an essential element. Aluminium (Al), nickel (Ni) and selenium (Se) in particular are known to be, on the contrary, harmful to the growth of plants [PDF2.p001.q03].
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Deficiency
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **Deficiency symptoms**: n/a (harmful element).
 
-- `PDF2-p006-01` [열기](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg) — **관찰**: 딸기 삼출엽(trifoliate leaflet) 한 장의 근접 사진. 엽맥은 진한 녹색을 유지하고 엽맥 사이는 옅은 황록색을 띠는 경미한 엽맥간황화(interveinal chlorosis) 경향만 보이며, 괴사(necrosis)·반점·왜소·가장자리 마름은 없다. **근거**: 이 이미지는 알루미늄(Al)·니켈(Ni) 등 유해·비필수 원소를 함께 다루는 PDF2 p6 개요 페이지의 일반 삽화로, Al 자체의 특이 증상 사진이 아니다. 문서 서술상 Al 과다는 체내 인산(P)을 불용화시켜 인산 결핍에 의한 생육 저해로 나타난다(PDF2 p6). **진단 활용**: Al 과잉의 시각 특이 지표로 삼기 어렵다(비특이적 개요 이미지). 보이는 엽맥간황화는 인산·미량원소 결핍 계열의 일반 신호로만 참고하고, Al 판정 근거로 쓰지 않는다.
+## Excess
+
+- **Growth disorder**: the cause of the growth disorder under excess aluminium is that aluminium renders phosphate in the plant insoluble, so that growth is inhibited by phosphorus deficiency [PDF2.p006.q01].
+- **Boron adsorption**: under alkaline conditions boron is adsorbed on the hydroxy-Al surface [PDF3.p046.q02]; this is a pathway that induces boron deficiency.
+
+## Causes and distribution
+
+- **Content and distribution**: the aluminium content is generally low, about 200 mg/kg in ordinary plants. Aluminium-accumulating plants, however, contain several thousand to several tens of thousands of mg/kg of aluminium. The content is low in the stems and high in the leaves, higher in old leaves than in young leaves, and aluminium has low mobility, so that its redistribution is difficult [PDF2.p006.q02].
+
+## Correction
+
+- **Acid soil**: amendment of acid soil (binding with Al and Fe) [PDF1.p054.q01]. The source states this as a countermeasure against phosphorus deficiency; it corrects the insolubilization of phosphate by binding with Al.
+
+## Quantitative criteria
+
+- **Content of ordinary plants**: 200 mg/kg (PDF2 p6).
+- **Content of accumulating plants**: several thousand to several tens of thousands of mg/kg (PDF2 p6).
+
+## Interactions
+
+- **Phosphorus**: excess Al binds with phosphate and renders phosphate in the plant insoluble (PDF2 p6).
+- **Boron**: the hydroxy-Al surface adsorbs boron, which leads to boron deficiency (PDF3 p46).
+
+## Source images
+
+The source diagnostic images of the pages this unit cites. The store and the naming rule are those of `assets/pdf_images/`.
+
+- `PDF2-p006-01` [open](../../../../assets/pdf_images/PDF2/PDF2-p006-01.jpg)
+  - **Observation**: a close-up photograph of one trifoliate strawberry leaf. The veins stay dark green and the areas between the veins are pale yellowish green, so that only a slight tendency to interveinal chlorosis shows; there is no necrosis, spot, dwarfing or marginal drying.
+  - **Ground**: this image is a general illustration of the overview page PDF2 p6, which treats harmful and non-essential elements such as aluminium (Al) and nickel (Ni) together; it is not a photograph of a symptom specific to Al. According to the text, excess Al renders phosphate (P) in the plant insoluble and shows as growth inhibition by phosphorus deficiency (PDF2 p6).
+  - **Use for diagnosis**: the image does not serve as a specific visual indicator of Al excess, because it is a non-specific overview image. The interveinal chlorosis that shows is read only as a general sign of the group of phosphorus and micronutrient deficiencies and is not used as a ground for judging Al.
+
+## Limits
+
+- The cited sentence on harmful elements is abridged: the passage between selenium (Se) and the predicate is elided.
+- The only image of the cited pages is a general illustration and shows no symptom specific to aluminium.
+- The quantitative criteria carry page references only.

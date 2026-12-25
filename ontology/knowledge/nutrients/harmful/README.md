@@ -1,14 +1,22 @@
 ---
 type: index
-title: "유해원소 (harmful elements)"
+title: "Harmful elements"
 ---
+# Harmful elements
 
-# nutrients/harmful/ — 유해원소 (harmful elements)
+Elements that are not plant nutrients and that cause toxicity and disorder when in excess. They are kept apart from the nutrients of `nutrients/` (`macro/`, `micro/`). The id prefix is `HARM_`.
 
-식물 영양소가 아니라 **과잉 시 독성·장해**를 일으키는 원소. `nutrients/`의 영양(macro·micro)과 구분해
-따로 관리한다. id 접두는 `HARM_`.
+## Units
 
-## 문서
+- [`Al.md`](./Al.md): aluminium (Al), `HARM_AL`; a harmful element that in excess renders phosphate in the plant insoluble, which grounds a cause of [phosphorus deficiency](../../../diagnoses/phosphorus-deficiency.md).
+- [`Ni.md`](./Ni.md): nickel (Ni), `HARM_NI`; a harmful element with no detailed ground beyond its mention in a list.
 
-- [`Al.md`](./Al.md) — 알루미늄 (Al) `[HARM_AL]`: 유해원소, 과잉 시 체내 인산 불용화(→ `../../diagnostics/phosphorus-deficiency.md` 원인 근거).
-- [`Ni.md`](./Ni.md) — 니켈 (Ni) `[HARM_NI]`: 유해원소, 목록 언급 외 상세 근거 없음.
+## Units
+
+<!-- generated:units -->
+| id | document | title | status |
+|---|---|---|---|
+| `HARM_AL` | [Al.md](Al.md) | Aluminium (Al) | draft |
+| `HARM_NI` | [Ni.md](Ni.md) | Nickel (Ni) | draft |
+<!-- /generated -->
+

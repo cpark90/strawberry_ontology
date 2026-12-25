@@ -1,16 +1,23 @@
 ---
 type: term
-title: "과잉 (excess / toxicity)"
-category: "병리·장해(disorder)"
-summary: "특정 양분·염류가 과다해 나타나는 장해"
+title: "Excess / toxicity"
+category: "disorder"
+summary: "A disorder that appears when a specific nutrient or salt is in excess"
 order: 2
 ---
+# Excess / toxicity
 
-# 과잉 (excess / toxicity)
+## Definition
 
-과잉(excess / toxicity)은 특정 양분·염류가 과다해 나타나는 장해다. 고EC에서 망간·붕소 과잉장해와
-삼투퍼텐셜 저하에 의한 수분흡수 곤란이 함께 나타난다.
+Excess, or toxicity, is a disorder that appears when a specific nutrient or salt is in excess. At high EC the excess disorders of
+manganese and boron appear together with a difficulty of water uptake caused by a lowered osmotic potential.
 
-- 관련: EC(`SUB_EC`)·라벨 `LB_ROOT_ECHIGH`, 삼투퍼텐셜(osmotic potential).
-- 사용처: `knowledge/nutrients/`, `knowledge/substrate/ec.md`.
-- 근거: 망간·붕소 과잉 빈발·삼투퍼텐셜 저하 두 경로(PDF2 p13).
+## Use
+
+- **Related**: high EC of the substrate (`SUB_EC`) and the term [osmotic potential](osmotic-potential.md).
+- **Used in**: the units under [`knowledge/nutrients/`](../knowledge/nutrients/) and the unit
+  [substrate EC](../knowledge/substrate/ec.md).
+
+## Sources
+
+- The source states two paths: the frequent excess of manganese and boron, and the lowered osmotic potential (PDF2 p13).

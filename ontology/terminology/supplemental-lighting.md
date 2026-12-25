@@ -1,14 +1,21 @@
 ---
 type: term
-title: "전조 (supplemental lighting)"
-category: "환경(environment)"
-summary: "일장을 연장·보광하여 휴면·생육을 조절하는 조명"
+title: "Supplemental lighting"
+category: "environment"
+summary: "The lighting that extends the day length and supplements light to regulate dormancy and growth"
 order: 6
 ---
+# Supplemental lighting
 
-# 전조 (supplemental lighting)
+## Definition
 
-전조(supplemental lighting)는 야간에 일장을 연장·보광하여 딸기의 휴면(dormancy)과 생육을 조절하는
-조명 관리다.
+Supplemental lighting is the lighting management that extends the day length and supplements light at night to regulate the
+dormancy and the growth of the strawberry.
 
-- 사용처: `knowledge/environment/light.md`.
+## Use
+
+- **Used in**: [`../knowledge/environment/light.md`](../knowledge/environment/light.md).
+
+## Sources
+
+none

@@ -1,46 +1,112 @@
 ---
 id: ENV_STAGE_CHECKLIST
 type: knowledge
-title: "생육단계별 관리 자가진단 체크리스트 (growth-stage management checklist)"
+title: "Growth-stage management checklist"
 status: draft
+domain: environment
+sources: [PDF1, W143, W147, W170, W323, W324, W251]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [mother-plant, runner-propagation, flower-induction, transplanting, establishment, vegetative, flowering, fruiting, harvest]
+  cultivar: [undetermined]
+  region: [kr]
+relations:
+  related_to: [ENV_STAGE, ENV_NURSERY, ENV_CONTROL_CLIMATE_STRATEGY_BY_STAGE]
 ---
+# Growth-stage management checklist
 
-# 생육단계별 관리 자가진단 체크리스트 (growth-stage management checklist)
+## Summary
 
-딸기 재배의 육묘~수확 단계별로 **제대로 관리했는지 자가 점검**하는 체크리스트. 생육 부진·장해의
-원인을 관리 이력에서 역추적하는 근거. 출처: `reference/about_strawberry1.pdf` p117~119.
-생육단계 일반은 `growth-stages.md`, 단계별 병충해 방제는 `../ipm/ipm-seasonal.md` 참조.
+This unit is a checklist by which the grower checks, stage by stage from seedling raising to harvest, whether the management
+was done properly (PDF1 p117 to p119). It serves to trace the cause of poor growth or of a disorder back through the
+management history. Each item states the point that the grower confirms. The growth stages in general are in
+[growth-stages.md](growth-stages.md), and the control of diseases and pests by stage is in
+[../ipm/ipm-seasonal.md](../ipm/ipm-seasonal.md).
 
-## 육묘·화아분화기 (PDF1 p117)
+## Seedling raising and flower bud differentiation
 
-- 7월말~8월초 화아분화 촉진 위해 **질소질 비료 흡수 중단**을 했는가.
-- 8월초부터 모주 영양중단·통기성 확보 위해 **적엽**을 했는가.
-- 런너절단으로 새끼모 분리작업을 8월 하순까지 했는가. 절단 후 시들음 방지 관수를 했는가.
-- 차광막 30~50%로 적정한가. 엽수 3매 기준 적엽을 했는가.
-- 8월말 기준 묘령 50일 경과, 크라운 8~10mm로 굵어지는가.
-- 1화방 분화촉진 위해 인산질 비료를 시용·살포했는가. 탄저병·시들음병·응애 방제와 칼슘공급을 했는가.
+- **Nitrogen**: the uptake of nitrogen fertilizer was stopped from the end of July to early August to promote flower bud
+  differentiation (PDF1 p117).
+- **Leaf removal on the mother plants**: leaves were removed from early August to stop the nutrition of the mother plants and
+  to secure aeration (PDF1 p117).
+- **Separation of daughter plants**: the daughter plants were separated by cutting the runners by late August. After the
+  cutting, irrigation was given to prevent wilting (PDF1 p117).
+- **Shading and leaf number**: the shade screen is adequate at 30 to 50%. Leaves were removed to a standard of 3 leaves
+  (PDF1 p117).
+- **Seedling age and crown**: as of the end of August the seedling age has passed 50 days and the crown thickens to 8 to
+  10 mm (PDF1 p117).
+- **Phosphate, protection and calcium**: phosphate fertilizer was applied and sprayed to promote the differentiation of the
+  first flower cluster. Anthracnose, wilt and mites were controlled and calcium was supplied (PDF1 p117).
 
-## 정식·활착·보온기 (PDF1 p118)
+## Transplanting, establishment and insulation
 
-- 관부가 절반 정도 묻힌 상태에서 촉촉한가. 정식후 2주 경과 시 손상된 노엽을 제거했는가.
-- 땅을 파보아 뿌리뻗음·변색을 확인했는가. 건전한 잎이 4매 정도 유지되는가.
-- 하우스 온도가 2화방 분화에 적합하도록 서늘하게 관리되는가.
-- 활착된 10월 상순 1화방 발육 위해 소량 추비를 주었는가.
-- 보온 자재(치마비닐·1중·2중·개폐기·수막) 보완, 출뢰 직전 멀칭을 신속히 했는가.
-- 고사주·탄저병·시들음병 증세주를 교체 보식했는가. 정식후 30일 지나 서서히 보온에 들어갔는가
-  (보온개시 시점이 너무 빠르거나 늦지 않았는가). 보온 직후 측면 개방으로 주간온도를 낮췄는가.
+- **Crown and old leaves**: the crown is about half buried and moist. Two weeks after transplanting the damaged old leaves
+  were removed (PDF1 p118).
+- **Roots and leaves**: the soil was dug to check the extension and the discoloration of the roots. About 4 sound leaves are
+  maintained (PDF1 p118).
+- **House temperature**: the temperature of the house is managed cool, so that it suits the differentiation of the second
+  flower cluster (PDF1 p118).
+- **Top-dressing**: in early October, with the plants established, a small top-dressing was given for the development of the
+  first flower cluster (PDF1 p118).
+- **Insulation materials and mulching**: the insulation materials (skirt film, first layer, second layer, vent openers, water
+  curtain) were supplemented, and mulching was done promptly right before bud emergence (PDF1 p118).
+- **Replanting**: dead plants and plants with symptoms of anthracnose or wilt were replaced (PDF1 p118).
+- **Start of insulation**: insulation was entered slowly once 30 days had passed after transplanting; the start of insulation
+  was neither too early nor too late (PDF1 p118).
+- **After the start of insulation**: right after the start of insulation the sides were opened to lower the daytime
+  temperature (PDF1 p118).
 
-## 생육·착과·수확기 (PDF1 p119)
+## Growth, fruit set and harvest
 
-- **주야간 적정 변온관리**로 생육 촉진을 했는가(주간 25℃ 기준, 고온 주의 / 야간 5℃ 이하로
-  떨어져 냉해·동해를 받지 않았는가).
-- 추비용 비료 선택·관수량을 소량으로 자주 했는가. 완전 전개된 잎이 5매 이상인가.
-- 1화방 과실비대에 적합한 영양관리, 적뢰·적화·적과·적화방 작업을 했는가.
-- 2화방 출뢰가 제대로 되는가. 12월 중순부터 전조재배를 하는가.
-- 엄동기 포기 피로증세(→ `physiological/plant-fatigue.md`) 대처, 생육촉진용 미량성분 활성제 사용,
-  **초장 25cm 이하 관리**를 하는가.
+- **Day and night temperature**: growth was promoted by adequate variable-temperature management of day and night. The
+  daytime standard is 25 °C, with attention to high temperature. The night temperature did not fall to 5 °C or below, so the
+  plants suffered no chilling or freezing injury (PDF1 p119).
+- **Top-dressing and irrigation**: the fertilizer for top-dressing was chosen, and irrigation was given in small amounts and
+  often. The fully unfolded leaves number 5 or more (PDF1 p119).
+- **Nutrition and thinning**: the nutrition management suits the fruit enlargement of the first flower cluster, and bud
+  thinning, flower thinning, fruit thinning and cluster thinning were done (PDF1 p119).
+- **Second flower cluster and lighting**: the bud emergence of the second flower cluster proceeds properly. Cultivation under
+  supplemental lighting runs from mid-December (PDF1 p119).
+- **Midwinter**: the symptoms of plant fatigue in midwinter are dealt with (see
+  [../physiological/plant-fatigue.md](../physiological/plant-fatigue.md)), a micronutrient activator for growth promotion is
+  used, and the plant height is kept at 25 cm or below (PDF1 p119).
 
-## 온톨로지 연관
+## Related units
 
-- 생육단계 정의: `growth-stages.md` · 온도 변온관리: `temperature/` · 병충해 방제 캘린더:
-  `../ipm/ipm-seasonal.md` · 진단 관찰 프로토콜: `../diagnosis-method/`.
+- **Growth stages**: the definition of the growth stages is in [growth-stages.md](growth-stages.md).
+- **Temperature**: the variable-temperature management is in [temperature/](temperature/).
+- **Disease and pest calendar**: the calendar of disease and pest control is in
+  [../ipm/ipm-seasonal.md](../ipm/ipm-seasonal.md).
+- **Observation protocol**: the observation protocol for diagnosis is in [../diagnosis-method/](../diagnosis-method/).
+
+## Second sources
+
+Other Korean sources confirm or change the following points of the checklist.
+
+| point of the checklist | second source | comparison |
+|---|---|---|
+| nitrogen stopped from the end of July to early August (PDF1 p117) | nutrition of mother and daughter plants stopped from early August [W147.q12] | same |
+| daughter plants cut free by late August (PDF1 p117) | cut in turn in late August [W147.q13] | same |
+| shade of 30 to 50% (PDF1 p117) | 30 to 50% from June to August [W147.q06] | same |
+| 3 leaves in the nursery (PDF1 p117) | about 3 leaves by regular removal [W147.q11] | same |
+| age above 50 days, crown 8 to 10 mm (PDF1 p117) | 50 to 60 days, 8 to 10 mm [W147.q37] | same |
+| crown half buried and moist (PDF1 p118) | crown buried by half or more and always wet [W143.q13] | same |
+| about 4 leaves after transplanting (PDF1 p118) | about 4 leaves until insulation, for the second cluster [W147.q52] | same, with a reason |
+| old leaves removed two weeks after transplanting (PDF1 p118) | no leaf removed for two weeks [W147.q51] | same |
+| mulch right before the buds emerge (PDF1 p118) | right before the first cluster emerges, early October [W323.q11] | same, with a date |
+| day at 25 °C, night above 5 °C (PDF1 p119) | 25 to 30 °C by day, 5 °C or above at night in a cold wave [W324.q01] | night same, day higher |
+| thinning of flowers and fruits (PDF1 p119) | 7, 5 and 3 flowers on the first, second and later clusters [W170.q32] | adds the number |
+| the same | 9 to 10, 6, 4 and 3 fruits on the first to fourth cluster of Seolhyang [W251.q03] | more fruit than W170 |
+
+## Limits
+
+- The number of flowers or fruits left conflicts between the two sources in the table [W170.q32] [W251.q03]; only the second names a cultivar.
+- The items have no ground id; they are cited by their page (PDF1 p117 to p119).
+- The unit keeps a selection of the checklist items of the source pages; the Korean file does not hold the remaining items of
+  PDF1 p117 to p119.
+- The source words each item as a question to the grower; the items are rendered as the points to confirm.
+- The national manual W147 agrees with the first source nearly point by point; whether the two share an origin is
+  undetermined.

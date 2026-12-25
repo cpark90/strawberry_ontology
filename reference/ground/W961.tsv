@@ -1,0 +1,17 @@
+id	locator	quote
+W961.q01	English summary	As an example, the water absorption of strawberries was estimated at 100ml/day・plant based on the amount of irrigation in little-substrate-cultivation.
+W961.q02	English summary	Automatic irrigation seemed to be practical by setting the drip irrigation of specialized fertilizer dilution 1,200 times during the cultivation for strawberries.
+W961.q03	Table 1, supply, drainage and water uptake per plant and day in the small volume of substrate	多区 100 肥大期 15 85 ／ 150 収穫期Ⅰ 68 82 ／ 200 収穫期Ⅱ 81 119 ／ 中区 75 肥大期 3 72 ／ 100 収穫期Ⅰ 12 88 ／ 150 収穫期Ⅱ 51 99
+W961.q04	note of Table 1	肥大期：開花〜収穫開始 (10/22 〜 12/10)，収穫期Ⅰ：頂花房収穫期 (12/11 〜 1/25)，収穫期Ⅱ：腋花房収穫期 (1/26 〜 2/28) 吸水量＝給液量−排液量 品種「女峰」，3 月まで収穫
+W961.q05	section 3, supply and soil water in the soil bed	吸水量の約 70% に相当する 70mL/ 日・株を目安に給液した中区では、pF 値が 2.0 をわずかに上回る程度で推移し、1 株当たりの収量は 405g、1 果重が 13.1g であった。
+W961.q06	section 3, supply and soil water in the soil bed	栽培ベッドの深さ 15cm 地点の土壌水分 pF 値は、時期によって異なり、かなり変動した。
+W961.q07	Table 4, supply against the soil water pF at 15 cm and the yield	多区 80〜100 1.96 1.88 1.92 1.95 30.2 415 13.7 ／ 中区 60〜80 2.07 2.01 2.07 2.05 30.9 405 13.1 ／ 少区 40〜60 2.11 2.12 2.20 2.17 28.8 371 12.9
+W961.q08	note of Table 4	品種：女峰，2001 年 9 月定植 1 株当たり，3 月末まで
+W961.q09	Table 3, chemical state of the soil in the third year of continuous no-tillage cropping	標準区 0.10 5.5 0.38 120 468 ／ 窒素付加区 Ｎ＝２ 0.11 6.0 0.53 115 557 ／ リン酸付加区 P2O5＝２ 0.09 5.6 0.31 135 470 ／ 石灰付加区 Ca＝２ 0.11 5.7 0.62 119 617
+W961.q10	section 2, chemical state of the soil	栽培終了後の土壌の残存肥料成分は、窒素、リン酸および石灰増肥区で N，P2O5 および Ca がそれぞれやや多く、標準区でもかなりの残存が認められた。
+W961.q11	Table 2, supply against growth and yield in the small volume of substrate	多区 120 306 16.3 10.0 ／ 中区 100 270 15.6 10.9 ／ 少区 80 244 14.4 11.2
+W961.q12	section 1, water uptake in the small volume of substrate	給液量と排液量の差をイチゴの吸水量とすると、給液量が多いほどイチゴの収量は多くなった
+W961.q13	discussion	給液量が多いほど生育が旺盛で収量も多くなったが、糖度は低くなる傾向が認められた。
+W961.q14	discussion	本研究でも、少量培地耕において専用肥料を用いた養液土耕給液管理を行い、N 成分で 20kg/10a 程度の施肥量とすると、過不足は生じないことを明らかにした。
+W961.q15	materials and methods	栽培圃場の土壌は表層腐植質火山灰土である。
+W961.q16	conclusions, item 2	イチゴの吸水量と栽培圃場の土壌水分の変化から、実用的な養液土耕の給液量を設定することが可能であり、試験を行った火山灰土の圃場では、吸水量の 70％程度となる 70mL/ 日・株を給液することにより、標準的な収量が得られた。

@@ -1,16 +1,23 @@
 ---
 type: term
-title: "차광 (shading)"
-category: "환경(environment)"
-summary: "차광막으로 광량·고온·지온을 낮추는 관리"
+title: "Shading"
+category: "environment"
+summary: "The management that lowers light intensity, high temperature and soil temperature with a shade screen"
 order: 9
 ---
+# Shading
 
-# 차광 (shading)
+## Definition
 
-차광(shading)은 차광막(shade screen)으로 광량과 고온·지온을 낮추는 관리다. 정식기 지온 낮춤·고온기
-장해 방지에 쓰인다.
+Shading is the management that lowers light intensity, high temperature and soil temperature with a shade screen. It serves to
+lower the soil temperature at transplanting and to prevent injury in the hot season.
 
-- 관련 feature: `FT_SHADE`(차광 가동률).
-- 사용처: `knowledge/environment/facilities/shade.md`.
-- 근거: 35% 차광막 피복으로 정식포장 지온 낮춤(PDF1 p16), 고온 방지 차광(PDF1 p17).
+## Use
+
+- **Related feature**: `FT_SHADE` (the on-ratio of shading).
+- **Used in**: [`../knowledge/environment/facilities/shade.md`](../knowledge/environment/facilities/shade.md).
+
+## Sources
+
+- Covering with a 35% shade screen lowers the soil temperature of the transplanting field (PDF1 p16).
+- Shading prevents high temperature (PDF1 p17).

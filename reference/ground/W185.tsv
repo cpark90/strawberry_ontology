@@ -1,0 +1,20 @@
+id	locator	quote
+W185.q01	introduction	타이머제어는 가격이 저렴하고 조작은 쉬우나 급액 방법이 재배자의 경험에 의존하며 비가 오거나 흐린 날에는 수동으로 급액을 조절해야 하는 단점이 있다(Kim과 Kim, 2000; RDA, 2018).
+W185.q02	introduction	반면, 일사비례제어는 일사량과 작물의 증산에 의한 수분 흡수량이 상관관계가 있다는 이론을 바탕으로 누적 일사량 기준에 도달하면 급액되는 방식이다(Kim 등, 2010).
+W185.q03	materials and methods, 1	실험은 수경재배용 베드(높이 100cm, 폭 28cm)에 원예용 상토(Strawberryjoeun, NongwooBio Co., Ltd., Korea)를 충진하여 진행하였다.
+W185.q04	materials and methods, 1	배양액은 야마자키 조성(Yamazaki, 1982)을 평균 pH 6.0, EC 1.2－1.4 dS·m-1 수준으로 공급하였다.
+W185.q05	materials and methods, 2	모든 처리는 외부 일사량을 기준으로 일정 누적 일사량에 도달하면 1회 급액하였고 다음 급액 간의 최소 대기시간은 30분으로 설정하였다.
+W185.q06	materials and methods, 2	생육단계에 따른 변경 처리구는 누적일사량이 낮은 12－1월에는 200J·cm-2, 누적일사량이 증가하는 2－3월에는 150J·cm-2로 누적일사량 기준을 변경하였다.
+W185.q07	materials and methods, 2	모든 처리구의 1회 급액량은 RDA(2019)를 참고하여 1회 40mL로 공급하였으며 딸기의 생육에 따른 작물 수분요구량에 따라 모든 처리구의 1회 급액량을 동일하게 조절하였다.
+W185.q08	materials and methods, 2	급액 개시 및 종료 시간은 일출 1시간 후 시작하여 일몰 2시간 전에 중지하였다.
+W185.q09	materials and methods, 2	대조구인 타이머의 급액 시간은 하루 4회 9시 30분, 11시, 1시 20분, 3시로 고정하였으며 흐리거나 비 오는 날은 오전에만 2회 공급한 후 수동으로 급액을 중지하였다.
+W185.q10	results and discussion	실험기간 중 월별 일평균 누적일사량은 2020년 9월 15일 정식 이후 일조시간이 적은 12월에 8.8MJ·m-2로 가장 낮았고 수확기인 봄철 일조시간이 늘어나면서 3월에 15.2 MJ·m-2로 가장 높았다(Fig. 1).
+W185.q11	Table 1; columns total irrigation, total drainage, total retained volume (L/plant), water use efficiency (g/L/plant)	Timer 21.4 c 3.7 b 17.7 a 19.8 b | 150 J/cm2 26.4 a 8.2 ab 18.3 a 19.0 b | 200 J/cm2 20.9 c 5.1 ab 15.8 a 21.7 b | Growth stages 24.3 b 9.6 a 14.6 a 28.0 a
+W185.q12	results and discussion	급액 EC는 1.2dS·m-1로 동일하게 공급하였으나 일사비례제어 기준에 따른 급액량이 다르기 때문에 생육 후기 단계에 외부일사량이 증가하면서 급액 횟수가 많았던 150J·cm-2과 생육단계별 처리구에서 배액 EC가 낮은 값을 보였다(Fig. 3).
+W185.q13	results and discussion	배액 pH는 모든 처리구에서 생육 후기로 갈수록 배액 pH가 낮아지는 경향을 보였으며 배액 pH는 6.5－7.0 수준이었다.
+W185.q14	results and discussion	타이머 처리구의 총 수량은 주당 286.4g으로 생육단계별 처리구보다 총 수량이 낮았으며 150, 200J·cm-2 급액 시보다 높은 수량을 나타내었다(Table 4).
+W185.q15	Korean abstract	월별 평균 급액 횟수는 누적일사량이 많은 3월에 150 J·cm-2과 생육단계별(150J·cm-2) 처리구가 5.6회, 누적일사량이 적은 12월에 200J·cm-2과 생육단계별(200J·cm-2) 처리구가 2.7회, 타이머는 3.6－3.8회였다.
+W185.q16	Korean abstract	생육단계별 처리구가 총 상품과 수량은 주당 328g, 상품과율 85.3%로 가장 높았다.
+W185.q17	Korean abstract	딸기 수경재배 시 일사비례 급액제어 방식은 재배기간 동안 동일한 누적일사량 기준보다 생육단계별로 누적일사량을 조절하는 것이 과실의 수량 향상에 도움이 되었다.
+W185.q18	materials and methods, 3	수확기 총 지상부의 생체중에서 총 급액량과 배액량의 차이를 나누어 수분이용효율(water use efficiency, WUE)을 계산하였다.
+W185.q19	results and discussion	일사비례제어가 적용된 2020년 12월 1일부터 4월 5일까지 총 급액량, 총 배액량 및 수분이용효율을 조사한 결과는 Table 1과 같다.

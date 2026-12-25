@@ -1,0 +1,9 @@
+id	locator	quote
+W492.q01	table after FAO 29, row strawberry; columns ECe and ECw in dS/m at a yield of 100 %, 90 %, 75 %, 50 % and 0 % (headed maximum)	Strawberry (Fragaria sp.) | 1 | 0.7 | 1.3 | 0.9 | 1.8 | 1.2 | 2.5 | 1.7 | 4 | 2.7
+W492.q02	table after FAO 29, note	*In gypsiferous soils, plants will tolerate about 2 dS/m higher soil salinity (ECe) than indicated
+W492.q03	table Marketable Yield, Fronteras; columns treatment, yield in lbs per acre, yield loss, p-value	Elev Cl | 64,075 | 13% | 0.022 | Elev Cl | 61,160 | 17% | 0.001 | High SO4 | 65,756 | 10% | 0.094 | Control/United Water | 73,393
+W492.q04	table Treatments; columns EC in dS/m, SAR, Cl in meq/L, SO4 in meq/L	Elev Cl | 1.9 | 2.4 | 7.7 | 11.7 | Elev Cl | 2.3 | 2.4 | 11.7 | 11.8 | Control/United Water | 1.3 | 2.5 | 1.2 | 11.9
+W492.q05	table Marketable Yield, Monterey, note	Differences are not statistically significant
+W492.q06	Results, symptoms	Yield reduction happened before plant symptoms
+W492.q07	Summary	Fronteras is highly susceptible to salinity, especially Cl
+W492.q08	table Marketable Yield, Fronteras; treatments with elevated sodium adsorption ratio	Elev SAR | 70,626 | 4% | 0.953 | Elev SAR | 68,795 | 6% | 0.618

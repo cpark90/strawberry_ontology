@@ -1,0 +1,11 @@
+id	locator	quote
+W885.q01	table 3, tank A	A | 질산칼슘(10수염) | kg/톤 | 85.5 | 질산칼륨 | kg/톤 | 9.9 | 킬레이트철(Fe-DTPA, 6.1%) | L/톤 | 2.3
+W885.q02	table 3, tank B, main salts	B | 질산칼륨 | kg/톤 | 32.8 | 황산칼륨 | kg/톤 | 5.1 | 황산마그네슘 | kg/톤 | 42.1 | 제1인산칼륨 | kg/톤 | 19.9
+W885.q03	table 3, tank B, trace elements	붕산 | g/톤 | 9 | 황산망간 | g/톤 | 198 | 황산아연 | g/톤 | 87 | 황산구리 | g/톤 | 16 | 몰리브덴산나트륨 | g/톤 | 10
+W885.q04	table 3, tank C	C | 질산(60%) | L/톤 | 4
+W885.q05	review	사용 중인 지하수 붕소 함량이 0.803mg/L로 양액 표준농도(0.5mg/L)보다 높았음
+W885.q06	direction of guidance, boron of the raw water, first way	사용 중인 원수에 붕소가 적은 물(상수원이나 빗물 등)을 약 1:2 정도 희석하여 붕소 농도를 0.8에서 0.27mg/L로 낮춰 사용함
+W885.q07	direction of guidance, boron of the raw water, second way	딸기 1,000주 기준으로 RO 생산량이 1,500∼1,700L/day 급의 장비가 필요하고
+W885.q08	direction of guidance, water of the coir	현재 사용 중인 칩 100% 배지를 칩과 더스트(작은입자) 비율이 50:50인 것을 추천하고, 사용 전에 맹물로 5일 정도 세척할 것을 권장함
+W885.q09	survey, solution	급액 pH 7.1, EC 1.0dS/m vs 배액 pH 6.0, EC 1.5dS/m
+W885.q10	direction of guidance, overgrowth and tip burn	현재 딸기 수확기이면서, 온도 상승기이므로 급액 EC 농도를 1.2∼1.4dS/m로 높여 공급할 필요가 있음

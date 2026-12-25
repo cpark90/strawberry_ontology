@@ -1,27 +1,118 @@
 ---
 id: PHY_TIP_BURN
 type: knowledge
-title: "잎끝마름 (tip burn)"
+title: "Tip burn"
 status: draft
+domain: physiological
+sources: [PDF1, PDF3, W108, W170, W183, W441, W467, W470, W472, W483, W487, W852]
+agreement: [PDF1, W467, W472]
+confidence: moderate
+applies_to:
+  system: [undetermined]
+  practice: [undetermined]
+  cropping_type: [undetermined]
+  stage: [undetermined]
+  cultivar: [undetermined]
+  region: [kr, us, ca, nl, jp]
+relations:
+  related_to: [SUB_DRAINAGE_EC_TARGETS_AND_CORRECTION]
 ---
-# physiological/tip-burn (draft)
+# Tip burn
 
-> 출처: 계층 파일 분할(원본 제거, 인덱스 ./README.md)
+## Summary
 
-## 잎끝마름 (tip burn) / 칼슘 결핍장해  [PHY_TIP_BURN]
-- **증상 (PDF1 p70 칼슘 결핍장해)**: `신엽이 오그라들고 갈변한다` · `꽃받침 끝이 마르면서 잿빛곰팡이병이 침입하여 고사가 진행됨` · `세포벽이 약해지며 무름과 발생`. (PDF1 p5) `잎끝이 마르고 신엽이 갈변하는 칼슘결핍 장해가 많이 발생한다`. (PDF1 p29) `잎끝부터 오그라들며 갈변하여 엽손상 많아짐` · `뿌리의 세근이 갈변되어 생육이 저조해진다`. (PDF1 p60) `어린잎 가장자리가 갈변한다` · `점차 괴사하여 생육 멈춘다`. (PDF3 p28) `유식물: 잎이 위쪽으로 구부러짐` · `신생엽의 세포발달 저하 신엽이 황화 후 괴사, 탈락` · `근단부 파괴`.
-- **발생원인 (PDF1 p70)**: `저온 저일조시 뿌리활력 저조로 흡수이행이 안되어 생기는 장해임` · `저온건조시 흡수부족으로 발생함` · `과다착과시 발생이 심해짐` · `과습상태로 뿌리활력이 나쁠때` · `질소질비료 과다시 흡수방해시` · `석회 과다시용 포장에서 심함` · `일시적으로 고온건조 관리시`. (PDF1 p60) `고온, 저온, 질소과다, 관수부족`. (PDF3 p1) `칼슘은 뿌리에서 흡수된 후 지상부로의 이동이 증산류에 영향을 받음` · `뿌리에서 물을 흡수할 수 없는 조건 또는 잎에서의 증산이 잘 이루어질 수 없는 조건 ⇒ Ca이 생장점부위로 이동하지 못해 결핍증상이 발현됨`. (PDF3 p27) `통기불량(과습), 저온도 등` · `토양 산도(pH)가 강산성일때`.
-- **관리/대책 (PDF1 p70)**: `칼슘혼용 관주비료로 시용한다` · `아미노산액비 1회 시용량 줄인다` · `흡수력이 좋은 칼슘 엽면살포` · `하우스 측면 수분유입 방지`. (PDF1 p60) `저온기 칼슘 엽면살포함` · `고온기 토양온도 낮춘다` · `고토석회로 기비시용함`. (PDF3 p29) `석회질 비료 시비` · `토양산도 교정: 약 6.0 이상 (약산성)` · `질소비료: 암모늄태를 질산태질소로 전환` · `칼륨, 마그네슘 비료의 과다시비 금지 (길항작용 회피)` · `시설하우스 내: 적절한 환풍` · `적절한 관수`. (PDF1 p29) `육묘기간내 30일간격 5회 살포가 기본임`.
-- **관련 수치 (PDF1 p29)**: `육묘기간내 30일간격 5회 살포가 기본임`. (PDF3 p29) `토양산도 교정: 약 6.0 이상`. (PDF3 p30 설향 칼슘 교정) `이 비료를 1500배 ~ 2000배로 용해시켜 2주일에 1회 반드시 시비해야 함` (Ca(OH)2 1.125mM 4.17g/50L · MgCl2 0.375mM 1.79g · KCl 1.25mM 4.66g). (PDF1 p4) `설향품종은 … 생육이 빠르며 칼슘결핍장해가 다발생한다`.
+Tip burn is the calcium-deficiency disorder: the new leaves shrivel and brown (PDF1 p70). It is a disorder that arises because uptake and translocation fail through poor root vigor under low temperature and low sunshine (PDF1 p70). After calcium is absorbed by the roots, its movement to the shoot is affected by the transpiration stream (PDF3 p1).
 
-## 원본 이미지 · 연결 근거 (source images · linkage rationale)
+## Symptoms
 
-이 문서가 인용하는 PDF 페이지의 원본 진단 이미지. 저장소·naming 규칙: `assets/pdf_images/`.
+- **New leaves**: the new leaves shrivel and brown (PDF1 p70).
+- **Sepals**: the tips of the sepals dry, gray mold invades and death proceeds (PDF1 p70).
+- **Fruit**: the cell walls weaken and soft fruit occurs (PDF1 p70).
+- **Frequency**: the calcium-deficiency disorder, in which the leaf tips dry and the new leaves brown, occurs often (PDF1 p5).
+- **Leaf damage**: the leaves shrivel and brown from the tip, and damage to the leaves increases (PDF1 p29).
+- **Fine roots**: the fine roots brown and growth becomes poor (PDF1 p29).
+- **Young leaves**: the margins of the young leaves brown (PDF1 p60).
+- **Necrosis**: the tissue gradually becomes necrotic and growth stops (PDF1 p60).
+- **Young plants**: in young plants the leaves bend upward (PDF3 p28).
+- **New leaves under deficiency**: the cell development of the new leaves is reduced, and the new leaves yellow, then become necrotic and drop (PDF3 p28).
+- **Root tips**: the root tips are destroyed (PDF3 p28).
 
-- `PDF1-p029-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg) — **관찰**: 중앙 신엽은 녹색이나 뒤·옆 노엽의 가장자리가 갈변하고 신엽이 약간 오그라들어 있다. **근거**: `잎끝부터 오그라들며 갈변하여 엽손상 많아짐` (PDF1 p29). **진단 활용**: 칼슘 결핍 잎끝마름(tip burn, `PHY_TIP_BURN`).
-- `PDF1-p029-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg) — **관찰**: 육묘 포기 군락으로 잎이 무성하고 신엽은 연녹색, 뚜렷한 잎끝마름 근접은 없음. **근거**: p29 육묘기 칼슘 살포 맥락 `육묘기간내 30일간격 5회 살포가 기본임` (PDF1 p29). **진단 활용**: 육묘기 포기 정황(직접 증상 근접 아님).
-- `PDF1-p029-03` [열기](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg) — **관찰**: 포트 육묘 트레이의 어린 포기들, 일부 신엽이 오그라들고 주름지며 흰 꽃이 보인다. **근거**: `잎끝부터 오그라들며 갈변` + 육묘기 칼슘 관리 (PDF1 p29). **진단 활용**: 육묘기 칼슘 결핍 초기.
-- `PDF1-p060-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p060-01.jpg) — **관찰**: 관부의 어린 3출엽이 대체로 녹색으로 새 잎이 전개 중, 뚜렷한 갈변은 적다. **근거**: `어린잎 가장자리가 갈변한다` 관찰 대상 부위(신엽) (PDF1 p60). **진단 활용**: 신엽 가장자리 — 잎끝마름 관찰 대상 부위.
-- `PDF1-p060-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p060-02.jpg) — **관찰**: `8.0 mM` 라벨 화분의 포기, 잎이 회녹·은빛으로 오그라들고 처져 있다(농도 처리 시험). **근거**: `고온, 저온, 질소과다, 관수부족` 등 스트레스 요인 (PDF1 p60). **진단 활용**: 고농도 스트레스 하 신엽 장해 참조.
-- `PDF1-p070-01` [열기](../../../assets/pdf_images/PDF1/PDF1-p070-01.jpg) — **관찰**: 흰 배경에 떼어 놓은 꽃/꽃받침 무리, 끝이 갈색으로 말라 있다. **근거**: `꽃받침 끝이 마르면서 잿빛곰팡이병이 침입하여 고사가 진행됨` (PDF1 p70). **진단 활용**: 꽃받침 끝 마름(칼슘 결핍).
-- `PDF1-p070-02` [열기](../../../assets/pdf_images/PDF1/PDF1-p070-02.jpg) — **관찰**: 멀칭 위 포기의 화방 중심 발달부가 갈변·괴사하고 흰 꽃 1개가 남아 있다. **근거**: `신엽이 오그라들고 갈변한다`·꽃받침 마름 (PDF1 p70). **진단 활용**: 생장점·꽃받침 칼슘 결핍 고사.
+## Causes
+
+- **Low temperature and low sunshine**: it is a disorder that arises because uptake and translocation fail through poor root vigor under low temperature and low sunshine (PDF1 p70).
+- **Low temperature and dryness**: it occurs through insufficient uptake under low temperature and dryness (PDF1 p70).
+- **Fruit load**: its occurrence becomes more severe under an excessive fruit set (PDF1 p70).
+- **Excess moisture**: it occurs when root vigor is poor in a state of excess moisture (PDF1 p70).
+- **Nitrogen**: it occurs when uptake is hindered by an excess of nitrogen fertilizer (PDF1 p70).
+- **Lime**: it is severe in fields with an excessive application of lime (PDF1 p70).
+- **High temperature and dryness**: it occurs under temporary management at high temperature and dryness (PDF1 p70).
+- **List of causes**: high temperature, low temperature, excess nitrogen, insufficient irrigation (PDF1 p60).
+- **Transpiration stream**: after calcium is absorbed by the roots, its movement to the shoot is affected by the transpiration stream (PDF3 p1).
+- **Water uptake and transpiration**: under conditions in which the roots cannot absorb water, or in which transpiration from the leaves cannot proceed well, Ca does not move to the growing point and the deficiency symptom appears (PDF3 p1).
+- **Aeration and temperature**: poor aeration (excess moisture), low temperature and similar conditions (PDF3 p27).
+- **Soil acidity**: it occurs when the soil acidity (pH) is strongly acid (PDF3 p27).
+
+## Management
+
+- **Drench**: drench fertilizer mixed with calcium is applied (PDF1 p70).
+- **Amino acid liquid fertilizer**: the amount of amino acid liquid fertilizer per application is reduced (PDF1 p70).
+- **Foliar calcium**: calcium that is readily absorbed is applied as a foliar spray (PDF1 p70).
+- **Water at the sides**: the inflow of water at the sides of the greenhouse is prevented (PDF1 p70).
+- **Low-temperature season**: calcium is applied as a foliar spray in the low-temperature season (PDF1 p60).
+- **Hot season**: the soil temperature is lowered in the hot season (PDF1 p60).
+- **Basal fertilizer**: dolomitic lime is applied as basal fertilizer (PDF1 p60).
+- **Lime fertilizer**: lime fertilizer is applied (PDF3 p29).
+- **Soil acidity**: the soil acidity is corrected to about 6.0 or above (slightly acid) (PDF3 p29).
+- **Nitrogen form**: the nitrogen fertilizer is changed from the ammonium form to nitrate nitrogen (PDF3 p29).
+- **Antagonism**: potassium and magnesium fertilizers are not applied in excess, to avoid antagonism (PDF3 p29).
+- **Greenhouse**: inside the greenhouse, ventilation is proper (PDF3 p29).
+- **Irrigation**: irrigation is proper (PDF3 p29).
+- **Nursery period**: five sprays at intervals of 30 days within the nursery period are the basis (PDF1 p29).
+
+## Quantitative criteria
+
+- **Sprays in the nursery period**: five sprays at intervals of 30 days within the nursery period are the basis (PDF1 p29).
+- **Soil acidity**: the soil acidity is corrected to about 6.0 or above (PDF3 p29).
+- **Calcium correction in Seolhyang**: the fertilizer is dissolved at a dilution of 1500 to 2000 times and is applied once every two weeks without fail; the composition is Ca(OH)2 at 1.125 mM (4.17 g per 50 L), MgCl2 at 0.375 mM (1.79 g) and KCl at 1.25 mM (4.66 g) (PDF3 p30).
+- **Seolhyang**: the cultivar Seolhyang grows fast, and the calcium-deficiency disorder occurs frequently in it (PDF1 p4).
+
+## Second sources
+
+- **Two paths of calcium**: before a leaf emerges it does not transpire, and its calcium depends on the water flow that root pressure drives at night [W472.q05]. After emergence dry days raise the calcium intake through transpiration [W472.q06]. The statement of PDF3 p1 on the transpiration stream agrees for emerged leaves and does not hold for the leaves inside the bud.
+- **Humidity at night**: tip burn was least in humid nights, with a vapor pressure deficit usually below 100 Pa, and in weak nutrient solution of about -25 kPa; such plants guttated freely [W472.q01]. In dry nights of about 600 Pa plants never guttated and suffered tip burn [W472.q02].
+- **Greenhouse practice**: low night humidity, as in a dry climate or a strongly heated greenhouse, makes tip burn of leaf and calyx a problem [W467.q07]. Guttation occurs above 95% relative humidity at 15 °C, or at 0.1 kPa [W467.q08]. Misting below the troughs holds 95% at plant level for at least 3 hours per night [W467.q03], and the plants themselves are not wetted, because wetting raises fungal disease [W467.q09]. In a Dutch glasshouse fogging in the evening and at night prevented tip burn completely [W441.q05].
+- **Excess moisture**: PDF1 p70 and PDF3 p27 name excess moisture as a cause and connect it with poor root vigor and poor aeration. A Korean source of the rural development authority agrees and places it in the root zone: under low temperature and little sunshine an over-wet root zone delays the uptake of calcium and potassium and weakens the roots [W108.q11]. This concerns the soil or the substrate and not the air, so it is no contradiction to the humid night. A Korean manual names the over-humid house, in which transpiration is poor [W170.q15]; this stands against the humid night of W472, W467 and W441. W108 advises a lower humidity in the morning by early heating [W108.q13], and so concerns another time of the day.
+- **Calcium in the leaf**: with more than 0.07% calcium in the dry weight of the emergent leaf tip burn was never seen, and below 0.05% it was usually severe [W472.q04].
+- **Strength of the solution**: a stronger solution raised tip burn and lowered the calcium of emergent leaves although it held more calcium [W472.q03]. The Korean manual keeps the soil EC low, at about 1.0 without a unit [W170.q19]. PDF1 p70 agrees in that it names excess nitrogen fertilizer.
+- **Drainage of a bench**: a Japanese manual sees a higher risk of tip burn from a drainage EC of 1.0 mS/cm upward [W852.q03]. It comes before the necrosis of the leaf margin [W852.q06]. This agrees in direction with W472.
+- **Weak solution**: in a Korean trial the lowest supply level, EC 0.68 to 0.85 dS/m [W183.q06], showed blackened leaf tips, which the article ascribes to the high pH of the root zone [W183.q13]. Tip burn at a low EC therefore points to the pH, and at a high EC to the salts; the sentence is a conclusion of this unit.
+- **Balance of nutrients**: a potassium to calcium ratio above 1.8 went with more than 50% tip burn [W470.q54], and the ratios of potassium to calcium and to magnesium in the leaf explained tip burn better than calcium alone [W470.q55]. The Korean manual names much nitrogen and potassium as a hindrance of calcium uptake [W170.q16].
+- **Soil water and acidity**: a shortage of soil water suppresses the uptake [W170.q14], which agrees with the insufficient irrigation of PDF1 p60. The manual corrects the soil to pH 5.5 to 6.5 [W170.q18]; PDF3 p29 gives about 6.0 or above. The ranges overlap and differ in the lower limit.
+- **Application of calcium**: PDF1 p70 and p60 advise a drench and a foliar spray. The Korean manual drenches a fertilizer with 10% or more calcium about twice a month [W170.q17], and the ministry of agriculture of Manitoba, Canada, calls a spray of calcium chloride at 1.12 kg in 1123 L per hectare helpful [W487.q02]. Against this, the Ohio State University states that the effect of foliar calcium is inconsistent [W467.q05] and that more calcium in the solution does not solve the problem [W467.q04]; the Dutch trial found no effect of either [W441.q02].
+- **Weather in the field**: hot days with cool nights, or a frost on young unfolding leaves [W487.q01].
+- **Symptom and cultivar**: a darker shoot tip comes first and turns into a necrotic end of leaf or calyx [W467.q01]; in Seolhyang the runner tips brown and dry as well [W170.q13]. Tochiotome is sensitive [W467.q10]; PDF1 p4 names Seolhyang.
+- **Vigor**: too vigorous growth by excess fertilizer or gibberellin suppresses the movement of calcium and boron to the flower bud [W483.q04], and tip-shrunk fruit of the cultivar Sagahonoka then forms together with tip burn of new leaves and sepals [W483.q05].
+
+## Source images
+
+Original diagnostic images of the source pages that this unit cites, stored under `assets/pdf_images/`.
+
+- **`PDF1-p029-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p029-01.jpg)): Observation: the new leaf in the center is green, but the margins of the old leaves behind and beside it are browned, and the new leaf is slightly shriveled. Ground: the leaves shrivel and brown from the tip, and damage to the leaves increases (PDF1 p29). Use for diagnosis: tip burn of calcium deficiency (`PHY_TIP_BURN`).
+- **`PDF1-p029-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p029-02.jpg)): Observation: a stand of nursery plants with lush leaves; the new leaves are light green, and there is no distinct close-up of tip burn. Ground: the context of calcium sprays in the nursery period on the page, that five sprays at intervals of 30 days within the nursery period are the basis (PDF1 p29). Use for diagnosis: circumstances of the plants in the nursery period (not a close-up of a direct symptom).
+- **`PDF1-p029-03`** ([image](../../../assets/pdf_images/PDF1/PDF1-p029-03.jpg)): Observation: young plants in a tray of pot seedlings; some new leaves are shriveled and wrinkled, and white flowers are seen. Ground: the leaves shrivel and brown from the tip, together with the management of calcium in the nursery period (PDF1 p29). Use for diagnosis: the early stage of calcium deficiency in the nursery period.
+- **`PDF1-p060-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p060-01.jpg)): Observation: the young trifoliate leaves of the crown are mostly green and new leaves are unfolding; there is little distinct browning. Ground: the part to observe (the new leaves) for the statement that the margins of the young leaves brown (PDF1 p60). Use for diagnosis: the margins of the new leaves, the part to observe for tip burn.
+- **`PDF1-p060-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p060-02.jpg)): Observation: a plant in a pot labeled `8.0 mM`; the leaves are gray-green and silvery, shriveled and drooping (a trial of concentration treatments). Ground: stress factors such as high temperature, low temperature, excess nitrogen and insufficient irrigation (PDF1 p60). Use for diagnosis: a reference for the disorder of new leaves under the stress of high concentration.
+- **`PDF1-p070-01`** ([image](../../../assets/pdf_images/PDF1/PDF1-p070-01.jpg)): Observation: a group of detached flowers or calyces on a white background; their tips are brown and dry. Ground: the tips of the sepals dry, gray mold invades and death proceeds (PDF1 p70). Use for diagnosis: drying of the sepal tips (calcium deficiency).
+- **`PDF1-p070-02`** ([image](../../../assets/pdf_images/PDF1/PDF1-p070-02.jpg)): Observation: the developing center of the flower cluster of a plant on mulch is browned and necrotic, and one white flower remains. Ground: the new leaves shrivel and brown; drying of the sepals (PDF1 p70). Use for diagnosis: death of the growing point and the sepals through calcium deficiency.
+
+## Limits
+
+- The statement on five sprays at intervals of 30 days (PDF1 p29) does not name the material sprayed; the unit places it in the context of calcium sprays in the nursery period.
+- The cited passage on the calcium correction in Seolhyang (PDF3 p30) gives the volume of 50 L for the first compound only, and the passage is abridged.
+- The cited statement on Seolhyang (PDF1 p4) is abridged in the unit between the name of the cultivar and the statement on growth.
+- The statements carry a page and no ground id.
+- The sources disagree on air humidity. W170 names an over-humid house as a cause; W472, W467 and W441 state that humid nights prevent or reduce tip burn. W472 separates night and day, and W170 does not. The excess moisture of PDF1 p70 and PDF3 p27 concerns the roots and is no part of this conflict.
+- The sources disagree on the application of calcium. PDF1, W170 and W487 advise it; W467 calls the foliar effect inconsistent and W441 found no effect.
+- The sources name both a strong [W472.q03] and a weak solution [W183.q13] beside tip burn. The two causes differ, and no source read tests them in one trial.
+- The lower limit of the soil pH differs: 5.5 in W170 and about 6.0 in PDF3 p29.
+- The threshold of leaf calcium concerns the emergent leaf and dry weight (W472); it does not compare with values of the mature leaf.

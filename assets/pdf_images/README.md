@@ -1,42 +1,46 @@
-# reference PDF 원본 이미지 (source images)
+# Source images of the reference PDFs
 
-병해충(disease·pest)·생리장해(physiological disorder)·영양장해(nutritional disorder) **진단에 직접 쓰이는** reference PDF 증상 사진의 **원본 저장소**다. ontology의 진단 지식 문서(`../../ontology/knowledge/{diseases,pests,physiological,nutrients}/`)와 **PDF 페이지 단위로 연결**된다.
+This directory holds the symptom photographs of the reference PDFs that serve the diagnosis of diseases, pests, physiological
+disorders and nutrient disorders, as extracted, unprocessed. The units of knowledge under
+`../../ontology/knowledge/` link them by the page of the PDF they cite. `python3 tools/assets_check.py` fails on a link without
+its file and on a file that no document links.
 
-## naming 규칙 (naming convention)
+## Naming
 
-`PDF{n}-p{NNN}-{SEQ}.{ext}`
+A file is named `PDF{n}-p{NNN}-{SEQ}.{ext}`.
 
-- `{n}` — reference PDF 번호 (1=about_strawberry1, 2=about_strawberry2)
-- `p{NNN}` — 원본 PDF 페이지 (page), zero-pad 3자리
-- `{SEQ}` — 같은 페이지 내 이미지 순번 (sequence), 추출 객체 순서로 01,02,…
-- `{ext}` — 원본 인코딩 (encoding) 그대로, 무가공 원본
+- `{n}` is the number of the reference PDF: 1 for `about_strawberry1.pdf`, 2 for `about_strawberry2.pdf`.
+- `p{NNN}` is the page of the PDF, padded to three digits.
+- `{SEQ}` is the sequence of the image on its page, in the order of extraction: 01, 02 and so on.
+- `{ext}` is the encoding of the original, unchanged.
 
-## 선택 기준 (selection)
+## Selection
 
-- **대상**: 딸기 병해충·생리장해·영양장해 **증상 사진만**. 진단 지식 4개 카테고리(diseases·pests·physiological·nutrients)가 인용한 PDF 페이지에서 추출.
-- **시각 큐레이션**: 딸기 증상이 아닌 이미지는 제외 — 농약·비료 제품, 기자재(환기팬·CO2발생기·연소기·포충트랩), 하우스/포장 전경, 해부 도해, mask·백지, 강의 화이트보드.
-- **PDF3 전량 제외**: 도해·도형 위주로 딸기 증상 진단 사진이 없음.
-  - 주의: **PDF3 전량 제외 = 이미지(사진) 한정**이다. grounding 텍스트의 PDF3 인용(칼슘 이동·시비 등)은 유지된다 — 본 저장소는 증상 사진만 다루므로 PDF3 본문 텍스트 근거와는 무관하다.
-- 원본은 **참조 전용(read-only)** — 온톨로지 문서가 상대경로로 링크만 한다.
+- **Subject.** Only photographs of symptoms of the strawberry are kept, taken from the pages that the units of the four domains
+  diseases, pests, physiological disorders and nutrients cite.
+- **Left out.** Images that show no symptom: pesticide and fertilizer products, equipment (ventilation fans, carbon dioxide
+  generators, burners, insect traps), views of a house or a field, anatomical diagrams, masks, blank pages and whiteboards.
+- **PDF3.** No image of PDF3 is kept: it holds diagrams and no diagnostic photograph. This concerns images only; the text of PDF3
+  is cited by the units as before.
+- **Read only.** The originals are not changed; a unit links them by a relative path.
 
-## 연결 근거 (linkage rationale) — 이미지 진단용
+## The section of a unit that links images
 
-각 knowledge 문서의 `## 원본 이미지 · 연결 근거` 섹션은 이미지마다 **관찰(visual)·근거(문서·PDF 증상
-서술 대응)·진단 활용**을 담는다(이미지 육안 관찰 + 출처 서술 기반, 추후 이미지 기반 진단 소비용).
-- 이 섹션은 이제 **authored(사람/VLM 작성)** 다 — 초기의 페이지 기반 자동 링크 스크립트를
-  **재실행하지 않는다**(rationale를 덮어씀). 이미지 추가 시 해당 문서 섹션에 근거와 함께 수기 추가.
-- 페이지 기반 링크의 노이즈(같은 인용 페이지에 다른 주제·비특이 이미지)는 rationale가 **감별·비진단
-  표기**로 교정한다(무음 손실 방지). 명백한 비딸기/제품 이미지(예: `PDF1-p082-02` 농자재,
-  `PDF1-p098-03` 오이잎, `PDF1-p104-03` 상추잎, `PDF1-p112-01` 포장 전경)는 **인덱스 재큐레이션 후보**로
-  rationale에 명시돼 있다.
+The section `## Source images` of a unit holds, per image, what is seen, the statement of the source it corresponds to, and its use
+for diagnosis. The section is authored by a reader of the image, not generated: the first page-based linking is not run again,
+since it would overwrite the authored text. A new image is added to the section of its unit by hand, with its ground.
 
-## 인덱스 (page → 이미지 → 인용 지식 문서)
+Linking by page brings in images of another subject that stand on the same page. The authored text marks such an image as not
+diagnostic for the unit. Images that show no strawberry symptom at all (for example `PDF1-p082-02`, a farm input; `PDF1-p098-03`,
+a cucumber leaf; `PDF1-p104-03`, a lettuce leaf; `PDF1-p112-01`, a field view) are candidates for removal at the next curation.
 
-총 308장 · PDF1 154 · PDF2 154
+## Index by page
 
-### PDF1 (about_strawberry1.pdf)
+The command `ls assets/pdf_images/PDF1 assets/pdf_images/PDF2 | wc -l` counts the files.
 
-| page | 이미지 (image) | 인용 지식 문서 (citing docs) |
+### PDF1 (`about_strawberry1.pdf`)
+
+| page | images | citing units |
 |---|---|---|
 | 27 | [PDF1-p027-01.jpg](PDF1/PDF1-p027-01.jpg) | [leaf-curl](../../ontology/knowledge/physiological/leaf-curl.md), [root-disorder](../../ontology/knowledge/physiological/root-disorder.md), [salt-injury](../../ontology/knowledge/substrate/salt-injury.md) |
 | 29 | [PDF1-p029-01.jpg](PDF1/PDF1-p029-01.jpg), [PDF1-p029-02.jpg](PDF1/PDF1-p029-02.jpg), [PDF1-p029-03.jpg](PDF1/PDF1-p029-03.jpg) | [phytophthora](../../ontology/knowledge/diseases/phytophthora.md), [wilt](../../ontology/knowledge/diseases/wilt.md), [fungus-gnat](../../ontology/knowledge/pests/fungus-gnat.md), [growth-arrest](../../ontology/knowledge/physiological/growth-arrest.md), [tip-burn](../../ontology/knowledge/physiological/tip-burn.md) |
@@ -100,9 +104,9 @@
 | 106 | [PDF1-p106-01.jpg](PDF1/PDF1-p106-01.jpg), [PDF1-p106-02.jpg](PDF1/PDF1-p106-02.jpg) | [root-lesion-nematode](../../ontology/knowledge/pests/root-lesion-nematode.md) |
 | 112 | [PDF1-p112-01.jpg](PDF1/PDF1-p112-01.jpg) | [ipm-seasonal](../../ontology/knowledge/ipm/ipm-seasonal.md) |
 
-### PDF2 (about_strawberry2.pdf)
+### PDF2 (`about_strawberry2.pdf`)
 
-| page | 이미지 (image) | 인용 지식 문서 (citing docs) |
+| page | images | citing units |
 |---|---|---|
 | 6 | [PDF2-p006-01.jpg](PDF2/PDF2-p006-01.jpg) | [Al](../../ontology/knowledge/nutrients/harmful/Al.md), [Co](../../ontology/knowledge/nutrients/micro/Co.md), [Na](../../ontology/knowledge/nutrients/micro/Na.md) |
 | 61 | [PDF2-p061-02.jpg](PDF2/PDF2-p061-02.jpg), [PDF2-p061-03.jpg](PDF2/PDF2-p061-03.jpg), [PDF2-p061-04.jpg](PDF2/PDF2-p061-04.jpg), [PDF2-p061-05.jpg](PDF2/PDF2-p061-05.jpg), [PDF2-p061-06.jpg](PDF2/PDF2-p061-06.jpg), [PDF2-p061-07.jpg](PDF2/PDF2-p061-07.jpg), [PDF2-p061-08.jpg](PDF2/PDF2-p061-08.jpg), [PDF2-p061-09.jpg](PDF2/PDF2-p061-09.jpg), [PDF2-p061-10.jpg](PDF2/PDF2-p061-10.jpg), [PDF2-p061-11.jpg](PDF2/PDF2-p061-11.jpg), [PDF2-p061-12.jpg](PDF2/PDF2-p061-12.jpg), [PDF2-p061-13.jpg](PDF2/PDF2-p061-13.jpg) | [N](../../ontology/knowledge/nutrients/macro/N.md) |

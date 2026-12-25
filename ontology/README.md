@@ -1,74 +1,48 @@
-# ontology/ — 산출물 스키마 (build target)
+---
+type: index
+title: "The knowledge base"
+---
+# The knowledge base
 
-이 디렉토리는 `ontology_straw`의 **1차 산출물**이다: online2 score90 보고서를 재현하기 위한
-**지식 스키마 + 규칙 + reference grounding**. 이 README가 스키마의 단일 진실 공급원이다.
+This directory is the knowledge base of the strawberry: units of knowledge with their sources, diagnoses with their graded
+conditions, the rules that turn observations into candidate diagnoses, the registries of the data of a farm, the terms and the
+sources. Its types, relations, facets and its scheme of uncertainty are stated in [`ONTOLOGY.md`](ONTOLOGY.md), and the way a
+document is written in [`../docs/rules/authoring.md`](../docs/rules/authoring.md). What the knowledge base covers and what it lacks
+is stated in [`../docs/plan/coverage.md`](../docs/plan/coverage.md).
 
-현재 상태: 전 계층 **draft**(vnv 검증 전). grounding-first: 모든 진단·인과·처방은 `reference/`
-PDF의 구체 위치로 소급 가능해야 한다.
+## Layers
 
-# 관리 체계 (typed relation graph)
-
-문서망은 **typed relation graph**로 관리한다 — 어휘 SSOT는 [`ONTOLOGY.md`](ONTOLOGY.md),
-도구는 `../tools/docgraph.py`(`validate`/`index`/`impact`/`graph`). 각 문서 frontmatter가 기계
-원본이고, 관계·색인은 도구가 검증·생성한다(역방향 관계·색인 자동유도 = churn 방지). 어휘를 담는
-대항목은 [`terminology/`](terminology/README.md). 현재 frontmatter 적용: `terminology/`·`grounding/`
-(파일럿 후 확장 진행 중 — entities/rules/reporting/knowledge 순).
-
-# 파일 조직 규칙 (재귀)
-
-이 리포지토리의 지식·규칙 문서는 아래 규칙으로 조직한다(user 지시, 2026-07-19):
-
-1. **항목(leaf) = 개별 문서**(`.md`) — 하나의 진단·원소·규칙·장해 등 단위 항목은 자기 문서를 갖는다.
-2. **대항목(그룹) = 디렉토리 + `README.md`** — 항목들이 한 범주로 묶이면 디렉토리를 만들고,
-   그 안에 범주를 설명하는 `README.md`(또는 디렉토리와 같은 이름의 파일)를 둔다.
-3. **재귀** — 하위 항목이 더 많은 내용으로 분화되면 그 항목을 다시 디렉토리+README로 승격(2번 반복).
-4. **진행중 태깅** — **진행중·처리중** 문서는 파일명에 `.wip.md` 접미 태그를 붙여 쉽게 식별한다.
-   내용이 완결돼 vnv 검증만 남은 안정 draft는 plain `.md`(+ 본문 `> 상태: draft`).
-   vnv 검증 완료 시 `> 상태: verified`. (링크 파손을 줄이려 안정 draft는 태그하지 않는다.)
-
-# 계층 (디렉토리)
-
-| 디렉토리 | 계층 | 내용 |
+| directory | type of its documents | holds |
 |---|---|---|
-| `entities/` | entity | 진단·feature·zone·라벨·섹션 (항목별 문서) |
-| `rules/` | rule | decision tree·PZ·인용 랭킹·라벨 임계(확률모델)·diurnal 조건·OPEN |
-| `grounding/` | grounding | 진단별 근거 문서(DX_*.md) + 라벨·pdf2 보강·출처·충돌 |
-| `reporting/` | template·registry | **컨설팅 보고서 작성 대항목** — `templates/`(zone 역할·verbosity 사다리·섹션 템플릿·기전 문장·정상 변형)·`report-sections.md`·`report-notation.md` |
-| `knowledge/` | knowledge | reference 3종 지식 전체(원소·생리장해·병해충·환경·상토) 재귀 구조 |
+| [`knowledge/`](knowledge/README.md) | `knowledge` | the units of knowledge by domain: what a source states about the plant, its growing, its disorders, its handling and its trade |
+| [`diagnoses/`](diagnoses/README.md) | `diagnosis` | one unit per diagnosis: its conditions over features and observations, its differential and its measures, grounded in units of knowledge |
+| [`rules/`](rules/README.md) | `rule` | the crisp classifier over farm features, the graded evidence that ranks the diagnoses with belief, disbelief and ignorance, the localization of nutrient disorders, the exclusion of look-alikes, the priors by stage and season |
+| [`entities/`](entities/README.md) | `registry` | the features computed from the data of a farm, the observations a person makes, the quantities and the graded terms, the farm and its zones |
+| [`terminology/`](terminology/README.md) | `term` | one term per document |
+| [`sources/`](sources/README.md) | `source` | one unit per source: its tier, its publisher, the date it was read |
+| `ko/` | none; a table | `labels.tsv`: the Korean name of each id and term |
+| [`open-items.md`](open-items.md) | `issue` | what is open: a condition with no quantitative source, a conflict between sources, a blind spot of a rule |
 
-> core(entities·rules·grounding·templates)는 score90 보고서용 **진단(열린 집합)** 파이프라인.
-> `knowledge/`는 그 뒤의 **재배 지식 전반**(→ `knowledge/README.md`).
+The wording of each source, in its own language, stands outside this directory in the ground records `../reference/ground/`.
 
-# entity: 진단명 (현재 참고 목록)
+## How the layers depend on each other
 
-영양생장 과다 · 영양생장 부족 · 칼슘부족/잎끝마름 · 기형과 생리장해 · 동해(난방 실패) ·
-뿌리 발육 부진 · 탄저병 발생 위험 · 흰가루병 발생 위험 · 잿빛곰팡이병 발생 위험 · 정상 운영.
+A unit of knowledge states what a source states and depends on nothing but its sources. A diagnosis names the units of knowledge
+that ground its conditions (`grounded_in`). A rule names the diagnoses it can raise (`triggers`) and the registries it reads
+(`consumes`). Knowledge never points at a diagnosis: a new unit of knowledge is the ground for a new diagnosis or a new condition,
+not the other way round. The diagnoses are an open set, and no rule forces a farm into one of them.
 
-> 위 목록은 ANALYSIS §3 역설계에서 출발한 **현재 참고 구현(reference implementation)** 이며,
-> 진단은 지식으로 확장 가능한 **열린 집합**이다(고정 목록 아님). 전체 SSOT는
-> `grounding/README.md`·`diagnostics/README.md`.
+## Commands
 
-# 검증 기준 (vnv가 확인)
-
-- 진단 참고 대조: example_set 35 farm(참고 벤치마크) 대비 진단명 경향 일치 (baseline ANALYSIS §4, 참고자료).
-- 수치 계산식: ANALYSIS §2 역설계로 도출된 현재 계산 SOP를 소비(수치 재발명 안 함).
-- grounding: 링크된 PDF 위치에 실제 근거가 존재.
-- 모사 충실도: score90 example 대비 구조·수치·서술 풍부도.
-
-# 미결 종합 (OPEN — vnv/user 판단 대기)
-
-| id | 계층 | 내용 | 대기 |
-|---|---|---|---|
-| OPEN-1 | rules | R5 `FT_DAYTEMP` 18~19℃ 고습 사각지대 케이스 처리 | vnv |
-| OPEN-2 | rules/template | 국소성 PZ/인접/비교 구역 배정 지표 | vnv |
-| OPEN-3 | rules | env/root/ctrl 인용 worst top-2 랭킹 지표·방향 | vnv |
-| OPEN-4 | rules | 라벨 임계 — 확률모델 채택(X-0002); 전 zone 재역산으로 [L,U] 정밀화 | vnv |
-| ~~OPEN-5~~ | template | 해소 — DX_MECHANISM 문장 확보 | — |
-| ~~OPEN-G1~~ | grounding | 해소 — pdf2 OCR(270° 회전) 완료 | — |
-| ~~OPEN-G2~~ | grounding | **해소(X-0001)** — 흰가루병 주야 phase 분해로 충돌 정합 | — |
-| ~~OPEN-G3~~ | grounding | **해소(X-0002)** — 확률적 임계 + outlier 알림 | — |
-| ~~OPEN-G4~~ | grounding | 해소 — pdf2로 저EC 근거 확보 | — |
-| OPEN-G5 | grounding | EC 정량 임계에 reference 근거 전무(pdf2에도 없음) → vnv 전 zone 재역산 | vnv |
-
-> feedback outbound(X) 결정 반영: X-0001(diurnal)·X-0002(확률 임계) → `../feedback/to_user/`.
-> 남은 분석: `../online2/ANALYSIS.md` §6. vnv 프로토콜: feature/rule 참고 대조 → 임계 재역산 → grounding 대조.
+| purpose | command |
+|---|---|
+| check the whole knowledge base | `python3 tools/kb.py validate` |
+| check one document | `python3 tools/kb.py validate <path>` |
+| check the ground records | `python3 tools/kb.py ground` |
+| write the generated tables of the indexes | `python3 tools/kb.py index` |
+| check the form of every term, condition row and prior row | `python3 tools/graded.py check` |
+| rank the diagnoses for one case | `python3 tools/graded.py rank --case <file.json>` |
+| count the documents by type, state, domain and facet | `python3 tools/kb.py stats` |
+| list what depends on a document | `python3 tools/kb.py impact <id>` |
+| confirm a unit as its reviewer | `python3 tools/kb.py confirm <path>` |
+| list the sources due for a new reading | `python3 tools/kb.py due` |

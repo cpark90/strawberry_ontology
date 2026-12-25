@@ -1,15 +1,23 @@
 ---
 type: term
-title: "정상 운영 (normal operation)"
-category: "진단(diagnosis)"
-summary: "이상 진단이 없는 전신성 정상 상태(보고서 표기는 종합 판단)"
+title: "Normal operation"
+category: "diagnosis"
+summary: "The systemic normal state in which no abnormal diagnosis is raised"
 order: 10
 ---
+# Normal operation
 
-# 정상 운영 (normal operation)
+## Definition
 
-정상 운영(normal operation)은 이상 9종 진단이 발화되지 않은 전신성 정상 상태다. 보고서에서는
-예외적으로 `종합 판단은 정상 운영입니다`(따옴표 없음, '진단'→'판단')로 표기한다.
+Normal operation is the systemic normal state in which none of the nine abnormal diagnoses of the decision tree is raised.
 
-- 정규 id: `DX_NORMAL` · scope: 전신성 · 표기 규칙은 `entities/diagnoses.md` §표기 규칙.
-- 사용처: `entities/diagnoses.md`, `../reporting/templates/normal-variant.md`, `grounding/DX_NORMAL.md`.
+## Use
+
+- **Canonical id**: `DX_NORMAL`.
+- **Scope**: systemic.
+- **Used in**: [`../diagnoses/README.md`](../diagnoses/README.md) (the index of the diagnoses) and
+  [`../diagnoses/normal-operation.md`](../diagnoses/normal-operation.md).
+
+## Sources
+
+none

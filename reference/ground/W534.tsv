@@ -1,0 +1,27 @@
+id	locator	quote
+W534.q01	1 (1) common to strawberry and tomato	①夜明け前からの段階的早朝加温
+W534.q02	1 (1) common to strawberry and tomato	②緩やかな気温推移 | ③日没に向けた高めの気温維持
+W534.q03	1 (1) common to strawberry and tomato	④日中を通した CO2 濃度（400ppm 以上）維持
+W534.q04	1 (2) strawberry	⑤冬期の日平均気温を一定維持（15℃） → 連続花成に有効
+W534.q05	1 (2) strawberry	⑥土壌水分は制御方法（日射比例、タイマー）の違いによらず一律一定の管理
+W534.q06	1 (2) strawberry	収穫開始時の草姿（主に出葉第 3 葉の葉長）の一定維持 →収穫量の安定に寄与
+W534.q07	2 (2)	換気開度と連動した CO2 濃
+W534.q08	2 (2)	度施用や、外気温・風向・風速に応じた換気開度調節を行う設定を加えており、無駄
+W534.q09	table 1, vents of the valley and the side	日入後2時間～日出後2時間 | 17℃以下
+W534.q10	table 1, vents of the valley and the side	日出後2時間～南中前30分 | 22℃に向けた段階的昇温
+W534.q11	table 1, vents of the valley and the side	南中前30分 ～南中後1時間 | 22～26℃維持（日射量に応じた段階設定）
+W534.q12	table 1, vents of the valley and the side	南中後1時間～日入前1時間 | 22～26℃範囲で維持保温
+W534.q13	table 1, vents of the valley and the side	日入前1時間～日入後2時間 | 17℃に向けた段階的下温
+W534.q14	table 1, vents of the valley and the side	降雨警報 | 谷換気の閉動作（0％） | 警報(30秒検知)で即時動作 | 強風警報 | 谷・側窓の閉動作（0％）
+W534.q15	table 1, vents of the valley and the side	風向，風速1m以上、外気温15℃以下を検知 | 北(南)側の谷の閉動作（0％）
+W534.q16	table 1, vents of the valley and the side	外気温5℃以下 | 谷換気の開度制限(20%以下) | 外気温10℃以下 | 谷換気の開度制限(40%以下)
+W534.q17	table 1, vents of the valley and the side	風速3m以上、外気温15℃以下 | 谷換気の開度制限(50%以下) | 外気温15℃以下 | 谷換気の開度制限(60%以下)
+W534.q18	table 1, vents of the valley and the side	南中後1時間で日射7MJ以上 | 目標値上方修正(+4℃) | 南中時に日射5MJ以上 | 目標値上方修正(+2℃)
+W534.q19	table 1, inner curtain	20%開→30分後に日射があれば | 日出後1時間～日没 | 段階的開度 | 段階的全開
+W534.q20	table 1, inner curtain	日没～日出後1時間 | 内気温18℃以下、外気温10℃以下 | 閉動作（0％） | 内気温18℃以下、外気温10℃以上 | 開動作（20%）
+W534.q21	table 1, air heater	日入後2時間～日出前2時間 | 11℃以上を維持 | 日出前2時間～日出後1時間 | 11℃→15℃となる直線推移
+W534.q22	table 1, air heater	日出後1時間～日入前1時間 | 15℃以上を維持 | 日入前1時間～日入後2時間 | 15℃→11℃となる直線推移
+W534.q23	table 1, note	※温風暖房機の夜間温度はトマト向け目標値
+W534.q24	2 (1)	休眠抑制のための電照動作
+W534.q25	table 1, vents and heater, column of the action	目標値との差で開閉 | (PID制御) | 目標値との差で間欠ON
+W534.q26	3 field sites	イチゴは県内 3 か所（下関市、防府市、周南市）
